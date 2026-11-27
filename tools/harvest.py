@@ -60,6 +60,9 @@ for cfg in sorted(glob.glob('data/harvest/*.config.json')):
                     best = best if best is not None else mm
                 return best
             p['elev'] = qty('P2044'); p['prom'] = qty('P2660')
+            for s in cl.get('P625', []):
+                v = s.get('mainsnak', {}).get('datavalue', {}).get('value')
+                if v and 'latitude' in v: p['wdc'] = [v['latitude'], v['longitude']]; break
             p['inst'] = [s.get('mainsnak', {}).get('datavalue', {}).get('value', {}).get('id') for s in cl.get('P31', [])]
         time.sleep(.5)
     os.makedirs('img', exist_ok=True)
