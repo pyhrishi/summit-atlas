@@ -30,7 +30,11 @@ for cfg in sorted(glob.glob('data/harvest/*.config.json')):
     name = os.path.basename(cfg)[:-12]; outp = f'data/harvest/{name}.json'
     if os.path.exists(outp): continue
     c = json.load(open(cfg)); titles = list(dict.fromkeys(c.get('titles', [])))
-    for cat in c.get('categories', []): titles += [t for t in members(cat, c.get('depth', 1)) if t not in titles]
+    src = {}
+    for cat in c.get('categories', []):
+        for t in members(cat, c.get('depth', 1)):
+            src.setdefault(t, cat)
+            if t not in titles: titles.append(t)
     print(name, 'titles', len(titles))
     pages = {}
     for i in range(0, len(titles), 20):
@@ -40,7 +44,7 @@ for cfg in sorted(glob.glob('data/harvest/*.config.json')):
         bt = {p['title']: p for p in q.get('pages', {}).values() if 'missing' not in p}
         for t in titles[i:i+20]:
             tt = m.get(t, t); tt = m.get(tt, tt)
-            if tt in bt and 'disambiguation' not in bt[tt].get('pageprops', {}): pages[tt] = dict(bt[tt], asked=t)
+            if tt in bt and 'disambiguation' not in bt[tt].get('pageprops', {}): pages[tt] = dict(bt[tt], asked=t, cat=src.get(t, ''))
         time.sleep(.3)
     qids = {p['pageprops']['wikibase_item']: t for t, p in pages.items() if p.get('pageprops', {}).get('wikibase_item')}
     ql = list(qids)
