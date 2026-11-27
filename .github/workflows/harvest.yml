@@ -1,0 +1,22 @@
+name: Harvest batch
+on:
+  workflow_dispatch:
+  push:
+    paths: ['data/harvest/*.config.json']
+permissions:
+  contents: write
+jobs:
+  harvest:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.12'}
+      - run: pip install pillow
+      - run: python tools/harvest.py
+      - run: |
+          git config user.name "github-actions"
+          git config user.email "github-actions@users.noreply.github.com"
+          git add img data/harvest
+          git commit -m "Harvest batch data and photos" || echo "nothing new"
+          git push
