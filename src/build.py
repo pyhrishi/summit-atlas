@@ -11,7 +11,7 @@ for k in ('peaks','treks'):
         if x:e['hx']=1
 core=json.dumps(D,ensure_ascii=False,separators=(',',':'))
 t=open('v2.html').read()
-t=t.replace('__FCSS__',open('fcss.css').read()).replace('__FDATA__',open('fdata.js').read()).replace('__FEATURES__',open('features.js').read())
+t=t.replace('__FCSS__',open('fcss.css').read()).replace('__FDATA__',open('fdata.js').read()).replace('__FEATURES__',open('climb.js').read()+'\n'+open('features.js').read()+'\n'+open('features2.js').read())
 t=t.replace('__LANDW__',open('/home/claude/dl/land110.json').read()).replace('__DATA__',core).replace('__V__',D['v'])
 open('index.html','w').write(t);open('test.html','w').write(t)
 open('texts.json','w').write(json.dumps(TX,ensure_ascii=False,separators=(',',':')))
