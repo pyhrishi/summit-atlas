@@ -3,8 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="theme-color" content="#111214"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><meta name="apple-mobile-web-app-title" content="Summits">
-<link rel="apple-touch-icon" href="apple-touch-icon.png?v=2"><link rel="icon" type="image/png" href="icon-192.png?v=2"><link rel="manifest" href="manifest.json?v=2">
+<meta name="theme-color" content="#111214">
 <title>Summits</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -286,7 +285,98 @@ dialog::backdrop{background:#07080acc;backdrop-filter:blur(4px)}
  .dh h3{font-size:32px}
 }
 @media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+/* ===== trekker features ===== */
+.fsec{margin:16px 0;padding:14px;border-radius:18px;background:var(--s2);border:1px solid var(--line)}
+.fsec h4{margin:0 0 10px;font:400 22px/1.1 "Instrument Serif",serif;display:flex;align-items:center;gap:8px}
+.fsec h4 svg.i{width:18px;height:18px;color:var(--acc)}
+details.fsec summary{list-style:none;cursor:pointer}details.fsec summary::-webkit-details-marker{display:none}
+details.fsec summary h4{margin:0}details.fsec[open] summary h4{margin-bottom:10px}
+details.fsec summary h4::after{content:"+";margin-left:auto;color:var(--dim);font:400 22px Inter}details.fsec[open] summary h4::after{content:"–"}
+.season{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:3px}
+.season span{display:flex;flex-direction:column;align-items:center;gap:4px;font-size:11px;color:var(--dim)}
+.season i{display:block;width:100%;height:22px;border-radius:5px;background:#2b2e34}
+.season .b i{background:#6fd3a6}.season .mo i{background:#3b5d86}.season .sn i{background:#cfd8e3;opacity:.55}
+.season .b{color:var(--ink);font-weight:600}
+.slg{display:flex;flex-wrap:wrap;gap:6px 14px;margin-top:8px;font-size:11px;color:var(--dim)}
+.slg i{display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:5px;vertical-align:-1px;background:#2b2e34}.slg i.b{background:#6fd3a6}.slg i.mo{background:#3b5d86}.slg i.sn{background:#cfd8e3;opacity:.55}
+.prof{width:100%;height:auto;display:block}
+.acheck{margin-top:10px;padding:10px 12px;border-radius:12px;font-size:13px;line-height:1.45;display:flex;flex-direction:column;gap:2px}
+.acheck b{font-size:14px}.acheck.ok{background:#1d3a2f;color:#bfeed8}.acheck.warn{background:#3a2a1d;color:#ffd7b0}
+.itin{list-style:none;margin:0;padding:0;counter-reset:none}
+.itin li{display:grid;grid-template-columns:70px minmax(0,1fr);gap:2px 10px;padding:9px 0;border-bottom:1px solid var(--line);font-size:14px}
+.itin li b{font-weight:600;color:var(--mute);font-size:12px;padding-top:2px}
+.itin li em{grid-column:2;font-style:normal;font-size:12px;color:var(--dim);font-variant-numeric:tabular-nums}
+.fine2{font-size:12px;color:var(--dim);margin:8px 0 0}
+.muted{color:var(--mute);font-size:14px;margin:0 0 8px}
+.permits{display:grid;gap:8px}.permits div{background:var(--s1);border-radius:12px;padding:10px 12px}
+.permits b{display:block;font-size:14px}.permits span{font-size:13px;color:var(--mute)}
+.cost{margin-top:10px;padding:12px;border-radius:12px;background:linear-gradient(135deg,#2b221f,var(--s1));display:grid;gap:2px}
+.cost span{font-size:12px;color:var(--dim)}.cost b{font:400 28px/1.1 "Instrument Serif",serif}.cost small{font-size:12px;color:var(--mute)}
+.tools{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:14px 0}
+.tl{display:flex;flex-direction:column;align-items:center;gap:6px;padding:12px 4px;border-radius:16px;border:1px solid var(--line);background:var(--s2);cursor:pointer;font-size:12px;font-weight:600;color:var(--ink)}
+.tl:hover{border-color:var(--acc)}.tl svg.i{width:22px;height:22px;color:var(--acc)}
+.cmpbar{width:100%;min-height:46px;border-radius:14px;border:1px dashed var(--acc);background:#3a2621;color:var(--acc);font-weight:600;display:flex;gap:8px;align-items:center;justify-content:center;cursor:pointer;margin-bottom:10px}
+.cmph{display:grid;grid-template-columns:110px 1fr 1fr;gap:8px;margin-bottom:6px}.cmph b:first-child{grid-column:2;color:var(--acc)}
+.cmp{width:100%;border-collapse:collapse;font-size:14px}.cmp th{text-align:left;color:var(--dim);font-weight:500;font-size:12px;width:110px;padding:8px 0;border-bottom:1px solid var(--line)}.cmp td{padding:8px 4px;border-bottom:1px solid var(--line)}
+.ovl{position:relative}.ovl svg+svg{position:absolute;inset:0}.ovl svg+svg rect,.ovl svg+svg text,.ovl svg+svg path[fill^="url"]{display:none}
+.toast{position:fixed;left:50%;top:calc(14px + env(safe-area-inset-top));transform:translate(-50%,-80px);z-index:60;background:#1b1d21f2;border:1px solid #3a3e45;border-radius:20px;padding:10px 16px;font-size:14px;transition:transform .25s;backdrop-filter:blur(10px)}
+.toast.on{transform:translate(-50%,0)}
+.fld{display:grid;gap:6px;margin:10px 0}.fld span{font-size:12px;color:var(--dim)}
+.fld input,.fld textarea{font:16px Inter,sans-serif;color:var(--ink);background:var(--s2);border:1px solid var(--line);border-radius:12px;padding:10px 12px;color-scheme:dark}
+.pbar{height:8px;border-radius:8px;background:var(--s3);overflow:hidden;margin:6px 0 4px}.pbar i{display:block;height:100%;background:var(--been);transition:width .3s}
+.tick{display:flex;gap:10px;align-items:center;min-height:42px;border-bottom:1px solid var(--line);cursor:pointer;font-size:15px}
+.tick input{width:20px;height:20px;accent-color:var(--been)}.tick input:checked+span{color:var(--dim);text-decoration:line-through}
+.ready{display:flex;flex-direction:column;align-items:center;margin:16px 0 4px}.ready svg{width:160px}.ready b{font:400 30px/1 "Instrument Serif",serif;margin-top:-8px}.ready span{font-size:13px;color:var(--mute)}
+.chip.wk[aria-pressed=true]{background:var(--acc);border-color:var(--acc);color:#1a0f0c}
+/* nature */
+#nature{margin-top:34px}
+.ngrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:10px}
+.ncard{padding:16px;border-radius:18px;background:linear-gradient(160deg,#1f2a22,var(--s1));border:1px solid #2f3d33}
+.ncard b{font:400 22px/1.15 "Instrument Serif",serif}.ncard p{font-size:14px;color:var(--mute);margin:6px 0 10px}
+.nl{display:flex;flex-wrap:wrap;gap:6px}.nl button{border:1px solid var(--line);background:var(--s2);border-radius:20px;padding:0 10px;min-height:32px;font-size:12px;cursor:pointer;color:var(--ink)}
+/* discover */
+.disc{position:fixed;inset:0;z-index:50;background:#0b0c0e;display:none;flex-direction:column;padding:calc(12px + env(safe-area-inset-top)) 16px calc(16px + env(safe-area-inset-bottom))}
+.disc.on{display:flex}
+.dhead{display:flex;align-items:center;gap:10px}.dhead b{font:400 28px "Instrument Serif",serif}.dhead span{color:var(--dim);font-size:13px;margin-left:auto}
+.dstack{position:relative;flex:1;margin:12px 0;min-height:0}
+.dcard{position:absolute;inset:0;border-radius:26px;overflow:hidden;background:var(--s2);touch-action:none;cursor:grab;transition:transform .22s,opacity .22s;box-shadow:0 20px 60px #000a;user-select:none}
+.dcard.back{transform:scale(.95) translateY(12px);opacity:.6}
+.dimg,.dimg svg,.dimg img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.dgrad{position:absolute;inset:0;background:linear-gradient(transparent 40%,#000d)}
+.dtxt{position:absolute;left:0;right:0;bottom:0;padding:22px}.dtxt small{color:#ffcfbf;font-size:12px}.dtxt h3{font:400 38px/1.02 "Instrument Serif",serif;margin:4px 0 6px}.dtxt p{margin:0 0 8px;color:#dfe2e6;font-size:15px}.dtxt span{font-size:13px;color:#b8bec6}
+.stamp{position:absolute;top:30px;font-style:normal;font:700 26px Inter;padding:4px 12px;border-radius:10px;border:3px solid;opacity:0;transform:rotate(-12deg)}
+.stamp.yes{left:24px;color:var(--been);border-color:var(--been)}.stamp.no{right:24px;color:var(--acc);border-color:var(--acc);transform:rotate(12deg)}
+.dcard.ly .stamp.yes,.dcard.ln .stamp.no{opacity:1}
+.dbtns{display:flex;justify-content:center;gap:18px}.dbtns button{width:62px;height:62px;border-radius:50%;border:1px solid var(--line);background:var(--s2);display:grid;place-items:center;cursor:pointer}
+.dbtns button svg.i{width:26px;height:26px}#dyes{background:var(--acc);color:#1a0f0c;border-color:var(--acc)}#dinfo{width:50px;height:50px;align-self:center}
+.dhint{text-align:center;color:var(--dim);font-size:12px;margin:10px 0 0}.dempty{flex:1;display:grid;place-items:center;color:var(--mute)}
+/* sunrise */
+.sunp{position:absolute;z-index:5;left:max(12px,4vw);right:76px;top:calc(150px + env(safe-area-inset-top));max-width:420px;background:#16171bea;border:1px solid #3a3e45;border-radius:18px;padding:12px 14px;backdrop-filter:blur(12px)}
+.sunrow{display:flex;align-items:center;gap:10px}.sunrow b{font:400 20px "Instrument Serif",serif}.sunrow span{font-size:13px;color:var(--mute)}.sunrow .x{margin-left:auto;width:32px;height:32px}
+#sunr{width:100%;margin:10px 0;accent-color:var(--acc)}.sunrow input[type=date]{font:14px Inter;background:var(--s2);color:var(--ink);border:1px solid var(--line);border-radius:10px;padding:6px 8px;color-scheme:dark}.sunrow .chip{margin-left:auto}
+/* panorama */
+.pano{overflow-x:auto;border-radius:14px;cursor:grab;scrollbar-width:thin}.panosvg{display:block}.pp{cursor:pointer}.pp:hover text{fill:var(--acc)}
+/* story */
+.story{position:fixed;inset:0;z-index:55;background:#0b0c0e;overflow-y:auto;scroll-snap-type:y mandatory;display:none}.story.on{display:block}
+.story section{min-height:100svh;scroll-snap-align:start;padding:calc(70px + env(safe-area-inset-top)) max(22px,8vw) 60px;position:relative;display:flex;flex-direction:column;justify-content:center;max-width:900px;margin:0 auto}
+.story .s1{max-width:none;margin:0;padding:0;justify-content:flex-end}.sbg,.sbg svg,.sbg img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.sov{position:relative;padding:28px max(22px,8vw) 60px;background:linear-gradient(transparent,#0b0c0ef2 40%)}.sov small{color:#ffcfbf}.sov h2{font:400 clamp(48px,10vw,96px)/.95 "Instrument Serif",serif;margin:6px 0 10px}.sov p{font-size:18px;color:#dfe2e6;max-width:46ch}.scroll{display:block;margin-top:14px;color:var(--dim);font-size:13px}
+.sx{position:fixed;right:16px;top:calc(14px + env(safe-area-inset-top));z-index:2;background:#0d0e10aa;backdrop-filter:blur(6px)}
+.big2{font:400 clamp(90px,22vw,180px)/1 "Instrument Serif",serif}.big2 small{font-size:.35em;color:var(--mute)}.s2 p{color:var(--mute)}
+.sfacts{display:flex;gap:26px;flex-wrap:wrap;margin-top:24px}.sfacts b{display:block;font:400 34px "Instrument Serif",serif}.sfacts span{font-size:12px;color:var(--dim)}
+.s3 p{font:400 clamp(22px,3.4vw,30px)/1.4 "Instrument Serif",serif;color:#e6e8eb}.s3 small{color:var(--dim)}.s5 h3{font:400 34px "Instrument Serif",serif;margin:0 0 12px}.s5 .btn{margin-top:20px;flex:none;padding:0 20px;align-self:flex-start}
+/* journal + badges */
+.badges{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:8px}
+.badge2{padding:12px;border-radius:14px;background:var(--s2);border:1px solid var(--line);opacity:.5}.badge2.on{opacity:1;border-color:#5a4a2a;background:linear-gradient(160deg,#3a3424,var(--s2))}
+.badge2 i{display:grid;place-items:center;width:34px;height:34px;border-radius:50%;background:var(--s3);color:var(--dim);margin-bottom:8px}.badge2.on i{background:#e9c46a;color:#2a2210}
+.badge2 b{display:block;font-size:14px}.badge2 span{font-size:12px;color:var(--mute)}
+.jent{display:grid;grid-template-columns:auto minmax(0,1fr);gap:12px;padding:12px 0;border-bottom:1px solid var(--line)}
+.jent img{width:84px;height:84px;object-fit:cover;border-radius:12px}.jent b{display:block}.jent small{color:var(--dim)}.jent p{margin:4px 0;font-size:14px;color:var(--mute);white-space:pre-wrap}
+.jdel{border:0;background:none;color:var(--dim);font-size:12px;cursor:pointer;padding:0}
+
 </style>
+<meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><meta name="apple-mobile-web-app-title" content="Summits">
+<link rel="apple-touch-icon" href="apple-touch-icon.png?v=2"><link rel="icon" type="image/png" href="icon-192.png?v=2"><link rel="manifest" href="manifest.json?v=2">
 </head>
 <body>
 <svg xmlns="http://www.w3.org/2000/svg" style="display:none">
@@ -350,6 +440,8 @@ dialog::backdrop{background:#07080acc;backdrop-filter:blur(4px)}
 
  <section class="lad" aria-labelledby="ladt"><div class="sec-h"><h2 id="ladt">The height ladder</h2><p id="lads"></p></div><div class="qchips" id="lch" style="padding:0 0 10px"></div><div id="ladder"></div></section>
 
+ <section id="nature" aria-label="Nature calendar"></section>
+
  <div class="lhead"><div><h2 id="lt">Every peak & trek</h2><p id="ls"></p></div><div class="chips-on" id="active"></div></div>
  <div class="ltools" id="ltools"></div>
  <main id="list"></main>
@@ -404,6 +496,7 @@ dialog::backdrop{background:#07080acc;backdrop-filter:blur(4px)}
    <a id="li" target="_blank" rel="noopener"><svg class="i"><use href="#i-camera"/></svg>Instagram</a>
    <a id="lw" target="_blank" rel="noopener"><svg class="i"><use href="#i-book"/></svg>Wikipedia</a>
   </div>
+  <div id="dfeat"></div>
   <div class="marks"><button class="mk" data-k="w" id="mw"><svg class="i"><use href="#i-heart"/></svg>Dream</button><button class="mk" data-k="b" id="mb"><svg class="i"><use href="#i-check"/></svg><span id="mbl">Been there</span></button></div>
   <div class="ask" id="ask" hidden><h4><svg class="i"><use href="#i-sparkles"/></svg>Ask Claude</h4><div style="font-size:13px;color:var(--mute)">Plan this one with Claude: seasons, difficulty, getting there from Bengaluru.</div><div class="qs" id="aqs"></div><div class="ans" id="aans" aria-live="polite"></div><form id="af"><input id="ai" placeholder="Ask anything about this place" autocomplete="off" aria-label="Your question"><button>Ask</button></form><small>Answers are written by Claude and can be wrong. Check permits and conditions before you travel.</small></div>
   <div class="lbl"><svg class="i"><use href="#i-sparkles"/></svg>Nearby</div><div class="like" id="dlike"></div>
@@ -476,7 +569,7 @@ const buzz=()=>{try{navigator.vibrate&&navigator.vibrate(10)}catch(e){}};
 /* ---------- state + filtering ---------- */
 const st={q:'',k:'',t:0,h:'',d:0,r:'',m:-1,col:'',l:''};let sortBy='rank';
 let F=[];
-const pass=p=>(!st.k||p.kind===st.k)&&(!st.t||p.t===st.t)&&(!st.h||HB.find(h=>h[0]===st.h)[2](p.e))&&(!st.d||(p.kind==='trek'&&p.dif===st.d))&&(!st.r||p.g===st.r)&&(st.m<0||(p.kind==='trek'&&(p.mo>>st.m)&1))&&(!st.col||colSet[st.col].has(p))&&(!st.l||marks[p.id]===st.l)&&(!st.q||p.s_.includes(st.q));
+let pass=p=>(!st.k||p.kind===st.k)&&(!st.t||p.t===st.t)&&(!st.h||HB.find(h=>h[0]===st.h)[2](p.e))&&(!st.d||(p.kind==='trek'&&p.dif===st.d))&&(!st.r||p.g===st.r)&&(st.m<0||(p.kind==='trek'&&(p.mo>>st.m)&1))&&(!st.col||colSet[st.col].has(p))&&(!st.l||marks[p.id]===st.l)&&(!st.q||p.s_.includes(st.q));
 function apply(scroll){F=P.filter(pass);renderList();head();dock();drawMap();if(ready)renderChips();if(scroll)setTimeout(()=>$('lt').scrollIntoView({behavior:'smooth',block:'start'}),60)}
 $('stats').innerHTML=[[DATA.peaks.length,'peaks'],[DATA.treks.length,'treks'],[new Set(P.map(p=>p.c)).size,'countries']].map(([n,l])=>`<div><b>${n}</b><span>${l}</span></div>`).join('');
 
@@ -607,9 +700,9 @@ async function init3d(){
  renderer=new THREE.WebGLRenderer({canvas:glc,antialias:true,alpha:true});renderer.setPixelRatio(Math.min(2,devicePixelRatio||1));
  scene=new THREE.Scene();scene.fog=new THREE.Fog(0x0e0e13,30,90);
  camera=new THREE.PerspectiveCamera(36,1,.1,900);
- const sun=new THREE.DirectionalLight(0xffc0a0,3);sun.position.set(-22,9,-6);scene.add(sun);
- const rim=new THREE.DirectionalLight(0x8fb2d8,.55);rim.position.set(18,6,14);scene.add(rim);
- scene.add(new THREE.HemisphereLight(0x7f8fb0,0x050507,.45));
+ const sun=SUN=new THREE.DirectionalLight(0xffc0a0,3);sun.position.set(-22,9,-6);scene.add(sun);
+ const rim=RIM=new THREE.DirectionalLight(0x8fb2d8,.55);rim.position.set(18,6,14);scene.add(rim);
+ scene.add(HEMI=new THREE.HemisphereLight(0x7f8fb0,0x050507,.45));
  setRegion(REG3[0]);buildMesh();ready=true;size();setHome();Object.assign(cam,home);renderChips();loop();
 }
 function switchRegion(id,then){const r=REG3.find(x=>x.id===id);if(!r||!ready)return;if(r===R3){then&&then();return}
@@ -752,7 +845,7 @@ const wkSave=()=>{try{localStorage.setItem('summits-wk2',JSON.stringify(WK))}cat
 const keyOf=p=>p.q||p.w||'';
 let wq=new Map(),wt=null;
 const PKS={},PURL={};
-function packURL(p){if(PURL[p.pid])return Promise.resolve(PURL[p.pid]);const [n,o,l]=p.pk;PKS[n]=PKS[n]||fetch(`packs/pack-${n}.jpg`).then(r=>{if(!r.ok)throw 0;return r.arrayBuffer()});return PKS[n].then(b=>PURL[p.pid]=URL.createObjectURL(new Blob([b.slice(o,o+l)],{type:'image/jpeg'})))}
+function packURL(p){if(PURL[p.pid])return Promise.resolve(PURL[p.pid]);const [n,o,l]=p.pk;PKS[n]=PKS[n]||fetch(`packs/pack-${n}.jpg?v=${DATA.v}`).then(r=>{if(!r.ok)throw 0;return r.arrayBuffer()});return PKS[n].then(b=>PURL[p.pid]=URL.createObjectURL(new Blob([b.slice(o,o+l)],{type:'image/jpeg'})))}
 function wiki(p,cb){if(p.x||p.pk){const base={t:p.w,x:p.x||'',i:'',I:''};if(p.pk){packURL(p).then(u=>cb&&cb({...base,i:u})).catch(()=>cb&&cb(base));return}if(wkOff){cb&&cb(base);return}return liveWiki(p,info=>cb&&cb(info?{...info,x:base.x||info.x}:base))}return liveWiki(p,cb)}
 function liveWiki(p,cb){const k=keyOf(p);if(!k||(!p.q&&!p.w)){cb&&cb(null);return}if(k in WK){cb&&cb(WK[k]);return}if(wkOff){cb&&cb(null);return}
  if(!wq.has(k))wq.set(k,{p,cbs:[]});if(cb)wq.get(k).cbs.push(cb);clearTimeout(wt);wt=setTimeout(flushWiki,120)}
@@ -811,6 +904,7 @@ function openD(id,dir){const d=byId[id];cur=id;const dd=$('dd');
  $('dlike').innerHTML=near.map(p=>`<button data-id="${p.id}"><b>${esc(p.n)}</b><span>${p.kind==='peak'?fmt(p.e)+' m':p.days+'-day trek'}</span></button>`).join('');
  const L=F.length?F:P,i=L.findIndex(p=>p.id===id);$('dpos').textContent=i>=0?`${i+1} of ${L.length}`:'';
  const b=$('dbody');b.classList.remove('sl','sr');if(dir){void b.offsetWidth;b.classList.add(dir>0?'sl':'sr')}
+ featDetail(d);
  if(!dd.open)dd.showModal();dd.scrollTop=0;
 }
 $('dlike').onclick=e=>{const b=e.target.closest('button');if(b)openD(b.dataset.id,1)};
@@ -871,6 +965,307 @@ $('q').addEventListener('input',e=>{const q=e.target.value.trim().toLowerCase();
 $('q').addEventListener('keydown',e=>{const b=[...sug.querySelectorAll('button')];if(e.key==='ArrowDown'||e.key==='ArrowUp'){e.preventDefault();si=(si+(e.key==='ArrowDown'?1:-1)+b.length)%b.length;b.forEach((x,i)=>x.classList.toggle('hl',i===si))}else if(e.key==='Enter'){if(b[si]||b[0]){openD((b[si]||b[0]).dataset.id);sug.classList.remove('on')}}else if(e.key==='Escape')sug.classList.remove('on')});
 sug.onclick=e=>{const b=e.target.closest('button');if(!b)return;sug.classList.remove('on');openD(b.dataset.id)};
 document.addEventListener('click',e=>{if(!e.target.closest('.sug,.sbox'))sug.classList.remove('on')});
+
+/* ===== Trek reference data (typical itineraries; altitudes approximate, rounded) ===== */
+// each day: [stage, sleeping altitude m, highest point that day m (optional)]
+const IT={
+'Everest Base Camp':[['Fly to Lukla, walk to Phakding',2610,2860],['Namche Bazaar',3440],['Rest day: Everest View hike',3440,3880],['Tengboche',3860],['Dingboche',4410],['Rest day: Nangkartshang hike',4410,5083],['Lobuche',4940],['Gorak Shep and Everest Base Camp',5164,5364],['Kala Patthar sunrise, down to Pheriche',4240,5644],['Namche Bazaar',3440],['Lukla',2860]],
+'Gokyo Lakes':[['Fly to Lukla, walk to Phakding',2610,2860],['Namche Bazaar',3440],['Rest day in Namche',3440,3880],['Dole',4038],['Machhermo',4470],['Gokyo',4790],['Gokyo Ri sunrise',4790,5357],['Dole',4038],['Namche Bazaar',3440],['Lukla',2860]],
+'Annapurna Circuit':[['Drive to Chame',2670],['Upper Pisang',3300],['Manang',3540],['Rest day: Ice Lake hike',3540,4600],['Yak Kharka',4050],['Thorong Phedi',4450],['Thorong La, down to Muktinath',3800,5416],['Jomsom',2720]],
+'Annapurna Base Camp':[['Drive to Nayapul, walk to Ghandruk',1940],['Chhomrong',2170],['Bamboo',2310],['Deurali',3230],['Annapurna Base Camp via MBC',4130],['Down to Bamboo',2310],['Jhinu hot springs',1780],['Walk out, drive to Pokhara',820]],
+'Poon Hill':[['Nayapul to Tikhedhunga',1540],['Ghorepani',2860],['Poon Hill sunrise, on to Tadapani',2630,3210],['Ghandruk',1940]],
+'Mardi Himal':[['Kande to Forest Camp',2550],['Low Camp',2990],['High Camp',3580],['Mardi Base Camp viewpoint, back to Low Camp',2990,4500],['Siding, drive to Pokhara',1750]],
+'Manaslu Circuit':[['Drive to Soti Khola',700],['Machha Khola',870],['Jagat',1340],['Deng',1860],['Namrung',2630],['Samagaun',3530],['Rest day: Manaslu Base Camp hike',3530,4800],['Samdo',3875],['Dharamsala',4460],['Larkya La, down to Bimthang',3590,5106],['Tilije',2300],['Dharapani, drive out',1860]],
+'Langtang Valley':[['Drive to Syabrubesi',1460],['Lama Hotel',2470],['Langtang village',3430],['Kyanjin Gompa',3870],['Rest day: Tserko Ri',3870,4984],['Lama Hotel',2470],['Syabrubesi',1460]],
+'Gosaikunda Lakes':[['Drive to Dhunche',1960],['Sing Gompa',3330],['Gosaikunda',4380],['Laurebina La, down to Ghopte',3430,4610],['Kutumsang',2470]],
+'Tilicho Lake':[['Manang',3540],['Shree Kharka',4060],['Tilicho Base Camp',4150],['Tilicho Lake and back to Shree Kharka',4060,4919]],
+'Upper Mustang':[['Jomsom to Kagbeni',2810],['Chele',3050],['Syangboche',3800],['Ghami',3520],['Tsarang',3560],['Lo Manthang',3840],['Rest day in Lo Manthang',3840],['Dhakmar',3820],['Ghiling',3570],['Chhusang',2980],['Jomsom',2720]],
+'Markha Valley':[['Drive from Leh, walk Chilling to Skiu',3400],['Markha',3700],['Hankar',3950],['Nimaling',4720],['Kongmaru La, down to Chokdo',3650,5260]],
+'Hampta Pass':[['Drive from Manali, walk to Chika',3100],['Balu ka Ghera',3600],['Hampta Pass, down to Shea Goru',3800,4270],['Chatru',3300]],
+'Kedarkantha':[['Drive to Sankri',1950],['Juda ka Talab',2780],['Kedarkantha base',3430],['Summit, down to Hargaon',3100,3800],['Sankri',1950]],
+'Roopkund':[['Drive to Lohajung',2340],['Didna',2450],['Ali Bugyal to Bedni Bugyal',3354],['Patar Nachauni',3700],['Bhagwabasa',4300],['Roopkund and Junargali, back to Bedni',3354,5029],['Wan, drive out',2450]],
+'Valley of Flowers':[['Govindghat to Ghangaria',3050],['Valley of Flowers day hike',3050,3658],['Hemkund Sahib day hike',3050,4633],['Govindghat',1830]],
+'Kashmir Great Lakes':[['Sonamarg to Nichnai',3500],['Nichnai Pass to Vishansar Lake',3650,4100],['Gadsar Pass to Gadsar Lake',3600,4200],['Satsar Lakes',3600],['Zaj Pass to Gangabal Lake',3570,4150],['Naranag',2270]],
+'Tarsar Marsar':[['Aru to Lidderwat',2800],['Shekwas',3350],['Tarsar Lake',3800],['Tarsar Pass to Sundersar',3950,4000],['Homwas',3500],['Lidderwat',2800],['Aru',2414]],
+'Goecha La':[['Yuksom to Sachen',2190],['Tshoka',2960],['Dzongri',4020],['Rest day: Dzongri Top',4020,4170],['Thansing',3930],['Lamuney',4180],['Goecha La viewpoint, back to Kokchurang',3700,4600],['Tshoka',2960],['Yuksom',1780]],
+'Sandakphu–Phalut':[['Manebhanjan to Tumling',2970],['Kalipokhri',3100],['Sandakphu',3636],['Phalut',3600],['Gorkhey',2390],['Rimbik',2290]],
+'K2 Base Camp & Concordia':[['Drive to Askole',3000],['Jhola',3200],['Paiju',3450],['Rest day in Paiju',3450],['Urdukas',4000],['Goro II',4300],['Concordia',4600],['K2 Base Camp and back',4600,5100],['Ali Camp',5000],['Gondogoro La, down to Khuspang',4700,5585],['Saicho',3400],['Hushe',3050]],
+'Har Ki Dun':[['Drive to Sankri',1950],['Taluka to Puani Garaat',2500],['Kalkattiyadhar',2900],['Har Ki Dun',3566],['Kalkattiyadhar',2900],['Puani Garaat',2500],['Sankri',1950]],
+'Rupin Pass':[['Drive to Dhaula',1550],['Sewa',1900],['Jiskun',2400],['Jhaka',2650],['Saruwas Thach',3400],['Dhanderas Thach',3600],['Upper waterfall camp',4100],['Rupin Pass, down to Ronti Gad',4000,4650],['Sangla',2700]],
+'Pin Bhaba Pass':[['Drive to Kafnu',2400],['Mulling',3250],['Karah',3600],['Phutsirang',4400],['Bhaba Pass, down to Mangrungse',4100,4890],['Mud, Pin Valley',3800]],
+'Bhrigu Lake':[['Gulaba to Rola Kholi',3600],['Bhrigu Lake and back',3600,4235],['Down to Vashisht',2000]],
+'Triund':[['McLeod Ganj to Triund',2850],['Down to McLeod Ganj',2082]],
+'Chopta–Tungnath–Chandrashila':[['Drive to Chopta',2680],['Tungnath and Chandrashila, back to Chopta',2680,4000]],
+'Kailash Kora':[['Darchen to Dirapuk',4900],['Drolma La, down to Zutulpuk',4790,5630],['Back to Darchen',4575]],
+'Druk Path':[['Paro to Jele Dzong',3480],['Jangchulakha',3770],['Jimilang Tsho',3870],['Simkota',4110],['Phajoding',3640],['Thimphu',2320]],
+'Jomolhari Trek':[['Drukgyel to Shana',2850],['Thangthanka',3610],['Jangothang',4080],['Rest day at Jangothang',4080,4600],['Nyile La to Lingshi',4010,4870],['Shodu',4080],['Barshong',3600],['Dolam Kencho',3320],['Thimphu',2320]],
+'Fairy Meadows & Nanga Parbat BC':[['Raikot Bridge to Fairy Meadows',3300],['Beyal Camp',3500],['Nanga Parbat Base Camp and back to Fairy Meadows',3300,3967],['Down to Raikot Bridge',1200]],
+};
+/* permits: rules of thumb as of 2026 — always confirm with the official office */
+const RESTRICTED_NP=/Upper Mustang|Manaslu|Tsum|Nar Phu|Upper Dolpo|Lower Dolpo|Kanchenjunga|Limi|Api|Humla|Ruby Valley/;
+function permitsOf(d){const c=d.c||'',n=d.n,r=d.r||'',L=[];
+ if(/Nepal/.test(c)){
+  if(RESTRICTED_NP.test(n))L.push(['Restricted Area Permit','Issued only through a registered Nepali agency; at least two trekkers with a licensed guide.']);
+  if(/Everest|Khumbu|Rolwaling/.test(r))L.push(['Sagarmatha permits','Sagarmatha National Park entry plus the Khumbu Pasang Lhamu municipality permit.']);
+  else if(/Annapurna|Dhaulagiri/.test(r))L.push(['ACAP permit','Annapurna Conservation Area entry, checked along the trail.']);
+  else if(/Langtang|Manaslu/.test(r))L.push(['Park / conservation permit','Langtang National Park or Manaslu Conservation Area entry, depending on the route.']);
+  else if(/Kangchenjunga/.test(r))L.push(['KCAP permit','Kanchenjunga Conservation Area entry.']);
+  else L.push(['Park permit','National park or conservation area entry where the route enters one.']);
+  L.push(['Guide and TIMS','Foreign trekkers in Nepal\'s national parks need a licensed guide; Indian citizens should check the current rule for them.'])}
+ else if(/India/.test(c)){
+  if(/Ladakh|Karakoram/.test(r))L.push(['Ladakh permits','Inner Line Permit for areas such as Nubra, Pangong and Tso Moriri, plus the Ladakh environment fee.']);
+  if(/Sikkim/.test(r))L.push(['Sikkim permits','Khangchendzonga National Park entry; a registered guide and a permit from Yuksom or Gangtok.']);
+  if(/Arunachal/.test(r))L.push(['Inner Line Permit','Needed for Arunachal Pradesh.']);
+  if(/Garhwal|Kumaon/.test(r))L.push(['Forest / park permit','Uttarakhand forest or national park entry; Gangotri National Park routes have a daily quota.']);
+  if(/Himachal|Kashmir/.test(r))L.push(['Local permits','Forest or wildlife-sanctuary entry on some routes; registration with local police on a few.']);
+  if(!L.length)L.push(['Local permits','Forest or park entry where the route needs it.'])}
+ else if(/Bhutan/.test(c))L.push(['Bhutan rules','A licensed Bhutanese operator, trekking permit and guide are required; a daily Sustainable Development Fee applies (lower for Indian citizens).']);
+ else if(/Pakistan/.test(c))L.push([/K2|Concordia|Snow Lake|Gondogoro|Baltoro/.test(n)?'Restricted zone permit':'Open zone',/K2|Concordia|Snow Lake|Gondogoro|Baltoro/.test(n)?'Trekking permit through a registered Pakistani operator; a liaison officer may be required.':'No special permit for most open-zone treks; carry ID and register locally.']);
+ else if(/China/.test(c))L.push(['Tibet permits','Tibet Travel Permit and, outside Lhasa, an Aliens\' Travel Permit; travel only on a guided tour. Kailash needs extra permits.']);
+ else L.push(['Check locally','Park or route fees may apply.']);
+ return L}
+const COST={Nepal:[3500,7000],India:[1800,4000],Bhutan:[8000,15000],Pakistan:[4000,9000],China:[9000,18000]};
+function costOf(d,days){const k=Object.keys(COST).find(k=>(d.c||'').includes(k));if(!k)return null;const [a,b]=COST[k];return[a*days,b*days,k]}
+/* nature calendar: month numbers 1-12 */
+const NATURE=[
+ {t:'Rhododendron forests in bloom',m:[3,4],d:'Red, pink and white rhododendrons light up the mid-hill forests.',k:['Poon Hill','Sandakphu–Phalut','Goecha La','Langtang Valley','Khopra Ridge']},
+ {t:'Valley of Flowers at its peak',m:[7,8],d:'Monsoon meadows carpeted with alpine flowers.',k:['Valley of Flowers','Hemkund Sahib']},
+ {t:'Brahma Kamal season',m:[8,9],d:'The sacred high-altitude lotus flowers on rocky slopes above 4,000 m.',k:['Hemkund Sahib','Roopkund','Kedartal']},
+ {t:'Wildflowers of the Kashmir lakes',m:[7,8],d:'Meadows between the alpine lakes turn purple and yellow.',k:['Kashmir Great Lakes','Tarsar Marsar']},
+ {t:'Green bugyals after the rains',m:[8,9,10],d:'High meadows of Garhwal at their greenest.',k:['Ali–Bedni Bugyal','Dayara Bugyal','Panwali Kantha','Roopkund']},
+ {t:'Dzukou lily',m:[6,7],d:'The pink-white lily found only in this valley flowers in early summer.',k:['Dzukou Valley']},
+ {t:'Snow leopard season',m:[1,2,3],d:'Cats come lower in winter; Hemis National Park near Markha is the classic place to look.',k:['Markha Valley','Chadar (Frozen River)']},
+ {t:'Frozen Zanskar river',m:[1,2],d:'The river freezes hard enough to walk on, the only winter route through the gorge.',k:['Chadar (Frozen River)']},
+ {t:'Red pandas on the Singalila ridge',m:[3,4,5],d:'Spring is the best chance to see them in Singalila National Park.',k:['Sandakphu–Phalut']},
+ {t:'Black-necked cranes arrive',m:[11,12,1,2],d:'Endangered cranes winter in the glacial valley of Phobjikha.',k:['Gangtey Nature Trail']},
+ {t:'Apricot blossom in Hunza',m:[3,4],d:'Orchards along the valley flower white and pink below the peaks.',k:['Patundas Meadows','Batura Glacier','Rakaposhi Base Camp']},
+ {t:'Autumn colours in Hunza and Kashmir',m:[10,11],d:'Poplars and chinars turn gold; skies are at their clearest.',k:['Batura Glacier','Naltar Lakes','Tarsar Marsar']},
+ {t:'Snow treks of Garhwal',m:[12,1,2,3],d:'Deep snow on easy summits, with Himalayan monal in the forests.',k:['Kedarkantha','Chopta–Tungnath–Chandrashila','Dayara Bugyal','Nag Tibba']},
+ {t:'Clearest Himalayan views',m:[10,11],d:'Post-monsoon air: the classic season for the big Nepal treks.',k:['Everest Base Camp','Annapurna Circuit','Manaslu Circuit','Gokyo Lakes']},
+];
+
+/* ===================== Trekker features ===================== */
+const byName=Object.fromEntries(P.map(p=>[p.n,p]));
+const isTrek=d=>d.kind==='trek';
+const flightH=d=>dBl(d)/750+.6;
+const doorDays=d=>d.days+2*(flightH(d)<2.6?.5:1);
+const weekendOK=d=>isTrek(d)&&doorDays(d)<=4.5;
+function toast(t){let el=$('toast');if(!el){el=document.createElement('div');el.id='toast';el.className='toast';document.body.appendChild(el)}el.textContent=t;el.classList.add('on');clearTimeout(el._t);el._t=setTimeout(()=>el.classList.remove('on'),2600)}
+function sheet(id,title,html,foot=''){let dlg=$(id);if(!dlg){dlg=document.createElement('dialog');dlg.className='sheet';dlg.id=id;document.body.appendChild(dlg);dlg.addEventListener('click',e=>{if(e.target===dlg||e.target.closest('[data-close]'))dlg.close()})}
+ dlg.innerHTML=`<div class="sh"><h3>${esc(title)}</h3><button class="x" data-close aria-label="Close">${ic('x')}</button></div><div class="sb">${html}</div>${foot?`<div class="sf">${foot}</div>`:''}`;if(!dlg.open)dlg.showModal();dlg.scrollTop=0;return dlg}
+
+/* ---------- 5 · season strip ---------- */
+const SOUTH_MONSOON=d=>d.g==='Himalaya'&&!/Ladakh|Tibet|Mustang|Dolpo/.test(d.r+' '+d.n);
+function seasonHTML(d){const m=d.mo||4095;return `<div class="season" role="img" aria-label="Season by month">${MON.map((mn,i)=>{const best=(m>>i)&1,mons=!best&&SOUTH_MONSOON(d)&&i>=5&&i<=8,snow=!best&&d.e>=4500&&(i<=1||i===11);return `<span class="${best?'b':mons?'mo':snow?'sn':''}"><i></i>${mn[0]}</span>`}).join('')}</div><div class="slg"><span><i class="b"></i>Best</span>${SOUTH_MONSOON(d)?'<span><i class="mo"></i>Monsoon</span>':''}${d.e>=4500?'<span><i class="sn"></i>Snowbound</span>':''}<span><i></i>Possible / off-season</span></div>`}
+
+/* ---------- 1–3 · itinerary, elevation profile, altitude check ---------- */
+function terrainProfile(d){const pts=d.pts;let segs=[],tot=0;for(let i=0;i<pts.length-1;i++){const l=gc0(pts[i],pts[i+1]);segs.push(l);tot+=l}if(!tot)return null;const N=60,out=[];
+ for(let k=0;k<=N;k++){let t=k/N*tot,i=0;while(i<segs.length-1&&t>segs[i]){t-=segs[i];i++}const f=segs[i]?Math.min(1,t/segs[i]):0,la=pts[i][0]+(pts[i+1][0]-pts[i][0])*f,lo=pts[i][1]+(pts[i+1][1]-pts[i][1])*f;out.push([k/N,typeof topoH==='function'?topoH(lo,la):0])}
+ const mx=Math.max(...out.map(o=>o[1]))||1;return out.map(([x,h])=>[x,h/mx*d.e*.97])}
+function profileSVG(d,opts={}){const it=IT[d.n],W=640,H=opts.h||190,x0=40,y0=16,w=W-x0-14,h=H-y0-34;let pts,lbl=[];
+ if(it){pts=[[0,it[0][1]]];it.forEach((s,i)=>{if(s[2])pts.push([i+.5,s[2]]);pts.push([i+1,s[1]])});lbl=it.map((s,i)=>[i+1,s[1]]);pts=pts.map(([x,y])=>[x/it.length,y])}
+ else{pts=terrainProfile(d);if(!pts)return ''}
+ const maxY=Math.max(d.e,...pts.map(p=>p[1]))+400,minY=Math.max(0,Math.min(...pts.map(p=>p[1]))-500),X=x=>x0+x*w,Y=y=>y0+h-(y-minY)/(maxY-minY)*h;
+ const line='M'+pts.map(p=>X(p[0]).toFixed(1)+' '+Y(p[1]).toFixed(1)).join('L'),area=line+`L${X(1)} ${Y(minY)}L${X(0)} ${Y(minY)}Z`;
+ const z=Y(Math.max(minY,Math.min(maxY,3500)));let s=`<svg viewBox="0 0 ${W} ${H}" class="prof" role="img" aria-label="Elevation profile of ${esc(d.n)}"><defs><linearGradient id="pg${d.id}" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ff8a65" stop-opacity=".35"/><stop offset="1" stop-color="#ff8a65" stop-opacity="0"/></linearGradient></defs>`;
+ if(maxY>3500)s+=`<rect x="${x0}" y="${y0}" width="${w}" height="${Math.max(0,z-y0)}" fill="#f2b25e" opacity=".07"/><line x1="${x0}" x2="${x0+w}" y1="${z}" y2="${z}" stroke="#f2b25e" stroke-opacity=".45" stroke-dasharray="3 4"/><text x="${x0+w}" y="${z-5}" text-anchor="end" font-size="11" fill="#f2b25e">3,500 m · altitude sickness possible above</text>`;
+ [2000,3000,4000,5000,6000].filter(v=>v>minY&&v<maxY).forEach(v=>{s+=`<text x="${x0-6}" y="${Y(v)+4}" text-anchor="end" font-size="10" fill="#6d747e">${v/1000}k</text>`});
+ s+=`<path d="${area}" fill="url(#pg${d.id})"/><path d="${line}" fill="none" stroke="${opts.col||'#ff8a65'}" stroke-width="2.2" stroke-linejoin="round"/>`;
+ if(it){lbl.forEach(([i,y])=>{const xx=X(i/it.length);s+=`<circle cx="${xx}" cy="${Y(y)}" r="3" fill="#eceef1"/>`;if(it.length<=14)s+=`<text x="${xx}" y="${y0+h+14}" text-anchor="middle" font-size="10" fill="#9aa1ab">${i}</text>`});s+=`<text x="${x0}" y="${H-4}" font-size="10" fill="#6d747e">Day · dots are where you sleep</text>`}
+ else s+=`<text x="${x0}" y="${H-4}" font-size="10" fill="#6d747e">Terrain along the approximate route, scaled to the highest point</text>`;
+ const top=pts.reduce((a,b)=>b[1]>a[1]?b:a);s+=`<text x="${Math.min(X(top[0]),x0+w-40)}" y="${Y(top[1])-8}" text-anchor="middle" font-size="12" font-weight="600" fill="#ffd7c8">${fmt(Math.max(top[1],it?0:d.e))} m</text>`;
+ return s+'</svg>'}
+function altCheck(d){const it=IT[d.n];if(!it)return '';const flags=[];let rest=0;for(let i=1;i<it.length;i++){const a=it[i-1][1],b=it[i][1];if(b>=3000&&b-a>500)flags.push([i+1,b-a]);if(b===a&&b>=3000)rest++}
+ const hi=Math.max(...it.map(s=>s[2]||s[1]));const ok=!flags.length;
+ return `<div class="acheck ${ok?'ok':'warn'}"><b>${ok?'Altitude-safe pacing':'Big height gains on '+flags.length+' day'+(flags.length>1?'s':'')}</b><span>${ok?'No night is more than 500 m higher than the one before once above 3,000 m.':flags.map(f=>`Day ${f[0]}: +${fmt(f[1])} m sleeping height`).join(' · ')+'. Consider an extra night lower down.'} ${rest?`${rest} rest/acclimatisation day${rest>1?'s':''} built in.`:hi>=4000?'No rest day in this outline; add one above 3,500 m.':''}</span></div>`}
+function itinHTML(d){const it=IT[d.n];if(!it)return '';return `<ol class="itin">${it.map((s,i)=>`<li><b>Day ${i+1}</b><span>${esc(s[0])}</span><em>${s[2]&&s[2]!==s[1]?`↑${fmt(s[2])} · `:''}sleep ${fmt(s[1])} m</em></li>`).join('')}</ol><p class="fine2">Typical outline; operators vary. Altitudes rounded.</p>`}
+
+/* ---------- 6 · permits & cost ---------- */
+function permitHTML(d){const days=(IT[d.n]||[]).length||d.days,c=costOf(d,days);return `<div class="permits">${permitsOf(d).map(([t,x])=>`<div><b>${esc(t)}</b><span>${esc(x)}</span></div>`).join('')}</div>${c?`<div class="cost"><span>Rough on-trail cost, ${days} days</span><b>₹${fmt(c[0])}–${fmt(c[1])}</b><small>Guide, stays and meals in ${c[2]}; excludes flights and gear. A planning estimate, not a quote.</small></div>`:''}<p class="fine2">Rules as of 2026 — confirm with the official office before you go.</p>`}
+
+/* ---------- 7 · packing list ---------- */
+function packingOf(d){const it=IT[d.n],hi=d.e,days=(it||[]).length||d.days||1,wet=SOUTH_MONSOON(d)&&((d.mo>>6)&1||(d.mo>>7)&1),cold=hi>=4500,G=[];
+ G.push(['Essentials',['Trekking backpack (40–50 L) + rain cover','Water bottles or bladder (2–3 L)','Headlamp + spare batteries','Sunglasses (category 3–4)','Sunscreen SPF 50 + lip balm','First-aid kit and blister care','Power bank','ID, permits and cash in small notes']]);
+ G.push(['Clothing',['Moisture-wicking base layers ×2','Fleece mid-layer','Trekking trousers ×2','Waterproof shell jacket','Warm hat and sun cap','Liner + insulated gloves',cold?'Down jacket (rated below −10 °C)':'Light insulated jacket','Trekking socks ×'+Math.min(5,2+Math.ceil(days/3))]]);
+ G.push(['Footwear',['Broken-in waterproof trekking boots','Camp sandals or light shoes',d.dif>=4?'Gaiters + microspikes':'Gaiters (optional)']]);
+ G.push(['Sleeping',[cold?'Sleeping bag rated −10 °C or lower':hi>=3500?'Sleeping bag rated −5 °C':'Light sleeping bag or liner','Earplugs and eye mask']]);
+ if(wet)G.push(['Monsoon',['Poncho or rain trousers','Dry bags for clothes','Leech socks (lower forests)','Quick-dry towel']]);
+ if(hi>=3500)G.push(['Altitude',['Ask your doctor about altitude medication','Pulse oximeter (optional)','Electrolyte sachets']]);
+ if(d.dif>=4)G.push(['Technical',['Trekking poles','Helmet if the route has rockfall','Ice axe / crampons if your operator advises']]);
+ return G}
+function packSheet(d){const key='pack:'+d.id;let done={};try{done=JSON.parse(localStorage.getItem(key)||'{}')}catch(e){}
+ const G=packingOf(d),total=G.reduce((a,g)=>a+g[1].length,0);
+ const dlg=sheet('ps',`Packing · ${short(d.n)}`,`<p class="muted">${fmt(d.e)} m high point · ${d.days} days · tick as you pack.</p><div class="pbar"><i id="pbi"></i></div>`+G.map(([t,l])=>`<div class="lbl">${esc(t)}</div>${l.map(x=>`<label class="tick"><input type="checkbox" data-k="${esc(x)}" ${done[x]?'checked':''}><span>${esc(x)}</span></label>`).join('')}`).join(''),`<button class="btn" id="pcopy">${ic('book')}Copy list</button><button class="btn pri" data-close>Done</button>`);
+ const upd=()=>{const n=Object.values(done).filter(Boolean).length;$('pbi').style.width=(n/total*100)+'%'};upd();
+ dlg.querySelectorAll('input[type=checkbox]').forEach(cb=>cb.onchange=()=>{done[cb.dataset.k]=cb.checked;try{localStorage.setItem(key,JSON.stringify(done))}catch(e){}upd()});
+ $('pcopy').onclick=()=>{navigator.clipboard&&navigator.clipboard.writeText(G.map(([t,l])=>t+'\n'+l.map(x=>'- '+x).join('\n')).join('\n\n')).then(()=>toast('Packing list copied')).catch(()=>{})}}
+
+/* ---------- 4 · trip planner ---------- */
+function planSheet(d){const it=IT[d.n],trekDays=it?it.length:d.days,fl=flightH(d),travel=fl<2.6?1:2,acc=d.e>=4500&&!(it&&it.some((s,i)=>i&&s[1]===it[i-1][1]))?1:0,buf=d.e>=5000||d.dif>=4?1:0;
+ const next=()=>{const now=new Date(),m=d.mo||4095;for(let k=1;k<=12;k++){const dt=new Date(now.getFullYear(),now.getMonth()+k,1);if((m>>dt.getMonth())&1)return dt}return new Date(now.getFullYear(),now.getMonth()+1,1)};
+ const iso=x=>x.toISOString().slice(0,10);
+ const render=start=>{const s=new Date(start),add=n=>{const x=new Date(s);x.setDate(x.getDate()+n);return x},f=x=>x.toLocaleDateString('en-IN',{day:'numeric',month:'short',weekday:'short'});let k=0;const rows=[];
+  rows.push([f(add(k)),`Travel Bengaluru → trailhead (~${fl.toFixed(1)} h flight + road)`]);k+=travel;
+  if(acc){rows.push([f(add(k)),'Acclimatisation day at the gateway town']);k+=acc}
+  if(it)it.forEach((st,i)=>{rows.push([f(add(k+i)),`Day ${i+1}: ${st[0]} · sleep ${fmt(st[1])} m`])});else rows.push([`${f(add(k))} → ${f(add(k+trekDays-1))}`,`${trekDays} trekking days`]);k+=trekDays;
+  if(buf){rows.push([f(add(k)),'Buffer day for weather or a missed pass']);k+=buf}
+  rows.push([f(add(k)),'Travel home to Bengaluru']);k+=travel;
+  const c=costOf(d,trekDays);const inBest=((d.mo||4095)>>s.getMonth())&1;
+  $('plo').innerHTML=`<div class="kpis"><div class="kpi"><b>${k}</b><span>days door to door</span></div><div class="kpi"><b>${c?'₹'+Math.round(c[0]/1000)+'–'+Math.round(c[1]/1000)+'k':'—'}</b><span>rough on-trail cost</span></div></div>${inBest?'':`<div class="acheck warn"><b>Off-season start</b><span>${MON[s.getMonth()]} is outside this trek's best months (${esc(d.m||'')}).</span></div>`}<ol class="itin">${rows.map(r=>`<li><b>${esc(r[0])}</b><span>${esc(r[1])}</span></li>`).join('')}</ol>`};
+ sheet('pls',`Plan · ${short(d.n)}`,`<label class="fld"><span>Start date</span><input type="date" id="pld" value="${iso(next())}"></label><div id="plo"></div>${permitHTML(d)}`,`<button class="btn" id="plp">${ic('check')}Packing list</button><button class="btn pri" id="plc">Copy plan</button>`);
+ render($('pld').value);$('pld').onchange=e=>render(e.target.value);$('plp').onclick=()=>packSheet(d);
+ $('plc').onclick=()=>{const t=`${d.n} plan\n`+[...$('plo').querySelectorAll('li')].map(li=>li.innerText.replace('\n',' — ')).join('\n');navigator.clipboard&&navigator.clipboard.writeText(t).then(()=>toast('Plan copied')).catch(()=>{})}}
+
+/* ---------- 8 · fitness readiness ---------- */
+function fitSheet(d){const Q=[['km','How far do you walk or run in a week?',[['0–5 km',0],['5–15 km',8],['15–30 km',16],['30 km +',24]]],['hike','Your longest hike in the last 6 months',[['None',0],['2–4 h',8],['4–7 h',16],['7 h +',24]]],['str','Stairs, squats or gym days per week',[['0',0],['1–2',8],['3–4',14],['5 +',18]]],['alt','Highest you have slept',[['Below 2,500 m',0],['2,500–3,500 m',8],['3,500–4,500 m',14],['Above 4,500 m',20]]]];let A={};try{A=JSON.parse(localStorage.getItem('fit')||'{}')}catch(e){}
+ const need=Math.min(95,d.dif*16+(d.e>=5000?12:d.e>=4000?6:0)+(d.days>10?6:0));
+ const render=()=>{const sc=Q.reduce((a,q)=>a+(A[q[0]]??-999),0);if(sc<0){$('fto').innerHTML='';return}const gap=need-sc,wk=gap<=0?0:Math.min(12,Math.max(4,Math.ceil(gap/6)+2));
+  $('fto').innerHTML=`<div class="ready"><svg viewBox="0 0 120 70"><path d="M10 60A50 50 0 0 1 110 60" fill="none" stroke="#353940" stroke-width="10" stroke-linecap="round"/><path d="M10 60A50 50 0 0 1 110 60" fill="none" stroke="${gap<=0?'#6fd3a6':gap<15?'#f2b25e':'#ff8a65'}" stroke-width="10" stroke-linecap="round" pathLength="100" stroke-dasharray="${Math.min(100,sc/need*100)} 100"/></svg><b>${gap<=0?'Ready':gap<15?'Almost there':'Train first'}</b><span>Your score ${sc} · this trek asks about ${need}</span></div>${wk?`<div class="lbl">${wk}-week plan</div><ol class="itin">${Array.from({length:wk},(_,i)=>{const ph=i<wk/3?'Base':i<wk*2/3?'Build':'Peak';const hrs=Math.round(2+i*.6);return `<li><b>Week ${i+1}</b><span>${ph}: ${3+Math.min(2,Math.floor(i/3))} walks or runs, one ${hrs} h hike with a ${Math.min(12,4+i)} kg pack, 2 leg-strength sessions${i===wk-1?'; taper and rest':''}</span></li>`}).join('')}</ol>`:'<p class="muted">Keep one long hike a week until you go.</p>'}`};
+ const dlg=sheet('fs2',`Am I ready? · ${short(d.n)}`,Q.map(([k,t,o])=>`<div class="lbl">${esc(t)}</div><div class="chips">${o.map(([l,v])=>`<button class="chip" data-q="${k}" data-v="${v}" aria-pressed="${A[k]===v}">${esc(l)}</button>`).join('')}</div>`).join('')+'<div id="fto"></div><p class="fine2">A rough self-check, not medical advice.</p>');
+ dlg.querySelectorAll('[data-q]').forEach(b=>b.onclick=()=>{A[b.dataset.q]=+b.dataset.v;try{localStorage.setItem('fit',JSON.stringify(A))}catch(e){}dlg.querySelectorAll(`[data-q="${b.dataset.q}"]`).forEach(x=>x.setAttribute('aria-pressed',x===b));render()});render()}
+
+/* ---------- 9 · similar treks ---------- */
+function similar(d,n=8){return P.filter(p=>p.kind===d.kind&&p.id!==d.id).map(p=>[p,Math.abs(p.e-d.e)/1500+Math.abs((p.dif||0)-(d.dif||0))*.6+Math.abs((p.days||0)-(d.days||0))/6+(p.g===d.g?0:.5)+(p.t===3?.15:0)]).sort((a,b)=>a[1]-b[1]).slice(0,n).map(x=>x[0])}
+
+/* ---------- 11 · compare ---------- */
+let cmpA=null;
+function compareSheet(a,b){const row=(l,f)=>`<tr><th>${l}</th><td>${f(a)}</td><td>${f(b)}</td></tr>`;
+ sheet('cs2','Compare',`<div class="cmph"><b>${esc(short(a.n))}</b><b style="color:var(--ice)">${esc(short(b.n))}</b></div><table class="cmp">${row('Days',x=>x.days)}${row('Distance',x=>x.km+' km')}${row('Highest point',x=>fmt(x.e)+' m')}${row('Difficulty',x=>x.dif+' / 5')}${row('Best months',x=>esc(x.m))}${row('Country',x=>esc(x.c))}${row('Door to door',x=>'≈'+Math.round(doorDays(x))+' days')}${row('Rough cost',x=>{const c=costOf(x,(IT[x.n]||[]).length||x.days);return c?'₹'+Math.round(c[0]/1000)+'–'+Math.round(c[1]/1000)+'k':'—'})}</table><div class="lbl">Elevation</div><div class="ovl">${profileSVG(a,{h:170})}${profileSVG(b,{h:170,col:'#a9d4f2'})}</div>`,`<button class="btn pri" data-close>Done</button>`)}
+
+/* ---------- detail hook ---------- */
+function featDetail(d){const el=$('dfeat');if(!el)return;let h='';
+ if(isTrek(d)){
+  h+=`<div class="fsec"><h4>${ic('cal')}When to go</h4>${seasonHTML(d)}</div>`;
+  h+=`<div class="fsec"><h4>${ic('route')}Elevation</h4>${profileSVG(d)}${altCheck(d)}</div>`;
+  if(IT[d.n])h+=`<details class="fsec" open><summary><h4>${ic('foot')}Day by day</h4></summary>${itinHTML(d)}</details>`;
+  h+=`<details class="fsec"><summary><h4>${ic('book')}Permits & cost</h4></summary>${permitHTML(d)}</details>`;
+  h+=`<div class="tools"><button class="tl" data-a="plan">${ic('cal')}<span>Plan trip</span></button><button class="tl" data-a="pack">${ic('check')}<span>Packing</span></button><button class="tl" data-a="fit">${ic('gauge')}<span>Am I ready?</span></button><button class="tl" data-a="fly">${ic('plane')}<span>Fly route</span></button><button class="tl" data-a="cmp">${ic('layers')}<span>${cmpA&&cmpA!==d.id?'Compare now':'Compare'}</span></button><button class="tl" data-a="log">${ic('flag')}<span>I did this</span></button></div>`;
+  if(cmpA&&cmpA!==d.id&&byId[cmpA])h+=`<button class="cmpbar" data-a="cmp">${ic('layers')}Compare with ${esc(short(byId[cmpA].n))}</button>`;
+  const sim=similar(d);h+=`<div class="lbl">${ic('sparkles')}Treks like this</div><div class="like">${sim.map(p=>`<button data-id="${p.id}"><b>${esc(p.n)}</b><span>${p.days} days · ${fmt(p.e)} m · ${p.dif}/5</span></button>`).join('')}</div>`}
+ else{h+=`<div class="tools"><button class="tl" data-a="pano">${ic('earth')}<span>Summit view</span></button>${d.t===1?`<button class="tl" data-a="story">${ic('book')}<span>Story</span></button>`:''}<button class="tl" data-a="log">${ic('flag')}<span>I saw it</span></button></div>`}
+ if(isTrek(d)&&d.t===1)h=h.replace('<div class="tools">',`<div class="tools"><button class="tl" data-a="story">${ic('book')}<span>Story</span></button>`);
+ el.innerHTML=h;
+ el.onclick=e=>{const b=e.target.closest('[data-a]'),l=e.target.closest('.like button');if(l){openD(l.dataset.id,1);return}if(!b)return;const a=b.dataset.a;
+  if(a==='plan')planSheet(d);else if(a==='pack')packSheet(d);else if(a==='fit')fitSheet(d);else if(a==='fly'){$('dd').close();flyRoute(d)}else if(a==='pano')panoSheet(d);else if(a==='story'){$('dd').close();story(d)}else if(a==='log')logSheet(d);
+  else if(a==='cmp'){if(cmpA&&cmpA!==d.id&&byId[cmpA]){compareSheet(byId[cmpA],d);cmpA=null}else{cmpA=d.id;toast('Now open another trek and tap Compare');featDetail(d)}}}}
+
+/* ---------- 12 · weekend filter (list tools) ---------- */
+const _tools=tools;tools=function(){_tools();$('ltools').insertAdjacentHTML('afterbegin',`<button class="chip wk" data-wk="1" aria-pressed="${!!st.wk}">${ic('clock')}Weekend from Bengaluru</button>`)};
+$('ltools').addEventListener('click',e=>{const b=e.target.closest('[data-wk]');if(!b)return;e.stopImmediatePropagation();st.wk=!st.wk;if(st.wk){st.k='trek';sortBy='near'}apply()},true);
+const _pass=pass;pass=p=>_pass(p)&&(!st.wk||weekendOK(p));
+
+/* ---------- 13 · nature calendar ---------- */
+let natM=new Date().getMonth()+1;
+function nature(){const sec=$('nature');if(!sec)return;const items=NATURE.filter(x=>x.m.includes(natM));
+ sec.innerHTML=`<div class="sec-h"><h2>Nature calendar</h2><p>What's in bloom and on the move</p></div><div class="qchips" style="padding:0 0 10px">${MON.map((m,i)=>`<button class="chip" data-nm="${i+1}" aria-pressed="${natM===i+1}">${m}</button>`).join('')}</div><div class="ngrid">${items.length?items.map(x=>`<div class="ncard"><b>${esc(x.t)}</b><p>${esc(x.d)}</p><div class="nl">${x.k.filter(k=>byName[k]).map(k=>`<button data-id="${byName[k].id}">${esc(k)}</button>`).join('')}</div></div>`).join(''):'<p class="muted">A quiet month in the high mountains: try the winter snow treks or the desert valleys.</p>'}</div>`}
+document.addEventListener('click',e=>{const m=e.target.closest('[data-nm]');if(m){natM=+m.dataset.nm;nature();return}const n=e.target.closest('#nature [data-id]');if(n)openD(n.dataset.id)});
+
+/* ---------- 10 · Discover deck ---------- */
+function discover(){let deck=P.filter(p=>p.pk||p.t===1).map(p=>[p,Math.random()*(p.t===1?1.6:p.t===2?1.1:.8)]).sort((a,b)=>b[1]-a[1]).map(x=>x[0]).filter(p=>!marks[p.id]);let i=0;
+ let ov=$('disc');if(!ov){ov=document.createElement('div');ov.id='disc';ov.className='disc';document.body.appendChild(ov)}ov.classList.add('on');document.body.style.overflow='hidden';
+ const card=p=>`<div class="dcard" data-id="${p.id}"><div class="dimg">${p.kind==='peak'?peakArt(p,400,600,{k:'x',cx:.5}):trekArt(p,400,600)}</div><div class="dgrad"></div><div class="dtxt"><small>${p.kind==='peak'?'Peak':'Trek'} · ${esc(p.r)} · ${TIER[p.t]}</small><h3>${esc(p.n)}</h3><p>${esc(p.d)}</p><span>${p.kind==='peak'?fmt(p.e)+' m':p.days+' days · '+p.km+' km · to '+fmt(p.e)+' m'}</span></div><i class="stamp yes">DREAM</i><i class="stamp no">SKIP</i></div>`;
+ const draw=()=>{const a=deck[i],b=deck[i+1];if(!a){ov.innerHTML=`<div class="dhead"><b>Discover</b><button class="x" id="dx">${ic('x')}</button></div><div class="dempty">You've seen them all for now.</div>`;$('dx').onclick=close;return}
+  ov.innerHTML=`<div class="dhead"><b>Discover</b><span>${i+1} / ${deck.length}</span><button class="x" id="dx" aria-label="Close">${ic('x')}</button></div><div class="dstack">${b?card(b).replace('dcard','dcard back'):''}${card(a)}</div><div class="dbtns"><button id="dno" aria-label="Skip">${ic('x')}</button><button id="dinfo" aria-label="Details">${ic('book')}</button><button id="dyes" aria-label="Add to Dream list">${ic('heart')}</button></div><p class="dhint">Swipe right to dream, left to skip</p>`;
+  [a,b].forEach(p=>{if(p&&p.pk)packURL(p).then(u=>{const el=ov.querySelector(`.dcard[data-id="${p.id}"] .dimg`);if(el)el.innerHTML=`<img src="${u}" alt="">`}).catch(()=>{})});
+  const top=ov.querySelector('.dcard:not(.back)');let sx=0,dx=0,drag=false;
+  top.addEventListener('pointerdown',e=>{drag=true;sx=e.clientX;top.setPointerCapture(e.pointerId);top.style.transition='none'});
+  top.addEventListener('pointermove',e=>{if(!drag)return;dx=e.clientX-sx;top.style.transform=`translateX(${dx}px) rotate(${dx/18}deg)`;top.classList.toggle('ly',dx>40);top.classList.toggle('ln',dx<-40)});
+  top.addEventListener('pointerup',()=>{drag=false;top.style.transition='';if(dx>90)go(1);else if(dx<-90)go(-1);else{top.style.transform='';top.classList.remove('ly','ln');if(Math.abs(dx)<6){close();openD(a.id)}}dx=0});
+  $('dno').onclick=()=>go(-1);$('dyes').onclick=()=>go(1);$('dinfo').onclick=()=>{close();openD(a.id)};$('dx').onclick=close};
+ const go=dir=>{const a=deck[i],top=ov.querySelector('.dcard:not(.back)');if(dir>0){marks[a.id]='w';save();dock();buzz()}top.style.transform=`translateX(${dir*600}px) rotate(${dir*30}deg)`;top.style.opacity=0;setTimeout(()=>{i++;draw()},220)};
+ const close=()=>{ov.classList.remove('on');document.body.style.overflow='';renderList();drawMap()};draw()}
+$('br').innerHTML=`${ic('sparkles')}<span class="lb">Discover</span>`;$('br').setAttribute('aria-label','Discover');$('br').onclick=discover;
+
+/* ---------- 14 · fly the route ---------- */
+let flyAnim=null;
+function flyRoute(d){const rg=regionOf(d);if(!d.pts||d.pts.length<2){toast("No route line for this trek yet");return}if(!rg){toast('This trek is outside the 3D regions');return}$('hero').scrollIntoView({behavior:'smooth'});
+ switchRegion(rg,()=>{sel=d.id;select(d.id,'Flying the route');const pts=[];for(let a=0;a<d.pts.length-1;a++)for(let s=0;s<10;s++){const f=s/10;pts.push([d.pts[a][1]+(d.pts[a+1][1]-d.pts[a][1])*f,d.pts[a][0]+(d.pts[a+1][0]-d.pts[a][0])*f])}pts.push([d.pts.at(-1)[1],d.pts.at(-1)[0]]);
+  const wu=(GX1-GX0)*CO,T0=performance.now(),dur=Math.max(9000,pts.length*400);idle=false;anim=null;cancelAnimationFrame(flyAnim);
+  const P3=t=>{const k=Math.min(pts.length-1.001,t*(pts.length-1)),i=Math.floor(k),f=k-i,[lo,la]=[pts[i][0]+(pts[i+1][0]-pts[i][0])*f,pts[i][1]+(pts[i+1][1]-pts[i][1])*f];return{x:(lo-LON0)*CO,z:LAT0-la,y:hAt(lo,la)/111000*EX}};
+  const stop=()=>{cancelAnimationFrame(flyAnim);flyAnim=null;glc.removeEventListener('pointerdown',stop)};glc.addEventListener('pointerdown',stop);
+  const step=now=>{const t=Math.max(0,Math.min(1,(now-T0)/dur)),a=P3(t),b=P3(Math.min(1,t+.04)),dx=b.x-a.x,dz=b.z-a.z;if(Math.hypot(dx,dz)>1e-4){const az=Math.atan2(-dx,-dz);let da=az-cam.az;da=Math.atan2(Math.sin(da),Math.cos(da));cam.az+=da*.05}
+   cam.tx+=(a.x-cam.tx)*.12;cam.tz+=(a.z-cam.tz)*.12;cam.ty+=(a.y-cam.ty)*.12;cam.dist+=(wu*.055-cam.dist)*.05;cam.pol+=(1.12-cam.pol)*.05;if(t<1)flyAnim=requestAnimationFrame(step);else{stop();toast('Route complete')}};
+  flyAnim=requestAnimationFrame(step)})}
+
+/* ---------- 15 · sunrise mode ---------- */
+let SUN=null,RIM=null,HEMI=null;
+function solar(date,lat,lon){const rad=Math.PI/180,d=(date-Date.UTC(2000,0,1,12))/864e5,g=(357.529+.98560028*d)*rad,q=280.459+.98564736*d,L=(q+1.915*Math.sin(g)+.02*Math.sin(2*g))*rad,e=(23.439-3.6e-7*d)*rad,ra=Math.atan2(Math.cos(e)*Math.sin(L),Math.cos(L)),dec=Math.asin(Math.sin(e)*Math.sin(L)),gmst=(18.697374558+24.06570982441908*d)%24,lst=(gmst*15+lon)*rad,ha=lst-ra,
+ el=Math.asin(Math.sin(lat*rad)*Math.sin(dec)+Math.cos(lat*rad)*Math.cos(dec)*Math.cos(ha)),az=Math.atan2(-Math.sin(ha),Math.tan(dec)*Math.cos(lat*rad)-Math.sin(lat*rad)*Math.cos(ha));return{el:el/rad,az:(az/rad+360)%360}}
+function applySun(date){if(!SUN)return;const lat=LAT0,lon=LON0,s=solar(date,lat,lon),r=Math.PI/180,ce=Math.cos(Math.max(-5,s.el)*r);
+ SUN.position.set(Math.sin(s.az*r)*ce*30,Math.max(.4,Math.sin(Math.max(-5,s.el)*r)*30),-Math.cos(s.az*r)*ce*30);
+ const el=s.el,warm=el<-6?0:el<0?(el+6)/6:el<12?1:Math.max(0,1-(el-12)/18);const day=Math.max(0,Math.min(1,(el+4)/20));
+ SUN.color.setRGB(1,.62+.38*(1-warm)*day+.1*warm,.45+.55*(1-warm)*day);SUN.intensity=el<-6?.15:.4+2.8*Math.min(1,(el+6)/14);
+ HEMI.intensity=.12+.5*day;HEMI.color.setRGB(.35+.25*day,.38+.3*day,.55+.25*day);RIM.intensity=.25+.3*(1-day);
+ const top=el<-6?'#05060c':`hsl(${215-warm*190},${40+warm*30}%,${8+day*22}%)`,mid=el<-6?'#0b0c14':`hsl(${20+warm*0},${30+warm*40}%,${6+warm*12+day*10}%)`;mw.style.background=`linear-gradient(${top},${mid} 55%,#0e0e13)`;
+ $('sunt').textContent=`${date.toLocaleTimeString('en-IN',{hour:'2-digit',minute:'2-digit'})} · sun ${el>=0?Math.round(el)+'° up':'below horizon'}`}
+function sunPanel(){let pn=$('sunp');if(pn){pn.remove();if(SUN){SUN.color.set(0xffc0a0);SUN.intensity=3;SUN.position.set(-22,9,-6);HEMI.intensity=.45;RIM.intensity=.55;mw.style.background=''}return}
+ pn=document.createElement('div');pn.id='sunp';pn.className='sunp';const now=new Date();
+ pn.innerHTML=`<div class="sunrow"><b>Light</b><span id="sunt"></span><button class="x" id="sunx" aria-label="Close">${ic('x')}</button></div><input type="range" id="sunr" min="0" max="1439" step="5" aria-label="Time of day"><div class="sunrow"><input type="date" id="sund" value="${now.toISOString().slice(0,10)}" aria-label="Date"><button class="chip" id="sunplay">${ic('sun')}Play sunrise</button></div>`;mw.appendChild(pn);
+ const tz=Math.round(LON0/15);const dt=()=>{const [y,m,d]=$('sund').value.split('-').map(Number),mins=+$('sunr').value;return new Date(Date.UTC(y,m-1,d,0,mins)-tz*36e5)};
+ $('sunr').value=String(now.getHours()*60+now.getMinutes());applySun(dt());$('sunr').oninput=()=>applySun(dt());$('sund').onchange=()=>applySun(dt());$('sunx').onclick=sunPanel;
+ $('sunplay').onclick=()=>{let v=4*60+30;const st0=performance.now();const tick=n=>{v=270+((n-st0)/1000)*22;$('sunr').value=String(Math.round(v));applySun(dt());if(v<8*60+30&&$('sunp'))requestAnimationFrame(tick)};requestAnimationFrame(tick)}}
+(()=>{const b=document.createElement('button');b.id='zs';b.setAttribute('aria-label','Sunrise and light');b.innerHTML=ic('sun');document.querySelector('.gctl').prepend(b);b.onclick=sunPanel})();
+
+/* ---------- 16 · summit panorama ---------- */
+function panoSheet(d){if(typeof topoH!=='function'||!TOPO){toast('Terrain is still loading');return}const R=6371000,lat0=d.lat,lon0=d.lon,h0=d.e+2,cl=Math.cos(lat0*Math.PI/180);
+ const dest=(az,dist)=>{const r=Math.PI/180,dl=dist/111320;return[lat0+dl*Math.cos(az*r),lon0+dl*Math.sin(az*r)/cl]};
+ const ang=(h,dist)=>Math.atan2(h-h0-dist*dist/(2*R)*.87,dist)*180/Math.PI;
+ const hor=[];for(let a=0;a<360;a++){let mx=-6;for(let k=3000;k<=220000;k+=3000){const [la,lo]=dest(a,k);const v=ang(topoH(lo,la),k);if(v>mx)mx=v}hor.push(mx)}
+ const seen=[];P.forEach(p=>{if(p.kind!=='peak'||p.id===d.id)return;const dist=gc0([lat0,lon0],[p.lat,p.lon])*1000;if(dist<1500||dist>260000)return;const y=Math.sin((p.lon-lon0)*Math.PI/180)*Math.cos(p.lat*Math.PI/180),x=Math.cos(lat0*Math.PI/180)*Math.sin(p.lat*Math.PI/180)-Math.sin(lat0*Math.PI/180)*Math.cos(p.lat*Math.PI/180)*Math.cos((p.lon-lon0)*Math.PI/180);const az=(Math.atan2(y,x)*180/Math.PI+360)%360,a=ang(p.e,dist);
+  let block=-9;for(let k=3000;k<dist-3000;k+=3000){const [la,lo]=dest(az,k);block=Math.max(block,ang(topoH(lo,la),k))}if(a>block-.6)seen.push({p,az,a,dist})});
+ seen.sort((x,y)=>y.p.e-x.p.e);const pick=[];seen.forEach(s=>{if(pick.length<40&&!pick.some(q=>Math.abs(q.az-s.az)<2.2))pick.push(s)});
+ const PX=7,W=360*PX,H=260,maxA=Math.max(6,...hor,...pick.map(s=>s.a))+1.5,minA=Math.min(-3,...hor)-1,Y=a=>20+(maxA-a)/(maxA-minA)*(H-60);
+ let s=`<svg width="${W}" height="${H}" class="panosvg"><defs><linearGradient id="psky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#101a2e"/><stop offset="1" stop-color="#3b2c3c"/></linearGradient></defs><rect width="${W}" height="${H}" fill="url(#psky)"/>`;
+ s+=`<path d="M0 ${H}`+hor.map((v,a)=>`L${a*PX} ${Y(v).toFixed(1)}`).join('')+`L${W} ${Y(hor[0])}L${W} ${H}Z" fill="#2a2633"/>`;
+ pick.forEach((q,i)=>{const x=q.az*PX,y=Y(q.a);s+=`<g class="pp" data-id="${q.p.id}"><line x1="${x}" x2="${x}" y1="${y-4}" y2="${y-26-(i%3)*16}" stroke="#ffffff" stroke-opacity=".4"/><polygon points="${x-5},${y+4} ${x},${y-5} ${x+5},${y+4}" fill="${q.p.t===1?'#ff8a65':'#e8eef4'}"/><text x="${x}" y="${y-30-(i%3)*16}" text-anchor="middle" font-size="12" fill="#eceef1" font-family="Inter">${esc(short(q.p.n))}</text><text x="${x}" y="${y-30-(i%3)*16+13}" text-anchor="middle" font-size="10" fill="#b8bec6" font-family="Inter">${fmt(q.p.e)} m · ${Math.round(q.dist/1000)} km</text></g>`});
+ ['N','NE','E','SE','S','SW','W','NW'].forEach((c,i)=>{s+=`<text x="${i*45*PX+4}" y="${H-8}" font-size="13" font-weight="700" fill="#ff8a65" font-family="Inter">${c}</text>`});
+ const dlg=sheet('pano',`View from ${short(d.n)}`,`<p class="muted">${pick.length} listed peaks within 260 km should rise above the skyline. Drag sideways to turn around.</p><div class="pano" id="panow">${s}</svg></div><p class="fine2">Computed from coarse world terrain and the peaks in this list; for orientation, not navigation.</p>`);
+ const pw=$('panow');pw.scrollLeft=(pick[0]?pick[0].az*PX:0)-pw.clientWidth/2;dlg.querySelectorAll('.pp').forEach(g=>g.onclick=()=>{dlg.close();openD(g.dataset.id)})}
+
+/* ---------- 17 · photo story ---------- */
+function story(d){let ov=$('story');if(!ov){ov=document.createElement('div');ov.id='story';ov.className='story';document.body.appendChild(ov)}
+ const near=P.filter(p=>p.g===d.g&&p.id!==d.id&&p.t<=2).sort((a,b)=>gc0([a.lat,a.lon],[d.lat,d.lon])-gc0([b.lat,b.lon],[d.lat,d.lon])).slice(0,6);
+ ov.innerHTML=`<button class="x sx" id="stx" aria-label="Close">${ic('x')}</button>
+ <section class="s1"><div class="sbg" id="sbg">${d.kind==='peak'?peakArt(d,800,1200,{k:'s',cx:.5}):trekArt(d,800,1200)}</div><div class="sov"><small>${esc(d.r)} · ${esc(d.c)}</small><h2>${esc(d.n)}</h2><p>${esc(d.d)}</p><span class="scroll">Scroll ↓</span></div></section>
+ <section class="s2"><div class="big2">${fmt(d.e)}<small> m</small></div><p>${d.kind==='peak'?'above sea level':'highest point on the trail'} · ${fmt(Math.round(d.e*3.28084))} ft</p><div class="sfacts">${d.kind==='trek'?`<div><b>${d.days}</b><span>days</span></div><div><b>${d.km}</b><span>km</span></div><div><b>${d.dif}/5</b><span>difficulty</span></div>`:`<div><b>${fmt(Math.round(dBl(d)))}</b><span>km from Bengaluru</span></div>${d.pr?`<div><b>${fmt(d.pr)}</b><span>m prominence</span></div>`:''}<div><b>${TIER[d.t]}</b><span>rank</span></div>`}</div></section>
+ ${d.x?`<section class="s3"><p>${esc(d.x)}</p><small>From Wikipedia</small></section>`:''}
+ ${d.kind==='trek'?`<section class="s4">${profileSVG(d)}</section>`:''}
+ <section class="s5"><h3>Nearby</h3><div class="like">${near.map(p=>`<button data-id="${p.id}"><b>${esc(p.n)}</b><span>${p.kind==='peak'?fmt(p.e)+' m':p.days+'-day trek'}</span></button>`).join('')}</div><button class="btn pri" id="stdream">${ic('heart')}${marks[d.id]==='w'?'On your Dream list':'Add to Dream list'}</button></section>`;
+ ov.classList.add('on');ov.scrollTop=0;document.body.style.overflow='hidden';if(d.pk)packURL(d).then(u=>{$('sbg').innerHTML=`<img src="${u}" alt="">`}).catch(()=>{});
+ $('stx').onclick=()=>{ov.classList.remove('on');document.body.style.overflow=''};ov.querySelector('.s5 .like').onclick=e=>{const b=e.target.closest('button');if(b){ov.classList.remove('on');document.body.style.overflow='';openD(b.dataset.id)}};
+ $('stdream').onclick=()=>{marks[d.id]='w';save();dock();buzz();$('stdream').innerHTML=`${ic('heart')}On your Dream list`}}
+
+/* ---------- 18–19 · journal + badges ---------- */
+let JDB=null;const jdb=()=>JDB||(JDB=new Promise((res,rej)=>{try{const r=indexedDB.open('summit-journal',1);r.onupgradeneeded=()=>r.result.createObjectStore('j',{keyPath:'k'});r.onsuccess=()=>res(r.result);r.onerror=()=>rej(r.error)}catch(e){rej(e)}}));
+const jAll=()=>jdb().then(db=>new Promise(res=>{const out=[];db.transaction('j').objectStore('j').openCursor().onsuccess=e=>{const c=e.target.result;if(c){out.push(c.value);c.continue()}else res(out)}})).catch(()=>[]);
+const jPut=v=>jdb().then(db=>new Promise(res=>{const tx=db.transaction('j','readwrite');tx.objectStore('j').put(v);tx.oncomplete=res}));
+const jDel=k=>jdb().then(db=>new Promise(res=>{const tx=db.transaction('j','readwrite');tx.objectStore('j').delete(k);tx.oncomplete=res}));
+function logSheet(d){const today=new Date().toISOString().slice(0,10);
+ const dlg=sheet('lg',`${d.kind==='trek'?'I did':'I saw'} ${short(d.n)}`,`<label class="fld"><span>Date</span><input type="date" id="lgd" value="${today}"></label><label class="fld"><span>Notes</span><textarea id="lgn" rows="4" placeholder="Who you went with, the best moment, what you'd do differently"></textarea></label><label class="fld"><span>Photo</span><input type="file" id="lgp" accept="image/*"></label>`,`<button class="btn" data-close>Cancel</button><button class="btn pri" id="lgs">Save to journal</button>`);
+ $('lgs').onclick=async()=>{const f=$('lgp').files[0];let blob=null;if(f){try{const bm=await createImageBitmap(f),sc=Math.min(1,1200/bm.width),c=document.createElement('canvas');c.width=bm.width*sc;c.height=bm.height*sc;c.getContext('2d').drawImage(bm,0,0,c.width,c.height);blob=await new Promise(r=>c.toBlob(r,'image/jpeg',.82))}catch(e){blob=f}}
+  try{await jPut({k:Date.now()+'-'+d.id,id:d.id,date:$('lgd').value,notes:$('lgn').value,photo:blob})}catch(e){toast('Could not save on this device');return}marks[d.id]='b';save();dock();renderList();dlg.close();toast('Saved to your journal');buzz()}}
+const BADGES=[['first','First steps','Log your first trek',(T)=>T.length>=1],['4k','High camp','Trek to 4,000 m',(T)=>T.some(t=>t.e>=4000)],['5k','Thin air','Trek to 5,000 m',(T)=>T.some(t=>t.e>=5000)],['pass','Pass hunter','Cross 3 passes',(T)=>T.filter(t=>/Pass|La\b|Col|Khal/.test(t.n)).length>=3],['bc','Base camper','Reach 2 base camps',(T)=>T.filter(t=>/Base Camp|BC/.test(t.n)).length>=2],['lake','Lake chaser','Reach 3 high lakes',(T)=>T.filter(t=>/Lake|Tal\b|Kund|Tso|Lakes/.test(t.n)).length>=3],['100','Century','Walk 100 km of trails',(T)=>T.reduce((a,t)=>a+t.km,0)>=100],['500','Long haul','Walk 500 km of trails',(T)=>T.reduce((a,t)=>a+t.km,0)>=500],['3c','Border crosser','Trek in 3 countries',(T)=>new Set(T.map(t=>t.c)).size>=3],['in3','Indian Himalaya','Trek in 3 Indian regions',(T)=>new Set(T.filter(t=>/India/.test(t.c)).map(t=>t.r)).size>=3],['8k','Giant spotter','Mark an 8,000er as seen',(T,Pk)=>Pk.some(p=>p.e>=8000)],['dream','Dreamer','Put 25 places on your Dream list',(T,Pk,W)=>W.length>=25]];
+async function mine(){const W=P.filter(p=>marks[p.id]==='w'),B=P.filter(p=>marks[p.id]==='b'),T=B.filter(isTrek),Pk=B.filter(p=>!isTrek(p));const J=(await jAll()).sort((a,b)=>b.date.localeCompare(a.date));
+ const kmT=T.reduce((a,t)=>a+t.km,0),hi=T.reduce((a,t)=>Math.max(a,t.e),0),gain=T.reduce((a,t)=>{const it=IT[t.n];if(!it)return a+Math.max(0,t.e-2000);let g=0;for(let i=1;i<it.length;i++){g+=Math.max(0,(it[i][2]||it[i][1])-it[i-1][1])}return a+g},0);
+ const row=p=>`<button class="mrow" data-id="${p.id}"><span>${esc(p.n)}</span><em>${p.kind==='peak'?fmt(p.e)+' m':p.days+' days'}</em></button>`;
+ const dlg=sheet('ts2','My mountains',`<div class="kpis"><div class="kpi"><b>${T.length}</b><span>treks done</span></div><div class="kpi"><b>${fmt(kmT)} km</b><span>walked</span></div><div class="kpi"><b>${hi?fmt(hi)+' m':'—'}</b><span>highest point reached</span></div><div class="kpi"><b>${fmt(gain)} m</b><span>climbed (approx.)</span></div></div>
+ <div class="lbl">${ic('crown')}Badges · ${BADGES.filter(b=>b[3](T,Pk,W)).length}/${BADGES.length}</div><div class="badges">${BADGES.map(([k,t,x,f])=>`<div class="badge2 ${f(T,Pk,W)?'on':''}"><i>${ic(f(T,Pk,W)?'crown':'flag')}</i><b>${t}</b><span>${x}</span></div>`).join('')}</div>
+ <div class="lbl">${ic('book')}Journal</div>${J.length?J.map(j=>{const p=byId[j.id];return `<div class="jent" data-k="${esc(j.k)}">${j.photo?`<img data-k="${esc(j.k)}" alt="">`:''}<div><b>${esc(p?p.n:'Removed entry')}</b><small>${esc(j.date)}</small><p>${esc(j.notes||'')}</p><button class="jdel" data-del="${esc(j.k)}">Delete</button></div></div>`}).join(''):'<p class="muted">Tap “I did this” on any trek to start your journal.</p>'}
+ <div class="lbl">${ic('heart')}Dream list · ${W.length}</div>${W.length?W.map(row).join(''):'<p class="muted">Swipe right in Discover, or tap Dream on any place.</p>'}
+ <div class="lbl">${ic('check')}Been there · ${B.length}</div>${B.length?B.map(row).join(''):'<p class="muted">Nothing yet.</p>'}
+ <div class="lbl">${ic('earth')}Offline</div><p class="muted" id="offs">Save the app and all photos on this device so it works on the trail with no signal.</p><button class="btn" id="offb">${ic('check')}Save for offline</button>`,`<button class="btn pri" data-close>Done</button>`);
+ J.forEach(j=>{if(j.photo){const im=dlg.querySelector(`img[data-k="${CSS.escape(j.k)}"]`);if(im)im.src=URL.createObjectURL(j.photo)}});
+ dlg.onclick=async e=>{if(e.target===dlg||e.target.closest('[data-close]')){dlg.close();return}const r=e.target.closest('.mrow');if(r){dlg.close();openD(r.dataset.id);return}const del=e.target.closest('[data-del]');if(del){await jDel(del.dataset.del);mine()}};
+ $('offb').onclick=saveOffline}
+$('bt').onclick=mine;
+
+/* ---------- 20 · offline ---------- */
+async function saveOffline(){if(!('serviceWorker' in navigator)||!navigator.serviceWorker.controller&&location.protocol!=='https:'){toast('Offline saving works on the GitHub site, opened in a browser');return}
+ try{await navigator.serviceWorker.ready;const c=await caches.open('summit-v1'),n=Math.max(...P.filter(p=>p.pk).map(p=>p.pk[0]))+1;const urls=['./','index.html',...Array.from({length:n},(_,i)=>`packs/pack-${i}.jpg?v=${DATA.v}`)];let k=0;for(const u of urls){try{await c.add(u)}catch(e){}k++;$('offs').textContent=`Saving… ${k}/${urls.length}`}$('offs').textContent='Saved. The app and all photos now work offline on this device.';toast('Saved for offline')}catch(e){toast('Could not save offline here')}}
+if('serviceWorker' in navigator&&location.protocol==='https:'&&!/claude\.ai|claudeusercontent/.test(location.host)){try{navigator.serviceWorker.register('sw.js').catch(()=>{})}catch(e){}}
+
+nature();
+window.SA={P,openD,st,apply,get F(){return F},byId};
 
 apply();sky();ladder();
 {const ic1=P.filter(p=>p.kind==='peak'&&p.t===1&&regionOf(p)==='asia'),day=Math.floor(Date.now()/864e5);setTimeout(()=>select(ic1[day%ic1.length].id,'Peak of the day'),600)}
