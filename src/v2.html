@@ -381,6 +381,82 @@ h1 em{color:var(--mute)}
  .ngrid{align-items:flex-start}
  .ncard{flex:0 0 84%;scroll-snap-align:start}
 }
+/* ===== list controls + filter sheet v2 ===== */
+.lhead{margin-bottom:0}
+.lctl{margin-top:16px;display:grid;gap:10px}
+.lrow{display:flex;gap:8px;align-items:stretch}
+@media(min-width:641px){.lrow .seg{flex:0 1 480px}}
+.seg{display:flex;flex:1;gap:2px;padding:3px;border-radius:14px;background:var(--s1);border:1px solid var(--line)}
+.seg button{all:unset;box-sizing:border-box;flex:1;display:flex;align-items:center;justify-content:center;gap:6px;min-height:38px;padding:0 8px;border-radius:11px;font-size:14px;font-weight:600;color:var(--mute);cursor:pointer;white-space:nowrap;transition:background .15s,color .15s}
+.seg button em{font-style:normal;font-weight:500;font-size:12px;color:var(--dim);font-variant-numeric:tabular-nums}
+.seg button:hover{color:var(--ink)}
+.seg button[aria-pressed=true]{background:var(--ink);color:var(--bg)}.seg button[aria-pressed=true] em{color:#5d636c}
+.seg button:focus-visible{outline:2px solid var(--acc);outline-offset:1px}
+.fbtn{position:relative;flex:none;display:flex;align-items:center;gap:8px;padding:0 14px;min-height:46px;border-radius:14px;border:1px solid var(--line);background:var(--s1);color:var(--ink);font:600 14px Inter,sans-serif;cursor:pointer}
+.fbtn:hover{background:var(--s2)}
+.fbtn .n{display:none;min-width:20px;height:20px;padding:0 6px;border-radius:10px;background:var(--acc);color:#1a0f0c;font-size:12px;font-weight:700;place-items:center}
+.fbtn.on{border-color:#5a3d33;background:linear-gradient(160deg,#2a1d1a,var(--s1))}.fbtn.on .n{display:grid}
+.lrow2{display:flex;align-items:center;gap:8px;min-width:0}
+.sortb{flex:none;display:flex;align-items:center;gap:6px;min-height:36px;padding:0 12px 0 10px;border-radius:12px;border:1px dashed #3d424a;background:transparent;color:var(--ink);font:600 13px Inter,sans-serif;cursor:pointer}
+.sortb svg.i{width:16px;height:16px;color:var(--mute)}
+.sortb:hover{background:var(--s1)}
+.lrow2 .ltools{flex:1;margin:0;padding:0;min-width:0;-webkit-mask-image:linear-gradient(90deg,#000 calc(100% - 28px),transparent);mask-image:linear-gradient(90deg,#000 calc(100% - 28px),transparent)}
+.lrow2 .ltools::after{content:"";flex:0 0 20px}
+.ltools .chip svg.i{width:15px;height:15px}
+.chips-on{gap:6px}.chips-on:empty{display:none}
+.chip-on{padding:3px 4px 3px 12px;min-height:32px;border-color:#4a3a34;background:#221a18}
+.chip-on button{width:24px;height:24px;background:#ffffff12;color:var(--mute)}
+.clr{all:unset;cursor:pointer;font-size:13px;font-weight:600;color:var(--acc);padding:0 8px;min-height:32px;display:flex;align-items:center}
+/* sheet */
+.fsx .sh{align-items:flex-start;padding:20px 20px 12px;border-bottom:1px solid var(--line)}
+.fsx .sh h3{margin:0}
+.fsub{margin:3px 0 0;font-size:13px;color:var(--mute);font-variant-numeric:tabular-nums}
+.fsx .sb{padding:4px 20px 20px}
+.fgrp{padding:18px 0 4px}
+.fgrp+.fgrp{border-top:1px solid #24272d}
+.fgrp h4{margin:0 0 12px;font:600 13px/1.3 Inter,sans-serif;font-weight:600;color:var(--ink);display:flex;align-items:baseline;gap:8px}
+.fgrp h4 small{font-weight:500;color:var(--dim);font-size:12px}
+.fsx button:disabled{opacity:.35;cursor:default}
+.seg.wide button{min-height:42px}
+.opt3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.o3{all:unset;box-sizing:border-box;position:relative;display:flex;flex-direction:column;gap:2px;padding:12px;border-radius:16px;border:1px solid var(--line);background:var(--s2);cursor:pointer;min-height:112px}
+.o3 .oi{width:32px;height:32px;border-radius:10px;display:grid;place-items:center;background:var(--s3);color:var(--mute);margin-bottom:8px}.o3 .oi svg.i{width:17px;height:17px}
+.o3 b{font-size:14px}.o3 small{font-size:11.5px;color:var(--dim);line-height:1.3}
+.o3 em{position:absolute;top:12px;right:12px;font-style:normal;font-size:12px;color:var(--dim);font-variant-numeric:tabular-nums}
+.o3[aria-pressed=true]{border-color:var(--acc);background:linear-gradient(160deg,#3a2621,var(--s2))}.o3[aria-pressed=true] .oi{background:var(--acc);color:#1a0f0c}.o3[aria-pressed=true] em{color:#ffc2ad}
+.hbars{display:grid;gap:6px}
+.hb{all:unset;box-sizing:border-box;display:grid;grid-template-columns:96px minmax(0,1fr) 44px;gap:12px;align-items:center;min-height:42px;padding:0 12px;border-radius:12px;border:1px solid transparent;background:var(--s2);cursor:pointer}
+.hb .hl{font-size:14px;font-weight:600}
+.hb .ht{height:8px;border-radius:4px;background:#2a2d33;overflow:hidden}.hb .ht i{display:block;height:100%;border-radius:4px;background:linear-gradient(90deg,#6c8fae,var(--ice))}
+.hb em{font-style:normal;text-align:right;font-size:13px;color:var(--mute);font-variant-numeric:tabular-nums}
+.hb[aria-pressed=true]{border-color:var(--ice);background:#1c2630}.hb[aria-pressed=true] em{color:var(--ink)}
+.diff{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:6px}
+.dv{all:unset;box-sizing:border-box;display:flex;flex-direction:column;align-items:center;gap:6px;padding:12px 4px 10px;border-radius:14px;border:1px solid var(--line);background:var(--s2);cursor:pointer}
+.dv .dd{display:flex;gap:3px}.dv .dd i{width:6px;height:6px;border-radius:50%;background:#3a3e45}.dv .dd i.on{background:var(--amb)}
+.dv b{font:400 24px/1 "Instrument Serif",serif}.dv em{font-style:normal;font-size:11px;color:var(--dim);font-variant-numeric:tabular-nums}
+.dv[aria-pressed=true]{border-color:var(--amb);background:linear-gradient(160deg,#33281a,var(--s2))}.dv[aria-pressed=true] em{color:#ffd29a}
+.dlab{display:flex;justify-content:space-between;font-size:11px;color:var(--dim);margin-top:8px;padding:0 4px}
+.rlist{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px}
+.rr{all:unset;box-sizing:border-box;display:grid;grid-template-columns:minmax(0,1fr) auto 18px;gap:8px;align-items:center;min-height:48px;padding:6px 10px 6px 12px;border-radius:12px;border:1px solid var(--line);background:var(--s2);cursor:pointer}
+.rr span:first-child{font-size:13px;font-weight:600;line-height:1.25}
+.rr em{font-style:normal;font-size:12px;color:var(--dim);font-variant-numeric:tabular-nums}
+.rr .ck{opacity:0;color:var(--acc)}.rr .ck svg.i{width:16px;height:16px}
+.rr[aria-pressed=true]{border-color:var(--acc);background:#2a1d1a}.rr[aria-pressed=true] .ck{opacity:1}
+.fsx .sf .btn:disabled{opacity:.4;cursor:default}
+.fsx button:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
+.sopt{all:unset;box-sizing:border-box;display:grid;grid-template-columns:40px minmax(0,1fr) 24px;gap:12px;align-items:center;width:100%;padding:12px 4px;border-bottom:1px solid #24272d;cursor:pointer}
+.sopt:last-child{border-bottom:0}
+.sopt .si{width:40px;height:40px;border-radius:12px;display:grid;place-items:center;background:var(--s2);color:var(--mute)}
+.sopt b{display:block;font-size:15px}.sopt small{display:block;font-size:12px;color:var(--dim)}
+.sopt .ck{opacity:0;color:var(--acc)}
+.sopt[aria-pressed=true] .si{background:var(--acc);color:#1a0f0c}.sopt[aria-pressed=true] .ck{opacity:1}
+#sos .sb{padding:4px 20px calc(20px + env(safe-area-inset-bottom))}
+@media(max-width:640px){
+ .seg button{font-size:13px;gap:4px;padding:0 4px}
+ .fbtn{padding:0 12px}
+ .opt3{gap:6px}.o3{padding:10px;min-height:104px}.o3 em{top:10px;right:10px}
+ .hb{grid-template-columns:86px minmax(0,1fr) 40px;gap:10px}
+}
 </style>
 <meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><meta name="apple-mobile-web-app-title" content="Summits">
 <link rel="apple-touch-icon" href="apple-touch-icon.png?v=2"><link rel="icon" type="image/png" href="icon-192.png?v=2"><link rel="manifest" href="manifest.json?v=2">
@@ -407,6 +483,7 @@ h1 em{color:var(--mute)}
 <symbol id="i-route" viewBox="0 0 24 24"><circle cx="6" cy="19" r="3"/><path d="M9 19h8.5a3.5 3.5 0 0 0 0-7h-11a3.5 3.5 0 0 1 0-7H15"/><circle cx="18" cy="5" r="3"/></symbol>
 <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></symbol>
 <symbol id="i-plane" viewBox="0 0 24 24"><path d="M17.8 19.2 16 11l3.5-3.5C21 6 21.5 4 21 3c-1-.5-3 0-4.5 1.5L13 8 4.8 6.2c-.5-.1-.9.1-1.1.5l-.3.5c-.2.5-.1 1 .3 1.3L9 12l-2 3H4l-1 1 3 2 2 3 1-1v-3l3-2 3.5 5.3c.3.4.8.5 1.3.3l.5-.2c.4-.3.6-.7.5-1.2z"/></symbol>
+<symbol id="i-sort" viewBox="0 0 24 24"><path d="m21 16-4 4-4-4M17 20V4M3 8l4-4 4 4M7 4v16"/></symbol>
 <symbol id="i-plus" viewBox="0 0 24 24"><path d="M5 12h14M12 5v14"/></symbol>
 <symbol id="i-minus" viewBox="0 0 24 24"><path d="M5 12h14"/></symbol>
 <symbol id="i-reset" viewBox="0 0 24 24"><path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8M3 3v5h5"/></symbol>
@@ -450,8 +527,12 @@ h1 em{color:var(--mute)}
 
  <section id="nature" aria-label="Nature calendar"></section>
 
- <div class="lhead"><div><h2 id="lt">Every peak & trek</h2><p id="ls"></p></div><div class="chips-on" id="active"></div></div>
- <div class="ltools" id="ltools"></div>
+ <div class="lhead"><div><h2 id="lt">Every peak & trek</h2><p id="ls"></p></div></div>
+ <div class="lctl">
+  <div class="lrow"><div class="seg" id="lseg" role="group" aria-label="Show"></div><button class="fbtn" id="lfb" aria-label="Filters"><svg class="i"><use href="#i-sliders"/></svg><span>Filters</span><b class="n" id="lfn"></b></button></div>
+  <div class="lrow2"><button class="sortb" id="lsb" aria-haspopup="dialog"><svg class="i"><use href="#i-sort"/></svg><span id="lsl">Best first</span></button><div class="ltools" id="ltools"></div></div>
+  <div class="chips-on" id="active"></div>
+ </div>
  <main id="list"></main>
  <p class="fine">Batch 0: the high Asia pilot plus named mountains from Natural Earth, a public map dataset, with Wikidata IDs. Natural Earth heights can lag newer surveys, and pilot figures are from my research, so every height is still to be checked against Wikidata; trek lines are approximate routes. Photos and long descriptions come live from Wikipedia where the page is allowed to reach it. The 3D relief is modelled from the peaks and range lines, not survey elevation data, and heights are exaggerated so the ranges read.</p>
 </div>
@@ -465,15 +546,19 @@ h1 em{color:var(--mute)}
  <button class="db" id="br" aria-label="Surprise me"><svg class="i"><use href="#i-shuffle"/></svg></button>
 </nav>
 
-<dialog class="sheet" id="fs" aria-labelledby="fsh"><div class="sh"><h3 id="fsh">Filters</h3><button class="x" data-close aria-label="Close"><svg class="i"><use href="#i-x"/></svg></button></div>
- <div class="sb">
-  <div class="lbl"><svg class="i"><use href="#i-layers"/></svg>Show</div><div class="chips" id="fk"></div>
-  <div class="lbl"><svg class="i"><use href="#i-crown"/></svg>Rank</div><div class="chips" id="ft"></div>
-  <div class="lbl"><svg class="i"><use href="#i-peak"/></svg>Height</div><div class="chips" id="fh"></div>
-  <div class="lbl"><svg class="i"><use href="#i-gauge"/></svg>Trek difficulty</div><div class="chips" id="fd"></div>
-  <div class="lbl"><svg class="i"><use href="#i-pin"/></svg>Range</div><div class="chips" id="fr"></div>
+<dialog class="sheet fsx" id="fs" aria-labelledby="fsh"><div class="sh"><div><h3 id="fsh">Filters</h3><p class="fsub" id="fsub"></p></div><button class="x" data-close aria-label="Close"><svg class="i"><use href="#i-x"/></svg></button></div>
+ <div class="sb" id="fsb">
+  <div class="fgrp"><h4>Show</h4><div class="seg wide" id="fk"></div></div>
+  <div class="fgrp"><h4>Rank</h4><div class="opt3" id="ft"></div></div>
+  <div class="fgrp"><h4>Height <small>peaks and trek high points</small></h4><div class="hbars" id="fh"></div></div>
+  <div class="fgrp"><h4>Trek difficulty <small>treks only</small></h4><div class="diff" id="fd"></div><div class="dlab"><span>Easy walking</span><span>Serious, high and remote</span></div></div>
+  <div class="fgrp"><h4>Range</h4><div class="rlist" id="fr"></div></div>
  </div>
  <div class="sf"><button class="btn" id="freset"><svg class="i"><use href="#i-reset"/></svg>Reset</button><button class="btn pri" data-close id="fshow">Show</button></div>
+</dialog>
+
+<dialog class="sheet fsx" id="sos" aria-labelledby="sosh"><div class="sh"><h3 id="sosh">Sort by</h3><button class="x" data-close aria-label="Close"><svg class="i"><use href="#i-x"/></svg></button></div>
+ <div class="sb" id="sol"></div>
 </dialog>
 
 <dialog class="sheet" id="ms" aria-labelledby="msh"><div class="sh"><h3 id="msh">When are you going?</h3><button class="x" data-close aria-label="Close"><svg class="i"><use href="#i-x"/></svg></button></div>
@@ -593,13 +678,13 @@ function head(){
  const c=COLS.find(c=>c[0]===st.col);
  $('lt').textContent=c?c[1]:st.r||(st.l==='w'?'Dream list':st.l==='b'?'Been there':st.m>=0?`Treks for ${MON[st.m]}`:st.k==='peak'?'Every peak':st.k==='trek'?'Every trek':'Every peak & trek');
  const pk=F.filter(p=>p.kind==='peak').length,tk=F.length-pk,top=F.filter(p=>p.kind==='peak').sort((a,b)=>b.e-a.e)[0];
- $('ls').textContent=`${pk} ${pk===1?'peak':'peaks'} · ${tk} ${tk===1?'trek':'treks'}${top?` · highest ${short(top.n)}, ${fmt(top.e)} m`:''}`;
- const a=[];if(st.k)a.push(['k',st.k==='peak'?'Peaks':'Treks']);if(st.t)a.push(['t',TIER[st.t]]);if(st.h)a.push(['h',HB.find(h=>h[0]===st.h)[1]]);if(st.d)a.push(['d',`Difficulty ${st.d}`]);if(st.r)a.push(['r',st.r]);if(st.m>=0)a.push(['m','In season '+MON[st.m]]);if(st.col)a.push(['col',c[1]]);if(st.l)a.push(['l',st.l==='w'?'Dream':'Been there']);if(st.q)a.push(['q','“'+st.q+'”']);
- $('active').innerHTML=a.map(([k,v])=>`<span class="chip-on">${esc(v)}<button data-k="${k}" aria-label="Remove ${esc(v)}">${ic('x')}</button></span>`).join('');
+ $('ls').textContent=[pk?`${fmt(pk)} ${pk===1?'peak':'peaks'}`:'',tk?`${fmt(tk)} ${tk===1?'trek':'treks'}`:'',top?`highest ${short(top.n)}, ${fmt(top.e)} m`:''].filter(Boolean).join(' · ');
+ const a=[];if(st.t)a.push(['t',TIER[st.t]]);if(st.h)a.push(['h',HB.find(h=>h[0]===st.h)[1]]);if(st.d)a.push(['d',`Difficulty ${st.d}`]);if(st.r)a.push(['r',st.r]);if(st.m>=0)a.push(['m','In season '+MON[st.m]]);if(st.col)a.push(['col',c[1]]);if(st.l)a.push(['l',st.l==='w'?'Dream':'Been there']);if(st.q)a.push(['q','“'+st.q+'”']);if(st.wk)a.unshift(['wk','Weekend from Bengaluru']);if(st.cl)a.unshift(['cl','Climbs']);
+ $('active').innerHTML=a.map(([k,v])=>`<span class="chip-on">${esc(v)}<button data-k="${k}" aria-label="Remove ${esc(v)}">${ic('x')}</button></span>`).join('')+(a.length>1?`<button class="clr" data-all>Clear all</button>`:'');
  document.querySelectorAll('.col').forEach(b=>b.setAttribute('aria-pressed',b.dataset.k===st.col));
 }
-$('active').onclick=e=>{const b=e.target.closest('button');if(!b)return;const k=b.dataset.k;if(k==='q'){st.q='';$('q').value=''}else st[k]=k==='m'?-1:(k==='t'||k==='d')?0:'';apply()};
-function dock(){const n=['k','t','h','d','r'].filter(k=>st[k]).length;$('bfn').textContent=n;$('bfn').classList.toggle('on',n>0);$('bf').setAttribute('aria-pressed',n>0);
+$('active').onclick=e=>{const b=e.target.closest('button');if(!b)return;if(b.dataset.all!==undefined){clearAll();return}const k=b.dataset.k;if(k==='wk'||k==='cl'){st[k]=false;apply();return}if(k==='q'){st.q='';$('q').value=''}else st[k]=k==='m'?-1:(k==='t'||k==='d')?0:'';apply()};
+function dock(){const n=['t','h','d','r'].filter(k=>st[k]).length;$('bfn').textContent=n;$('bfn').classList.toggle('on',n>0);$('bf').setAttribute('aria-pressed',n>0);
  $('bml').textContent=st.m>=0?MON[st.m]:'When';$('bm').setAttribute('aria-pressed',st.m>=0);
  const w=Object.keys(marks).length;$('btn').textContent=w;$('btn').classList.toggle('on',w>0)}
 
@@ -646,8 +731,18 @@ function cardH(p){
  return `<button class="card ${p.t===3?'tH':''}" data-id="${p.id}">${p.pk?`<span class="cic ph" style="--tc:${TC[p.kind]}"><img src="${PHS(p)}" alt="" loading="lazy" decoding="async"></span>`:cicH(p)}<div><div class="t"><span>${esc(p.n)}</span>${stH}</div><div class="h">${esc(p.d)}</div><div class="meta">${meta}</div></div></button>`;
 }
 const dBl=p=>p._bl??(p._bl=gc0([12.9716,77.5946],[p.lat,p.lon]));
-function tools(){const q=[['','All'],['peak','Peaks'],['trek','Treks']],s=[['rank','Best first'],['height','Highest'],['near','Nearest to Bengaluru'],['az','A–Z']];
- $('ltools').innerHTML=q.map(([k,l])=>`<button class="chip" data-qk="${k}" aria-pressed="${st.k===k}">${l}</button>`).join('')+`<button class="chip" data-qt="1" aria-pressed="${st.t===1}">Icons only</button><span class="sep"></span><span class="lab">Sort</span>`+s.map(([k,l])=>`<button class="chip" data-so="${k}" aria-pressed="${sortBy===k}">${l}</button>`).join('')}
+const SORTS=[['rank','Best first','Icons, then classics, then hidden gems','crown'],['height','Highest first','Tallest peaks and highest treks on top','peak'],['near','Nearest to Bengaluru','The 120 closest, by distance','plane'],['az','A to Z','Alphabetical by name','book']];
+/* how many results there would be with these filter values (facet counts) */
+function fc(over){const s0={};for(const k in over){s0[k]=st[k];st[k]=over[k]}let n=0;for(const p of P)if(pass(p))n++;for(const k in s0)st[k]=s0[k];return n}
+function tools(){$('ltools').innerHTML=`<button class="chip" data-qt="1" aria-pressed="${st.t===1}">${ic('crown')}Icons only</button>`;
+ $('lseg').innerHTML=[['','All'],['peak','Peaks'],['trek','Treks']].map(([k,l])=>`<button data-qk="${k}" aria-pressed="${st.k===k}">${l}<em>${fmt(fc({k}))}</em></button>`).join('');
+ $('lsl').textContent=SORTS.find(s=>s[0]===sortBy)[1];
+ const n=['t','h','d','r'].filter(k=>st[k]).length;$('lfn').textContent=n||'';$('lfb').classList.toggle('on',n>0)}
+$('lseg').onclick=e=>{const b=e.target.closest('[data-qk]');if(!b)return;buzz();st.k=b.dataset.qk;if(st.k!=='trek')st.wk=false;if(st.k!=='peak')st.cl=false;apply()};
+$('lfb').onclick=()=>$('bf').click();
+function sortSheet(){$('sol').innerHTML=SORTS.map(([k,l,s,i])=>`<button class="sopt" data-so="${k}" aria-pressed="${sortBy===k}"><span class="si">${ic(i)}</span><span><b>${l}</b><small>${s}</small></span><span class="ck">${ic('check')}</span></button>`).join('')}
+$('lsb').onclick=()=>{sortSheet();$('sos').showModal()};
+$('sos').addEventListener('click',e=>{const b=e.target.closest('[data-so]');if(b){sortBy=b.dataset.so;buzz();apply();setTimeout(()=>$('sos').close(),120);sortSheet();return}if(e.target===$('sos')||e.target.closest('[data-close]'))$('sos').close()});
 $('ltools').onclick=e=>{const b=e.target.closest('button');if(!b)return;if(b.dataset.qk!==undefined)st.k=b.dataset.qk;else if(b.dataset.qt)st.t=st.t===1?0:1;else if(b.dataset.so)sortBy=b.dataset.so;apply()};
 const CAP=24,OPEN=new Set();
 function renderList(){
@@ -660,7 +755,7 @@ function renderList(){
   const cap=OPEN.has(r)||F.length<=60?a.length:CAP;return `<section class="reg"><h3>${esc(r)} <small>${a.length}</small>${a.some(in3d)?`<button data-fit="${esc(r)}">${ic('pin')}In 3D</button>`:''}</h3><div class="grid">${a.slice(0,cap).map(cardH).join('')}</div>${a.length>cap?`<button class="more" data-more="${esc(r)}">Show all ${a.length} in ${esc(r)}</button>`:''}</section>`}).join('');
 }
 $('list').onclick=e=>{const mo=e.target.closest('[data-more]');if(mo){OPEN.add(mo.dataset.more);const y=scrollY;renderList();scrollTo(0,y);return}const f=e.target.closest('[data-fit]');if(f){fitTo(F.filter(p=>p.g===f.dataset.fit&&in3d(p)));$('hero').scrollIntoView({behavior:'smooth'});return}const c=e.target.closest('.card');if(c)openD(c.dataset.id)};
-function clearAll(){Object.assign(st,{q:'',k:'',t:0,h:'',d:0,r:'',m:-1,col:'',l:''});$('q').value='';apply()}
+function clearAll(){Object.assign(st,{q:'',k:'',t:0,h:'',d:0,r:'',m:-1,col:'',l:'',wk:false,cl:false});$('q').value='';apply()}
 
 /* ---------- 3D relief model (three.js): one model per world region ---------- */
 const mw=$('mapw'),glc=$('gl'),ov=$('ov'),octx=ov.getContext('2d');
@@ -975,10 +1070,21 @@ $('aqs').onclick=e=>{const b=e.target.closest('button');if(b)askRun(b.textConten
 $('af').onsubmit=e=>{e.preventDefault();const q=$('ai').value.trim();if(q){askRun(q);$('ai').value=''}};
 
 /* ---------- filters sheet ---------- */
-function chips(el,opts,key,cast){$(el).innerHTML=opts.map(([v,l])=>`<button class="chip" data-v="${esc(v)}" aria-pressed="${String(st[key])===String(v)}">${esc(l)}</button>`).join('');$(el).onclick=e=>{const b=e.target.closest('[data-v]');if(!b)return;const v=cast?cast(b.dataset.v):b.dataset.v;st[key]=st[key]===v?(cast?0:''):v;fill();apply()}}
-function fill(){chips('fk',[['peak','Peaks'],['trek','Treks']],'k');chips('ft',[[1,'Icons'],[2,'Classics'],[3,'Hidden gems']],'t',Number);chips('fh',HB.map(h=>[h[0],h[1]]),'h');chips('fd',[[1,'1 · Easy'],[2,'2'],[3,'3 · Moderate'],[4,'4'],[5,'5 · Serious']],'d',Number);chips('fr',REG.map(r=>[r,r]),'r');$('fshow').textContent=`Show ${F.length}`}
+const NUMK={t:1,d:1};
+function fill(){const on=(k,v)=>String(st[k])===String(v),c=(k,v)=>on(k,v)?F.length:fc({[k]:v}),at=(k,v,n)=>`data-fk="${k}" data-v="${esc(String(v))}" aria-pressed="${on(k,v)}"${n||on(k,v)?'':' disabled'}`;
+ $('fk').innerHTML=[['','All'],['peak','Peaks'],['trek','Treks']].map(([v,l])=>{const n=c('k',v);return `<button ${at('k',v,1)}>${l}<em>${fmt(n)}</em></button>`}).join('');
+ $('ft').innerHTML=[[1,'Icons','crown','The famous ones'],[2,'Classics','peak','Well-loved'],[3,'Hidden gems','gem','Quieter picks']].map(([v,l,i,s])=>{const n=c('t',v);return `<button class="o3" ${at('t',v,n)}><span class="oi">${ic(i)}</span><b>${l}</b><small>${s}</small><em>${fmt(n)}</em></button>`}).join('');
+ const hn=HB.map(h=>c('h',h[0])),hm=Math.max(1,...hn);
+ $('fh').innerHTML=HB.map((h,i)=>`<button class="hb" ${at('h',h[0],hn[i])}><span class="hl">${h[1]}</span><span class="ht"><i style="width:${Math.max(hn[i]?4:0,hn[i]/hm*100).toFixed(1)}%"></i></span><em>${fmt(hn[i])}</em></button>`).join('');
+ $('fd').innerHTML=[1,2,3,4,5].map(v=>{const n=c('d',v);return `<button class="dv" ${at('d',v,n)}><span class="dd">${[1,2,3,4,5].map(i=>`<i class="${i<=v?'on':''}"></i>`).join('')}</span><b>${v}</b><em>${fmt(n)}</em></button>`}).join('');
+ $('fr').innerHTML=REG.map(r=>{const n=c('r',r);return `<button class="rr" ${at('r',r,n)}><span>${esc(r)}</span><em>${fmt(n)}</em><span class="ck">${ic('check')}</span></button>`}).join('');
+ const pk=F.filter(p=>p.kind==='peak').length;$('fsub').textContent=`${fmt(pk)} ${pk===1?'peak':'peaks'} · ${fmt(F.length-pk)} ${F.length-pk===1?'trek':'treks'} match`;
+ $('fshow').textContent=F.length?`Show ${fmt(F.length)} ${F.length===1?'result':'results'}`:'No matches';
+ $('freset').disabled=!['k','t','h','d','r'].some(k=>st[k])}
+$('fsb').onclick=e=>{const b=e.target.closest('[data-fk]');if(!b||b.disabled)return;const k=b.dataset.fk,v=NUMK[k]?+b.dataset.v:b.dataset.v;buzz();st[k]=k!=='k'&&on2(k,v)?(NUMK[k]?0:''):v;if(k==='d'&&st.d)st.k='trek';if(k==='k'){if(st.k!=='trek')st.wk=false;if(st.k!=='peak')st.cl=false}apply();fill()};
+const on2=(k,v)=>String(st[k])===String(v);
 $('bf').onclick=()=>{fill();$('fs').showModal()};
-$('freset').onclick=()=>{Object.assign(st,{k:'',t:0,h:'',d:0,r:''});fill();apply()};
+$('freset').onclick=()=>{Object.assign(st,{k:'',t:0,h:'',d:0,r:''});apply();fill()};
 $('mm').innerHTML=MON.map((m,i)=>`<button class="chip" data-m="${i}">${m}</button>`).join('');
 const mfill=()=>$('mm').querySelectorAll('[data-m]').forEach(b=>b.setAttribute('aria-pressed',+b.dataset.m===st.m));
 $('mm').onclick=e=>{const b=e.target.closest('[data-m]');if(!b)return;st.m=+b.dataset.m===st.m?-1:+b.dataset.m;mfill();apply()};
