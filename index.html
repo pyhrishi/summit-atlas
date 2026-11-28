@@ -601,6 +601,26 @@ h1 em{color:var(--mute)}
  .opt3{gap:6px}.o3{padding:10px;min-height:104px}.o3 em{top:10px;right:10px}
  .hb{grid-template-columns:86px minmax(0,1fr) 40px;gap:10px}
 }
+
+/* detail links: same as the 15,000 Places app */
+.links{gap:10px;align-items:stretch}
+.links a{box-sizing:border-box;min-width:0;min-height:112px;justify-content:center;gap:10px;padding:14px 8px;border-radius:18px;font-size:14px;line-height:1.2;transition:background .2s,border-color .2s,transform .2s}
+.links a:active{transform:scale(.98)}
+.links svg.i{display:block;flex:none;width:28px;height:28px;margin:0 auto}
+@media(max-width:480px){.links{gap:7px}.links a{min-height:100px;padding:12px 4px;font-size:12px}.links svg.i{width:25px;height:25px}}
+.ig{display:flex;gap:6px;flex-wrap:wrap;margin-top:10px;align-items:center}
+.ig:empty{display:none}
+.ig a{display:flex;align-items:center;gap:6px;font-size:13px;color:var(--ink);text-decoration:none;background:var(--s2);border:1px solid var(--line);border-radius:20px;padding:0 12px;min-height:36px}
+.ig a:hover{border-color:#4a4f58;background:var(--s3)}
+.ig a.g{color:var(--mute)}.ig svg.i{width:15px;height:15px}
+
+/* hard refresh button (same as 15,000 Places) */
+.top{padding-right:calc(max(16px,4vw) + 54px)}
+.refresh-btn{position:absolute;top:calc(18px + env(safe-area-inset-top));right:max(16px,4vw);width:42px;height:42px;flex:none;border:1px solid var(--line);border-radius:14px;background:var(--s2);color:var(--mute);display:grid;place-items:center;cursor:pointer;transition:background .15s,border-color .15s,color .15s}
+.refresh-btn:hover{background:var(--s3);border-color:#4a4f58;color:var(--ink)}.refresh-btn:active{transform:scale(.94)}
+.refresh-btn svg.i{width:19px;height:19px}
+.refresh-btn.spin svg{animation:rspin .8s linear infinite}@keyframes rspin{to{transform:rotate(360deg)}}
+@media(max-width:640px){.top{padding-right:max(16px,4vw)}.refresh-btn{top:calc(12px + env(safe-area-inset-top));width:36px;height:36px;border-radius:12px}.eyebrow{margin-bottom:18px}}
 </style>
 <meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><meta name="apple-mobile-web-app-title" content="Summits">
 <link rel="apple-touch-icon" href="apple-touch-icon.png?v=2"><link rel="icon" type="image/png" href="icon-192.png?v=2"><link rel="manifest" href="manifest.json?v=2">
@@ -628,6 +648,7 @@ h1 em{color:var(--mute)}
 <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></symbol>
 <symbol id="i-plane" viewBox="0 0 24 24"><path d="M17.8 19.2 16 11l3.5-3.5C21 6 21.5 4 21 3c-1-.5-3 0-4.5 1.5L13 8 4.8 6.2c-.5-.1-.9.1-1.1.5l-.3.5c-.2.5-.1 1 .3 1.3L9 12l-2 3H4l-1 1 3 2 2 3 1-1v-3l3-2 3.5 5.3c.3.4.8.5 1.3.3l.5-.2c.4-.3.6-.7.5-1.2z"/></symbol>
 <symbol id="i-sort" viewBox="0 0 24 24"><path d="m21 16-4 4-4-4M17 20V4M3 8l4-4 4 4M7 4v16"/></symbol>
+<symbol id="i-yt" viewBox="0 0 24 24"><path d="M2.5 17a24.12 24.12 0 0 1 0-10 2 2 0 0 1 1.4-1.4 49.56 49.56 0 0 1 16.2 0A2 2 0 0 1 21.5 7a24.12 24.12 0 0 1 0 10 2 2 0 0 1-1.4 1.4 49.55 49.55 0 0 1-16.2 0A2 2 0 0 1 2.5 17"/><path d="m10 15 5-3-5-3z"/></symbol>
 <symbol id="i-plus" viewBox="0 0 24 24"><path d="M5 12h14M12 5v14"/></symbol>
 <symbol id="i-minus" viewBox="0 0 24 24"><path d="M5 12h14"/></symbol>
 <symbol id="i-reset" viewBox="0 0 24 24"><path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8M3 3v5h5"/></symbol>
@@ -643,6 +664,7 @@ h1 em{color:var(--mute)}
 
 <section class="hero" id="hero">
  <header class="top">
+  <button class="refresh-btn" id="hardRefresh" type="button" aria-label="Clear app cache and refresh" title="Clear app cache and refresh"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 7v5h-5M4 17v-5h5"/><path d="M5.6 9A7 7 0 0 1 18 6.5L20 12M4 12l2 5.5A7 7 0 0 0 18.4 15"/></svg></button>
   <div class="brand"><span class="eyebrow">An atlas of peaks &amp; treks</span><h1>Summits <em>of the world</em></h1></div>
   <div class="stats" id="stats"></div>
  </header>
@@ -727,11 +749,12 @@ h1 em{color:var(--mute)}
   <div class="rows" id="drows"></div>
   <div class="dact"><button class="btn" id="d3"><svg class="i"><use href="#i-peak"/></svg>Show in 3D</button><button class="btn" id="dfl"><svg class="i"><use href="#i-plane"/></svg><span id="dflt">Getting there</span></button></div>
   <div class="links">
-   <a id="lm" target="_blank" rel="noopener"><svg class="i"><use href="#i-pin"/></svg>Maps</a>
-   <a id="le" target="_blank" rel="noopener"><svg class="i"><use href="#i-earth"/></svg>Earth</a>
-   <a id="li" target="_blank" rel="noopener"><svg class="i"><use href="#i-camera"/></svg>Instagram</a>
-   <a id="lw" target="_blank" rel="noopener"><svg class="i"><use href="#i-book"/></svg>Wikipedia</a>
+   <a id="lm" target="_blank" rel="noopener"><svg class="i"><use href="#i-pin"/></svg><span>Google Maps</span></a>
+   <a id="le" target="_blank" rel="noopener"><svg class="i"><use href="#i-earth"/></svg><span>Google Earth</span></a>
+   <a id="li" target="_blank" rel="noopener"><svg class="i"><use href="#i-camera"/></svg><span>Instagram</span></a>
+   <a id="lw" target="_blank" rel="noopener"><svg class="i"><use href="#i-yt"/></svg><span>YouTube</span></a>
   </div>
+  <div class="ig" id="dig"></div>
   <div id="dfeat"></div>
   <div class="marks"><button class="mk" data-k="w" id="mw"><svg class="i"><use href="#i-heart"/></svg>Dream</button><button class="mk" data-k="b" id="mb"><svg class="i"><use href="#i-check"/></svg><span id="mbl">Been there</span></button></div>
   <div class="ask" id="ask" hidden><h4><svg class="i"><use href="#i-sparkles"/></svg>Ask Claude</h4><div style="font-size:13px;color:var(--mute)">Plan this one with Claude: seasons, difficulty, getting there from Bengaluru.</div><div class="qs" id="aqs"></div><div class="ans" id="aans" aria-live="polite"></div><form id="af"><input id="ai" placeholder="Ask anything about this place" autocomplete="off" aria-label="Your question"><button>Ask</button></form><small>Answers are written by Claude and can be wrong. Check permits and conditions before you travel.</small></div>
@@ -807,7 +830,20 @@ let F=[];
 let pass=p=>(!st.k||p.kind===st.k)&&(!st.t||p.t===st.t)&&(!st.h||HB.find(h=>h[0]===st.h)[2](p.e))&&(!st.d||(p.kind==='trek'&&p.dif===st.d))&&(!st.r||p.g===st.r)&&(st.m<0||(p.kind==='trek'&&(p.mo>>st.m)&1))&&(!st.col||colSet[st.col].has(p))&&(!st.l||marks[p.id]===st.l)&&(!st.q||p.s_.includes(st.q));
 function apply(scroll){F=P.filter(pass);renderList();head();dock();drawMap();if(ready)renderChips();if(scroll)setTimeout(()=>$('lt').scrollIntoView({behavior:'smooth',block:'start'}),60)}
 {const top1=P.filter(p=>p.kind==='peak').reduce((a,b)=>b.e>a.e?b:a),ctry=new Set(P.flatMap(p=>String(p.c||'').split(/\s*[\/,&]\s*/)).filter(Boolean));
- $('stats').innerHTML=`<button data-sk="peak" aria-label="Show all peaks"><b>${fmt(DATA.peaks.length)}</b><span>peaks</span></button><button data-sk="trek" aria-label="Show all treks"><b>${fmt(DATA.treks.length)}</b><span>treks</span></button><div><b>${ctry.size}</b><span>countries</span></div><button data-id="${top1.id}" aria-label="Open ${esc(top1.n)}"><b>${fmt(top1.e)}</b><span>m, the top</span></button>`;
+ /* Full app refresh (as in the 15,000 Places app): clear the app's saved copy and service worker, keep your lists.
+   Offline-saved photos (summit-img) are kept: their files never change. */
+async function hardRefresh(){
+ const b=$('hardRefresh');if(b.disabled)return;b.disabled=true;b.setAttribute('aria-busy','true');b.classList.add('spin');
+ try{
+  if('serviceWorker' in navigator){const regs=await navigator.serviceWorker.getRegistrations();await Promise.all(regs.map(r=>r.unregister()))}
+  if('caches' in window){const names=await caches.keys();await Promise.all(names.filter(n=>n!=='summit-img').map(n=>caches.delete(n)))}
+ }catch(e){console.warn('App cache cleanup was incomplete:',e)}
+ try{await Promise.all(['index.html','texts.json','sw.js','manifest.json','three.min.js','topo.png'].map(f=>fetch(f,{cache:'reload'}).catch(()=>{})))}catch(e){}
+ const u=new URL(location.href);u.search='';u.searchParams.set('_fresh',Date.now().toString());
+ location.replace(u.href);
+}
+$('hardRefresh').addEventListener('click',hardRefresh);
+$('stats').innerHTML=`<button data-sk="peak" aria-label="Show all peaks"><b>${fmt(DATA.peaks.length)}</b><span>peaks</span></button><button data-sk="trek" aria-label="Show all treks"><b>${fmt(DATA.treks.length)}</b><span>treks</span></button><div><b>${ctry.size}</b><span>countries</span></div><button data-id="${top1.id}" aria-label="Open ${esc(top1.n)}"><b>${fmt(top1.e)}</b><span>m, the top</span></button>`;
  $('stats').onclick=e=>{const b=e.target.closest('button');if(!b)return;buzz();if(b.dataset.id){openD(b.dataset.id);return}st.k=st.k===b.dataset.sk?'':b.dataset.sk;apply(true)}}
 
 /* ---------- collections ---------- */
@@ -1155,6 +1191,25 @@ const BLR=[12.9716,77.5946];
 function gc0(a,b){const r=Math.PI/180,dl=(b[0]-a[0])*r,dn=(b[1]-a[1])*r,h=Math.sin(dl/2)**2+Math.cos(a[0]*r)*Math.cos(b[0]*r)*Math.sin(dn/2)**2;return 12742*Math.asin(Math.sqrt(h))}
 const gc=gc0;
 let cur=null;
+/* ---------- instagram tags (ported from the 15,000 Places app) ---------- */
+const coOf=d=>String(d.c||'').split(/\s*\/\s*/)[0];
+const IGTRAIL=new Set(['national','park','parks','reserve','sanctuary','lake','falls','waterfall','beach','island','islands','valley','gorge','temple','fort','palace','museum','base','camp','old','town','city','market','trek','trail','tour','festival','cruise','walk','hike','ride','region','village','caves','cave','gardens','garden','square','bridge','monastery','cathedral','church','castle','mosque','ruins','site','chateau','great','grand','climb','experience','safari','circuit','pass','glacier','route']);
+const IGLEAD=new Set(['the','mount','mt','isla','ile']);
+const igNrm=w=>w.normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/&/g,'and').replace(/[^A-Za-z0-9]/g,'').toLowerCase();
+function igTags(p){
+ const out=[];const add=t=>{if(t&&t.length>=4&&t.length<=32&&!out.includes(t)&&!/^\d+$/.test(t))out.push(t)};
+ const ws=s=>s.split(/[\s\-–/]+/).map(igNrm).filter(Boolean);
+ const trims=w=>{const r=[];w=[...w];while(w.length>1&&IGLEAD.has(w[0]))w.shift();if(!(w.length===1&&IGTRAIL.has(w[0])))r.push(w.join(''));while(w.length>1&&IGTRAIL.has(w[w.length-1])){w.pop();if(!IGTRAIL.has(w[w.length-1]))r.push(w.join(''))}return r};
+ const full=ws(p.n),fullTag=full.join('');
+ const ft=trims(full);
+ if(fullTag.length<4&&fullTag)add(fullTag+(p.k==='trek'?'trek':'mountain'));
+ const parts=[];for(const part of p.n.split(/\s+(?:at|and|&|of the|in|de|del|di|du|da|des)\s+|,\s*|\s+[–-]\s+/i)){const w=ws(part);if(w.length&&w.length<full.length)parts.push(...trims(w))}
+ if(fullTag.length>18&&ft[0]&&ft[0].length<fullTag.length&&ft[0].length<=22)add(ft[0]);else if(fullTag.length<=22)add(fullTag);else parts.slice(0,1).forEach(add);
+ [fullTag,...ft,...parts].filter(t=>t.length>=5).forEach(add);
+ const co=ws(p.co);if(co.length===1)add('visit'+co[0]);
+ if(!out.length)out.push(fullTag||'mountains');
+ return out.slice(0,5);
+}
 function openD(id,dir){const d=byId[id];cur=id;const dd=$('dd');
  $('dpc').innerHTML=d.pk?`<img class="lq" src="${PHS(d)}" alt=""><img class="hq" src="${PH(d)}" alt="${esc(d.n)}" fetchpriority="high" onload="this.classList.add('on')">`:d.kind==='peak'?peakArt(d,560,230,{k:'d',cx:.5}):trekArt(d,560,230);
  $('dic').style.setProperty('--tc',TC[d.kind]);$('dic').innerHTML=ic(d.kind==='peak'?'peak':'foot');
@@ -1168,11 +1223,11 @@ function openD(id,dir){const d=byId[id];cur=id;const dd=$('dd');
  const rows=d.kind==='peak'?[['Country',d.c],['Area',d.r],['Rank',TIER[d.t]],['From Bengaluru',fmt(km)+' km'],['Flight',`~${fl.toFixed(1)} h direct`],[d.ap?'Coordinates (approx.)':'Coordinates',`${d.lat.toFixed(2)}°, ${d.lon.toFixed(2)}°`]]
   :[['Duration',d.days+' days'],['Distance',d.km+' km'],['Difficulty',`${d.dif} of 5`],['Best months',d.m],['Country',d.c],['From Bengaluru',`${fmt(km)} km · ~${fl.toFixed(1)} h`]];
  $('drows').innerHTML=rows.map(([a,b])=>`<div><span>${a}</span><b>${esc(b)}</b></div>`).join('');
- const ll=`${d.lat},${d.lon}`,tag=short(d.n).replace(/[^A-Za-z0-9]/g,'').toLowerCase();
- $('lm').href=`https://www.google.com/maps/search/?api=1&query=${ll}`;
- $('le').href=`https://earth.google.com/web/@${ll},${d.kind==='peak'?d.e:3500}a,${d.kind==='peak'?9000:30000}d,35y,0h,${d.kind==='peak'?72:45}t,0r`;
- $('li').href=`https://www.instagram.com/explore/tags/${tag}/`;
- $('lw').href=`https://en.wikipedia.org/wiki/Special:Search?search=${encodeURIComponent(short(d.n))}`;
+ // same as the 15,000 Places app: every app searches for "Name, Country"
+ const co=coOf(d),q=encodeURIComponent(short(d.n)+', '+co);
+ $('lm').href='https://www.google.com/maps/search/?api=1&query='+q;$('le').href='https://earth.google.com/web/search/'+q;$('lw').href='https://www.youtube.com/results?search_query='+q;
+ {const tags=igTags({n:short(d.n),co,k:d.kind});$('li').href='https://www.instagram.com/explore/tags/'+tags[0]+'/';
+  $('dig').innerHTML=tags.slice(1).map(t=>`<a href="https://www.instagram.com/explore/tags/${t}/" target="_blank" rel="noopener">#${t}</a>`).join('')+`<a class="g" href="https://www.google.com/search?q=${encodeURIComponent('site:instagram.com "'+short(d.n)+'" '+co)}" target="_blank" rel="noopener">${ic('search')}Search posts and reels</a>`}
  $('mbl').textContent=d.kind==='trek'?'Trekked it':'Seen it';
  $('mw').setAttribute('aria-pressed',marks[id]==='w');$('mb').setAttribute('aria-pressed',marks[id]==='b');
  $('d3').hidden=!in3d(d);$('dflt').textContent=`${fmt(km)} km from Bengaluru`;
@@ -1602,7 +1657,7 @@ $('bt').onclick=mine;
 /* ---------- 20 · offline ---------- */
 async function saveOffline(){if(!('serviceWorker' in navigator)||!navigator.serviceWorker.controller&&location.protocol!=='https:'){toast('Offline saving works on the GitHub site, opened in a browser');return}
  try{await navigator.serviceWorker.ready;const c=await caches.open('summit-img');const urls=[...P.filter(p=>p.pk).flatMap(p=>[PH(p),PHS(p)])];let k=0;const todo=urls.slice();const worker=async()=>{while(todo.length){const u=todo.shift();try{if(!(await c.match(u)))await c.add(u)}catch(e){}k++;if(k%20==0||k===urls.length)$('offs').textContent=`Saving photos… ${k}/${urls.length}`}};await Promise.all([1,2,3,4,5,6].map(worker));$('offs').textContent='Saved. The app and all photos now work offline on this device.';toast('Saved for offline')}catch(e){toast('Could not save offline here')}}
-if('serviceWorker' in navigator&&location.protocol==='https:'&&!/claude\.ai|claudeusercontent/.test(location.host)){try{navigator.serviceWorker.register('sw.js').catch(()=>{})}catch(e){}}
+if('serviceWorker' in navigator&&location.protocol==='https:'&&!/claude\.ai|claudeusercontent/.test(location.host)){try{const had=!!navigator.serviceWorker.controller;let done=false;navigator.serviceWorker.addEventListener('controllerchange',()=>{if(had&&!done){done=true;location.reload()}});navigator.serviceWorker.register('sw.js',{updateViaCache:'none'}).then(r=>{r.update().catch(()=>{});document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='visible')r.update().catch(()=>{})})}).catch(()=>{})}catch(e){}}
 
 nature();
 window.SA={P,openD,st,apply,get F(){return F},byId};
