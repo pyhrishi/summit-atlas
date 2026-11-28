@@ -1,140 +1,120 @@
 import numpy as np, sys
-from scipy.ndimage import map_coordinates, gaussian_filter, zoom
-from PIL import Image, ImageFilter
+from PIL import Image, ImageDraw, ImageFilter
+from scipy.ndimage import gaussian_filter, zoom, map_coordinates
 
-S = int(sys.argv[2]) if len(sys.argv) > 2 else 2048                      # supersampled canvas
-N = 1400                      # world grid
-rng = np.random.default_rng(int(sys.argv[1]) if len(sys.argv) > 1 else 7)
-
+S = 2048; k = S / 1024
+rng = np.random.default_rng(11)
 def hexc(h): return np.array([int(h[i:i+2], 16) for i in (1, 3, 5)], float) / 255
-
-# ---------- terrain ----------
-xs = np.linspace(-1, 1, N); X, Y = np.meshgrid(xs, xs)   # Y: -1 far, +1 near
-
-def noise(oct_, base=4, pers=.5):
-    out = np.zeros((N, N)); a = 1; tot = 0
+def P(pts): return [(x * k, y * k) for x, y in pts]
+def mask(pts, blur=0):
+    m = Image.new('L', (S, S), 0); ImageDraw.Draw(m).polygon(P(pts), fill=255)
+    if blur: m = m.filter(ImageFilter.GaussianBlur(blur * k))
+    return np.asarray(m, float) / 255
+def noise(shape, base, oct_=5, pers=.55):
+    out = np.zeros(shape); a = 1; t = 0
     for o in range(oct_):
         n = base * 2 ** o
         g = rng.standard_normal((n + 3, n + 3))
-        out += a * zoom(g, (N / (n + 3)), order=3)[:N, :N]; tot += a; a *= pers
-    return out / tot
+        out += a * zoom(g, (shape[0] / (n + 3), shape[1] / (n + 3)), order=3)[:shape[0], :shape[1]]; t += a; a *= pers
+    return out / t
 
-def ridged(o):
-    n = noise(o, 5, .5); return 1 - np.abs(n) * 2.2
+yy, xx = np.mgrid[0:S, 0:S] / k          # coords in 1024 space
+SX, SY = 500, 232                         # summit
 
-def peak(cx, cy, r, h, rot, sharp=1.35):
-    c, s = np.cos(rot), np.sin(rot)
-    u = (X - cx) * c - (Y - cy) * s; v = (X - cx) * s + (Y - cy) * c
-    d = (np.abs(u) ** 1.05 + np.abs(v) ** 1.05) ** (1 / 1.05) / r   # diamond-ish -> ridges
-    return h * np.clip(1 - d, 0, 1) ** sharp
+# ---------- sky ----------
+r = np.hypot(xx - 512, yy - 400) / 720
+img = hexc('#202126') * (1 - np.clip(r, 0, 1))[..., None] + hexc('#101113') * np.clip(r, 0, 1)[..., None]
+# alpenglow behind the summit (sibling of the 15K globe halo)
+g = np.exp(-((xx - SX) ** 2 / (2 * 230 ** 2) + (yy - 330) ** 2 / (2 * 200 ** 2)))
+img = img + hexc('#ff6a45') * (0.30 * g)[..., None]
+# faint stars
+st = rng.random((S, S)) > 0.99988
+stars = gaussian_filter(st.astype(float), 0.8 * k) * 9 * np.clip((520 - yy) / 400, 0, 1) * (1 - g)
+img = img + np.clip(stars, 0, .5)[..., None] * hexc('#c9d2e0')
 
-H = (peak(0.02, -0.08, .80, 1.00, .62, 1.05)
-     + peak(-.46, .05, .52, .52, .2)
-     + peak(.48, -.02, .55, .58, .9)
-     + peak(-.2, -.5, .45, .42, .3)
-     + peak(.3, .42, .42, .26, .7)
-     + peak(-.5, .5, .4, .2, .4))
-R = np.hypot(X, Y)
-detail = ridged(6)
-env = np.clip(H, 0, 1); env = 4 * env * (1 - env) + 0.15
-H = H + 0.075 * detail * env + 0.02 * noise(4, 5)
-H = gaussian_filter(H, 1.0)
-H -= H[R < 1].min(); H /= H.max()
+def paint(img, m, col):
+    return img * (1 - m[..., None]) + col * m[..., None]
 
-# ---------- shading (world space) ----------
-k = 0.55                                   # height exaggeration in normal calc
-Hs = gaussian_filter(H, 1.8)
-gy, gx = np.gradient(Hs * k, 2 / N)
-nrm = np.dstack([-gx, -gy, np.ones_like(H)]); nrm /= np.linalg.norm(nrm, axis=2, keepdims=True)
-L = np.array([-0.80, 0.30, 0.62]); L /= np.linalg.norm(L)      # low sun from the left/back
-lam = np.clip((nrm * L).sum(2), 0, 1)
-lam = lam * lam * (3 - 2 * lam)
-lam = np.clip((lam - .08) / .8, 0, 1)
-slope = 1 - nrm[..., 2]
-sky = 0.5 + 0.5 * nrm[..., 2]
+# ---------- far range (Lhotse / Nuptse silhouettes) ----------
+far = mask([(0, 560), (90, 470), (150, 505), (215, 430), (262, 470), (300, 450), (360, 520),
+            (700, 520), (760, 455), (800, 395), (838, 430), (880, 410), (950, 470), (1024, 450), (1024, 1024), (0, 1024)], .6)
+fcol = hexc('#2b2f37')[None, None, :] * (1 - 0.35 * np.clip((yy - 400) / 300, 0, 1))[..., None]
+img = img * (1 - far[..., None]) + fcol * far[..., None]
+# snow caps lit on far peaks
+fl = mask([(215, 430), (262, 470), (240, 480), (225, 468), (200, 452)], .5) * .55
+fl += mask([(800, 395), (838, 430), (820, 440), (790, 425), (770, 430)], .5) * .55
+img = paint(img, np.clip(fl, 0, 1), hexc('#8a93a3'))
 
-snowline = 0.40 + 0.08 * noise(5, 5)
-snow = np.clip((Hs - snowline) / 0.08, 0, 1) * np.clip((0.55 - slope) / 0.25, 0, 1)
-snow = gaussian_filter(snow, .6)
+# ---------- Everest ----------
+left_sky = [(SX, SY), (474, 262), (446, 300), (420, 338), (386, 384), (352, 420), (318, 470), (270, 530), (214, 590), (150, 650), (60, 730), (0, 780)]
+right_sky = [(SX, SY), (528, 254), (560, 270), (590, 282), (606, 276), (622, 292), (640, 300), (656, 296), (672, 312),
+             (712, 336), (760, 372), (820, 420), (880, 470), (950, 530), (1024, 580)]
+body = left_sky[::-1] + right_sky[1:] + [(1024, 1024), (0, 1024)]
+M = mask(body, .5)
+# the north ridge splits the lit west face from the shadowed north face
+ridge = [(SX, SY), (493, 290), (480, 340), (472, 400), (452, 470), (440, 560), (420, 680), (400, 1024)]
+lit_poly = left_sky[::-1] + ridge[1:] + [(0, 1024)]
+L = mask(lit_poly, .5) * M
+D = np.clip(M - L, 0, 1)
 
-rock_d, rock_l = hexc('#16171b'), hexc('#5f6670')
-snow_d, snow_l = hexc('#3b4559'), hexc('#f3f4f6')
-coral = hexc('#ff8a65')
+h = np.clip((yy - SY) / 600, 0, 1)        # 0 at summit -> 1 lower
 
-sh = lam[..., None] ** 0.9
-rock = rock_d + (rock_l - rock_d) * (0.12 + 0.88 * sh) * (0.6 + 0.4 * sky[..., None])
-snw = snow_d + (snow_l - snow_d) * (0.08 + 0.92 * sh)
-C = rock * (1 - snow[..., None]) + snw * snow[..., None]
-# alpenglow: sunlit faces of the high summit turn coral
-glow = np.clip((H - 0.66) / 0.2, 0, 1) * np.clip((lam - .35) / .4, 0, 1)
-C = C * (1 - .78 * glow[..., None]) + coral * (.78 * glow[..., None]) * (0.75 + .35 * lam[..., None])
-C = C * (0.38 + 0.62 * np.clip(H / 0.55, 0, 1) ** 0.8)[..., None]
-C = np.clip(C, 0, 1)
+# lit face: snow, cool white -> grey with height, alpenglow coral at the top
+lit = hexc('#f4f5f7') * (1 - h[..., None] * .55) + hexc('#7d8694') * (h[..., None] * .55)
+ag = np.clip(1 - (yy - SY) / 300, 0, 1) ** 1.8
+lit = lit * (1 - .75 * ag[..., None]) + hexc('#ff9a72') * (.75 * ag[..., None])
+# rock ribs on the lit face, falling diagonally down-left
+u = (xx * 0.62 + yy * 0.78); v = (xx * 0.78 - yy * 0.62)
+rib = noise((S, S), 14, 4)
+ribs = map_coordinates(rib, [np.clip(u * k * .5 % S, 0, S - 1), np.clip(v * k * 3.5 % S, 0, S - 1)], order=1)
+ribs = np.clip((ribs - 0.32) * 5, 0, 1) * np.clip((yy - 300) / 120, 0, 1)
+lit = lit * (1 - .55 * ribs[..., None]) + hexc('#3a3f49') * (.55 * ribs[..., None])
 
-# ---------- render: orthographic oblique, voxel-space with search ----------
-yaw = np.deg2rad(-18); tilt = np.deg2rad(30)
-HZ = 1.45                                  # vertical scale on screen
-scale = S * 0.355; cx0, cy0 = S / 2, S * 0.585
-W_cols = S
-sx = (np.arange(W_cols) - cx0) / scale     # screen x in world units
-D = 1100
-dd = np.linspace(1.0, -1.0, D)             # near -> far
-cy, sy = np.cos(yaw), np.sin(yaw)
-SXg, DDg = np.meshgrid(sx, dd)             # (D, cols)
-wx = SXg * cy - DDg * sy; wy = SXg * sy + DDg * cy
-inside = np.hypot(wx, wy) <= 1.0
-ix = (wx + 1) / 2 * (N - 1); iy = (wy + 1) / 2 * (N - 1)
-hh = map_coordinates(H, [iy, ix], order=1, mode='nearest')
-cols = np.stack([map_coordinates(C[..., c], [iy, ix], order=1, mode='nearest') for c in range(3)], -1)
-base = cy0 + DDg * np.sin(tilt) * scale            # screen y of ground point (h=0)
-top = base - hh * HZ * np.cos(tilt) * scale
-top = np.where(inside, top, np.inf)
-Tthick = 0.11 * scale
+# shadow (north) face: deep blue-grey with snow-filled couloirs falling down-right
+dark = hexc('#4a5568') * (1 - h[..., None]) + hexc('#1d2027') * h[..., None]
+u2 = (xx * 0.80 - yy * 0.60); v2 = (xx * 0.60 + yy * 0.80)
+gl = noise((S, S), 16, 4)
+gul = map_coordinates(gl, [np.clip(v2 * k * .35 % S, 0, S - 1), np.clip(u2 * k * 4.0 % S, 0, S - 1)], order=1)
+gul = np.clip((gul - 0.10) * 4.5, 0, 1)
+dark = dark * (1 - .6 * gul[..., None]) + hexc('#aab4c4') * (.6 * gul[..., None]) * (1 - .55 * h[..., None])
+# the Great Couloir: a clean snow streak from near the summit down the face
+gc = np.exp(-(((xx - 540) - (yy - 300) * 0.42) / 16) ** 2) * np.clip((yy - 300) / 30, 0, 1) * np.clip((560 - yy) / 60, 0, 1)
+dark = dark * (1 - .3 * gc[..., None]) + hexc('#c3cbd8') * (.3 * gc[..., None])
 
-img = np.zeros((S, S, 3)); alpha = np.zeros((S, S))
-P = np.arange(S, dtype=float)
-for c in range(W_cols):
-    t = top[:, c]
-    v = np.isfinite(t)
-    if not v.any(): continue
-    M = np.minimum.accumulate(t)           # near->far running min (visible horizon)
-    idx = np.searchsorted(-M, -P, side='left')   # first sample with M <= p
-    # careful: -M is non-decreasing
-    ok = idx < D
-    i = np.clip(idx, 0, D - 1)
-    img[ok, c] = cols[i[ok], c]; alpha[ok, c] = 1
-    # side wall below the nearest rim sample
-    first = np.argmax(v)
-    t0 = t[first]; b0 = base[first, c]
-    below = P > t0
-    alpha[below & (P > b0 + Tthick), c] = 0
-    wall = below & (P <= b0 + Tthick)
-    if wall.any():
-        f = (P[wall] - t0) / (b0 + Tthick - t0 + 1e-6)
-        sxw = sx[c]
-        side = 0.55 + 0.45 * np.clip(-sxw * 0.9 + .1, -1, 1)   # left side lit
-        strata = 0.92 + 0.08 * np.sin(P[wall] * 0.09 + c * 0.004)
-        wc = hexc('#2a2d33') * (1 - f[:, None]) + hexc('#141518') * f[:, None]
-        wc = wc * (0.75 + 0.35 * side) * strata[:, None]
-        # thin bright lip at the rim
-        lip = np.exp(-((P[wall] - t0) / 3.0) ** 2)[:, None]
-        wc = wc * (1 - lip * .5) + hexc('#9aa1ab') * lip * .25
-        img[wall, c] = wc; alpha[wall, c] = 1
+face = lit * L[..., None] + dark * D[..., None]
+# Yellow Band: the tawny limestone stripe below the summit pyramid
+yb = np.exp(-(((yy - (322 + (xx - 500) * 0.10))) / 13) ** 2) * (1 + 0.3 * noise((S, S), 20))
+yb = np.clip(yb, 0, 1) * 1.0 * M * np.clip(1 - np.abs(xx - 520) / 190, 0, 1)
+face = face * (1 - .6 * yb[..., None]) + hexc('#c9a26b') * (.6 * yb[..., None]) * (0.55 + .45 * L[..., None])
+# crisp bright rim along the lit summit ridge
+rim = np.zeros((S, S)); rd = ImageDraw.Draw(Image.fromarray(rim))
+rimI = Image.new('L', (S, S), 0); ImageDraw.Draw(rimI).line(P(left_sky[:7]), fill=255, width=int(3 * k))
+rimm = np.asarray(rimI.filter(ImageFilter.GaussianBlur(1.2 * k)), float) / 255 * M
+face = face * (1 - .6 * rimm[..., None]) + hexc('#ffd9c8') * (.6 * rimm[..., None])
+img = img * (1 - M[..., None]) + face * M[..., None]
 
-# ---------- background (sibling of 15K Places) ----------
-yy, xx = np.mgrid[0:S, 0:S] / S
-bg = hexc('#1f2024') * (1 - np.clip(np.hypot(xx - .5, yy - .45) * 1.25, 0, 1)[..., None]) \
-   + hexc('#111214') * np.clip(np.hypot(xx - .5, yy - .45) * 1.25, 0, 1)[..., None]
-a = Image.fromarray((alpha * 255).astype(np.uint8))
-halo = np.asarray(a.filter(ImageFilter.GaussianBlur(S * 0.045)), float) / 255
-halo = np.clip(halo * 1.6, 0, 1) * (1 - alpha)
-out = bg * (1 - .55 * halo[..., None]) + hexc('#ff6a45') * (.55 * halo[..., None]) * 0.7 + bg * 0
-# second wider, softer glow
-halo2 = np.asarray(a.filter(ImageFilter.GaussianBlur(S * 0.11)), float) / 255
-out = out + hexc('#ff7a55') * (0.22 * halo2 * (1 - alpha))[..., None]
-# edge-smoothed composite
-am = np.asarray(a.filter(ImageFilter.GaussianBlur(1.2)), float)[..., None] / 255
-out = out * (1 - am) + img * am
-out = np.clip(out, 0, 1)
-Image.fromarray((out * 255).astype(np.uint8)).save(sys.argv[3] if len(sys.argv) > 3 else '/home/claude/logo/master.png')
-print('done')
+# ---------- summit plume ----------
+pl = np.zeros((S, S))
+t = np.clip((xx - SX) / 430, 0, 1)
+cy = SY + 4 + 40 * t ** 1.2 - 14 * np.sin(t * 3.0)
+wdt = 5 + 70 * t ** 0.8
+band = np.exp(-((yy - cy) / wdt) ** 2) * (xx > SX - 4) * (1 - t) ** 1.1
+wisp = 0.6 + 0.6 * noise((S, S), 10)
+wispy = map_coordinates(wisp, [np.clip(yy * k, 0, S - 1), np.clip((xx * 0.25 + 300) * k, 0, S - 1)], order=1)
+plume = np.clip(band * wispy * 1.05, 0, 0.92)
+plume = gaussian_filter(plume, 3.5 * k)
+pcol = hexc('#ffffff') * (1 - t[..., None] * .4) + hexc('#ffb59b') * (t[..., None] * .4)
+img = img * (1 - plume[..., None]) + pcol * plume[..., None]
+
+# ---------- foreground ridges (Changtse / moraine) ----------
+fg = mask([(0, 860), (120, 800), (210, 830), (300, 770), (380, 810), (470, 760), (560, 820), (650, 790), (760, 845),
+           (860, 800), (960, 850), (1024, 830), (1024, 1024), (0, 1024)], .6)
+fgc = hexc('#17181c')[None, None, :] * (1 + 0.25 * np.clip((900 - yy) / 120, 0, 1))[..., None]
+img = img * (1 - fg[..., None]) + fgc * fg[..., None]
+# valley mist between Everest and the foreground
+mist = np.exp(-((yy - 790) / 55) ** 2) * (0.6 + .4 * noise((S, S), 4)) * 0.22
+img = img + mist[..., None] * hexc('#9aa6b8')
+
+img = np.clip(img, 0, 1)
+Image.fromarray((img * 255).astype(np.uint8)).save(sys.argv[1] if len(sys.argv) > 1 else 'ev2d.png')
+print('ok')
