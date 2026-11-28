@@ -150,7 +150,7 @@ dialog.pvw::backdrop{background:#000}
 .pvtop{display:flex;align-items:center;gap:10px;padding:calc(10px + env(safe-area-inset-top)) 12px 8px;background:#0b1020}
 .pvx{flex:none;width:40px;height:40px;border-radius:50%;border:1px solid #2f333a;background:#ffffff10;color:var(--ink);display:grid;place-items:center;cursor:pointer}
 .pvt{flex:1;min-width:0}.pvt b{display:block;font:400 22px/1.1 "Instrument Serif",serif;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.pvt span{font-size:12px;color:var(--mute);font-variant-numeric:tabular-nums}
-.pvc{flex:none;display:flex;align-items:center;gap:6px;min-height:40px;padding:0 12px;border-radius:20px;border:1px solid #2f333a;background:#ffffff10;color:var(--ink);font:600 13px Inter,sans-serif;cursor:pointer}
+.pvc{flex:none;display:grid;place-items:center;width:40px;height:40px;padding:0;border-radius:50%;border:1px solid #2f333a;background:#ffffff10;color:var(--ink);font:600 13px Inter,sans-serif;cursor:pointer}
 .pvc svg.i{width:17px;height:17px}.pvc[aria-pressed=true]{background:var(--acc);border-color:var(--acc);color:#1a0f0c}
 .pvcmp{position:relative;height:44px;flex:none;background:#0b1020;border-bottom:1px solid #ffffff14}
 .pvcmp canvas{position:absolute;inset:0;display:block}
@@ -176,3 +176,17 @@ dialog.pvw::backdrop{background:#000}
 .pvcx{all:unset;position:absolute;top:10px;right:10px;width:34px;height:34px;border-radius:50%;background:#ffffff10;display:grid;place-items:center;cursor:pointer;color:var(--mute)}.pvcx svg.i{width:16px;height:16px}
 dialog.pvw.hassel .pvctl,dialog.pvw.hassel .pvfine{display:none}
 .pvstage:focus{outline:none}
+
+.pvpop{position:absolute;z-index:5;right:12px;top:calc(58px + env(safe-area-inset-top));width:min(300px,calc(100vw - 24px));padding:14px;border-radius:18px;background:#16171bf2;border:1px solid #3a3e45;box-shadow:0 16px 44px #000c;backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);display:grid;gap:8px;animation:pk .22s ease-out}
+.pvpop[hidden]{display:none}
+.pvpl{font-size:11px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--dim);margin-top:2px}
+.pvpop .pvseg{background:#0d0e13;justify-content:stretch}.pvpop .pvseg button{flex:1;justify-content:center}
+.pvpop p{margin:4px 0 0;font-size:11.5px;line-height:1.45;color:var(--dim)}
+.pvzoom{position:absolute;right:12px;top:50%;transform:translateY(-50%);display:grid;padding:3px;border-radius:22px;background:#0d0e13b8;border:1px solid #ffffff1a;backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}
+.pvzoom button{all:unset;cursor:pointer;width:36px;height:36px;border-radius:50%;display:grid;place-items:center;color:#d6dae0}.pvzoom button+button{border-top:1px solid #ffffff14;border-radius:0 0 18px 18px}
+.pvzoom svg.i{width:17px;height:17px}
+.pvlight button{flex-direction:column;justify-content:center;gap:0;min-height:40px;padding:0 10px;line-height:1.15}
+.pvlight em{font-style:normal;font-weight:500;font-size:10.5px;opacity:.75;font-variant-numeric:tabular-nums}
+.pvlight em:empty{display:none}
+.pvctl .pvlight{flex:1;max-width:460px}.pvctl .pvlight button{flex:1;justify-content:center;align-items:center}
+dialog.pvw.hassel .pvzoom{display:none}

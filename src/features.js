@@ -165,14 +165,14 @@ function sunPanel(){let pn=$('sunp');if(pn){pn.remove();if(SUN){SUN.color.set(0x
 const PV={};
 function panoSheet(d){if(!TOPO){toast('Terrain is still loading');return}
  let dlg=$('pv');if(!dlg){dlg=document.createElement('dialog');dlg.id='pv';dlg.className='pvw';document.body.appendChild(dlg)}
- dlg.innerHTML=`<div class="pvtop"><button class="pvx" data-pv="close" aria-label="Close">${ic('x')}</button><div class="pvt"><b>${esc(short(d.n))}</b><span id="pvs">Summit view · working it out…</span></div><button class="pvc" data-pv="compass" aria-pressed="false" aria-label="Point your phone">${ic('gauge')}<span>Compass</span></button></div>
+ dlg.innerHTML=`<div class="pvtop"><button class="pvx" data-pv="close" aria-label="Close">${ic('x')}</button><div class="pvt"><b>${esc(short(d.n))}</b><span id="pvs">Summit view · working it out…</span></div><button class="pvc" data-pv="pop" aria-expanded="false" aria-label="Which peaks to show">${ic('sliders')}</button><button class="pvc" data-pv="compass" aria-pressed="false" aria-label="Compass: follow where your phone points">${ic('gauge')}</button></div>
+ <div class="pvpop" id="pvpop" hidden><div class="pvpl">Show</div><div class="pvseg" id="pvm"><button data-m="all" aria-pressed="true">All peaks</button><button data-m="icons" aria-pressed="false">Icons only</button></div><div class="pvpl">Up to</div><div class="pvseg" id="pvk"><button data-k="50">50 km</button><button data-k="150">150 km</button><button data-k="260" aria-pressed="true">260 km</button></div><p>Skyline modelled from coarse terrain and the listed peaks: good for naming peaks, not for navigation. Sun position is for today.</p></div>
  <div class="pvcmp"><canvas id="pvcc" aria-hidden="true"></canvas><div class="pvhd" id="pvhd"></div></div>
- <div class="pvstage" id="pvst" tabindex="-1"><canvas id="pvcv" aria-label="Panorama from ${esc(d.n)}. Drag to turn, pinch to zoom, tap a peak."></canvas><div class="pvload" id="pvld"><i></i>Working out the view</div></div>
+ <div class="pvstage" id="pvst" tabindex="-1"><canvas id="pvcv" aria-label="Panorama from ${esc(d.n)}. Drag to turn, pinch to zoom, tap a peak."></canvas><div class="pvload" id="pvld"><i></i>Working out the view</div><div class="pvzoom"><button data-pv="zin" aria-label="Zoom in">${ic('plus')}</button><button data-pv="zout" aria-label="Zoom out">${ic('minus')}</button></div></div>
  <div class="pvbot"><div class="pvcard" id="pvcard" hidden></div>
-  <div class="pvctl"><div class="pvseg" id="pvm"><button data-m="all" aria-pressed="true">All peaks</button><button data-m="icons" aria-pressed="false">Icons</button></div><div class="pvseg" id="pvk"><button data-k="50">50 km</button><button data-k="150">150 km</button><button data-k="260" aria-pressed="true">260 km</button></div></div>
-  <p class="pvfine">Skyline modelled from coarse terrain and the listed peaks: good for naming peaks, not for navigation.</p></div>`;
+  <div class="pvctl"><div class="pvseg pvlight" id="pvl">${[['rise','Sunrise','sunrise'],['now','Now',''],['set','Sunset','sunset'],['night','Night','']].map(([k,l])=>`<button data-l="${k}" aria-pressed="${k==='now'}">${l}<em id="pvt-${k}"></em></button>`).join('')}</div></div></div>`;
  if(!dlg.open)dlg.showModal();$('pvst').focus({preventScroll:true});document.body.style.overflow='hidden';
- pvStop();Object.assign(PV,{d,hd:0,fov:innerWidth<700?62:80,sel:null,mode:'all',km:260,vel:0,comp:false,tgt:null,ready:false,dirty:true});
+ pvStop();Object.assign(PV,{d,hd:0,fov:innerWidth<700?62:80,sel:null,mode:'all',km:260,vel:0,comp:false,tgt:null,ready:false,dirty:true,light:'now',stars:null,anim:null,zoomA:null});
  requestAnimationFrame(()=>setTimeout(()=>{pvCompute(d);pvInit()},30));
 }
 function pvStop(){if(PV.raf)cancelAnimationFrame(PV.raf);PV.raf=0;pvCompassOff()}
@@ -185,42 +185,63 @@ function pvCompute(d){
  const K=.32,ridge=(lo,la,h)=>h<400?0:Math.min(1,h/4000)*(150*Math.sin(lo*41.3+la*17.9)+100*Math.sin(lo*97.1-la*63.7)+55*Math.sin(lo*211.7+la*173.3));
  const HT=(lo,la)=>{let h=topoH(lo,la),gap=1e9;const ca=Math.cos(la*D2R);for(let i=0;i<near.length;i++){const q=near[i],dy=(q[0]-la)*M,dx=(q[1]-lo)*M*ca,dd=K*Math.sqrt(dx*dx+dy*dy),v=q[2]-dd;if(v>h-300&&dd<gap)gap=dd;if(v>h)h=v}const r=ridge(lo,la,h)*Math.min(1,gap/900);return h+(r>0?r*.6:r)};
  const DS=[];for(let s=300;s<MAXD;s+=Math.max(150,s*.02))DS.push(s);
- const NA=720,NB=PVBANDS.length-1,lay=[...Array(NB)].map(()=>new Float32Array(NA).fill(-90)),prof=new Float32Array(NA*DS.length);
+ const NA=720,NB=PVBANDS.length-1,lay=[...Array(NB)].map(()=>new Float32Array(NA).fill(-90)),layH=[...Array(NB)].map(()=>new Float32Array(NA)),prof=new Float32Array(NA*DS.length);
  for(let a=0;a<NA;a++){const az=a/2*D2R,ca=Math.cos(az),sa=Math.sin(az);let b=0;
-  for(let k=0;k<DS.length;k++){const s=DS[k],la=lat0+s/M*ca,lo=lon0+s/M*sa/cl,v=Math.atan2(HT(lo,la)-h0-s*s/(2*R)*.87,s)/D2R;prof[a*DS.length+k]=v;while(s>=PVBANDS[b+1])b++;if(v>lay[b][a])lay[b][a]=v}}
+  for(let k=0;k<DS.length;k++){const s=DS[k],la=lat0+s/M*ca,lo=lon0+s/M*sa/cl,hh=HT(lo,la),v=Math.atan2(hh-h0-s*s/(2*R)*.87,s)/D2R;prof[a*DS.length+k]=v;while(s>=PVBANDS[b+1])b++;if(v>lay[b][a]){lay[b][a]=v;layH[b][a]=hh}}}
  const pk=[];P.forEach(p=>{if(p.kind!=='peak'||p.id===d.id)return;const dist=gc0([lat0,lon0],[p.lat,p.lon])*1000;if(dist<1200||dist>MAXD)return;
   const y=Math.sin((p.lon-lon0)*D2R)*Math.cos(p.lat*D2R),x=cl*Math.sin(p.lat*D2R)-Math.sin(lat0*D2R)*Math.cos(p.lat*D2R)*Math.cos((p.lon-lon0)*D2R),az=(Math.atan2(y,x)/D2R+360)%360,ang=Math.atan2(p.e-h0-dist*dist/(2*R)*.87,dist)/D2R;
   const ai=Math.round(az*2)%NA;let blk=-90;for(let k=0;k<DS.length&&DS[k]<dist-2500;k++)blk=Math.max(blk,prof[ai*DS.length+k]);
   if(ang>blk-.35)pk.push({p,az,ang,dist})});
- Object.assign(PV,{lay,pk,NA,ready:true});
+ Object.assign(PV,{lay,layH,pk,NA,ready:true});pvSunTimes(d);
  const hi=pk.slice().sort((a,b)=>b.p.e-a.p.e)[0];PV.hd=hi?hi.az:0;
 }
+function pvSunTimes(d){const noon=Date.UTC(new Date().getUTCFullYear(),new Date().getUTCMonth(),new Date().getUTCDate(),12)-d.lon/15*36e5;let rise=null,set=null,prev=null;
+ for(let t=noon-12*36e5;t<=noon+12*36e5;t+=4*6e4){const el=solar(t,d.lat,d.lon).el;if(prev!=null){if(prev<-.8&&el>=-.8&&rise==null)rise=t;if(prev>=-.8&&el<-.8&&rise!=null)set=t}prev=el}
+ PV.times={rise:rise?rise+12*6e4:noon-6*36e5,set:set?set-12*6e4:noon+6*36e5,now:Date.now(),night:(set||noon+6*36e5)+150*6e4};
+ const f=t=>new Date(t).toLocaleTimeString([],{hour:'2-digit',minute:'2-digit'});['rise','set'].forEach(k=>{const el=$('pvt-'+k);if(el)el.textContent=' '+f(PV.times[k])})}
+function pvSun(){const t=PV.times?PV.times[PV.light]:Date.now();return solar(PV.light==='now'?Date.now():t,PV.d.lat,PV.d.lon)}
+const PVKEYS=[[-14,'#05070f','#0b0e1c','#151624','#262638','#09090e','#7f8aa3',1],[-5,'#0c1130','#2a2548','#a65a58','#463a55','#110f18','#e3a093',.45],[1.5,'#1b2347','#6c5878','#f2a274','#6e5c78','#17151d','#ffc1a2',0],[9,'#1f3457','#4a6587','#d3c9c0','#7f8aa1','#1b1f27','#f6f1ee',0],[35,'#1a3a68','#4b78a8','#bcd1e2','#8c9bb2','#1f252d','#ffffff',0]];
+const pvHex=h=>[1,3,5].map(i=>parseInt(h.slice(i,i+2),16)),pvMix=(a,b,f)=>{const x=pvHex(a),y=pvHex(b);return '#'+x.map((v,i)=>Math.round(v+(y[i]-v)*f).toString(16).padStart(2,'0')).join('')};
+function pvPal(el){let i=0;while(i<PVKEYS.length-2&&el>PVKEYS[i+1][0])i++;const A=PVKEYS[i],B=PVKEYS[i+1],f=Math.max(0,Math.min(1,(el-A[0])/(B[0]-A[0])));
+ const o={};['top','mid','hor','far','near','snow'].forEach((k,j)=>o[k]=pvMix(A[j+1],B[j+1],f));o.stars=A[7]+(B[7]-A[7])*f;return o}
 function pvVis(){return PV.pk.filter(q=>q.dist<=PV.km*1000&&(PV.mode==='all'||q.p.t===1))}
 function pvInit(){const cv=$('pvcv'),st=$('pvst');if(!cv)return;$('pvld').hidden=true;
  const v=pvVis();pvInfo();
  // vertical scale: fit the distant skyline into the stage
  const sx0=innerWidth/PV.fov;let hi=-90,lo=90;for(let b=1;b<PV.lay.length;b++)for(let a=0;a<PV.NA;a++){const y=PV.lay[b][a];if(y>-60){if(y>hi)hi=y;if(b>=2&&y<lo)lo=y}}v.forEach(q=>{if(q.ang>hi)hi=q.ang});
  if(lo>hi-1)lo=hi-1;PV.aHi=hi;PV.ve=Math.max(1.6,Math.min(7,(st.clientHeight*.38)/((hi-lo)*sx0)));
- pvEvents(cv);PV.dirty=true;const loop=()=>{PV.raf=requestAnimationFrame(loop);pvTick()};loop()}
+ pvEvents(cv);PV.dirty=true;{const end=PV.hd;PV.hd=(end-35+360)%360;PV.anim={t0:performance.now()+120,from:PV.hd,by:35,ms:1300}}const loop=()=>{PV.raf=requestAnimationFrame(loop);pvTick()};loop()}
 const pvWrap=a=>((a%360)+540)%360-180;
 function pvTick(){
  if(PV.comp&&PV.tgt!=null){const df=pvWrap(PV.tgt-PV.hd);if(Math.abs(df)>.05){PV.hd=(PV.hd+df*.18+360)%360;PV.dirty=true}}
  else if(Math.abs(PV.vel)>.01&&!PV.drag){PV.hd=(PV.hd+PV.vel+360)%360;PV.vel*=.92;PV.dirty=true}
- if(PV.anim){const t=Math.min(1,(performance.now()-PV.anim.t0)/450),e=1-Math.pow(1-t,3);PV.hd=(PV.anim.from+PV.anim.by*e+360)%360;if(t>=1)PV.anim=null;PV.dirty=true}
+ if(PV.zoomA){const t=Math.min(1,(performance.now()-PV.zoomA.t0)/260),e=1-Math.pow(1-t,3);PV.fov=PV.zoomA.from+(PV.zoomA.to-PV.zoomA.from)*e;if(t>=1)PV.zoomA=null;PV.dirty=true}
+ if(PV.anim){const t=Math.max(0,Math.min(1,(performance.now()-PV.anim.t0)/(PV.anim.ms||450))),e=1-Math.pow(1-t,3);PV.hd=(PV.anim.from+PV.anim.by*e+360)%360;if(t>=1)PV.anim=null;PV.dirty=true}
  if(PV.dirty){PV.dirty=false;pvDraw()}}
 function pvDraw(){const cv=$('pvcv'),st=$('pvst'),cc=$('pvcc');if(!cv||!st)return;const dpr=Math.min(2,devicePixelRatio||1),W=st.clientWidth,H=st.clientHeight;
  if(cv.width!==Math.round(W*dpr)||cv.height!==Math.round(H*dpr)){cv.width=W*dpr;cv.height=H*dpr;cv.style.width=W+'px';cv.style.height=H+'px'}
  const c=cv.getContext('2d');c.setTransform(dpr,0,0,dpr,0,0);
  const sx=W/PV.fov,sy=sx*PV.ve,ROWS=W<500?5:6,RH=38,band=10+ROWS*RH,top=band+26,X=az=>W/2+pvWrap(az-PV.hd)*sx,Y=a=>top+(PV.aHi-a)*sy;
  // sky
- const g=c.createLinearGradient(0,0,0,H);g.addColorStop(0,'#0b1020');g.addColorStop(.5,'#1c1a30');g.addColorStop(.78,'#3a2a3c');g.addColorStop(1,'#4a3038');c.fillStyle=g;c.fillRect(0,0,W,H);
+ const sun=pvSun(),pal=pvPal(sun.el),yHz=Y(0),g=c.createLinearGradient(0,0,0,Math.max(H*.6,yHz+40));g.addColorStop(0,pal.top);g.addColorStop(.55,pal.mid);g.addColorStop(1,pal.hor);c.fillStyle=g;c.fillRect(0,0,W,H);
+ // glow where the sun is near the horizon
+ if(sun.el>-12&&sun.el<14){const gx=X(sun.az),gy=Y(Math.max(-2,sun.el)),gr=Math.max(W,H)*.55,gg=c.createRadialGradient(gx,gy,0,gx,gy,gr),al=1-Math.abs(sun.el-1)/14;gg.addColorStop(0,`rgba(255,170,120,${(.55*al).toFixed(3)})`);gg.addColorStop(1,'rgba(255,170,120,0)');c.fillStyle=gg;c.fillRect(0,0,W,H)}
+ // stars, fixed to the sky so they turn with you
+ if(pal.stars>.02){if(!PV.stars){const r=rng(hash(PV.d.n));PV.stars=[...Array(420)].map(()=>[r()*360,2+r()*55,r()*1.1+.3,r()])}
+  PV.stars.forEach(([az,al,sz,tw])=>{const x=X(az);if(x<0||x>W)return;const y=(al-2)/55*Math.min(yHz,H);if(y<0||y>yHz-6)return;c.globalAlpha=pal.stars*(.35+tw*.65);c.fillStyle='#fff';c.fillRect(x,y,sz,sz)});c.globalAlpha=1}
+ // the sun (or the moon side of the sky at night)
+ if(sun.el>-1.5){const sxp=X(sun.az),syp=Y(sun.el);if(sxp>-60&&sxp<W+60){const r0=Math.max(6,sx*.55),sg=c.createRadialGradient(sxp,syp,0,sxp,syp,r0*7);sg.addColorStop(0,'rgba(255,236,200,.9)');sg.addColorStop(.15,'rgba(255,210,160,.35)');sg.addColorStop(1,'rgba(255,190,140,0)');c.fillStyle=sg;c.beginPath();c.arc(sxp,syp,r0*7,0,7);c.fill();c.fillStyle=sun.el<6?'#ffd9b0':'#fff7e8';c.beginPath();c.arc(sxp,syp,r0,0,7);c.fill()}}
  // ridges, far to near
- const COL=['#14131b','#211f2b','#302d3e','#433e55','#5a5470'],RIM=['#3a3646','#4a4458','#5e5772','#776f8e','#968cad'];
- for(let b=PV.lay.length-1;b>=0;b--){const L=PV.lay[b];c.beginPath();let on=false;
-  for(let x=-2;x<=W+2;x+=2){const az=(PV.hd+(x-W/2)/sx+720)%360,f=az*2,i=Math.floor(f)%PV.NA,j=(i+1)%PV.NA,u=f-Math.floor(f),v=L[i]*(1-u)+L[j]*u,y=v<-60?H+5:Y(v);on?c.lineTo(x,y):(c.moveTo(x,y),on=true)}
-  c.lineTo(W+2,H+5);c.lineTo(-2,H+5);c.closePath();
-  const cg=c.createLinearGradient(0,top,0,H);cg.addColorStop(0,COL[b]);cg.addColorStop(1,'#0c0c12');c.fillStyle=cg;c.fill();
-  c.strokeStyle=RIM[b];c.globalAlpha=b?.55:.18;c.lineWidth=1;c.stroke();c.globalAlpha=1}
+ const NBd=PV.lay.length;
+ for(let b=NBd-1;b>=0;b--){const L=PV.lay[b],LH=PV.layH[b],f0=b/(NBd-1),col=pvMix(pal.near,pal.far,Math.pow(f0,.8)),pts=[];
+  for(let x=-2;x<=W+2;x+=2){const az=(PV.hd+(x-W/2)/sx+720)%360,f=az*2,i=Math.floor(f)%PV.NA,j=(i+1)%PV.NA,u=f-Math.floor(f),v=L[i]*(1-u)+L[j]*u,h=LH[i]*(1-u)+LH[j]*u;pts.push([x,v<-60?H+5:Y(v),h])}
+  c.beginPath();pts.forEach(([x,y],k)=>k?c.lineTo(x,y):c.moveTo(x,y));c.lineTo(W+2,H+5);c.lineTo(-2,H+5);c.closePath();
+  const cg=c.createLinearGradient(0,top,0,H);cg.addColorStop(0,col);cg.addColorStop(1,pvMix(pal.near,'#000000',.35));c.fillStyle=cg;c.fill();
+  // snow on the high ridges: a band under the skyline that thickens with height
+  if(b>0){const zs=Math.min(1.6,sy/16)*(1-f0*.6);c.beginPath();pts.forEach(([x,y],k)=>k?c.lineTo(x,y):c.moveTo(x,y));
+   for(let k=pts.length-1;k>=0;k--){const [x,y,h]=pts[k],az=PV.hd+(x-W/2)/sx,jag=.55+.3*Math.sin(az*1.9+b)+.15*Math.sin(az*7.3+b*2);c.lineTo(x,y+Math.max(0,Math.min(16,(h-4800)/90))*zs*jag)}c.closePath();
+   c.fillStyle=pal.snow;c.globalAlpha=.78-f0*.45;c.fill()}
+  c.beginPath();pts.forEach(([x,y],k)=>k?c.lineTo(x,y):c.moveTo(x,y));c.strokeStyle=pvMix(col,'#ffffff',.35);c.globalAlpha=b?.5:.15;c.lineWidth=1;c.stroke();c.globalAlpha=1}
  // haze line at the true horizon
  // peaks
  const vis=pvVis(),inV=vis.map(q=>({q,x:X(q.az),y:Y(q.ang)})).filter(o=>o.x>-20&&o.x<W+20);PV.hits=[];
@@ -235,8 +256,8 @@ function pvDraw(){const cv=$('pvcv'),st=$('pvst'),cc=$('pvcc');if(!cv||!st)retur
   c.beginPath();c.moveTo(o.x,o.y-s);c.lineTo(o.x+s*.95,o.y+s*.65);c.lineTo(o.x-s*.95,o.y+s*.65);c.closePath();c.fillStyle=p.t===1?'#ff8a65':'#e8eef4';c.fill();c.lineWidth=1.2;c.strokeStyle='#0d0e10';c.stroke();
   PV.hits.push({q:o.q,x:o.x,y:o.y,r:16})});
  lab.forEach(l=>{const y0=10+l.r*RH,p=l.o.q.p,isS=l.o.q===PV.sel;
-  c.fillStyle=isS?'rgba(58,32,26,.95)':'rgba(13,14,18,.72)';c.beginPath();c.roundRect(l.lx-l.w/2,y0,l.w,RH-6,9);c.fill();if(isS){c.strokeStyle='#ff8a65';c.lineWidth=1;c.stroke()}
-  c.textAlign='center';c.textBaseline='alphabetic';c.font='600 13px Inter,sans-serif';c.fillStyle=p.t===1?'#ffb59c':'#eceef1';c.fillText(l.nm,l.lx,y0+15);c.font='500 11px Inter,sans-serif';c.fillStyle='#a9b0ba';c.fillText(l.sub,l.lx,y0+28);
+  const fade=isS?1:Math.max(.62,1-l.o.q.dist/600000);c.globalAlpha=fade;c.fillStyle=isS?'rgba(58,32,26,.95)':'rgba(10,11,16,.66)';c.beginPath();c.roundRect(l.lx-l.w/2,y0,l.w,RH-6,9);c.fill();if(isS){c.strokeStyle='#ff8a65';c.lineWidth=1;c.stroke()}
+  c.textAlign='center';c.textBaseline='alphabetic';c.font='600 13px Inter,sans-serif';c.fillStyle=p.t===1?'#ffb59c':'#eceef1';c.fillText(l.nm,l.lx,y0+15);c.font='500 11px Inter,sans-serif';c.fillStyle='#a9b0ba';c.fillText(l.sub,l.lx,y0+28);c.globalAlpha=1;
   PV.hits.push({q:l.o.q,rect:[l.lx-l.w/2,y0,l.w,RH-6]})});
  // compass strip
  if(cc){const CW=cc.parentElement.clientWidth,CH=cc.parentElement.clientHeight;if(cc.width!==Math.round(CW*dpr)){cc.width=CW*dpr;cc.height=CH*dpr;cc.style.width=CW+'px';cc.style.height=CH+'px'}
@@ -268,10 +289,11 @@ function pvEvents(cv){const ptr=new Map();let down=null,pinch=null;
  cv.onpointerup=up;cv.onpointercancel=up;
  cv.onwheel=e=>{e.preventDefault();if(e.ctrlKey||Math.abs(e.deltaY)>Math.abs(e.deltaX))PV.fov=Math.max(12,Math.min(120,PV.fov*Math.exp(e.deltaY*.0015)));else PV.hd=(PV.hd+e.deltaX*PV.fov/cv.clientWidth+360)%360;PV.dirty=true};
  const dlg=$('pv');
- dlg.onclick=e=>{const b=e.target.closest('[data-pv],[data-m],[data-k]');if(!b)return;
+ dlg.onclick=e=>{const b=e.target.closest('[data-pv],[data-m],[data-k],[data-l]');if(!b){if(!e.target.closest('.pvpop')&&$('pvpop')&&!$('pvpop').hidden){$('pvpop').hidden=true}return}
+  if(b.dataset.l){PV.light=b.dataset.l;$('pvl').querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x===b));if(b.dataset.l!=='now'&&b.dataset.l!=='night'){const s=pvSun();PV.anim={t0:performance.now(),from:PV.hd,by:pvWrap(s.az-PV.hd)}}PV.dirty=true;return}
   if(b.dataset.m){PV.mode=b.dataset.m;$('pvm').querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x===b));if(PV.sel&&!pvVis().includes(PV.sel))pvSelect(null);pvInfo();PV.dirty=true;return}
   if(b.dataset.k){PV.km=+b.dataset.k;$('pvk').querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x===b));if(PV.sel&&!pvVis().includes(PV.sel))pvSelect(null);pvInfo();PV.dirty=true;return}
-  const a=b.dataset.pv;if(a==='close')pvClose();else if(a==='unsel')pvSelect(null);else if(a==='open'){const id=PV.sel.p.id;pvClose();openD(id)}else if(a==='from'){const p=PV.sel.p;panoSheet(p)}else if(a==='compass'){PV.comp?pvCompassOff():pvCompassOn()}};
+  const a=b.dataset.pv;if(a==='pop'){const pp=$('pvpop');pp.hidden=!pp.hidden;b.setAttribute('aria-expanded',!pp.hidden);return}if(a==='zin'||a==='zout'){PV.zoomA={t0:performance.now(),from:PV.fov,to:Math.max(12,Math.min(120,PV.fov*(a==='zin'?.65:1.55)))};return}if(a==='close')pvClose();else if(a==='unsel')pvSelect(null);else if(a==='open'){const id=PV.sel.p.id;pvClose();openD(id)}else if(a==='from'){const p=PV.sel.p;panoSheet(p)}else if(a==='compass'){PV.comp?pvCompassOff():pvCompassOn()}};
  dlg.oncancel=e=>{e.preventDefault();pvClose()};
  if(!PV.rs){PV.rs=1;addEventListener('resize',()=>{PV.dirty=true})}}
 function pvInfo(){const v=pvVis();$('pvs').textContent=`${fmt(PV.d.e)} m · ${v.length} ${v.length===1?'peak':'peaks'} in sight`}
