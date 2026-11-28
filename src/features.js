@@ -111,7 +111,8 @@ const _pass=pass;pass=p=>_pass(p)&&(!st.wk||weekendOK(p));
 /* ---------- 13 · nature calendar ---------- */
 let natM=new Date().getMonth()+1;
 function nature(){const sec=$('nature');if(!sec)return;const items=NATURE.filter(x=>x.m.includes(natM));
- sec.innerHTML=`<div class="sec-h"><h2>Nature calendar</h2><p>What's in bloom and on the move</p></div><div class="qchips" style="padding:0 0 10px">${MON.map((m,i)=>`<button class="chip" data-nm="${i+1}" aria-pressed="${natM===i+1}">${m}</button>`).join('')}</div><div class="ngrid">${items.length?items.map(x=>`<div class="ncard"><b>${esc(x.t)}</b><p>${esc(x.d)}</p><div class="nl">${x.k.filter(k=>byName[k]).map(k=>`<button data-id="${byName[k].id}">${esc(k)}</button>`).join('')}</div></div>`).join(''):'<p class="muted">A quiet month in the high mountains: try the winter snow treks or the desert valleys.</p>'}</div>`}
+ sec.innerHTML=`<div class="sec-h"><h2>Nature calendar</h2><p>What's in bloom and on the move</p></div><div class="qchips nmon">${MON.map((m,i)=>`<button class="chip" data-nm="${i+1}" aria-pressed="${natM===i+1}">${m}</button>`).join('')}</div><div class="ngrid">${items.length?items.map(x=>`<div class="ncard"><b>${esc(x.t)}</b><p>${esc(x.d)}</p><div class="nl">${x.k.filter(k=>byName[k]).map(k=>`<button data-id="${byName[k].id}">${esc(k)}</button>`).join('')}</div></div>`).join(''):'<p class="muted">A quiet month in the high mountains: try the winter snow treks or the desert valleys.</p>'}</div>`;
+ const qc=sec.querySelector('.qchips'),on=qc&&qc.querySelector('[aria-pressed=true]');if(on)qc.scrollLeft=Math.max(0,on.offsetLeft-qc.offsetLeft-(qc.clientWidth-on.offsetWidth)/2)}
 document.addEventListener('click',e=>{const m=e.target.closest('[data-nm]');if(m){natM=+m.dataset.nm;nature();return}const n=e.target.closest('#nature [data-id]');if(n)openD(n.dataset.id)});
 
 /* ---------- 10 · Discover deck ---------- */
