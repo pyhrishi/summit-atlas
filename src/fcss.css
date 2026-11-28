@@ -142,3 +142,37 @@ details.fsec summary h4::after{content:"+";margin-left:auto;color:var(--dim);fon
 .itin li:has(input.wk){grid-template-columns:28px 64px minmax(0,1fr)}.itin li:has(input.wk) em{grid-column:3}
 
 .kpis.tk{grid-template-columns:repeat(3,minmax(0,1fr))}.kpis.tk .kpi{padding:10px}.kpis.tk .kpi b{font-size:20px}
+
+/* summit panorama (full screen) */
+dialog.pvw{max-width:none;max-height:none;width:100vw;height:100dvh;margin:0;padding:0;border:0;background:#0b1020;color:var(--ink);display:flex;flex-direction:column;overflow:hidden;overscroll-behavior:contain}
+dialog.pvw:not([open]){display:none}
+dialog.pvw::backdrop{background:#000}
+.pvtop{display:flex;align-items:center;gap:10px;padding:calc(10px + env(safe-area-inset-top)) 12px 8px;background:#0b1020}
+.pvx{flex:none;width:40px;height:40px;border-radius:50%;border:1px solid #2f333a;background:#ffffff10;color:var(--ink);display:grid;place-items:center;cursor:pointer}
+.pvt{flex:1;min-width:0}.pvt b{display:block;font:400 22px/1.1 "Instrument Serif",serif;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.pvt span{font-size:12px;color:var(--mute);font-variant-numeric:tabular-nums}
+.pvc{flex:none;display:flex;align-items:center;gap:6px;min-height:40px;padding:0 12px;border-radius:20px;border:1px solid #2f333a;background:#ffffff10;color:var(--ink);font:600 13px Inter,sans-serif;cursor:pointer}
+.pvc svg.i{width:17px;height:17px}.pvc[aria-pressed=true]{background:var(--acc);border-color:var(--acc);color:#1a0f0c}
+.pvcmp{position:relative;height:44px;flex:none;background:#0b1020;border-bottom:1px solid #ffffff14}
+.pvcmp canvas{position:absolute;inset:0;display:block}
+.pvcmp::before{content:"";position:absolute;left:50%;bottom:0;width:0;height:0;border:6px solid transparent;border-bottom:8px solid var(--acc);transform:translateX(-50%);z-index:1}
+.pvcmp::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#0b1020,#0b102000 18%,#0b102000 82%,#0b1020);pointer-events:none}
+.pvhd{position:absolute;left:50%;top:-1px;transform:translateX(-50%);z-index:2;font:700 11px Inter,sans-serif;color:#1a0f0c;background:var(--acc);border-radius:0 0 8px 8px;padding:1px 8px;font-variant-numeric:tabular-nums;white-space:nowrap}
+.pvstage{position:relative;flex:1;min-height:0;touch-action:none}
+.pvstage canvas{display:block;cursor:grab}.pvstage canvas:active{cursor:grabbing}
+.pvload{position:absolute;inset:0;display:grid;place-content:center;justify-items:center;gap:12px;color:var(--mute);font-size:14px}
+.pvload i{width:28px;height:28px;border-radius:50%;border:2.5px solid #ffffff22;border-top-color:var(--acc);animation:rspin .8s linear infinite}
+.pvbot{position:absolute;left:0;right:0;bottom:0;padding:0 12px calc(10px + env(safe-area-inset-bottom));display:grid;gap:8px;pointer-events:none}
+.pvbot>*{pointer-events:auto}
+.pvctl{display:flex;gap:8px;justify-content:center;flex-wrap:wrap}
+.pvseg{display:flex;gap:2px;padding:3px;border-radius:13px;background:#0d0e13d9;border:1px solid #2f333a;backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}
+.pvseg button{all:unset;cursor:pointer;min-height:32px;padding:0 11px;border-radius:10px;font:600 12.5px Inter,sans-serif;color:var(--mute);display:flex;align-items:center}
+.pvseg button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+.pvfine{margin:0;text-align:center;font-size:11px;color:#6d747e;pointer-events:none}
+.pvcard{position:relative;display:grid;gap:10px;padding:12px 14px;border-radius:20px;background:#16171bf0;border:1px solid #3a3e45;box-shadow:0 16px 44px #000b;backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);animation:pk .28s cubic-bezier(.2,.9,.3,1.2);max-width:560px;width:100%;justify-self:center;box-sizing:border-box}
+.pvci small{display:block;font-size:11px;font-weight:600;color:var(--acc);letter-spacing:.02em}
+.pvci{padding-right:40px}.pvci b{display:block;font:400 24px/1.05 "Instrument Serif",serif;margin:3px 0 2px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.pvci span{display:block;font-size:13px;color:var(--mute);font-variant-numeric:tabular-nums}
+.pvca{display:flex;gap:8px;align-items:center}
+.pvcx{all:unset;position:absolute;top:10px;right:10px;width:34px;height:34px;border-radius:50%;background:#ffffff10;display:grid;place-items:center;cursor:pointer;color:var(--mute)}.pvcx svg.i{width:16px;height:16px}
+dialog.pvw.hassel .pvctl,dialog.pvw.hassel .pvfine{display:none}
+.pvstage:focus{outline:none}

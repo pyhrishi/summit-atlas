@@ -431,6 +431,40 @@ details.fsec summary h4::after{content:"+";margin-left:auto;color:var(--dim);fon
 
 .kpis.tk{grid-template-columns:repeat(3,minmax(0,1fr))}.kpis.tk .kpi{padding:10px}.kpis.tk .kpi b{font-size:20px}
 
+/* summit panorama (full screen) */
+dialog.pvw{max-width:none;max-height:none;width:100vw;height:100dvh;margin:0;padding:0;border:0;background:#0b1020;color:var(--ink);display:flex;flex-direction:column;overflow:hidden;overscroll-behavior:contain}
+dialog.pvw:not([open]){display:none}
+dialog.pvw::backdrop{background:#000}
+.pvtop{display:flex;align-items:center;gap:10px;padding:calc(10px + env(safe-area-inset-top)) 12px 8px;background:#0b1020}
+.pvx{flex:none;width:40px;height:40px;border-radius:50%;border:1px solid #2f333a;background:#ffffff10;color:var(--ink);display:grid;place-items:center;cursor:pointer}
+.pvt{flex:1;min-width:0}.pvt b{display:block;font:400 22px/1.1 "Instrument Serif",serif;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.pvt span{font-size:12px;color:var(--mute);font-variant-numeric:tabular-nums}
+.pvc{flex:none;display:flex;align-items:center;gap:6px;min-height:40px;padding:0 12px;border-radius:20px;border:1px solid #2f333a;background:#ffffff10;color:var(--ink);font:600 13px Inter,sans-serif;cursor:pointer}
+.pvc svg.i{width:17px;height:17px}.pvc[aria-pressed=true]{background:var(--acc);border-color:var(--acc);color:#1a0f0c}
+.pvcmp{position:relative;height:44px;flex:none;background:#0b1020;border-bottom:1px solid #ffffff14}
+.pvcmp canvas{position:absolute;inset:0;display:block}
+.pvcmp::before{content:"";position:absolute;left:50%;bottom:0;width:0;height:0;border:6px solid transparent;border-bottom:8px solid var(--acc);transform:translateX(-50%);z-index:1}
+.pvcmp::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#0b1020,#0b102000 18%,#0b102000 82%,#0b1020);pointer-events:none}
+.pvhd{position:absolute;left:50%;top:-1px;transform:translateX(-50%);z-index:2;font:700 11px Inter,sans-serif;color:#1a0f0c;background:var(--acc);border-radius:0 0 8px 8px;padding:1px 8px;font-variant-numeric:tabular-nums;white-space:nowrap}
+.pvstage{position:relative;flex:1;min-height:0;touch-action:none}
+.pvstage canvas{display:block;cursor:grab}.pvstage canvas:active{cursor:grabbing}
+.pvload{position:absolute;inset:0;display:grid;place-content:center;justify-items:center;gap:12px;color:var(--mute);font-size:14px}
+.pvload i{width:28px;height:28px;border-radius:50%;border:2.5px solid #ffffff22;border-top-color:var(--acc);animation:rspin .8s linear infinite}
+.pvbot{position:absolute;left:0;right:0;bottom:0;padding:0 12px calc(10px + env(safe-area-inset-bottom));display:grid;gap:8px;pointer-events:none}
+.pvbot>*{pointer-events:auto}
+.pvctl{display:flex;gap:8px;justify-content:center;flex-wrap:wrap}
+.pvseg{display:flex;gap:2px;padding:3px;border-radius:13px;background:#0d0e13d9;border:1px solid #2f333a;backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}
+.pvseg button{all:unset;cursor:pointer;min-height:32px;padding:0 11px;border-radius:10px;font:600 12.5px Inter,sans-serif;color:var(--mute);display:flex;align-items:center}
+.pvseg button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+.pvfine{margin:0;text-align:center;font-size:11px;color:#6d747e;pointer-events:none}
+.pvcard{position:relative;display:grid;gap:10px;padding:12px 14px;border-radius:20px;background:#16171bf0;border:1px solid #3a3e45;box-shadow:0 16px 44px #000b;backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);animation:pk .28s cubic-bezier(.2,.9,.3,1.2);max-width:560px;width:100%;justify-self:center;box-sizing:border-box}
+.pvci small{display:block;font-size:11px;font-weight:600;color:var(--acc);letter-spacing:.02em}
+.pvci{padding-right:40px}.pvci b{display:block;font:400 24px/1.05 "Instrument Serif",serif;margin:3px 0 2px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.pvci span{display:block;font-size:13px;color:var(--mute);font-variant-numeric:tabular-nums}
+.pvca{display:flex;gap:8px;align-items:center}
+.pvcx{all:unset;position:absolute;top:10px;right:10px;width:34px;height:34px;border-radius:50%;background:#ffffff10;display:grid;place-items:center;cursor:pointer;color:var(--mute)}.pvcx svg.i{width:16px;height:16px}
+dialog.pvw.hassel .pvctl,dialog.pvw.hassel .pvfine{display:none}
+.pvstage:focus{outline:none}
+
 .cic.ph{overflow:hidden;padding:0}.cic.ph img{width:100%;height:100%;object-fit:cover;display:block}
 .pc img.lq{filter:blur(6px);transform:scale(1.04)}.pc img.hq{opacity:0;transition:opacity .25s}.pc img.hq.on{opacity:1}
 .reg .grid .card{content-visibility:auto;contain-intrinsic-size:auto 96px}
@@ -1601,21 +1635,128 @@ function sunPanel(){let pn=$('sunp');if(pn){pn.remove();if(SUN){SUN.color.set(0x
  $('sunplay').onclick=()=>{let v=4*60+30;const st0=performance.now();const tick=n=>{v=270+((n-st0)/1000)*22;$('sunr').value=String(Math.round(v));applySun(dt());if(v<8*60+30&&$('sunp'))requestAnimationFrame(tick)};requestAnimationFrame(tick)}}
 (()=>{const b=document.createElement('button');b.id='zs';b.setAttribute('aria-label','Sunrise and light');b.innerHTML=ic('sun');document.querySelector('.gctl').prepend(b);b.onclick=sunPanel})();
 
-/* ---------- 16 · summit panorama ---------- */
-function panoSheet(d){if(typeof topoH!=='function'||!TOPO){toast('Terrain is still loading');return}const R=6371000,lat0=d.lat,lon0=d.lon,h0=d.e+2,cl=Math.cos(lat0*Math.PI/180);
- const dest=(az,dist)=>{const r=Math.PI/180,dl=dist/111320;return[lat0+dl*Math.cos(az*r),lon0+dl*Math.sin(az*r)/cl]};
- const ang=(h,dist)=>Math.atan2(h-h0-dist*dist/(2*R)*.87,dist)*180/Math.PI;
- const hor=[];for(let a=0;a<360;a++){let mx=-6;for(let k=3000;k<=220000;k+=3000){const [la,lo]=dest(a,k);const v=ang(topoH(lo,la),k);if(v>mx)mx=v}hor.push(mx)}
- const seen=[];P.forEach(p=>{if(p.kind!=='peak'||p.id===d.id)return;const dist=gc0([lat0,lon0],[p.lat,p.lon])*1000;if(dist<1500||dist>260000)return;const y=Math.sin((p.lon-lon0)*Math.PI/180)*Math.cos(p.lat*Math.PI/180),x=Math.cos(lat0*Math.PI/180)*Math.sin(p.lat*Math.PI/180)-Math.sin(lat0*Math.PI/180)*Math.cos(p.lat*Math.PI/180)*Math.cos((p.lon-lon0)*Math.PI/180);const az=(Math.atan2(y,x)*180/Math.PI+360)%360,a=ang(p.e,dist);
-  let block=-9;for(let k=3000;k<dist-3000;k+=3000){const [la,lo]=dest(az,k);block=Math.max(block,ang(topoH(lo,la),k))}if(a>block-.6)seen.push({p,az,a,dist})});
- seen.sort((x,y)=>y.p.e-x.p.e);const pick=[];seen.forEach(s=>{if(pick.length<40&&!pick.some(q=>Math.abs(q.az-s.az)<2.2))pick.push(s)});
- const PX=7,W=360*PX,H=260,maxA=Math.max(6,...hor,...pick.map(s=>s.a))+1.5,minA=Math.min(-3,...hor)-1,Y=a=>20+(maxA-a)/(maxA-minA)*(H-60);
- let s=`<svg width="${W}" height="${H}" class="panosvg"><defs><linearGradient id="psky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#101a2e"/><stop offset="1" stop-color="#3b2c3c"/></linearGradient></defs><rect width="${W}" height="${H}" fill="url(#psky)"/>`;
- s+=`<path d="M0 ${H}`+hor.map((v,a)=>`L${a*PX} ${Y(v).toFixed(1)}`).join('')+`L${W} ${Y(hor[0])}L${W} ${H}Z" fill="#2a2633"/>`;
- pick.forEach((q,i)=>{const x=q.az*PX,y=Y(q.a);s+=`<g class="pp" data-id="${q.p.id}"><line x1="${x}" x2="${x}" y1="${y-4}" y2="${y-26-(i%3)*16}" stroke="#ffffff" stroke-opacity=".4"/><polygon points="${x-5},${y+4} ${x},${y-5} ${x+5},${y+4}" fill="${q.p.t===1?'#ff8a65':'#e8eef4'}"/><text x="${x}" y="${y-30-(i%3)*16}" text-anchor="middle" font-size="12" fill="#eceef1" font-family="Inter">${esc(short(q.p.n))}</text><text x="${x}" y="${y-30-(i%3)*16+13}" text-anchor="middle" font-size="10" fill="#b8bec6" font-family="Inter">${fmt(q.p.e)} m · ${Math.round(q.dist/1000)} km</text></g>`});
- ['N','NE','E','SE','S','SW','W','NW'].forEach((c,i)=>{s+=`<text x="${i*45*PX+4}" y="${H-8}" font-size="13" font-weight="700" fill="#ff8a65" font-family="Inter">${c}</text>`});
- const dlg=sheet('pano',`View from ${short(d.n)}`,`<p class="muted">${pick.length} listed peaks within 260 km should rise above the skyline. Drag sideways to turn around.</p><div class="pano" id="panow">${s}</svg></div><p class="fine2">Computed from coarse world terrain and the peaks in this list; for orientation, not navigation.</p>`);
- const pw=$('panow');pw.scrollLeft=(pick[0]?pick[0].az*PX:0)-pw.clientWidth/2;dlg.querySelectorAll('.pp').forEach(g=>g.onclick=()=>{dlg.close();openD(g.dataset.id)})}
+/* ---------- 16 · summit panorama: full screen, turn around on the summit ---------- */
+const PV={};
+function panoSheet(d){if(!TOPO){toast('Terrain is still loading');return}
+ let dlg=$('pv');if(!dlg){dlg=document.createElement('dialog');dlg.id='pv';dlg.className='pvw';document.body.appendChild(dlg)}
+ dlg.innerHTML=`<div class="pvtop"><button class="pvx" data-pv="close" aria-label="Close">${ic('x')}</button><div class="pvt"><b>${esc(short(d.n))}</b><span id="pvs">Summit view · working it out…</span></div><button class="pvc" data-pv="compass" aria-pressed="false" aria-label="Point your phone">${ic('gauge')}<span>Compass</span></button></div>
+ <div class="pvcmp"><canvas id="pvcc" aria-hidden="true"></canvas><div class="pvhd" id="pvhd"></div></div>
+ <div class="pvstage" id="pvst" tabindex="-1"><canvas id="pvcv" aria-label="Panorama from ${esc(d.n)}. Drag to turn, pinch to zoom, tap a peak."></canvas><div class="pvload" id="pvld"><i></i>Working out the view</div></div>
+ <div class="pvbot"><div class="pvcard" id="pvcard" hidden></div>
+  <div class="pvctl"><div class="pvseg" id="pvm"><button data-m="all" aria-pressed="true">All peaks</button><button data-m="icons" aria-pressed="false">Icons</button></div><div class="pvseg" id="pvk"><button data-k="50">50 km</button><button data-k="150">150 km</button><button data-k="260" aria-pressed="true">260 km</button></div></div>
+  <p class="pvfine">Skyline modelled from coarse terrain and the listed peaks: good for naming peaks, not for navigation.</p></div>`;
+ if(!dlg.open)dlg.showModal();$('pvst').focus({preventScroll:true});document.body.style.overflow='hidden';
+ pvStop();Object.assign(PV,{d,hd:0,fov:innerWidth<700?62:80,sel:null,mode:'all',km:260,vel:0,comp:false,tgt:null,ready:false,dirty:true});
+ requestAnimationFrame(()=>setTimeout(()=>{pvCompute(d);pvInit()},30));
+}
+function pvStop(){if(PV.raf)cancelAnimationFrame(PV.raf);PV.raf=0;pvCompassOff()}
+function pvClose(){pvStop();const dlg=$('pv');if(dlg&&dlg.open)dlg.close();if(!$('dd').open)document.body.style.overflow=''}
+const PVBANDS=[0,8000,25000,60000,120000,260001];
+function pvCompute(d){
+ const D2R=Math.PI/180,R=6371000,lat0=d.lat,lon0=d.lon,h0=d.e+2,cl=Math.cos(lat0*D2R),MAXD=260000,M=111320;
+ const near=P.filter(p=>p.kind==='peak'&&p.id!==d.id&&Math.abs(p.lat-lat0)<3.4&&Math.abs((p.lon-lon0)*cl)<3.4).map(p=>[p.lat,p.lon,p.e]);near.push([lat0,lon0,d.e]);
+ // ridge texture fades to zero at a listed summit, so every marker sits on its own top
+ const K=.32,ridge=(lo,la,h)=>h<400?0:Math.min(1,h/4000)*(150*Math.sin(lo*41.3+la*17.9)+100*Math.sin(lo*97.1-la*63.7)+55*Math.sin(lo*211.7+la*173.3));
+ const HT=(lo,la)=>{let h=topoH(lo,la),gap=1e9;const ca=Math.cos(la*D2R);for(let i=0;i<near.length;i++){const q=near[i],dy=(q[0]-la)*M,dx=(q[1]-lo)*M*ca,dd=K*Math.sqrt(dx*dx+dy*dy),v=q[2]-dd;if(v>h-300&&dd<gap)gap=dd;if(v>h)h=v}const r=ridge(lo,la,h)*Math.min(1,gap/900);return h+(r>0?r*.6:r)};
+ const DS=[];for(let s=300;s<MAXD;s+=Math.max(150,s*.02))DS.push(s);
+ const NA=720,NB=PVBANDS.length-1,lay=[...Array(NB)].map(()=>new Float32Array(NA).fill(-90)),prof=new Float32Array(NA*DS.length);
+ for(let a=0;a<NA;a++){const az=a/2*D2R,ca=Math.cos(az),sa=Math.sin(az);let b=0;
+  for(let k=0;k<DS.length;k++){const s=DS[k],la=lat0+s/M*ca,lo=lon0+s/M*sa/cl,v=Math.atan2(HT(lo,la)-h0-s*s/(2*R)*.87,s)/D2R;prof[a*DS.length+k]=v;while(s>=PVBANDS[b+1])b++;if(v>lay[b][a])lay[b][a]=v}}
+ const pk=[];P.forEach(p=>{if(p.kind!=='peak'||p.id===d.id)return;const dist=gc0([lat0,lon0],[p.lat,p.lon])*1000;if(dist<1200||dist>MAXD)return;
+  const y=Math.sin((p.lon-lon0)*D2R)*Math.cos(p.lat*D2R),x=cl*Math.sin(p.lat*D2R)-Math.sin(lat0*D2R)*Math.cos(p.lat*D2R)*Math.cos((p.lon-lon0)*D2R),az=(Math.atan2(y,x)/D2R+360)%360,ang=Math.atan2(p.e-h0-dist*dist/(2*R)*.87,dist)/D2R;
+  const ai=Math.round(az*2)%NA;let blk=-90;for(let k=0;k<DS.length&&DS[k]<dist-2500;k++)blk=Math.max(blk,prof[ai*DS.length+k]);
+  if(ang>blk-.35)pk.push({p,az,ang,dist})});
+ Object.assign(PV,{lay,pk,NA,ready:true});
+ const hi=pk.slice().sort((a,b)=>b.p.e-a.p.e)[0];PV.hd=hi?hi.az:0;
+}
+function pvVis(){return PV.pk.filter(q=>q.dist<=PV.km*1000&&(PV.mode==='all'||q.p.t===1))}
+function pvInit(){const cv=$('pvcv'),st=$('pvst');if(!cv)return;$('pvld').hidden=true;
+ const v=pvVis();pvInfo();
+ // vertical scale: fit the distant skyline into the stage
+ const sx0=innerWidth/PV.fov;let hi=-90,lo=90;for(let b=1;b<PV.lay.length;b++)for(let a=0;a<PV.NA;a++){const y=PV.lay[b][a];if(y>-60){if(y>hi)hi=y;if(b>=2&&y<lo)lo=y}}v.forEach(q=>{if(q.ang>hi)hi=q.ang});
+ if(lo>hi-1)lo=hi-1;PV.aHi=hi;PV.ve=Math.max(1.6,Math.min(7,(st.clientHeight*.38)/((hi-lo)*sx0)));
+ pvEvents(cv);PV.dirty=true;const loop=()=>{PV.raf=requestAnimationFrame(loop);pvTick()};loop()}
+const pvWrap=a=>((a%360)+540)%360-180;
+function pvTick(){
+ if(PV.comp&&PV.tgt!=null){const df=pvWrap(PV.tgt-PV.hd);if(Math.abs(df)>.05){PV.hd=(PV.hd+df*.18+360)%360;PV.dirty=true}}
+ else if(Math.abs(PV.vel)>.01&&!PV.drag){PV.hd=(PV.hd+PV.vel+360)%360;PV.vel*=.92;PV.dirty=true}
+ if(PV.anim){const t=Math.min(1,(performance.now()-PV.anim.t0)/450),e=1-Math.pow(1-t,3);PV.hd=(PV.anim.from+PV.anim.by*e+360)%360;if(t>=1)PV.anim=null;PV.dirty=true}
+ if(PV.dirty){PV.dirty=false;pvDraw()}}
+function pvDraw(){const cv=$('pvcv'),st=$('pvst'),cc=$('pvcc');if(!cv||!st)return;const dpr=Math.min(2,devicePixelRatio||1),W=st.clientWidth,H=st.clientHeight;
+ if(cv.width!==Math.round(W*dpr)||cv.height!==Math.round(H*dpr)){cv.width=W*dpr;cv.height=H*dpr;cv.style.width=W+'px';cv.style.height=H+'px'}
+ const c=cv.getContext('2d');c.setTransform(dpr,0,0,dpr,0,0);
+ const sx=W/PV.fov,sy=sx*PV.ve,ROWS=W<500?5:6,RH=38,band=10+ROWS*RH,top=band+26,X=az=>W/2+pvWrap(az-PV.hd)*sx,Y=a=>top+(PV.aHi-a)*sy;
+ // sky
+ const g=c.createLinearGradient(0,0,0,H);g.addColorStop(0,'#0b1020');g.addColorStop(.5,'#1c1a30');g.addColorStop(.78,'#3a2a3c');g.addColorStop(1,'#4a3038');c.fillStyle=g;c.fillRect(0,0,W,H);
+ // ridges, far to near
+ const COL=['#14131b','#211f2b','#302d3e','#433e55','#5a5470'],RIM=['#3a3646','#4a4458','#5e5772','#776f8e','#968cad'];
+ for(let b=PV.lay.length-1;b>=0;b--){const L=PV.lay[b];c.beginPath();let on=false;
+  for(let x=-2;x<=W+2;x+=2){const az=(PV.hd+(x-W/2)/sx+720)%360,f=az*2,i=Math.floor(f)%PV.NA,j=(i+1)%PV.NA,u=f-Math.floor(f),v=L[i]*(1-u)+L[j]*u,y=v<-60?H+5:Y(v);on?c.lineTo(x,y):(c.moveTo(x,y),on=true)}
+  c.lineTo(W+2,H+5);c.lineTo(-2,H+5);c.closePath();
+  const cg=c.createLinearGradient(0,top,0,H);cg.addColorStop(0,COL[b]);cg.addColorStop(1,'#0c0c12');c.fillStyle=cg;c.fill();
+  c.strokeStyle=RIM[b];c.globalAlpha=b?.55:.18;c.lineWidth=1;c.stroke();c.globalAlpha=1}
+ // haze line at the true horizon
+ // peaks
+ const vis=pvVis(),inV=vis.map(q=>({q,x:X(q.az),y:Y(q.ang)})).filter(o=>o.x>-20&&o.x<W+20);PV.hits=[];
+ const rows=[...Array(ROWS)].map(()=>[]),order=inV.slice().sort((a,b)=>(b.q===PV.sel)-(a.q===PV.sel)||a.q.p.t-b.q.p.t||b.q.p.e-a.q.p.e),lab=[];
+ order.forEach(o=>{const p=o.q.p;c.font='600 13px Inter,sans-serif';const nm=short(p.n),w1=c.measureText(nm).width;c.font='500 11px Inter,sans-serif';const sub=`${fmt(p.e)} m · ${Math.round(o.q.dist/1000)} km`,w=Math.max(w1,c.measureText(sub).width)+14;
+  const lx=Math.max(w/2+4,Math.min(W-w/2-4,o.x));
+  for(let r=ROWS-1;r>=0;r--){if(o.y<10+r*RH+RH)continue;if(rows[r].every(s=>lx+w/2+6<s[0]||lx-w/2-6>s[1])){rows[r].push([lx-w/2,lx+w/2]);lab.push({o,r,lx,w,nm,sub});return}}});
+ // leader lines first, then markers, then labels
+ lab.forEach(l=>{const ly=10+l.r*RH+RH-4;c.strokeStyle=l.o.q===PV.sel?'rgba(255,138,101,.9)':'rgba(255,255,255,.28)';c.lineWidth=1;c.beginPath();c.moveTo(l.lx,ly);c.lineTo(l.o.x,Math.max(ly,l.o.y-7));c.stroke()});
+ inV.forEach(o=>{const p=o.q.p,isS=o.q===PV.sel,s=Math.max(3.5,Math.min(7,3+(p.e-3000)/1100));
+  if(isS){c.beginPath();c.arc(o.x,o.y,s+8,0,7);c.strokeStyle='rgba(255,138,101,.95)';c.lineWidth=2;c.stroke()}
+  c.beginPath();c.moveTo(o.x,o.y-s);c.lineTo(o.x+s*.95,o.y+s*.65);c.lineTo(o.x-s*.95,o.y+s*.65);c.closePath();c.fillStyle=p.t===1?'#ff8a65':'#e8eef4';c.fill();c.lineWidth=1.2;c.strokeStyle='#0d0e10';c.stroke();
+  PV.hits.push({q:o.q,x:o.x,y:o.y,r:16})});
+ lab.forEach(l=>{const y0=10+l.r*RH,p=l.o.q.p,isS=l.o.q===PV.sel;
+  c.fillStyle=isS?'rgba(58,32,26,.95)':'rgba(13,14,18,.72)';c.beginPath();c.roundRect(l.lx-l.w/2,y0,l.w,RH-6,9);c.fill();if(isS){c.strokeStyle='#ff8a65';c.lineWidth=1;c.stroke()}
+  c.textAlign='center';c.textBaseline='alphabetic';c.font='600 13px Inter,sans-serif';c.fillStyle=p.t===1?'#ffb59c':'#eceef1';c.fillText(l.nm,l.lx,y0+15);c.font='500 11px Inter,sans-serif';c.fillStyle='#a9b0ba';c.fillText(l.sub,l.lx,y0+28);
+  PV.hits.push({q:l.o.q,rect:[l.lx-l.w/2,y0,l.w,RH-6]})});
+ // compass strip
+ if(cc){const CW=cc.parentElement.clientWidth,CH=cc.parentElement.clientHeight;if(cc.width!==Math.round(CW*dpr)){cc.width=CW*dpr;cc.height=CH*dpr;cc.style.width=CW+'px';cc.style.height=CH+'px'}
+  const k=cc.getContext('2d');k.setTransform(dpr,0,0,dpr,0,0);k.clearRect(0,0,CW,CH);const csx=CW/PV.fov,NAMES={0:'N',45:'NE',90:'E',135:'SE',180:'S',225:'SW',270:'W',315:'NW'};
+  const a0=Math.floor((PV.hd-PV.fov/2)/5)*5;for(let a=a0;a<=PV.hd+PV.fov/2+5;a+=5){const x=CW/2+pvWrap(a-PV.hd)*csx,n=((a%360)+360)%360,big=n%45===0,mid=n%15===0;
+   k.strokeStyle=big?'#eceef1':mid?'#7d848e':'#4a4f58';k.lineWidth=big?1.6:1;k.beginPath();k.moveTo(x,CH-4);k.lineTo(x,CH-(big?14:mid?10:6));k.stroke();
+   if(big){k.font='700 13px Inter,sans-serif';k.textAlign='center';k.fillStyle=n===0?'#ff8a65':'#eceef1';k.fillText(NAMES[n],x,CH-19)}else if(mid&&csx*15>34){k.font='500 10px Inter,sans-serif';k.textAlign='center';k.fillStyle='#7d848e';k.fillText(n+'°',x,CH-19)}}
+  vis.forEach(q=>{if(q.p.t!==1)return;const x=CW/2+pvWrap(q.az-PV.hd)*csx;if(x<0||x>CW)return;k.fillStyle='#ff8a65';k.beginPath();k.arc(x,CH-2,2,0,7);k.fill()});
+  const hd=Math.round(PV.hd)%360;$('pvhd').textContent=`${pvCard(hd)} ${hd}°`}
+}
+const pvCard=a=>['N','NNE','NE','ENE','E','ESE','SE','SSE','S','SSW','SW','WSW','W','WNW','NW','NNW'][Math.round(((a%360)+360)%360/22.5)%16];
+function pvSelect(q){PV.sel=q;const card=$('pvcard');if(!q){card.hidden=true;$('pv').classList.remove('hassel');PV.dirty=true;return}
+ const p=q.p,dh=p.e-PV.d.e,az=Math.round(q.az)%360;
+ card.innerHTML=`<div class="pvci"><small>${p.t===1?'Icon · ':''}${esc(p.c)} · ${Math.abs(dh)<15?'about your height':dh>0?`${fmt(dh)} m higher than you`:`${fmt(-dh)} m below you`}</small><b>${esc(short(p.n))}</b><span>${fmt(p.e)} m · ${Math.round(q.dist/1000)} km · ${pvCard(az)} ${az}°</span></div><button class="pvcx" data-pv="unsel" aria-label="Clear">${ic('x')}</button>
+  <div class="pvca"><button class="btn sm pri" data-pv="open">Details</button><button class="btn sm" data-pv="from">${ic('earth')}Look from there</button></div>`;
+ card.hidden=false;$('pv').classList.add('hassel');PV.anim={t0:performance.now(),from:PV.hd,by:pvWrap(q.az-PV.hd)};PV.vel=0;PV.comp&&pvCompassOff();PV.dirty=true}
+function pvEvents(cv){const ptr=new Map();let down=null,pinch=null;
+ cv.onpointerdown=e=>{cv.setPointerCapture(e.pointerId);ptr.set(e.pointerId,{x:e.clientX,y:e.clientY});PV.anim=null;PV.vel=0;PV.drag=true;
+  if(ptr.size===1)down={x:e.clientX,y:e.clientY,t:performance.now(),lx:e.clientX,lt:performance.now(),moved:false};
+  if(ptr.size===2){const [a,b]=[...ptr.values()];pinch={d:Math.hypot(a.x-b.x,a.y-b.y),f:PV.fov}}};
+ cv.onpointermove=e=>{if(!ptr.has(e.pointerId))return;ptr.set(e.pointerId,{x:e.clientX,y:e.clientY});
+  if(pinch&&ptr.size===2){const [a,b]=[...ptr.values()],dd=Math.hypot(a.x-b.x,a.y-b.y);PV.fov=Math.max(12,Math.min(120,pinch.f*pinch.d/Math.max(20,dd)));PV.dirty=true;if(down)down.moved=true;return}
+  if(!down)return;const dx=e.clientX-down.lx,now=performance.now();if(Math.abs(e.clientX-down.x)>6||Math.abs(e.clientY-down.y)>6)down.moved=true;
+  if(down.moved){if(PV.comp)pvCompassOff();const sx=cv.clientWidth/PV.fov;PV.hd=(PV.hd-dx/sx+360)%360;PV.vel=-dx/sx/Math.max(8,now-down.lt)*16;PV.dirty=true}down.lx=e.clientX;down.lt=now};
+ const up=e=>{ptr.delete(e.pointerId);if(ptr.size<2)pinch=null;if(ptr.size)return;PV.drag=false;
+  if(down&&!down.moved&&performance.now()-down.t<400){const r=cv.getBoundingClientRect(),x=e.clientX-r.left,y=e.clientY-r.top;let best=null,bd=1e9;
+   (PV.hits||[]).forEach(h=>{if(h.rect){const [rx,ry,rw,rh]=h.rect;if(x>=rx&&x<=rx+rw&&y>=ry&&y<=ry+rh){best=h;bd=-1}}else{const dd=Math.hypot(h.x-x,h.y-y);if(dd<h.r&&dd<bd){best=h;bd=dd}}});
+   PV.vel=0;pvSelect(best?best.q:null)}down=null};
+ cv.onpointerup=up;cv.onpointercancel=up;
+ cv.onwheel=e=>{e.preventDefault();if(e.ctrlKey||Math.abs(e.deltaY)>Math.abs(e.deltaX))PV.fov=Math.max(12,Math.min(120,PV.fov*Math.exp(e.deltaY*.0015)));else PV.hd=(PV.hd+e.deltaX*PV.fov/cv.clientWidth+360)%360;PV.dirty=true};
+ const dlg=$('pv');
+ dlg.onclick=e=>{const b=e.target.closest('[data-pv],[data-m],[data-k]');if(!b)return;
+  if(b.dataset.m){PV.mode=b.dataset.m;$('pvm').querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x===b));if(PV.sel&&!pvVis().includes(PV.sel))pvSelect(null);pvInfo();PV.dirty=true;return}
+  if(b.dataset.k){PV.km=+b.dataset.k;$('pvk').querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x===b));if(PV.sel&&!pvVis().includes(PV.sel))pvSelect(null);pvInfo();PV.dirty=true;return}
+  const a=b.dataset.pv;if(a==='close')pvClose();else if(a==='unsel')pvSelect(null);else if(a==='open'){const id=PV.sel.p.id;pvClose();openD(id)}else if(a==='from'){const p=PV.sel.p;panoSheet(p)}else if(a==='compass'){PV.comp?pvCompassOff():pvCompassOn()}};
+ dlg.oncancel=e=>{e.preventDefault();pvClose()};
+ if(!PV.rs){PV.rs=1;addEventListener('resize',()=>{PV.dirty=true})}}
+function pvInfo(){const v=pvVis();$('pvs').textContent=`${fmt(PV.d.e)} m · ${v.length} ${v.length===1?'peak':'peaks'} in sight`}
+function pvOri(e){let h=null;if(typeof e.webkitCompassHeading==='number')h=e.webkitCompassHeading;else if(e.absolute&&e.alpha!=null)h=360-e.alpha;if(h==null)return;
+ const so=(screen.orientation&&screen.orientation.angle)||window.orientation||0;PV.tgt=((h+so)%360+360)%360;PV.gotOri=true}
+async function pvCompassOn(){try{if(typeof DeviceOrientationEvent!=='undefined'&&typeof DeviceOrientationEvent.requestPermission==='function'){const r=await DeviceOrientationEvent.requestPermission();if(r!=='granted'){toast('Compass access was not allowed');return}}}catch(e){toast('Could not turn on the compass');return}
+ if(typeof DeviceOrientationEvent==='undefined'){toast('No compass on this device');return}
+ PV.comp=true;PV.gotOri=false;PV.vel=0;PV.anim=null;addEventListener('deviceorientationabsolute',pvOri,true);addEventListener('deviceorientation',pvOri,true);
+ const b=document.querySelector('[data-pv=compass]');if(b)b.setAttribute('aria-pressed','true');toast('Point your phone at the mountains');
+ setTimeout(()=>{if(PV.comp&&!PV.gotOri){pvCompassOff();toast('No compass reading on this device')}},2500)}
+function pvCompassOff(){if(!PV.comp)return;PV.comp=false;PV.tgt=null;removeEventListener('deviceorientationabsolute',pvOri,true);removeEventListener('deviceorientation',pvOri,true);const b=document.querySelector('[data-pv=compass]');if(b)b.setAttribute('aria-pressed','false')}
 
 /* ---------- 17 · photo story ---------- */
 function story(d){let ov=$('story');if(!ov){ov=document.createElement('div');ov.id='story';ov.className='story';document.body.appendChild(ov)}
