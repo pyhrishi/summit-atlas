@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
 <meta name="theme-color" content="#111214">
 <title>Summits</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -34,7 +34,7 @@ h1 em{color:var(--mute)}
 .stats b{display:block;font:400 30px/1 "Instrument Serif",serif}
 .stats span{font-size:12px;color:var(--dim)}
 .map{position:relative;height:min(74svh,760px);min-height:440px}
-.map canvas{position:absolute;inset:0;width:100%;height:100%;touch-action:none;cursor:grab}
+.map canvas{position:absolute;inset:0;width:100%;height:100%;touch-action:pan-y;cursor:grab}
 #ov{pointer-events:none}
 .r3{position:absolute;z-index:4;left:0;right:0;top:calc(env(safe-area-inset-top) + 172px);display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;padding:0 max(16px,4vw)}
 .r3::-webkit-scrollbar{display:none}
@@ -940,13 +940,13 @@ const maxD=()=>(GX1-GX0)*CO*1.4,minD=()=>(GX1-GX0)*CO*.06;
 glc.addEventListener('pointermove',e=>{const p=ptrs.get(e.pointerId);
  if(!p){const r=glc.getBoundingClientRect(),h=hit(e.clientX-r.left,e.clientY-r.top);glc.style.cursor=h?'pointer':'grab';const nh=h&&h.id||null;if(nh!==hover)hover=nh;tipAt(h,e.clientX-r.left,e.clientY-r.top);return}
  const dx=e.clientX-p.x,dy=e.clientY-p.y;p.x=e.clientX;p.y=e.clientY;if(down&&Math.hypot(e.clientX-down.x,e.clientY-down.y)>6)down.moved=true;
- if(ptrs.size===1&&!e.shiftKey){cam.az-=dx*.0055;cam.pol=Math.max(.32,Math.min(1.3,cam.pol-dy*.0045));swayBase=cam.az}
+ if(ptrs.size===1&&!e.shiftKey){cam.az-=dx*.0055;if(e.pointerType!=='touch')cam.pol=Math.max(.32,Math.min(1.3,cam.pol-dy*.0045));swayBase=cam.az}
  else if(ptrs.size===1&&e.shiftKey)pan(dx,dy);
  else if(ptrs.size===2&&pinch){const [a,b]=[...ptrs.values()],d=Math.hypot(a.x-b.x,a.y-b.y),m={x:(a.x+b.x)/2,y:(a.y+b.y)/2};cam.dist=Math.max(minD(),Math.min(maxD(),pinch.dist*pinch.d/d));pan(m.x-pinch.m.x,m.y-pinch.m.y);pinch.m=m}});
 const up=e=>{ptrs.delete(e.pointerId);if(ptrs.size<2)pinch=null;if(e.type==='pointerup'&&down&&!down.moved&&ptrs.size===0&&performance.now()-down.t<400){const r=glc.getBoundingClientRect(),h=hit(e.clientX-r.left,e.clientY-r.top);
   if(!h){if(sel){sel=null;$('peek').hidden=true}}else if(h.cl){buzz();fitTo(h.cl)}else{buzz();select(h.id,null,true)}}if(!ptrs.size)down=null};
 glc.addEventListener('pointerup',up);glc.addEventListener('pointercancel',up);
-glc.addEventListener('wheel',e=>{e.preventDefault();idle=false;anim=null;cam.dist=Math.max(minD(),Math.min(maxD(),cam.dist*Math.exp(e.deltaY*.0012)))},{passive:false});
+let wheelHint=0;glc.addEventListener('wheel',e=>{if(!(e.ctrlKey||e.metaKey)){if(Date.now()-wheelHint>8000&&Math.abs(e.deltaY)>30){wheelHint=Date.now();typeof toast==='function'&&toast(navigator.platform.includes('Mac')?'Hold ⌘ and scroll to zoom the map':'Hold Ctrl and scroll to zoom the map')}return}e.preventDefault();idle=false;anim=null;cam.dist=Math.max(minD(),Math.min(maxD(),cam.dist*Math.exp(e.deltaY*.0012)))},{passive:false});
 glc.addEventListener('contextmenu',e=>e.preventDefault());
 function pan(dx,dy){const k=cam.dist/H*1.1,ca=Math.cos(cam.az),sa=Math.sin(cam.az);cam.tx+=(-dx*ca-dy*sa*1.4)*k;cam.tz+=(dx*sa-dy*ca*1.4)*k}
 const hit=(x,y)=>{let best=null,bd=1e9;hits.forEach(h=>{const d=Math.hypot(h.x-x,h.y-y);if(d<h.r&&d<bd){bd=d;best=h}});return best};

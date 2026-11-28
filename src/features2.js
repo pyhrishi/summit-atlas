@@ -555,3 +555,15 @@ xHome();
  if(!el._s){el._s=1;el.addEventListener('click',e=>{const b=e.target.closest('[data-s]');if(!b)return;e.stopPropagation();const d=el._d||byId[cur];if(b.dataset.s==='chk'){checkSheet(d,null);return}if(b.dataset.s==='climb'){const on=climbToggle(d);b.setAttribute('aria-pressed',on);b.querySelector('span').textContent=on?'Summited ✓':'I summited it';buzz();return}shareSheet(d)},true)}}}
 {const _m=mine;mine=async function(){await _m();const dlg=$('ts2');if(!dlg)return;const L=ladderPlan();if(!L.steps.length)return;const sb=dlg.querySelector('.sb');if(!sb||sb.querySelector('.lsteps'))return;
  sb.insertAdjacentHTML('afterbegin',`<div class="lbl">${ic('crown')}Your next steps</div><div class="lmine">${ladderHTML(L)}</div>`);sb.querySelector('.lmine').addEventListener('click',e=>{const b=e.target.closest('[data-plan],[data-id],[data-lmore],[data-o] [data-v]');if(!b)return;e.stopPropagation();dlg.close();if(b.dataset.plan){const d=byId[b.dataset.plan];isTrek(d)?planSheet(d):openD(d.id)}else if(b.dataset.id)openD(b.dataset.id);else ladderSheet()},true)};$('bt').onclick=mine}
+
+/* ---------- scroll, sideways and zoom guards ---------- */
+{// page scroll must come back whenever no full-screen view is open
+ const OVER='.tmap.on,.story.on,.disc.on,dialog.pvw[open]';
+ const sync=()=>{if(!document.querySelector(OVER)&&document.body.style.overflow==='hidden')document.body.style.overflow=''};
+ document.addEventListener('close',()=>setTimeout(sync,40),true);document.addEventListener('click',()=>setTimeout(sync,250),true);
+ addEventListener('pageshow',sync);document.addEventListener('visibilitychange',sync);setInterval(sync,1500);
+ // stop the page itself from pinch- or double-tap-zooming (maps and panoramas handle their own pinch)
+ const noZoom=e=>e.preventDefault();['gesturestart','gesturechange','gestureend'].forEach(n=>document.addEventListener(n,noZoom,{passive:false}));
+ document.addEventListener('touchmove',e=>{if(e.scale!==undefined&&e.scale!==1)e.preventDefault()},{passive:false});
+ // if the page was ever left zoomed or shifted sideways, put it back
+ const fixX=()=>{if(window.scrollX)window.scrollTo(0,window.scrollY)};addEventListener('scroll',fixX,{passive:true});addEventListener('resize',fixX)}

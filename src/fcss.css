@@ -277,3 +277,9 @@ div.lsb{cursor:default}
 .camwarn[hidden]{display:none}
 .camb2{display:flex;gap:8px}.camb2 .btn{background:#16171bd9}.camb2 [aria-pressed=true]{border-color:var(--acc)}
 .ckq .tick{align-items:flex-start}.ckq .tick input{flex:none;width:22px;height:22px;margin:2px 0 0}
+
+/* no sideways page scroll, no page zoom; inputs at 16px so iPhone does not zoom on focus */
+html{overflow-x:hidden;overflow-x:clip;overscroll-behavior-x:none;touch-action:pan-x pan-y;-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body{overflow-x:hidden;overflow-x:clip;max-width:100%;overscroll-behavior-x:none}
+button,a,.chip,.card,.col,.xt{touch-action:manipulation}
+input,select,textarea{font-size:16px!important}
