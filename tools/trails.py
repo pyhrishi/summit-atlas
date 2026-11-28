@@ -98,6 +98,10 @@ def rdp(pts, eps):
     return [p for p, k in zip(pts, keep) if k]
 
 
+def r4(p):
+    return [round(p[0], 4), round(p[1], 4)]
+
+
 def r5(p):
     return [round(p[0], 5), round(p[1], 5)]
 
@@ -260,7 +264,7 @@ def phrases(stage):
     return out
 
 
-def match_stage(stage, pois, prev, maxkm=22):
+def match_stage(stage, pois, prev, maxkm=22, alt=None):
     best, bs = None, 0
     ph = phrases(stage)
     for idx, p in enumerate(ph):
@@ -282,6 +286,8 @@ def match_stage(stage, pois, prev, maxkm=22):
                 s += .02 * idx / max(1, len(ph))  # later phrases = where you sleep
                 s += {'place': .04, 'hut': .05, 'camp': .04, 'lake': .02, 'pass': .01}.get(po['t'], 0)
                 if prev and hav(prev, (po['lat'], po['lon'])) > maxkm:
+                    continue
+                if alt and '_h' in po and abs(po['_h'] - alt) > max(380, alt * .11):
                     continue
                 if s > bs:
                     best, bs = po, s
@@ -422,6 +428,20 @@ out center tags;'''
         pois.append(po)
 
     G = Graph(ways, nodes) if ways else None
+    dem = None
+    if not huge:
+        try:
+            dem = DEM(s, w, n, e)
+            res['dem'] = dem.save(f'{OUT}/{sl}.png')
+        except Exception as ex:
+            log('   DEM failed', ex)
+            dem = None
+    if dem:
+        for po in pois:
+            try:
+                po['_h'] = dem.at(po['lat'], po['lon'])
+            except Exception:
+                pass
 
     # 2) waypoints from the itinerary
     it = IT.get(name)
@@ -434,7 +454,7 @@ out center tags;'''
                 p = wps[-1]
                 wps.append({'n': p['n'], 'lat': p['lat'], 'lon': p['lon'], 'day': d, 'k': 'rest', 'sleep': sleep, 'm': p.get('m', 0), 'st': st[0]})
                 continue
-            po = match_stage(st[0], pois, prev)
+            po = match_stage(st[0], pois, prev, alt=sleep)
             if po:
                 wps.append({'n': po['n'], 'lat': po['lat'], 'lon': po['lon'], 'day': d, 'k': po['t'], 'sleep': sleep, 'm': 1, 'st': st[0]})
                 prev = (po['lat'], po['lon'])
@@ -485,15 +505,7 @@ out center tags;'''
     if len(route) < 2:
         route = list(anchors)
 
-    # 4) DEM, profile, day stats
-    dem = None
-    if not huge:
-        try:
-            dem = DEM(s, w, n, e)
-            res['dem'] = dem.save(f'{OUT}/{sl}.png')
-        except Exception as ex:
-            log('   DEM failed', ex)
-            dem = None
+    # 4) profile, day stats
     # resample route every ~100 m
     dense, cum = [route[0]], [0.0]
     for a, b in zip(route, route[1:]):
@@ -546,15 +558,28 @@ out center tags;'''
     res['wps'] = wps
     res['route'] = [r5(p) for p in rdp([list(p) for p in route], .00006)]
 
-    # 5) map layers
+    # 5) map layers (kept to a corridor around the route)
+    RG = {}
+    for p in dense[::4]:
+        RG.setdefault((int(p[0] * 40), int(p[1] * 40)), []).append(p)
+
+    def nearR(line, km):
+        for q in line[::max(1, len(line) // 12)] + [line[-1]]:
+            gy, gx = int(q[0] * 40), int(q[1] * 40)
+            for dy in (-2, -1, 0, 1, 2):
+                for dx in (-2, -1, 0, 1, 2):
+                    for p in RG.get((gy + dy, gx + dx), ()):
+                        if hav(p, q) < km:
+                            return True
+        return False
     if not huge:
         paths = {'p': [], 't': [], 'r': []}
         for wy in ways:
             hw_ = wy['tags'].get('highway')
             c = 'p' if hw_ in ('path', 'footway', 'bridleway', 'steps') else 't' if hw_ == 'track' else 'r'
             line = [nodes[i] for i in wy['nodes'] if i in nodes]
-            if len(line) > 1:
-                paths[c].append([r5(p) for p in rdp([list(p) for p in line], .00005)])
+            if len(line) > 1 and nearR(line, 2.5 if c == 'p' else 1.5):
+                paths[c].append([r4(p) for p in rdp([list(p) for p in line], .00008)])
         res['paths'] = paths
         q = f'''[out:json][timeout:240][maxsize:300000000];
 (way["natural"="glacier"]({bb});relation["natural"="glacier"]({bb});way["natural"="water"]({bb});relation["natural"="water"]({bb});way["waterway"~"^(river|stream)$"]({bb}););
@@ -574,7 +599,9 @@ out geom qt;'''
                 for g in geoms:
                     if len(g) < 2:
                         continue
-                    g = [r5(p) for p in rdp([list(p) for p in g], .00006)]
+                    if not nearR(g, 6 if tg.get('natural') == 'glacier' else 4):
+                        continue
+                    g = [r4(p) for p in rdp([list(p) for p in g], .0001)]
                     if tg.get('waterway'):
                         rv.append(g)
                     elif tg.get('natural') == 'glacier':
@@ -615,6 +642,7 @@ out center tags;'''
 
     for po in pois:
         po.pop('_nn', None)
+        po.pop('_h', None)
     # keep the useful POIs only (not every hamlet in a big bbox)
     near = lambda po: min(hav((po['lat'], po['lon']), p) for p in dense[::5] or dense)
     keep = []
