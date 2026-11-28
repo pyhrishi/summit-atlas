@@ -284,7 +284,7 @@ def match_stage(stage, pois, prev, maxkm=22, alt=None):
                 if s < .82:
                     continue
                 s += .02 * idx / max(1, len(ph))  # later phrases = where you sleep
-                s += {'place': .04, 'hut': .05, 'camp': .04, 'lake': .02, 'pass': .01}.get(po['t'], 0)
+                s += {'place': .06, 'hut': .03, 'camp': .04, 'lake': .02, 'pass': .01}.get(po['t'], 0)
                 if prev and hav(prev, (po['lat'], po['lon'])) > maxkm:
                     continue
                 if alt and '_h' in po and abs(po['_h'] - alt) > max(380, alt * .11):
