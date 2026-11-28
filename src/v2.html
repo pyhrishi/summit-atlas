@@ -469,6 +469,14 @@ h1 em{color:var(--mute)}
 .ig a{display:flex;align-items:center;gap:6px;font-size:13px;color:var(--ink);text-decoration:none;background:var(--s2);border:1px solid var(--line);border-radius:20px;padding:0 12px;min-height:36px}
 .ig a:hover{border-color:#4a4f58;background:var(--s3)}
 .ig a.g{color:var(--mute)}.ig svg.i{width:15px;height:15px}
+
+/* hard refresh button (same as 15,000 Places) */
+.top{padding-right:calc(max(16px,4vw) + 54px)}
+.refresh-btn{position:absolute;top:calc(18px + env(safe-area-inset-top));right:max(16px,4vw);width:42px;height:42px;flex:none;border:1px solid var(--line);border-radius:14px;background:var(--s2);color:var(--mute);display:grid;place-items:center;cursor:pointer;transition:background .15s,border-color .15s,color .15s}
+.refresh-btn:hover{background:var(--s3);border-color:#4a4f58;color:var(--ink)}.refresh-btn:active{transform:scale(.94)}
+.refresh-btn svg.i{width:19px;height:19px}
+.refresh-btn.spin svg{animation:rspin .8s linear infinite}@keyframes rspin{to{transform:rotate(360deg)}}
+@media(max-width:640px){.top{padding-right:max(16px,4vw)}.refresh-btn{top:calc(12px + env(safe-area-inset-top));width:36px;height:36px;border-radius:12px}.eyebrow{margin-bottom:18px}}
 </style>
 <meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><meta name="apple-mobile-web-app-title" content="Summits">
 <link rel="apple-touch-icon" href="apple-touch-icon.png?v=2"><link rel="icon" type="image/png" href="icon-192.png?v=2"><link rel="manifest" href="manifest.json?v=2">
@@ -512,6 +520,7 @@ h1 em{color:var(--mute)}
 
 <section class="hero" id="hero">
  <header class="top">
+  <button class="refresh-btn" id="hardRefresh" type="button" aria-label="Clear app cache and refresh" title="Clear app cache and refresh"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 7v5h-5M4 17v-5h5"/><path d="M5.6 9A7 7 0 0 1 18 6.5L20 12M4 12l2 5.5A7 7 0 0 0 18.4 15"/></svg></button>
   <div class="brand"><span class="eyebrow">An atlas of peaks &amp; treks</span><h1>Summits <em>of the world</em></h1></div>
   <div class="stats" id="stats"></div>
  </header>
@@ -677,7 +686,20 @@ let F=[];
 let pass=p=>(!st.k||p.kind===st.k)&&(!st.t||p.t===st.t)&&(!st.h||HB.find(h=>h[0]===st.h)[2](p.e))&&(!st.d||(p.kind==='trek'&&p.dif===st.d))&&(!st.r||p.g===st.r)&&(st.m<0||(p.kind==='trek'&&(p.mo>>st.m)&1))&&(!st.col||colSet[st.col].has(p))&&(!st.l||marks[p.id]===st.l)&&(!st.q||p.s_.includes(st.q));
 function apply(scroll){F=P.filter(pass);renderList();head();dock();drawMap();if(ready)renderChips();if(scroll)setTimeout(()=>$('lt').scrollIntoView({behavior:'smooth',block:'start'}),60)}
 {const top1=P.filter(p=>p.kind==='peak').reduce((a,b)=>b.e>a.e?b:a),ctry=new Set(P.flatMap(p=>String(p.c||'').split(/\s*[\/,&]\s*/)).filter(Boolean));
- $('stats').innerHTML=`<button data-sk="peak" aria-label="Show all peaks"><b>${fmt(DATA.peaks.length)}</b><span>peaks</span></button><button data-sk="trek" aria-label="Show all treks"><b>${fmt(DATA.treks.length)}</b><span>treks</span></button><div><b>${ctry.size}</b><span>countries</span></div><button data-id="${top1.id}" aria-label="Open ${esc(top1.n)}"><b>${fmt(top1.e)}</b><span>m, the top</span></button>`;
+ /* Full app refresh (as in the 15,000 Places app): clear the app's saved copy and service worker, keep your lists.
+   Offline-saved photos (summit-img) are kept: their files never change. */
+async function hardRefresh(){
+ const b=$('hardRefresh');if(b.disabled)return;b.disabled=true;b.setAttribute('aria-busy','true');b.classList.add('spin');
+ try{
+  if('serviceWorker' in navigator){const regs=await navigator.serviceWorker.getRegistrations();await Promise.all(regs.map(r=>r.unregister()))}
+  if('caches' in window){const names=await caches.keys();await Promise.all(names.filter(n=>n!=='summit-img').map(n=>caches.delete(n)))}
+ }catch(e){console.warn('App cache cleanup was incomplete:',e)}
+ try{await Promise.all(['index.html','texts.json','sw.js','manifest.json','three.min.js','topo.png'].map(f=>fetch(f,{cache:'reload'}).catch(()=>{})))}catch(e){}
+ const u=new URL(location.href);u.search='';u.searchParams.set('_fresh',Date.now().toString());
+ location.replace(u.href);
+}
+$('hardRefresh').addEventListener('click',hardRefresh);
+$('stats').innerHTML=`<button data-sk="peak" aria-label="Show all peaks"><b>${fmt(DATA.peaks.length)}</b><span>peaks</span></button><button data-sk="trek" aria-label="Show all treks"><b>${fmt(DATA.treks.length)}</b><span>treks</span></button><div><b>${ctry.size}</b><span>countries</span></div><button data-id="${top1.id}" aria-label="Open ${esc(top1.n)}"><b>${fmt(top1.e)}</b><span>m, the top</span></button>`;
  $('stats').onclick=e=>{const b=e.target.closest('button');if(!b)return;buzz();if(b.dataset.id){openD(b.dataset.id);return}st.k=st.k===b.dataset.sk?'':b.dataset.sk;apply(true)}}
 
 /* ---------- collections ---------- */
