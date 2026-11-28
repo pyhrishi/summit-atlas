@@ -6,7 +6,8 @@
 <meta name="theme-color" content="#111214">
 <title>Summits</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
+<link rel="preload" href="texts.json?v=__V__" as="fetch" crossorigin>
 <style>
 /* VOICE an expedition atlas read by headlamp: quiet, exact, a little awed
    IDEA a shaded-relief chart of the high Asia ranges, then the same peaks drawn side by side at dusk
@@ -286,6 +287,10 @@ dialog::backdrop{background:#07080acc;backdrop-filter:blur(4px)}
 }
 @media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
 __FCSS__
+.cic.ph{overflow:hidden;padding:0}.cic.ph img{width:100%;height:100%;object-fit:cover;display:block}
+.pc img.lq{filter:blur(6px);transform:scale(1.04)}.pc img.hq{opacity:0;transition:opacity .25s}.pc img.hq.on{opacity:1}
+.reg .grid .card{content-visibility:auto;contain-intrinsic-size:auto 96px}
+.more{display:block;width:100%;min-height:46px;margin:10px 0 4px;border-radius:14px;border:1px solid var(--line);background:var(--s2);color:var(--ink);font:600 14px Inter,sans-serif;cursor:pointer}
 </style>
 <meta name="apple-mobile-web-app-capable" content="yes"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="black-translucent"><meta name="apple-mobile-web-app-title" content="Summits">
 <link rel="apple-touch-icon" href="apple-touch-icon.png?v=2"><link rel="icon" type="image/png" href="icon-192.png?v=2"><link rel="manifest" href="manifest.json?v=2">
@@ -416,11 +421,10 @@ __FCSS__
  </div>
 </dialog>
 
-<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
 <script>
 {
 const LANDW=(__LANDW__).geometry;
-const TOPO_PNG='__TOPO__';
+const TOPO_PNG='topo.png';
 const DATA=__DATA__;
 const $=id=>document.getElementById(id);
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -544,13 +548,14 @@ const dotsH=n=>`<span class="dots" aria-label="Difficulty ${n} of 5">${[1,2,3,4,
 function cardH(p){
  const mk=marks[p.id],stH=mk?`<span class="st"><span class="${mk}">${ic(mk==='w'?'heart':'check')}</span></span>`:'';
  const meta=p.kind==='peak'?`<span><b>${fmt(p.e)} m</b></span><span>${esc(p.c)}</span>`:`<span><b>${p.days} days</b></span><span>${p.km} km</span><span>to ${fmt(p.e)} m</span>${dotsH(p.dif)}`;
- if(p.t===1)return `<button class="card tI" data-id="${p.id}"><div class="art">${p.kind==='peak'?peakArt(p,600,150,{k:'c',cx:.8}):trekArt(p,600,150)}</div><div class="body"><div class="t"><span>${esc(p.n)}</span>${stH||`<span class="badge bI">Icon</span>`}</div><div class="h">${esc(p.d)}</div><div class="meta">${meta}</div></div></button>`;
- return `<button class="card ${p.t===3?'tH':''}" data-id="${p.id}">${cicH(p)}<div><div class="t"><span>${esc(p.n)}</span>${stH}</div><div class="h">${esc(p.d)}</div><div class="meta">${meta}</div></div></button>`;
+ if(p.t===1)return `<button class="card tI" data-id="${p.id}"><div class="art${p.pk?' ph':''}">${p.pk?`<img src="${PHS(p)}" alt="" loading="lazy" decoding="async">`:p.kind==='peak'?peakArt(p,600,150,{k:'c',cx:.8}):trekArt(p,600,150)}</div><div class="body"><div class="t"><span>${esc(p.n)}</span>${stH||`<span class="badge bI">Icon</span>`}</div><div class="h">${esc(p.d)}</div><div class="meta">${meta}</div></div></button>`;
+ return `<button class="card ${p.t===3?'tH':''}" data-id="${p.id}">${p.pk?`<span class="cic ph" style="--tc:${TC[p.kind]}"><img src="${PHS(p)}" alt="" loading="lazy" decoding="async"></span>`:cicH(p)}<div><div class="t"><span>${esc(p.n)}</span>${stH}</div><div class="h">${esc(p.d)}</div><div class="meta">${meta}</div></div></button>`;
 }
 const dBl=p=>p._bl??(p._bl=gc0([12.9716,77.5946],[p.lat,p.lon]));
 function tools(){const q=[['','All'],['peak','Peaks'],['trek','Treks']],s=[['rank','Best first'],['height','Highest'],['near','Nearest to Bengaluru'],['az','A–Z']];
  $('ltools').innerHTML=q.map(([k,l])=>`<button class="chip" data-qk="${k}" aria-pressed="${st.k===k}">${l}</button>`).join('')+`<button class="chip" data-qt="1" aria-pressed="${st.t===1}">Icons only</button><span class="sep"></span><span class="lab">Sort</span>`+s.map(([k,l])=>`<button class="chip" data-so="${k}" aria-pressed="${sortBy===k}">${l}</button>`).join('')}
 $('ltools').onclick=e=>{const b=e.target.closest('button');if(!b)return;if(b.dataset.qk!==undefined)st.k=b.dataset.qk;else if(b.dataset.qt)st.t=st.t===1?0:1;else if(b.dataset.so)sortBy=b.dataset.so;apply()};
+const CAP=24,OPEN=new Set();
 function renderList(){
  if(!F.length){$('list').innerHTML=`<div class="empty"><b>Nothing matches</b>Try removing a filter.<button id="clr">Clear all filters</button></div>`;$('clr').onclick=clearAll;return}
  setTimeout(watchCards,50);
@@ -558,9 +563,9 @@ function renderList(){
  const SO={rank:(x,y)=>x.t-y.t||y.e-x.e,height:(x,y)=>y.e-x.e,near:(x,y)=>dBl(x)-dBl(y),az:(x,y)=>x.n.localeCompare(y.n)};
  if(sortBy==='near'){const a=F.slice().sort(SO.near).slice(0,120);$('list').innerHTML=`<section class="reg"><h3>Closest to Bengaluru <small>${a.length} nearest of ${F.length}</small></h3><div class="grid">${a.map(cardH).join('')}</div></section>`;return}
  $('list').innerHTML=REG.map(r=>{const a=F.filter(p=>p.g===r);if(!a.length)return'';a.sort(SO[sortBy]);
-  return `<section class="reg"><h3>${esc(r)} <small>${a.length}</small>${a.some(in3d)?`<button data-fit="${esc(r)}">${ic('pin')}In 3D</button>`:''}</h3><div class="grid">${a.map(cardH).join('')}</div></section>`}).join('');
+  const cap=OPEN.has(r)||F.length<=60?a.length:CAP;return `<section class="reg"><h3>${esc(r)} <small>${a.length}</small>${a.some(in3d)?`<button data-fit="${esc(r)}">${ic('pin')}In 3D</button>`:''}</h3><div class="grid">${a.slice(0,cap).map(cardH).join('')}</div>${a.length>cap?`<button class="more" data-more="${esc(r)}">Show all ${a.length} in ${esc(r)}</button>`:''}</section>`}).join('');
 }
-$('list').onclick=e=>{const f=e.target.closest('[data-fit]');if(f){fitTo(F.filter(p=>p.g===f.dataset.fit&&in3d(p)));$('hero').scrollIntoView({behavior:'smooth'});return}const c=e.target.closest('.card');if(c)openD(c.dataset.id)};
+$('list').onclick=e=>{const mo=e.target.closest('[data-more]');if(mo){OPEN.add(mo.dataset.more);const y=scrollY;renderList();scrollTo(0,y);return}const f=e.target.closest('[data-fit]');if(f){fitTo(F.filter(p=>p.g===f.dataset.fit&&in3d(p)));$('hero').scrollIntoView({behavior:'smooth'});return}const c=e.target.closest('.card');if(c)openD(c.dataset.id)};
 function clearAll(){Object.assign(st,{q:'',k:'',t:0,h:'',d:0,r:'',m:-1,col:'',l:''});$('q').value='';apply()}
 
 /* ---------- 3D relief model (three.js): one model per world region ---------- */
@@ -607,9 +612,10 @@ function buildMesh(){
  terrain=new THREE.Mesh(g,new THREE.MeshStandardMaterial({vertexColors:true,roughness:.92,metalness:0}));scene.add(terrain);
 }
 async function init3d(){
+ if(!window.THREE)await new Promise(r=>{const s=document.createElement('script');s.src='three.min.js';s.onload=s.onerror=r;document.head.appendChild(s)});
  if(!window.THREE){glc.replaceWith(Object.assign(document.createElement('p'),{textContent:'3D view could not load.',style:'padding:40px;color:#9aa1ab'}));return}
  await loadTopo();
- renderer=new THREE.WebGLRenderer({canvas:glc,antialias:true,alpha:true});renderer.setPixelRatio(Math.min(2,devicePixelRatio||1));
+ renderer=new THREE.WebGLRenderer({canvas:glc,antialias:true,alpha:true});renderer.setPixelRatio(Math.min(innerWidth<700?1.5:1.75,devicePixelRatio||1));
  scene=new THREE.Scene();scene.fog=new THREE.Fog(0x0e0e13,30,90);
  camera=new THREE.PerspectiveCamera(36,1,.1,900);
  const sun=SUN=new THREE.DirectionalLight(0xffc0a0,3);sun.position.set(-22,9,-6);scene.add(sun);
@@ -629,7 +635,7 @@ function placeCam(){const sp=Math.sin(cam.pol);camera.position.set(cam.tx+cam.di
 const ease=t=>t<.5?4*t*t*t:1-Math.pow(-2*t+2,3)/2;
 function flyTo(to,ms=950){anim={from:{...cam},to:{...cam,...to},t:performance.now(),ms};idle=false}
 let visible=true;new IntersectionObserver(e=>{visible=e[0].isIntersecting}).observe(mw);
-function loop(now){requestAnimationFrame(loop);if(!visible||!ready)return;now=now||performance.now();
+function loop(now){requestAnimationFrame(loop);if(!visible||!ready||document.hidden||document.querySelector('dialog[open],.disc.on,.story.on'))return;now=now||performance.now();
  if(anim){const p=Math.min(1,(now-anim.t)/anim.ms),e=ease(p);for(const k of ['tx','ty','tz','dist','az','pol'])cam[k]=anim.from[k]+(anim.to[k]-anim.from[k])*e;if(p>=1)anim=null}
  else if(idle&&!matchMedia('(prefers-reduced-motion: reduce)').matches){cam.az=swayBase+Math.sin((now-t0)/9000)*.32}
  placeCam();renderer.render(scene,camera);drawMap()}
@@ -713,7 +719,7 @@ $('zr').onclick=()=>{swayBase=0;flyTo(home,900);setTimeout(()=>{idle=true;t0=per
 $('zt').onclick=()=>{const top=cam.pol<.6;flyTo({pol:top?home.pol:.38},700)};
 function select(id,label,fly){sel=id;const d=byId[id],pk=$('peek');
  pk.innerHTML=`<span class="th">${d.kind==='peak'?peakArt(d,60,60,{k:'p',cx:.5}):trekArt(d,60,60)}</span><span><small>${esc(label||(d.kind==='peak'?'Peak':'Trek')+' · '+TIER[d.t])}</small><b>${esc(short(d.n))}</b><span class="m">${d.kind==='peak'?fmt(d.e)+' m · '+esc(d.r):d.days+' days · '+d.km+' km · to '+fmt(d.e)+' m'}</span></span><span class="go" aria-hidden="true">${ic('right')}</span><span class="px" role="button" tabindex="0" aria-label="Dismiss">${ic('x')}</span>`;
- wiki(d,info=>{if(sel===id&&info&&info.i){const th=pk.querySelector('.th');if(th)th.innerHTML=`<img src="${esc(info.i)}" alt="">`}});
+ if(d.pk)pk.querySelector('.th').innerHTML=`<img src="${PHS(d)}" alt="">`;else wiki(d,info=>{if(sel===id&&info&&info.i){const th=pk.querySelector('.th');if(th)th.innerHTML=`<img src="${esc(info.i)}" alt="">`}});
  pk.hidden=false;pk.style.animation='none';void pk.offsetWidth;pk.style.animation='';pk.setAttribute('aria-label',`Open ${d.n}`);
  const rg=regionOf(d);if(fly&&rg){const go=()=>{const lon=d.kind==='trek'?d.pts[0][1]:d.lon,lat=d.kind==='trek'?d.pts[0][0]:d.lat,wu=(GX1-GX0)*CO;flyTo({tx:(lon-LON0)*CO,tz:LAT0-lat+wu*.012,ty:hAt(lon,lat)/111000*EX*.7,dist:Math.min(cam.dist,wu*(d.kind==='trek'?.24:.19)),pol:Math.min(cam.pol,1.05)},1100)};switchRegion(rg,go)}}
 $('peek').onclick=e=>{if(e.target.closest('.px')){sel=null;$('peek').hidden=true;return}openD(sel)};
@@ -756,9 +762,13 @@ const WK={};let wkOff=false;try{Object.assign(WK,JSON.parse(localStorage.getItem
 const wkSave=()=>{try{localStorage.setItem('summits-wk2',JSON.stringify(WK))}catch(e){}};
 const keyOf=p=>p.q||p.w||'';
 let wq=new Map(),wt=null;
+const PH=p=>`ph/${p.pid}.webp`,PHS=p=>`ph/s/${p.pid}.webp`;
+const TXP=fetch('texts.json?v='+DATA.v).then(r=>r.json()).then(j=>{const np=DATA.peaks.length;j.peaks.forEach((x,i)=>{if(x)P[i].x=x});j.treks.forEach((x,i)=>{if(x)P[np+i].x=x})}).catch(()=>{});
+const warm=new Set();function prefetch(p){if(!p||!p.pk||warm.has(p.id))return;warm.add(p.id);const im=new Image();im.decoding='async';im.src=PH(p)}
+function packURL(p){return Promise.resolve(PH(p))}
 const PKS={},PURL={};
-function packURL(p){if(PURL[p.pid])return Promise.resolve(PURL[p.pid]);const [n,o,l]=p.pk;PKS[n]=PKS[n]||fetch(`packs/pack-${n}.jpg?v=${DATA.v}`).then(r=>{if(!r.ok)throw 0;return r.arrayBuffer()});return PKS[n].then(b=>PURL[p.pid]=URL.createObjectURL(new Blob([b.slice(o,o+l)],{type:'image/jpeg'})))}
-function wiki(p,cb){if(p.x||p.pk){const base={t:p.w,x:p.x||'',i:'',I:''};if(p.pk){packURL(p).then(u=>cb&&cb({...base,i:u})).catch(()=>cb&&cb(base));return}if(wkOff){cb&&cb(base);return}return liveWiki(p,info=>cb&&cb(info?{...info,x:base.x||info.x}:base))}return liveWiki(p,cb)}
+function packURL_old(p){if(PURL[p.pid])return Promise.resolve(PURL[p.pid]);const [n,o,l]=p.pk;PKS[n]=PKS[n]||fetch(`packs/pack-${n}.jpg?v=${DATA.v}`).then(r=>{if(!r.ok)throw 0;return r.arrayBuffer()});return PKS[n].then(b=>PURL[p.pid]=URL.createObjectURL(new Blob([b.slice(o,o+l)],{type:'image/jpeg'})))}
+function wiki(p,cb){if(p.hx&&!p.x)return TXP.then(()=>{p.hx=0;wiki(p,cb)});if(p.pk){cb&&cb({t:p.w,x:p.x||'',i:PH(p),s:PHS(p),I:''});return}if(p.x){const base={t:p.w,x:p.x||'',i:'',I:''};if(p.pk){packURL(p).then(u=>cb&&cb({...base,i:u})).catch(()=>cb&&cb(base));return}if(wkOff){cb&&cb(base);return}return liveWiki(p,info=>cb&&cb(info?{...info,x:base.x||info.x}:base))}return liveWiki(p,cb)}
 function liveWiki(p,cb){const k=keyOf(p);if(!k||(!p.q&&!p.w)){cb&&cb(null);return}if(k in WK){cb&&cb(WK[k]);return}if(wkOff){cb&&cb(null);return}
  if(!wq.has(k))wq.set(k,{p,cbs:[]});if(cb)wq.get(k).cbs.push(cb);clearTimeout(wt);wt=setTimeout(flushWiki,120)}
 const getJ=u=>fetch(u).then(r=>{if(!r.ok)throw 0;return r.json()});
@@ -773,8 +783,10 @@ async function flushWiki(){const jobs=[...wq.values()];wq=new Map();if(!jobs.len
   jobs.forEach(j=>{const k=keyOf(j.p);if(!(k in WK))WK[k]=null;j.cbs.forEach(cb=>cb(WK[k]))});wkSave();
  }catch(e){wkOff=true;jobs.forEach(j=>j.cbs.forEach(cb=>cb(null)))}}
 function paintCard(el,info){if(!info||!info.i)return;if(el.classList.contains('tI')){const a=el.querySelector('.art');if(a&&!a.classList.contains('ph')){a.innerHTML=`<img src="${esc(info.I&&info.I.length<400?info.i:info.i)}" alt="" loading="lazy">`;a.classList.add('ph')}}else{const c=el.querySelector('.cic');if(c&&!c.classList.contains('ph')){c.classList.add('ph');c.style.backgroundImage=`url("${encodeURI(info.i)}")`}}}
-const cardIO=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;cardIO.unobserve(e.target);const p=byId[e.target.dataset.id];wiki(p,info=>paintCard(e.target,info))}),{rootMargin:'300px'});
-function watchCards(){if(wkOff)return;document.querySelectorAll('#list .card').forEach(c=>cardIO.observe(c))}
+const cardIO=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;cardIO.unobserve(e.target);const p=byId[e.target.dataset.id];if(p.pk)return;wiki(p,info=>paintCard(e.target,info))}),{rootMargin:'300px'});
+const dwell=new IntersectionObserver(es=>es.forEach(e=>{const el=e.target;if(e.isIntersecting){el._dw=setTimeout(()=>{dwell.unobserve(el);prefetch(byId[el.dataset.id])},500)}else clearTimeout(el._dw)}),{rootMargin:'0px'});
+const saveData=navigator.connection&&(navigator.connection.saveData||/2g/.test(navigator.connection.effectiveType||''));
+function watchCards(){if(!saveData)document.querySelectorAll('#list .card').forEach(c=>{if(byId[c.dataset.id].pk)dwell.observe(c)});if(wkOff)return;document.querySelectorAll('#list .card').forEach(c=>cardIO.observe(c))}
 
 /* ---------- height ladder ---------- */
 const LADS=[['8k','8,000ers',()=>P.filter(p=>p.kind==='peak'&&p.e>=8000).sort((a,b)=>b.e-a.e),'All fourteen peaks above 8,000 m, ranked.'],['7k','Tallest 7,000ers',()=>P.filter(p=>p.kind==='peak'&&p.e<8000&&p.e>=7000).sort((a,b)=>b.e-a.e).slice(0,14),'The highest peaks just below the 8,000 m line.'],['tk','Highest treks',()=>P.filter(p=>p.kind==='trek').sort((a,b)=>b.e-a.e).slice(0,14),'Treks ranked by the highest point you walk to.']];
@@ -792,13 +804,14 @@ function gc0(a,b){const r=Math.PI/180,dl=(b[0]-a[0])*r,dn=(b[1]-a[1])*r,h=Math.s
 const gc=gc0;
 let cur=null;
 function openD(id,dir){const d=byId[id];cur=id;const dd=$('dd');
- $('dpc').innerHTML=d.kind==='peak'?peakArt(d,560,230,{k:'d',cx:.5}):trekArt(d,560,230);
+ $('dpc').innerHTML=d.pk?`<img class="lq" src="${PHS(d)}" alt=""><img class="hq" src="${PH(d)}" alt="${esc(d.n)}" fetchpriority="high" onload="this.classList.add('on')">`:d.kind==='peak'?peakArt(d,560,230,{k:'d',cx:.5}):trekArt(d,560,230);
  $('dic').style.setProperty('--tc',TC[d.kind]);$('dic').innerHTML=ic(d.kind==='peak'?'peak':'foot');
  $('dw').textContent=`${d.kind==='peak'?'Peak':'Trek'} · ${d.r} · ${TIER[d.t]}`;$('dn').textContent=d.n;
  $('del').innerHTML=`<b>${fmt(d.e)} m</b><span>${d.kind==='peak'?'summit':'highest point'} · ${fmt(d.e*3.28084)} ft</span>`;
  $('dhk').textContent=d.d;
- $('dwk').innerHTML=(d.q||d.w)&&!wkOff?'<div class="ln"></div><div class="ln"></div><div class="ln" style="width:60%"></div>':'';
- wiki(d,info=>{if(cur!==id)return;if(info&&info.x){$('dwk').innerHTML=`<p>${esc(info.x)}</p><div class="wf"><span>From Wikipedia${d.pf?` · <a href="https://commons.wikimedia.org/wiki/File:${encodeURIComponent(d.pf)}" target="_blank" rel="noopener" style="display:inline;font-weight:500;color:var(--mute)">photo</a>`:''}</span><a href="https://en.wikipedia.org/wiki/${encodeURIComponent(info.t.replace(/ /g,'_'))}" target="_blank" rel="noopener">Read more ${ic('right')}</a></div>`;$('lw').href=`https://en.wikipedia.org/wiki/${encodeURIComponent(info.t.replace(/ /g,'_'))}`}else $('dwk').innerHTML='';if(info&&(info.I||info.i))$('dpc').innerHTML=`<img src="${esc(info.i&&info.i.replace(/\/\d+px-/,'/1280px-')||info.I)}" alt="${esc(d.n)}" onerror="this.src='${esc(info.I||info.i)}'">`});
+ $('dwk').innerHTML=d.hx&&!d.x||(d.q||d.w)&&!wkOff&&!d.x&&!d.pk?'<div class="ln"></div><div class="ln"></div><div class="ln" style="width:60%"></div>':'';
+ $('dhk').hidden=false;
+ wiki(d,info=>{if(cur!==id)return;if(info&&info.x&&d.d&&info.x.startsWith(d.d.slice(0,30)))$('dhk').hidden=true;if(info&&info.x){$('dwk').innerHTML=`<p>${esc(info.x)}</p><div class="wf"><span>From Wikipedia${d.pf?` · <a href="https://commons.wikimedia.org/wiki/File:${encodeURIComponent(d.pf)}" target="_blank" rel="noopener" style="display:inline;font-weight:500;color:var(--mute)">photo</a>`:''}</span><a href="https://en.wikipedia.org/wiki/${encodeURIComponent(info.t.replace(/ /g,'_'))}" target="_blank" rel="noopener">Read more ${ic('right')}</a></div>`;$('lw').href=`https://en.wikipedia.org/wiki/${encodeURIComponent(info.t.replace(/ /g,'_'))}`}else $('dwk').innerHTML='';if(!d.pk&&info&&(info.I||info.i))$('dpc').innerHTML=`<img src="${esc(info.i&&info.i.replace(/\/\d+px-/,'/1280px-')||info.I)}" alt="${esc(d.n)}" onerror="this.src='${esc(info.I||info.i)}'">`});
  const km=Math.round(gc(BLR,[d.lat,d.lon])),fl=km/750+.6;
  const rows=d.kind==='peak'?[['Country',d.c],['Area',d.r],['Rank',TIER[d.t]],['From Bengaluru',fmt(km)+' km'],['Flight',`~${fl.toFixed(1)} h direct`],[d.ap?'Coordinates (approx.)':'Coordinates',`${d.lat.toFixed(2)}°, ${d.lon.toFixed(2)}°`]]
   :[['Duration',d.days+' days'],['Distance',d.km+' km'],['Difficulty',`${d.dif} of 5`],['Best months',d.m],['Country',d.c],['From Bengaluru',`${fmt(km)} km · ~${fl.toFixed(1)} h`]];
@@ -817,6 +830,7 @@ function openD(id,dir){const d=byId[id];cur=id;const dd=$('dd');
  const L=F.length?F:P,i=L.findIndex(p=>p.id===id);$('dpos').textContent=i>=0?`${i+1} of ${L.length}`:'';
  const b=$('dbody');b.classList.remove('sl','sr');if(dir){void b.offsetWidth;b.classList.add(dir>0?'sl':'sr')}
  featDetail(d);
+ {const L2=F.length?F:P,j=L2.findIndex(p=>p.id===id);if(j>=0)[L2[j+1],L2[j-1],L2[j+2]].forEach(prefetch)}
  if(!dd.open)dd.showModal();dd.scrollTop=0;
 }
 $('dlike').onclick=e=>{const b=e.target.closest('button');if(b)openD(b.dataset.id,1)};
@@ -880,10 +894,11 @@ document.addEventListener('click',e=>{if(!e.target.closest('.sug,.sbox'))sug.cla
 
 __FDATA__
 __FEATURES__
+{const w=e=>{const el=e.target.closest&&e.target.closest('[data-id]');if(el)prefetch(byId[el.dataset.id])};document.addEventListener('pointerover',w,{passive:true});document.addEventListener('touchstart',w,{passive:true})}
 apply();sky();ladder();
 {const ic1=P.filter(p=>p.kind==='peak'&&p.t===1&&regionOf(p)==='asia'),day=Math.floor(Date.now()/864e5);setTimeout(()=>select(ic1[day%ic1.length].id,'Peak of the day'),600)}
 addEventListener('resize',()=>{clearTimeout(window._sk);window._sk=setTimeout(sky,150)});
-setTimeout(init3d,30);
+Promise.race([TXP,new Promise(r=>setTimeout(r,900))]).then(()=>setTimeout(init3d,30));
 }
 </script>
 </body>
