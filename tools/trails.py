@@ -50,7 +50,7 @@ def overpass(q):
         for ep in OVER:
             try:
                 req = urllib.request.Request(ep, data=body, headers=UA)
-                with urllib.request.urlopen(req, timeout=300) as r:
+                with urllib.request.urlopen(req, timeout=200) as r:
                     j = json.loads(r.read())
                     if j.get('remark') and 'error' in j['remark'].lower():
                         raise RuntimeError(j['remark'][:200])
@@ -58,8 +58,8 @@ def overpass(q):
             except Exception as e:
                 last = e
                 log('   overpass fail', ep.split('/')[2], str(e)[:120])
-                time.sleep(15)
-        time.sleep(30 * (rnd + 1))
+                time.sleep(8)
+        time.sleep(20 * (rnd + 1))
     raise RuntimeError('overpass failed: %s' % last)
 
 
@@ -221,10 +221,10 @@ class Graph:
         if a == b:
             return [a]
         dist, prev = {a: 0}, {}
-        pq = [(0, a)]
         tgt = self.co[b]
+        pq = [(hav(self.co[a], tgt), 0, a)]
         while pq:
-            d, u = heapq.heappop(pq)
+            f, d, u = heapq.heappop(pq)
             if u == b:
                 break
             if d > dist.get(u, 1e18) or d > cap:
@@ -234,7 +234,7 @@ class Graph:
                 if nd < dist.get(v, 1e18):
                     dist[v] = nd
                     prev[v] = u
-                    heapq.heappush(pq, (nd + hav(self.co[v], tgt) * .999, v))
+                    heapq.heappush(pq, (nd + hav(self.co[v], tgt) * .999, nd, v))
         if b not in prev:
             return None
         out = [b]
@@ -286,6 +286,19 @@ def match_stage(stage, pois, prev, maxkm=22):
                 if s > bs:
                     best, bs = po, s
     return best
+
+
+def updown(seq, hyst=12):
+    up = dn = 0.0
+    ref = seq[0] if seq else 0
+    for h in seq[1:]:
+        if h - ref >= hyst:
+            up += h - ref
+            ref = h
+        elif ref - h >= hyst:
+            dn += ref - h
+            ref = h
+    return up, dn
 
 
 def classify(tags):
@@ -492,9 +505,8 @@ out center tags;'''
             cum.append(cum[-1] + d / k)
     ele = [dem.at(*p) for p in dense] if dem else []
     if ele:
-        sm = [sum(ele[max(0, i - 2):i + 3]) / len(ele[max(0, i - 2):i + 3]) for i in range(len(ele))]
-        gain = sum(max(0, b - a) for a, b in zip(sm, sm[1:]))
-        loss = sum(max(0, a - b) for a, b in zip(sm, sm[1:]))
+        sm = [sum(ele[max(0, i - 3):i + 4]) / len(ele[max(0, i - 3):i + 4]) for i in range(len(ele))]
+        gain, loss = updown(sm)
         step = max(1, len(dense) // 400)
         res['prof'] = [[round(cum[i], 2), round(sm[i])] for i in range(0, len(dense), step)] + [[round(cum[-1], 2), round(sm[-1])]]
         res['gain'], res['loss'] = round(gain), round(loss)
@@ -526,7 +538,8 @@ out center tags;'''
         for a, b in zip(wps, wps[1:]):
             i0, i1 = a['_i'], b['_i']
             seg = sm[i0:i1 + 1] if i1 > i0 else [sm[i0]]
-            days.append({'d': b['day'], 'km': round(cum[i1] - cum[i0], 1), 'up': round(sum(max(0, y - x) for x, y in zip(seg, seg[1:]))), 'dn': round(sum(max(0, x - y) for x, y in zip(seg, seg[1:]))), 'hi': round(max(seg))})
+            u_, d_ = updown(seg)
+            days.append({'d': b['day'], 'km': round(cum[i1] - cum[i0], 1), 'up': round(u_), 'dn': round(d_), 'hi': round(max(seg))})
         res['days'] = days
     for wp in wps:
         wp.pop('_i', None)
@@ -658,7 +671,7 @@ def peakmeta(D):
 
 
 def commit(msg):
-    subprocess.run(['git', 'add', 'data/trails', 'data/peakmeta.json'], check=False)
+    subprocess.run(['git', 'add'] + [p for p in ('data/trails', 'data/peakmeta.json') if os.path.exists(p)], check=False)
     r = subprocess.run(['git', 'commit', '-m', msg], capture_output=True, text=True)
     if r.returncode == 0:
         for k in range(4):
@@ -670,16 +683,18 @@ def commit(msg):
 def main():
     D = json.load(open('data/summits-data.json'))
     IT = json.load(open('data/itineraries.json'))
-    if os.environ.get('PEAKMETA', '1') == '1':
+    if os.environ.get('PEAKMETA', '0') == '1':
         peakmeta(D)
         commit('Peak metadata from Wikidata')
-    idx_path = f'{OUT}/index.json'
-    idx = json.load(open(idx_path)) if os.path.exists(idx_path) else {}
+        return
     treks = D['treks']
     if ONLY:
         treks = [t for t in treks if slug(t['n']) in ONLY or t['n'] in ONLY]
     # itinerary treks first
     treks.sort(key=lambda t: (t['n'] not in IT, t['n']))
+    SH, NS = int(os.environ.get('SHARD', '0')), int(os.environ.get('SHARDS', '1'))
+    treks = [t for i, t in enumerate(treks) if i % NS == SH]
+    log('shard', SH, 'of', NS, '->', len(treks), 'treks')
     done = 0
     for t in treks:
         sl = slug(t['n'])
@@ -688,17 +703,14 @@ def main():
         log('==', t['n'])
         try:
             st = build(t, IT)
-            idx[sl] = st
             log('  ', st)
         except Exception as ex:
             log('   FAILED', ex)
         done += 1
-        json.dump(idx, open(idx_path, 'w'), indent=0, ensure_ascii=False)
-        if done % 12 == 0:
-            commit(f'Trail data: {len(idx)} treks')
-        time.sleep(4)
-    json.dump(idx, open(idx_path, 'w'), indent=0, ensure_ascii=False)
-    commit(f'Trail data: {len(idx)} treks')
+        if done % 3 == 0:
+            commit(f'Trail data (shard {SH}): {done} treks')
+        time.sleep(3)
+    commit(f'Trail data (shard {SH}): {done} treks')
 
 
 if __name__ == '__main__':

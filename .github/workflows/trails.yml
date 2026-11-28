@@ -4,31 +4,40 @@ on:
     inputs:
       only: {description: 'comma-separated trek slugs (blank = all)', default: ''}
       force: {description: 'rebuild existing (1/0)', default: '0'}
-      peakmeta: {description: 'refresh peak metadata (1/0)', default: '1'}
   push:
     paths: ['data/trails/run.json']
 permissions:
   contents: write
-concurrency: {group: trails, cancel-in-progress: false}
 jobs:
+  peakmeta:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.12'}
+      - run: pip install pillow numpy
+      - run: |
+          git config user.name "github-actions"; git config user.email "github-actions@users.noreply.github.com"
+          PEAKMETA=1 python tools/trails.py
   trails:
     runs-on: ubuntu-latest
-    timeout-minutes: 340
+    timeout-minutes: 350
+    strategy:
+      fail-fast: false
+      matrix: {shard: [0, 1, 2, 3, 4, 5, 6, 7]}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with: {python-version: '3.12'}
       - run: pip install pillow numpy
       - name: Build trails
+        env: {SHARD: '${{ matrix.shard }}', SHARDS: '8'}
         run: |
-          git config user.name "github-actions"
-          git config user.email "github-actions@users.noreply.github.com"
+          git config user.name "github-actions"; git config user.email "github-actions@users.noreply.github.com"
           if [ -f data/trails/run.json ]; then
             export ONLY=$(python -c "import json;print(json.load(open('data/trails/run.json')).get('only',''))")
             export FORCE=$(python -c "import json;print(json.load(open('data/trails/run.json')).get('force','0'))")
-            export PEAKMETA=$(python -c "import json;print(json.load(open('data/trails/run.json')).get('peakmeta','1'))")
           fi
           if [ -n "${{ github.event.inputs.only }}" ]; then export ONLY="${{ github.event.inputs.only }}"; fi
           if [ -n "${{ github.event.inputs.force }}" ]; then export FORCE="${{ github.event.inputs.force }}"; fi
-          if [ -n "${{ github.event.inputs.peakmeta }}" ]; then export PEAKMETA="${{ github.event.inputs.peakmeta }}"; fi
           python tools/trails.py
