@@ -190,3 +190,59 @@ dialog.pvw.hassel .pvctl,dialog.pvw.hassel .pvfine{display:none}
 .pvlight em:empty{display:none}
 .pvctl .pvlight{flex:1;max-width:460px}.pvctl .pvlight button{flex:1;justify-content:center;align-items:center}
 dialog.pvw.hassel .pvzoom{display:none}
+/* home tools */
+.xtools{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:12px 0 0;max-width:640px}
+.xt{all:unset;box-sizing:border-box;cursor:pointer;display:flex;flex-direction:column;gap:3px;padding:12px;border-radius:18px;background:var(--s1);border:1px solid var(--line);min-height:112px}
+.xt:hover{background:var(--s2)}.xt:active{transform:scale(.98)}.xt:focus-visible{outline:2px solid var(--acc)}
+.xt .xi{width:34px;height:34px;border-radius:11px;display:grid;place-items:center;background:#2a1d1a;color:var(--acc);margin-bottom:6px}.xt .xi svg.i{width:18px;height:18px}
+.xt b{font-size:14px;line-height:1.2}.xt small{font-size:11.5px;color:var(--dim);line-height:1.3}
+/* trek finder */
+.fq h3{font:400 30px/1.1 "Instrument Serif",serif;margin:14px 0 4px}
+.fqp{display:flex;gap:6px}.fqp i{flex:1;height:4px;border-radius:2px;background:var(--s3)}.fqp i.d{background:#7a4a3c}.fqp i.on{background:var(--acc)}
+.fqo{display:grid;gap:8px;margin-top:14px}
+.fqo button{all:unset;box-sizing:border-box;cursor:pointer;display:flex;flex-direction:column;gap:2px;padding:14px 16px;border-radius:16px;background:var(--s2);border:1px solid var(--line)}
+.fqo button b{font-size:16px}.fqo button small{font-size:13px;color:var(--mute)}
+.fqo button[aria-pressed=true],.fqm button[aria-pressed=true]{border-color:var(--acc);background:linear-gradient(160deg,#3a2621,var(--s2))}
+.fqm{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin-top:14px}
+.fqm button{all:unset;box-sizing:border-box;cursor:pointer;text-align:center;padding:14px 4px;border-radius:14px;background:var(--s2);border:1px solid var(--line);font-weight:600}
+.fqm button:last-child{grid-column:span 4}
+.fsum{margin:0 0 10px}.lnk{all:unset;cursor:pointer;color:var(--acc);font-weight:600}
+.fr{all:unset;box-sizing:border-box;cursor:pointer;display:grid;grid-template-columns:76px minmax(0,1fr);gap:12px;width:100%;padding:10px;border-radius:18px;background:var(--s2);border:1px solid var(--line);margin-bottom:8px}
+.fr:first-of-type{border-color:#5a3d33;background:linear-gradient(160deg,#2c1f1b,var(--s2))}
+.frt{position:relative;width:76px;height:76px;border-radius:13px;overflow:hidden;background:var(--s3)}.frt img,.frt svg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.frt em{position:absolute;left:6px;top:6px;font:700 12px Inter,sans-serif;font-style:normal;background:#000a;color:#fff;border-radius:8px;padding:1px 7px}
+.frb small{display:block;font-size:11.5px;color:var(--acc);font-weight:600}.frb b{display:block;font:400 22px/1.1 "Instrument Serif",serif;margin:2px 0 4px}.frb span{display:block;font-size:12.5px;color:var(--mute);line-height:1.45}
+.fmore[hidden]{display:none}
+/* next-step ladder */
+.lsteps{list-style:none;margin:10px 0 4px;padding:0;position:relative}
+.lsteps::before{content:"";position:absolute;left:17px;top:18px;bottom:18px;width:2px;background:linear-gradient(var(--been),var(--acc))}
+.lsteps li{position:relative;display:grid;grid-template-columns:36px minmax(0,1fr);gap:12px;align-items:start;margin-bottom:10px}
+.lsteps .lb{position:relative;z-index:1;width:36px;height:36px;border-radius:50%;display:grid;place-items:center;background:#2a1d1a;border:2px solid var(--acc);color:var(--acc);font:700 14px Inter,sans-serif}
+.lsteps li.done .lb{background:#1d3a2f;border-color:var(--been);color:var(--been)}.lsteps .lb svg.i{width:16px;height:16px}
+.lsteps li.done>div{padding:6px 2px}.lsteps li.done small{color:var(--been);font-size:11px;font-weight:600}.lsteps li.done b{display:block;font-size:15px}.lsteps li.done span{font-size:12px;color:var(--dim)}
+.lsb{all:unset;box-sizing:border-box;cursor:pointer;display:block;width:100%;padding:12px 14px;border-radius:16px;background:var(--s2);border:1px solid var(--line)}
+.lsb small{display:block;font-size:11px;font-weight:600;color:var(--acc)}.lsb b{display:block;font:400 22px/1.1 "Instrument Serif",serif;margin:3px 0 6px}
+.lsb .lh{display:flex;align-items:center;gap:8px;font-size:12px;font-weight:600;font-variant-numeric:tabular-nums}.lsb .lh i{display:block;height:6px;border-radius:3px;background:linear-gradient(90deg,#6c8fae,var(--ice))}
+.lsb em{display:block;font-style:normal;font-size:12.5px;color:var(--mute);margin-top:6px}
+/* share card */
+.shk{display:flex;justify-content:center;margin:4px 0 12px}
+.shp{display:grid;place-items:center;min-height:300px;border-radius:16px;background:#0d0e11;overflow:hidden}
+.shp img{display:block;width:100%;max-height:62vh;object-fit:contain}
+.shp .pvload{position:static;padding:40px}
+/* camera mode */
+dialog.camw{background:#000}
+.camw video,.camw #camc{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.camw #camc{touch-action:none}
+.camtop{position:absolute;left:0;right:0;top:0;z-index:2;background:linear-gradient(#000a,#0000)}
+.camhd{position:absolute;z-index:2;left:50%;top:calc(66px + env(safe-area-inset-top));transform:translateX(-50%);font:700 12px Inter,sans-serif;color:#1a0f0c;background:var(--acc);border-radius:10px;padding:3px 10px;font-variant-numeric:tabular-nums}
+.camhd:empty{display:none}
+.camcard{position:absolute;z-index:3;left:12px;right:12px;bottom:calc(90px + env(safe-area-inset-bottom));display:grid;gap:10px;padding:12px 14px;border-radius:20px;background:#16171bf0;border:1px solid #3a3e45}
+.camcard[hidden]{display:none}
+.cambot{position:absolute;z-index:2;left:0;right:0;bottom:0;padding:14px 16px calc(16px + env(safe-area-inset-bottom));background:linear-gradient(#0000,#000b);display:grid;gap:8px;justify-items:center;text-align:center;font-size:13px;color:#d6dae0}
+.cambot [hidden]{display:none}
+/* trail coach */
+.coach{display:grid;gap:6px;margin-top:8px;font-size:12.5px;color:var(--mute)}
+.coach>span{display:flex;gap:8px;align-items:flex-start;line-height:1.45}.coach em{font-style:normal}.coach svg.i{width:15px;height:15px;flex:none;margin-top:2px}
+.coach b{color:var(--ink)}
+.coach .warn{padding:10px 12px;border-radius:12px;background:#33281a;border:1px solid #5a4a2a;color:#f2d9a8}.coach .warn b{color:#ffd29a}
+@media(max-width:480px){.xt{padding:10px;min-height:104px}.xt b{font-size:13px}}

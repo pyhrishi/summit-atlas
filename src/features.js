@@ -178,7 +178,7 @@ function panoSheet(d){if(!TOPO){toast('Terrain is still loading');return}
 function pvStop(){if(PV.raf)cancelAnimationFrame(PV.raf);PV.raf=0;pvCompassOff()}
 function pvClose(){pvStop();const dlg=$('pv');if(dlg&&dlg.open)dlg.close();if(!$('dd').open)document.body.style.overflow=''}
 const PVBANDS=[0,8000,25000,60000,120000,260001];
-function pvCompute(d){
+function pvCompute(d,o){o=o||PV;
  const D2R=Math.PI/180,R=6371000,lat0=d.lat,lon0=d.lon,h0=d.e+2,cl=Math.cos(lat0*D2R),MAXD=260000,M=111320;
  const near=P.filter(p=>p.kind==='peak'&&p.id!==d.id&&Math.abs(p.lat-lat0)<3.4&&Math.abs((p.lon-lon0)*cl)<3.4).map(p=>[p.lat,p.lon,p.e]);near.push([lat0,lon0,d.e]);
  // ridge texture fades to zero at a listed summit, so every marker sits on its own top
@@ -192,7 +192,7 @@ function pvCompute(d){
   const y=Math.sin((p.lon-lon0)*D2R)*Math.cos(p.lat*D2R),x=cl*Math.sin(p.lat*D2R)-Math.sin(lat0*D2R)*Math.cos(p.lat*D2R)*Math.cos((p.lon-lon0)*D2R),az=(Math.atan2(y,x)/D2R+360)%360,ang=Math.atan2(p.e-h0-dist*dist/(2*R)*.87,dist)/D2R;
   const ai=Math.round(az*2)%NA;let blk=-90;for(let k=0;k<DS.length&&DS[k]<dist-2500;k++)blk=Math.max(blk,prof[ai*DS.length+k]);
   if(ang>blk-.35)pk.push({p,az,ang,dist})});
- Object.assign(PV,{lay,layH,pk,NA,ready:true});pvSunTimes(d);
+ Object.assign(o,{lay,layH,pk,NA,ready:true});if(o!==PV)return o;pvSunTimes(d);
  const hi=pk.slice().sort((a,b)=>b.p.e-a.p.e)[0];PV.hd=hi?hi.az:0;
 }
 function pvSunTimes(d){const noon=Date.UTC(new Date().getUTCFullYear(),new Date().getUTCMonth(),new Date().getUTCDate(),12)-d.lon/15*36e5;let rise=null,set=null,prev=null;

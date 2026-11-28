@@ -206,8 +206,8 @@ async function trailMap(d,autoStart=false){const T=await loadTrail(d);if(!T){toa
    if(n.off>.35){h+=`<div class="offr">${ic('route')}<b>Off route</b><span>${n.off<1?Math.round(n.off*1000)+' m':kmFmt(n.off)+' km'} from the trail</span></div>`;if(Date.now()-lastWarn>60000&&n.off>.5){lastWarn=Date.now();navigator.vibrate&&navigator.vibrate([200,100,200])}}
    if(next){const [up,dn]=climbBetween(T,n.km,next.km),dk=next.km-n.km;const stg=IT[d.n]&&IT[d.n][next.day-1];h+=`<div class="nx"><small>Next stop · Day ${next.day}${stg?' · '+esc(stg[0]):''}</small><b>${esc(short(next.n))}</b><div class="nxs"><span><b>${kmFmt(dk)}</b> km</span><span><b>↑${fmt(up)}</b> ↓${fmt(dn)} m</span><span><b>${hm(naismith(dk,up))}</b></span>${next.sleep?`<span>sleep <b>${fmt(next.sleep)}</b> m</span>`:''}</div></div>`}
    else h+=`<div class="nx"><small>Route</small><b>${n.km>=end-.3?'You have reached the end':'Last stretch'}</b></div>`;
-   h+=`<div class="gstat"><span>Here <b>${fmt(hereH)} m</b></span><span>Done <b>${kmFmt(n.km)}</b> / ${kmFmt(end)} km</span><span>±${Math.round(gps.acc)} m</span></div>`}
-  else h+=`<div class="nx"><small>Trail map</small><b>${(T.wps||[]).filter(w=>w.day!=null&&w.k!=='rest').length} stops · ${kmFmt(T.km)} km</b><div class="nxs"><span>↑<b>${fmt(T.gain||0)}</b> m</span><span>High point <b>${fmt(T.hi||d.e)}</b> m</span><span>${(T.pois||[]).filter(p=>p.t==='water').length} water points</span></div></div>`;
+   h+=`<div class="gstat"><span>Here <b>${fmt(hereH)} m</b></span><span>Done <b>${kmFmt(n.km)}</b> / ${kmFmt(end)} km</span><span>±${Math.round(gps.acc)} m</span></div>`+coachHTML(T,d,n.km)}
+  else h+=`<div class="nx"><small>Trail map</small><b>${(T.wps||[]).filter(w=>w.day!=null&&w.k!=='rest').length} stops · ${kmFmt(T.km)} km</b><div class="nxs"><span>↑<b>${fmt(T.gain||0)}</b> m</span><span>High point <b>${fmt(T.hi||d.e)}</b> m</span><span>${(T.pois||[]).filter(p=>p.t==='water').length} water points</span></div></div>`+coachRoute(T);
   h+=`<div class="tma">${rec?`<button class="btn" id="tmstop">${ic('flag')}Finish & save</button>`:`<button class="btn pri" id="tmgo">${ic('foot')}${gps?'Record my trek':'Start trek'}</button>`}<button class="btn" id="tmoff">${ic('check')}Offline</button><button class="btn" id="tmgpx">${ic('route')}GPX</button><button class="btn" id="tmsos">${ic('pin')}Safety</button></div>`;
   if(rec)h+=`<p class="fine2">Recording ${track.length} points · keep the screen on; phones pause web GPS when locked.</p>`;
   el.innerHTML=h;
@@ -276,3 +276,170 @@ const _pass2=pass;pass=p=>_pass2(p)&&(!st.cl||(CLIMB[p.n]&&CLIMB[p.n].ok!==false
 /* ---------- Mine: show recorded tracks ---------- */
 hub();
 window.SA=Object.assign(window.SA||{},{trailMap,loadTrail,fetchWx,safetySheet,setNext,hub,slugOf});
+
+/* ===================== Five extras: trek finder · next steps · share cards · camera mode · trail coach ===================== */
+const kINR=v=>v>=1e5?(v/1e5).toFixed(v>=1e6?0:1).replace(/\.0$/,'')+'L':Math.round(v/1000)+'k';
+function xHome(){const el=$('xtools');if(!el)return;
+ el.innerHTML=`<button class="xt" data-x="find"><span class="xi">${ic('sparkles')}</span><b>Find my trek</b><small>4 questions, your best 5</small></button><button class="xt" data-x="cam"><span class="xi">${ic('camera')}</span><b>Name the peaks</b><small>Point your camera at a ridge</small></button><button class="xt" data-x="lad"><span class="xi">${ic('crown')}</span><b>Your next steps</b><small>${P.some(p=>marks[p.id]==='b'&&isTrek(p))?'Built from your treks':'A path from easy to epic'}</small></button>`;
+ el.onclick=e=>{const b=e.target.closest('[data-x]');if(!b)return;buzz();const a=b.dataset.x;if(a==='find')finder();else if(a==='cam')camMode();else ladderSheet()}}
+
+/* ---------- 1 · trek finder ---------- */
+const FQ=[
+ {k:'days',q:'How many days do you have?',s:'Door to door from Bengaluru, travel included',o:[[4,'A long weekend','Up to 4 days'],[8,'About a week','5 to 8 days'],[14,'Up to two weeks','9 to 14 days'],[40,'More than two weeks','15 days or more']]},
+ {k:'month',q:'When will you be on the trail?',s:'Treks out of season are left out',o:'months'},
+ {k:'fit',q:'How ready are you for the mountains?',s:'This decides how high and how hard',o:[[1,'New to trekking','Easy trails, below about 4,200 m'],[2,'Fit, done a few','Moderate, up to about 5,200 m'],[3,'Strong, been high before','Hard treks and big passes'],[4,'Expedition-ready','Anything, glaciers included']]},
+ {k:'budget',q:'What can you spend on the ground?',s:'Per person, before flights',o:[[30000,'Under ₹30k','Budget local trips'],[75000,'₹30k – ₹75k','Most Himalayan treks'],[200000,'₹75k – ₹2L','Remote and long routes'],[1e9,'No fixed budget','Show me the best']]}];
+const FCAP={1:{d:2,e:4300},2:{d:3,e:5300},3:{d:4,e:6200},4:{d:5,e:9000}};
+function fScore(d,A){const dd=doorDays(d),why=[];if(dd>A.days+.6)return null;let s=1-Math.min(1,Math.abs(A.days*.8-dd)/A.days);
+ why.push(`${Math.round(dd)} days door to door${dd<=4.5?' — a long weekend':''}`);
+ if(A.month>=0){if(!((d.mo>>A.month)&1))return null;s+=.6;why.push(`${MON[A.month]} is in season`)}else why.push(`Best ${d.m}`);
+ const cap=FCAP[A.fit];if(d.dif>cap.d||d.e>cap.e)return null;s+=.7*(1-(cap.d-d.dif)/4);
+ why.push(`${['','Easy','Easy','Moderate','Hard','Serious'][d.dif]} (${d.dif}/5) · up to ${fmt(d.e)} m`);
+ const c=costOf(d,d.days);if(c){if(c[0]>A.budget)return null;if((c[0]+c[1])/2>A.budget)s-=.35;why.push(`About ₹${kINR(c[0])}–${kINR(c[1])} on the ground`)}
+ s+=d.t===1?.85:d.t===2?.45:.15;s+=Math.max(0,1-flightH(d)/8)*.45;why.push(`${flightH(d).toFixed(1)} h flight from Bengaluru`);return{d,s,why}}
+function finder(step){const A=lsGet('finder',{});step=step??0;
+ if(step<FQ.length){const Q=FQ[step],opts=Q.o==='months'?[...MON.map((m,i)=>[i,m,'']),[-1,'Flexible','']]:Q.o,cur=A[Q.k];
+  const body=`<div class="fq"><div class="fqp">${FQ.map((_,i)=>`<i class="${i<step?'d':i===step?'on':''}"></i>`).join('')}</div><h3>${Q.q}</h3><p class="muted">${Q.s}</p>
+   <div class="${Q.o==='months'?'fqm':'fqo'}">${opts.map(([v,l,s])=>`<button data-v="${v}" aria-pressed="${cur===v}"><b>${l}</b>${s?`<small>${s}</small>`:''}</button>`).join('')}</div></div>`;
+  const dlg=sheet('fnd','Find my trek',body,step?`<button class="btn" data-back>Back</button>`:'');
+  dlg.onclick=e=>{if(e.target===dlg||e.target.closest('[data-close]')){dlg.close();return}if(e.target.closest('[data-back]')){finder(step-1);return}const b=e.target.closest('[data-v]');if(!b)return;buzz();A[Q.k]=+b.dataset.v;lsSet('finder',A);b.setAttribute('aria-pressed','true');setTimeout(()=>finder(step+1),140)};return}
+ const R=P.filter(isTrek).map(d=>fScore(d,A)).filter(Boolean).sort((a,b)=>b.s-a.s),top=R.slice(0,5),mx=top[0]?top[0].s:1;
+ const sum=`${FQ[0].o.find(o=>o[0]===A.days)?.[1]||''} · ${A.month>=0?MON[A.month]:'any month'} · ${FQ[2].o.find(o=>o[0]===A.fit)?.[1]||''} · ${FQ[3].o.find(o=>o[0]===A.budget)?.[1]||''}`;
+ const card=(r,i)=>{const d=r.d,th=d.pk?`<img src="${PHS(d)}" alt="" loading="lazy">`:trekArt(d,120,120);return `<button class="fr" data-id="${d.id}"><span class="frt">${th}<em>${i+1}</em></span><span class="frb"><small>${i===0?'Best match':Math.round(r.s/mx*100)+'% match'} · ${esc(d.c)}</small><b>${esc(d.n)}</b><span>${r.why.map(esc).join(' · ')}</span></span></button>`};
+ const body=`<p class="muted fsum">${esc(sum)} — <button class="lnk" data-edit>change</button></p>${top.length?top.map(card).join(''):`<div class="empty"><b>Nothing fits all four</b>Try a longer trip, any month, or a bigger budget.</div>`}${R.length>5?`<p class="muted">${R.length-5} more treks also fit.</p><div class="fmore" hidden>${R.slice(5,15).map((r,i)=>card(r,i+5)).join('')}</div><button class="btn" data-more>Show 10 more</button>`:''}`;
+ const dlg=sheet('fnd',`Your best ${Math.min(5,top.length)||''} treks`,body,`<button class="btn" data-restart>${ic('reset')}Start over</button><button class="btn pri" data-close>Done</button>`);
+ dlg.onclick=e=>{if(e.target===dlg||e.target.closest('[data-close]')){dlg.close();return}if(e.target.closest('[data-edit],[data-restart]')){finder(0);return}const m=e.target.closest('[data-more]');if(m){dlg.querySelector('.fmore').hidden=false;m.remove();return}const r=e.target.closest('.fr');if(r){dlg.close();openD(r.dataset.id)}}}
+
+/* ---------- 4 · next-step ladder ---------- */
+function ladderPlan(){const B=P.filter(p=>marks[p.id]==='b'&&isTrek(p));const hi=B.reduce((a,p)=>Math.max(a,p.e),0),dif=B.reduce((a,p)=>Math.max(a,p.dif),0),longest=B.reduce((a,p)=>Math.max(a,p.days),0);
+ const base=hi||3200,used=new Set(B.map(p=>p.id)),rank=p=>(p.t===1?2:p.t===2?1:0)-flightH(p)/10;
+ const pick=(pool)=>pool.filter(p=>!used.has(p.id)).sort((a,b)=>rank(b)-rank(a))[0];
+ const steps=[];let curHi=base,curDif=dif||1,curDays=longest;
+ const bands=[[300,1000],[900,1800],[1600,2700]];
+ for(let i=0;i<3;i++){let s=null;const [lo,up]=bands[i];
+  if(i===2&&curHi>=5000){s=pick(P.filter(p=>p.kind==='peak'&&CLIMB[p.n]&&CLIMB[p.n].ok!==false&&p.e>=Math.max(5800,curHi+300)&&p.e<=Math.max(6600,curHi+1300)))}
+  if(!s)s=pick(P.filter(p=>isTrek(p)&&p.e>=base+lo&&p.e<=base+up&&p.dif<=Math.min(5,(dif||1)+1+i)));
+  if(!s)s=pick(P.filter(p=>isTrek(p)&&p.e>curHi&&p.dif<=Math.min(5,curDif+2)));
+  if(!s)break;used.add(s.id);
+  const adds=[];[4000,5000,6000,7000].forEach(t=>{if(s.e>=t&&curHi<t)adds.push(`first time above ${fmt(t)} m`)});
+  if(/glacier/i.test(s.n+' '+s.d))adds.push('a glacier crossing');if(/\bpass\b|\bla\b/i.test(s.n))adds.push('a high pass');
+  if(s.kind==='peak')adds.push('your first summit with crampons and rope');else if(s.days>curDays)adds.push(`your longest trek yet (${s.days} days)`);
+  if(!adds.length)adds.push('a step up in difficulty');
+  steps.push({p:s,adds});curHi=Math.max(curHi,s.e);curDif=Math.max(curDif,s.dif||curDif);curDays=Math.max(curDays,s.days||0)}
+ return{B,hi,steps}}
+function ladderHTML(L){const top=L.B.slice().sort((a,b)=>b.e-a.e)[0];
+ return `<p class="muted">${top?`From your highest trek so far, <b>${esc(top.n)}</b> at ${fmt(top.e)} m.`:'Mark treks as <b>Been there</b> and this path will start from what you have done. For now it starts from an easy first trek.'}</p>
+ <ol class="lsteps">${top?`<li class="done"><span class="lb">${ic('check')}</span><div><small>Done</small><b>${esc(top.n)}</b><span>${fmt(top.e)} m</span></div></li>`:''}${L.steps.map((s,i)=>{const p=s.p;return `<li><span class="lb">${i+1}</span><button class="lsb" data-id="${p.id}"><small>Step ${i+1} · ${p.kind==='peak'?'climb':`${p.days}-day trek`} · ${esc(p.c)}</small><b>${esc(p.n)}</b><span class="lh"><i style="width:${Math.min(100,p.e/90).toFixed(0)}%"></i>${fmt(p.e)} m</span><em>Adds ${s.adds.join(', ')}</em></button></li>`}).join('')}</ol>`}
+function ladderSheet(){const L=ladderPlan();const dlg=sheet('lads2','Your next steps',L.steps.length?ladderHTML(L):'<p class="muted">You have done the hardest treks in the list. Time for an expedition.</p>',`<button class="btn pri" data-close>Done</button>`);
+ dlg.onclick=e=>{if(e.target===dlg||e.target.closest('[data-close]')){dlg.close();return}const b=e.target.closest('[data-id]');if(b){dlg.close();openD(b.dataset.id)}}}
+
+/* ---------- 5 · share cards ---------- */
+const loadImg=(src,cors)=>new Promise((ok,no)=>{const im=new Image();if(cors)im.crossOrigin='anonymous';im.onload=()=>ok(im);im.onerror=no;im.src=src});
+async function cardCanvas(d,kind){const W=1080,H=kind==='story'?1920:1350,cv=document.createElement('canvas');cv.width=W;cv.height=H;const x=cv.getContext('2d');
+ try{await Promise.all([document.fonts.load('400 120px "Instrument Serif"'),document.fonts.load('600 40px Inter'),document.fonts.load('500 30px Inter')])}catch(e){}
+ x.fillStyle='#111214';x.fillRect(0,0,W,H);const ph=Math.round(H*(kind==='story'?.6:.56));
+ let img=null;try{if(d.pk)img=await loadImg(PH(d));else{const info=await new Promise(r=>{wiki(d,r);setTimeout(()=>r(null),2500)});if(info&&info.i)img=await loadImg(info.i,true)}}catch(e){img=null}
+ if(!img){try{const svg=d.kind==='peak'?peakArt(d,1080,ph,{k:'sc',cx:.5}):trekArt(d,1080,ph);img=await loadImg('data:image/svg+xml;charset=utf-8,'+encodeURIComponent(svg.replace('<svg ','<svg xmlns="http://www.w3.org/2000/svg" ')))}catch(e){}}
+ if(img){const s=Math.max(W/img.width,ph/img.height),iw=img.width*s,ih=img.height*s;x.drawImage(img,(W-iw)/2,(ph-ih)/2,iw,ih)}
+ const g=x.createLinearGradient(0,ph*.45,0,ph+2);g.addColorStop(0,'rgba(17,18,20,0)');g.addColorStop(1,'#111214');x.fillStyle=g;x.fillRect(0,0,W,ph+2);
+ const tg=x.createLinearGradient(0,0,0,220);tg.addColorStop(0,'rgba(0,0,0,.45)');tg.addColorStop(1,'rgba(0,0,0,0)');x.fillStyle=tg;x.fillRect(0,0,W,220);
+ x.fillStyle='#fff';x.font='600 30px Inter, sans-serif';x.textBaseline='top';x.fillText('SUMMITS',64,64);x.fillStyle='rgba(255,255,255,.7)';x.font='500 26px Inter, sans-serif';x.fillText('of the world',64+x.measureText('SUMMITS ').width*1.18,67);
+ if(marks[d.id]==='b'){const t=d.kind==='trek'?'I did this trek':'I have seen it';x.font='600 30px Inter, sans-serif';const w=x.measureText(t).width+56;x.fillStyle='#6fd3a6';x.beginPath();x.roundRect(W-64-w,52,w,58,29);x.fill();x.fillStyle='#0f2a1f';x.fillText(t,W-64-w+28,66)}
+ let y=ph-70;x.textBaseline='alphabetic';x.fillStyle='#ff8a65';x.font='600 30px Inter, sans-serif';x.fillText(`${(d.t===1?'ICON · ':'')}${String(d.r||'').toUpperCase()}`.slice(0,58),64,y);
+ y+=30;let fs=124;x.font=`400 ${fs}px "Instrument Serif", Georgia, serif`;const nm=short(d.n);while(x.measureText(nm).width>W-128&&fs>64){fs-=6;x.font=`400 ${fs}px "Instrument Serif", Georgia, serif`}
+ x.fillStyle='#eceef1';y+=fs;x.fillText(nm,64,y);y+=26;x.fillStyle='#9aa1ab';x.font='500 32px Inter, sans-serif';x.fillText(String(d.c||''),64,y+32);y+=132;
+ const stats=d.kind==='trek'?[[fmt(d.e)+' m','high point'],[d.days+' days',d.km+' km'],[d.dif+' / 5','difficulty']]:[[fmt(d.e)+' m',fmt(Math.round(d.e*3.28084))+' ft'],[TIER[d.t],'rank'],[fmt(Math.round(dBl(d)))+' km','from Bengaluru']];
+ const cw=(W-128)/stats.length;stats.forEach(([a,b],i)=>{const sx=64+i*cw+(i?28:0);let f=i===0?78:62;x.font=`400 ${f}px "Instrument Serif", Georgia, serif`;while(x.measureText(a).width>cw-40&&f>34){f-=4;x.font=`400 ${f}px "Instrument Serif", Georgia, serif`}x.fillStyle='#eceef1';x.fillText(a,sx,y);x.fillStyle='#6d747e';x.font='500 26px Inter, sans-serif';x.fillText(b,sx,y+44);if(i){x.fillStyle='#2f333a';x.fillRect(sx-28,y-60,2,110)}});
+ y+=118;
+ // the one-line story, wrapped
+ if(d.d){x.font='400 34px Inter, sans-serif';x.fillStyle='#b8bec6';const words=String(d.d).split(' ');let line='',lines=[];words.forEach(w=>{const tt=line?line+' '+w:w;if(x.measureText(tt).width>W-128){lines.push(line);line=w}else line=tt});if(line)lines.push(line);lines.slice(0,3).forEach((l,i)=>x.fillText(l+(i===2&&lines.length>3?'…':''),64,y+i*48));y+=Math.min(3,lines.length)*48+30}
+ // elevation profile for treks, peak silhouette line for peaks
+ if(d.kind==='trek'&&d.m){x.fillStyle='#6d747e';x.font='500 26px Inter, sans-serif';x.fillText('Best months · '+d.m,64,y);y+=60}
+ const bh=Math.min(320,H-y-150);if(bh>110){let prof=null;if(d.kind==='trek'){const T=await loadTrail(d).catch(()=>null);if(T&&T.prof&&T.prof.length>2)prof=T.prof.map(p=>[p[0],p[1]])}
+  if(prof){const L=prof.at(-1)[0]||1,hs=prof.map(p=>p[1]),mn=Math.min(...hs),mxh=Math.max(...hs),X=k=>64+k/L*(W-128),Y=v=>y+bh-(v-mn)/Math.max(1,mxh-mn)*bh;
+   x.beginPath();prof.forEach((p,i)=>i?x.lineTo(X(p[0]),Y(p[1])):x.moveTo(X(p[0]),Y(p[1])));x.lineTo(X(L),y+bh);x.lineTo(64,y+bh);x.closePath();const pg=x.createLinearGradient(0,y,0,y+bh);pg.addColorStop(0,'rgba(255,138,101,.45)');pg.addColorStop(1,'rgba(255,138,101,0)');x.fillStyle=pg;x.fill();
+   x.beginPath();prof.forEach((p,i)=>i?x.lineTo(X(p[0]),Y(p[1])):x.moveTo(X(p[0]),Y(p[1])));x.strokeStyle='#ff8a65';x.lineWidth=5;x.lineJoin='round';x.stroke();x.fillStyle='#6d747e';x.font='500 24px Inter, sans-serif';x.fillText(`${kmFmt(L)} km · ↑${fmt(Math.round(mxh-mn))} m from lowest to highest`,64,y+bh+44)}}
+ x.fillStyle='#4a4f58';x.font='500 24px Inter, sans-serif';x.textAlign='right';x.fillText('pyhrishi.github.io/summit-atlas',W-64,H-56);x.textAlign='left';
+ return cv}
+async function shareSheet(d,kind){kind=kind||lsGet('cardk','post');const dlg=sheet('shr','Share card',`<div class="shk"><div class="pvseg" id="shk"><button data-k="post" aria-pressed="${kind==='post'}">Post 4:5</button><button data-k="story" aria-pressed="${kind==='story'}">Story 9:16</button></div></div><div class="shp" id="shp"><div class="pvload"><i></i>Making your card</div></div>`,`<button class="btn" id="shsave">${ic('check')}Save image</button><button class="btn pri" id="shgo">${ic('share')}Share</button>`);
+ let blob=null;const make=async()=>{$('shp').innerHTML='<div class="pvload"><i></i>Making your card</div>';const cv=await cardCanvas(d,kind);blob=await new Promise(r=>{try{cv.toBlob(r,'image/jpeg',.9)}catch(e){r(null)}});if(!blob){$('shp').innerHTML='<p class="muted">Could not make the image here.</p>';return}$('shp').innerHTML=`<img src="${URL.createObjectURL(blob)}" alt="Share card for ${esc(d.n)}">`};make();
+ const fname=slugOf(d.n)+'-summits.jpg';
+ dlg.onclick=async e=>{if(e.target===dlg||e.target.closest('[data-close]')){dlg.close();return}const k=e.target.closest('[data-k]');if(k&&k.dataset.k!==kind){kind=k.dataset.k;lsSet('cardk',kind);$('shk').querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',b===k));make();return}
+  if(e.target.closest('#shgo')&&blob){const f=new File([blob],fname,{type:'image/jpeg'});if(navigator.canShare&&navigator.canShare({files:[f]})){try{await navigator.share({files:[f],title:d.n});return}catch(err){if(err&&err.name==='AbortError')return}}const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download=fname;a.click();toast('Image saved')}
+  if(e.target.closest('#shsave')&&blob){const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download=fname;a.click();toast('Image saved')}}}
+
+/* ---------- 2 · camera mode: names on the live camera ---------- */
+const CAM={};
+async function camMode(){
+ // ask for the compass first, inside the tap, as iPhone requires
+ let oriOK=true;try{if(typeof DeviceOrientationEvent!=='undefined'&&typeof DeviceOrientationEvent.requestPermission==='function'){oriOK=(await DeviceOrientationEvent.requestPermission())==='granted'}}catch(e){oriOK=false}
+ let dlg=$('cam');if(!dlg){dlg=document.createElement('dialog');dlg.id='cam';dlg.className='pvw camw';document.body.appendChild(dlg)}
+ dlg.innerHTML=`<video id="camv" playsinline muted autoplay></video><canvas id="camc"></canvas>
+ <div class="pvtop camtop"><button class="pvx" data-c="close" aria-label="Close">${ic('x')}</button><div class="pvt"><b>Peaks around you</b><span id="cams">Finding you…</span></div><button class="pvc" data-c="mode" aria-label="All peaks or Icons only">${ic('sliders')}</button></div>
+ <div class="camhd" id="camhd"></div><div class="camcard" id="camcard" hidden></div>
+ <div class="cambot"><span id="camhint">Hold your phone upright and point it at the mountains. Drag sideways to line labels up.</span><button class="btn sm" data-c="align" hidden id="camal">${ic('reset')}Reset alignment</button></div>`;
+ if(!dlg.open)dlg.showModal();document.body.style.overflow='hidden';
+ Object.assign(CAM,{ready:false,hd:null,pitch:0,off:lsGet('camoff',0),k:lsGet('camk',1),mode:'all',sel:null,raf:0,stream:null,hits:[]});
+ const close=()=>{cancelAnimationFrame(CAM.raf);removeEventListener('deviceorientationabsolute',camOri,true);removeEventListener('deviceorientation',camOri,true);if(CAM.stream)CAM.stream.getTracks().forEach(t=>t.stop());if(dlg.open)dlg.close();if(!$('dd').open&&!($('pv')&&$('pv').open))document.body.style.overflow=''};
+ dlg.oncancel=e=>{e.preventDefault();close()};
+ dlg.onclick=e=>{const b=e.target.closest('[data-c]');if(!b){return}const a=b.dataset.c;if(a==='close')close();else if(a==='mode'){CAM.mode=CAM.mode==='all'?'icons':'all';toast(CAM.mode==='all'?'All peaks':'Icons only')}else if(a==='align'){CAM.off=0;CAM.k=1;lsSet('camoff',0);lsSet('camk',1);$('camal').hidden=true}else if(a==='open'){const id=CAM.sel.p.id;close();openD(id)}else if(a==='unsel'){CAM.sel=null;$('camcard').hidden=true}};
+ // camera
+ const v=$('camv');try{CAM.stream=await navigator.mediaDevices.getUserMedia({video:{facingMode:{ideal:'environment'},width:{ideal:1920},height:{ideal:1080}},audio:false});v.srcObject=CAM.stream;await v.play().catch(()=>{})}catch(e){CAM.nocam=true;v.remove();$('camhint').textContent='No camera here — showing the view from where you are instead.'}
+ if(oriOK){addEventListener('deviceorientationabsolute',camOri,true);addEventListener('deviceorientation',camOri,true)}
+ // where are you
+ const pos=await new Promise(r=>{if(!navigator.geolocation)return r(null);navigator.geolocation.getCurrentPosition(p=>r(p.coords),()=>r(null),{enableHighAccuracy:true,timeout:15000,maximumAge:60000})});
+ if(!pos){$('cams').textContent='Location is off';$('camhint').textContent='Allow location so Summits knows which peaks are around you.';return}
+ if(!TOPO){$('cams').textContent='Terrain is still loading…';await new Promise(r=>{const t=setInterval(()=>{if(TOPO){clearInterval(t);r()}},300)})}
+ const here={id:'me',n:'Your location',lat:pos.latitude,lon:pos.longitude,e:Math.max(pos.altitude!=null?pos.altitude:topoH(pos.longitude,pos.latitude),0)+2,kind:'me'};CAM.here=here;
+ $('cams').textContent='Working out the skyline…';await new Promise(r=>setTimeout(r,30));pvCompute(here,CAM);
+ const n=CAM.pk.filter(q=>q.dist<=200000).length;$('cams').textContent=n?`${n} listed peaks in sight · ${fmt(Math.round(here.e))} m`:'No listed peaks in sight from here';
+ if(CAM.nocam||!oriOK){close();panoSheet({...here,n:'Your location',id:'me'});return}
+ // gestures: drag to line up heading, pinch to fit the lens
+ const cv=$('camc'),ptr=new Map();let last=null,pin=null;
+ cv.onpointerdown=e=>{cv.setPointerCapture(e.pointerId);ptr.set(e.pointerId,{x:e.clientX,y:e.clientY});last={x:e.clientX,y:e.clientY,t:performance.now(),m:false};if(ptr.size===2){const [a,b]=[...ptr.values()];pin={d:Math.hypot(a.x-b.x,a.y-b.y),k:CAM.k}}};
+ cv.onpointermove=e=>{if(!ptr.has(e.pointerId))return;const p=ptr.get(e.pointerId),dx=e.clientX-p.x;ptr.set(e.pointerId,{x:e.clientX,y:e.clientY});
+  if(pin&&ptr.size===2){const [a,b]=[...ptr.values()];CAM.k=Math.max(.5,Math.min(2.5,pin.k*Math.hypot(a.x-b.x,a.y-b.y)/pin.d));$('camal').hidden=false;if(last)last.m=true;return}
+  if(last&&(Math.abs(e.clientX-last.x)>6))last.m=true;if(last&&last.m){CAM.off-=dx/CAM.ppd;$('camal').hidden=false}};
+ const up=e=>{ptr.delete(e.pointerId);if(ptr.size<2)pin=null;if(ptr.size)return;lsSet('camoff',CAM.off);lsSet('camk',CAM.k);
+  if(last&&!last.m&&performance.now()-last.t<350){const r=cv.getBoundingClientRect(),x=e.clientX-r.left,y=e.clientY-r.top;let best=null,bd=40;CAM.hits.forEach(h=>{const dd=Math.hypot(h.x-x,h.y-y);if(dd<bd){bd=dd;best=h}});camSel(best?best.q:null)}last=null};
+ cv.onpointerup=up;cv.onpointercancel=up;
+ const loop=()=>{CAM.raf=requestAnimationFrame(loop);camDraw()};loop()}
+function camOri(e){let h=null;if(typeof e.webkitCompassHeading==='number')h=e.webkitCompassHeading;else if(e.absolute&&e.alpha!=null)h=360-e.alpha;
+ const so=(screen.orientation&&screen.orientation.angle)||window.orientation||0;if(h!=null){h=((h+so)%360+360)%360;CAM.hd=CAM.hd==null?h:(CAM.hd+pvWrap(h-CAM.hd)*.25+360)%360}
+ if(e.beta!=null){const pt=e.beta-90;CAM.pitch=CAM.pitch*.75+pt*.25}}
+function camSel(q){CAM.sel=q;const c=$('camcard');if(!q){c.hidden=true;return}const p=q.p,az=Math.round(q.az)%360;
+ c.innerHTML=`<div class="pvci"><small>${p.t===1?'Icon · ':''}${esc(p.c)}</small><b>${esc(short(p.n))}</b><span>${fmt(p.e)} m · ${Math.round(q.dist/1000)} km away · ${pvCard(az)} ${az}°</span></div><button class="pvcx" data-c="unsel" aria-label="Clear">${ic('x')}</button><div class="pvca"><button class="btn sm pri" data-c="open">Details</button></div>`;c.hidden=false}
+function camDraw(){const cv=$('camc'),v=$('camv');if(!cv)return;const W=cv.clientWidth,H=cv.clientHeight,dpr=Math.min(2,devicePixelRatio||1);if(cv.width!==Math.round(W*dpr)){cv.width=W*dpr;cv.height=H*dpr}
+ const c=cv.getContext('2d');c.setTransform(dpr,0,0,dpr,0,0);c.clearRect(0,0,W,H);CAM.hits=[];
+ // pixels per degree from the camera picture as shown (object-fit: cover), assuming a ~65° long-side lens
+ const vw=(v&&v.videoWidth)||1080,vh=(v&&v.videoHeight)||1920,sc=Math.max(W/vw,H/vh);CAM.ppd=sc*Math.max(vw,vh)/65*CAM.k;
+ if(CAM.hd==null||!CAM.pk){$('camhd').textContent=CAM.pk?'Waiting for the compass…':'';return}
+ const hd=(CAM.hd+CAM.off+360)%360,X=az=>W/2+pvWrap(az-hd)*CAM.ppd,Y=a=>H/2-(a-CAM.pitch)*CAM.ppd;$('camhd').textContent=`${pvCard(Math.round(hd))} ${Math.round(hd)%360}°`;
+ // horizon
+ c.strokeStyle='rgba(255,255,255,.25)';c.setLineDash([6,8]);c.beginPath();c.moveTo(0,Y(0));c.lineTo(W,Y(0));c.stroke();c.setLineDash([]);
+ const vis=CAM.pk.filter(q=>q.dist<=200000&&(CAM.mode==='all'||q.p.t===1)).map(q=>({q,x:X(q.az),y:Y(q.ang)})).filter(o=>o.x>-30&&o.x<W+30&&o.y>-30&&o.y<H+30).sort((a,b)=>(b.q===CAM.sel)-(a.q===CAM.sel)||a.q.p.t-b.q.p.t||b.q.p.e-a.q.p.e);
+ const placed=[];vis.forEach(o=>{const p=o.q.p,isS=o.q===CAM.sel;c.font='600 14px Inter,sans-serif';const nm=short(p.n),sub=`${fmt(p.e)} m · ${Math.round(o.q.dist/1000)} km`;const w=Math.max(c.measureText(nm).width,(c.font='500 11px Inter,sans-serif',c.measureText(sub).width))+16,h=36;
+  let ly=o.y-24-h,lx=Math.max(w/2+4,Math.min(W-w/2-4,o.x));for(let k=0;k<6&&placed.some(r=>Math.abs(r[0]-lx)<(r[2]+w)/2+4&&Math.abs(r[1]-ly)<h+4);k++)ly-=h+6;if(placed.some(r=>Math.abs(r[0]-lx)<(r[2]+w)/2+4&&Math.abs(r[1]-ly)<h+4)&&!isS)return;placed.push([lx,ly,w]);
+  c.strokeStyle=isS?'#ff8a65':'rgba(255,255,255,.75)';c.lineWidth=1.5;c.beginPath();c.moveTo(o.x,o.y-6);c.lineTo(lx,ly+h);c.stroke();
+  c.fillStyle=p.t===1?'#ff8a65':'#fff';c.strokeStyle='#000';c.lineWidth=1.5;c.beginPath();c.moveTo(o.x,o.y-7);c.lineTo(o.x+7,o.y+5);c.lineTo(o.x-7,o.y+5);c.closePath();c.fill();c.stroke();
+  c.fillStyle=isS?'rgba(58,32,26,.92)':'rgba(10,11,16,.72)';c.beginPath();c.roundRect(lx-w/2,ly,w,h,10);c.fill();if(isS){c.strokeStyle='#ff8a65';c.stroke()}
+  c.textAlign='center';c.fillStyle=p.t===1?'#ffb59c':'#fff';c.font='600 14px Inter,sans-serif';c.fillText(nm,lx,ly+16);c.fillStyle='#b8bec6';c.font='500 11px Inter,sans-serif';c.fillText(sub,lx,ly+30);
+  CAM.hits.push({q:o.q,x:o.x,y:o.y},{q:o.q,x:lx,y:ly+h/2})});
+ if(!vis.length){c.fillStyle='rgba(10,11,16,.7)';c.beginPath();c.roundRect(W/2-130,H/2-22,260,44,22);c.fill();c.fillStyle='#eceef1';c.font='500 13px Inter,sans-serif';c.textAlign='center';c.fillText('Turn slowly — no listed peaks this way',W/2,H/2+5)}}
+
+/* ---------- 3 · trail coach: acclimatisation and climb left, inside Start trek ---------- */
+function coachHTML(T,d,km){const W_=(T.wps||[]).filter(w=>w.day!=null&&w.k!=='rest');const next=W_.find(w=>w.km>km+.15);if(!next)return '';
+ const prevS=[...W_].reverse().find(w=>w.km<=km+.15&&w.sleep)||null,prevSleep=prevS?prevS.sleep:(profAt(T,0)||0),ns=next.sleep||profAt(T,next.km)||0,jump=ns-prevSleep,left=climbBetween(T,km,T.km)[0];
+ let h=`<div class="coach"><span>${ic('route')}<em>Left on the route <b>↑${fmt(Math.round(left))} m</b></em></span>`;
+ if(ns>3000&&jump>500)h+=`<span class="warn">${ic('gauge')}<em>Tonight you sleep <b>${fmt(Math.round(jump))} m</b> higher than last night. Above 3,000 m the guide is about 500 m a day — go slowly, drink well, and add a rest day if you feel unwell.</em></span>`;
+ else if(ns>2500)h+=`<span>${ic('gauge')}<em>Sleeping at ${fmt(Math.round(ns))} m tonight${jump>0?` (+${fmt(Math.round(jump))} m)`:''} — within the usual daily guide.</em></span>`;
+ return h+'</div>'}
+
+function coachRoute(T){const W_=(T.wps||[]).filter(w=>w.day!=null&&w.k!=='rest'&&w.sleep);let prev=profAt(T,0)||0,bad=[];W_.forEach(w=>{if(w.sleep>3000&&w.sleep-prev>500)bad.push(w);prev=w.sleep});
+ return bad.length?`<div class="coach"><span class="warn">${ic('gauge')}<em>${bad.length===1?'One night':bad.length+' nights'} on this route ${bad.length===1?'climbs':'climb'} more than 500 m above the night before (${bad.map(w=>esc(short(w.n))).join(', ')}). Plan a rest day before ${bad.length===1?'it':'them'}.</em></span></div>`:''}
+/* hooks: home tiles, Share in details, next steps in My mountains */
+xHome();
+{const _fd3=featDetail;featDetail=function(d){_fd3(d);const el=$('dfeat');if(!el)return;const tl=el.querySelector('.tools');if(tl&&!tl.querySelector('[data-s]'))tl.insertAdjacentHTML('beforeend',`<button class="tl" data-s="share">${ic('share')}<span>Share card</span></button>`);
+ if(!el._s){el._s=1;el.addEventListener('click',e=>{const b=e.target.closest('[data-s]');if(!b)return;e.stopPropagation();shareSheet(el._d||byId[cur])},true)}}}
+{const _m=mine;mine=async function(){await _m();const dlg=$('ts2');if(!dlg)return;const L=ladderPlan();if(!L.steps.length)return;const sb=dlg.querySelector('.sb');if(!sb||sb.querySelector('.lsteps'))return;
+ sb.insertAdjacentHTML('afterbegin',`<div class="lbl">${ic('crown')}Your next steps</div>${ladderHTML(L)}`);sb.querySelectorAll('.lsb').forEach(b=>b.onclick=e=>{e.stopPropagation();dlg.close();openD(b.dataset.id)})};$('bt').onclick=mine}
