@@ -484,6 +484,7 @@ h1 em{color:var(--mute)}
 <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></symbol>
 <symbol id="i-plane" viewBox="0 0 24 24"><path d="M17.8 19.2 16 11l3.5-3.5C21 6 21.5 4 21 3c-1-.5-3 0-4.5 1.5L13 8 4.8 6.2c-.5-.1-.9.1-1.1.5l-.3.5c-.2.5-.1 1 .3 1.3L9 12l-2 3H4l-1 1 3 2 2 3 1-1v-3l3-2 3.5 5.3c.3.4.8.5 1.3.3l.5-.2c.4-.3.6-.7.5-1.2z"/></symbol>
 <symbol id="i-sort" viewBox="0 0 24 24"><path d="m21 16-4 4-4-4M17 20V4M3 8l4-4 4 4M7 4v16"/></symbol>
+<symbol id="i-yt" viewBox="0 0 24 24"><path d="M2.5 17a24.12 24.12 0 0 1 0-10 2 2 0 0 1 1.4-1.4 49.56 49.56 0 0 1 16.2 0A2 2 0 0 1 21.5 7a24.12 24.12 0 0 1 0 10 2 2 0 0 1-1.4 1.4 49.55 49.55 0 0 1-16.2 0A2 2 0 0 1 2.5 17"/><path d="m10 15 5-3-5-3z"/></symbol>
 <symbol id="i-plus" viewBox="0 0 24 24"><path d="M5 12h14M12 5v14"/></symbol>
 <symbol id="i-minus" viewBox="0 0 24 24"><path d="M5 12h14"/></symbol>
 <symbol id="i-reset" viewBox="0 0 24 24"><path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8M3 3v5h5"/></symbol>
@@ -586,7 +587,7 @@ h1 em{color:var(--mute)}
    <a id="lm" target="_blank" rel="noopener"><svg class="i"><use href="#i-pin"/></svg>Maps</a>
    <a id="le" target="_blank" rel="noopener"><svg class="i"><use href="#i-earth"/></svg>Earth</a>
    <a id="li" target="_blank" rel="noopener"><svg class="i"><use href="#i-camera"/></svg>Instagram</a>
-   <a id="lw" target="_blank" rel="noopener"><svg class="i"><use href="#i-book"/></svg>Wikipedia</a>
+   <a id="lw" target="_blank" rel="noopener"><svg class="i"><use href="#i-yt"/></svg>YouTube</a>
   </div>
   <div id="dfeat"></div>
   <div class="marks"><button class="mk" data-k="w" id="mw"><svg class="i"><use href="#i-heart"/></svg>Dream</button><button class="mk" data-k="b" id="mb"><svg class="i"><use href="#i-check"/></svg><span id="mbl">Been there</span></button></div>
@@ -1028,7 +1029,7 @@ function openD(id,dir){const d=byId[id];cur=id;const dd=$('dd');
  $('lm').href=`https://www.google.com/maps/search/?api=1&query=${ll}`;
  $('le').href=`https://earth.google.com/web/@${ll},${d.kind==='peak'?d.e:3500}a,${d.kind==='peak'?9000:30000}d,35y,0h,${d.kind==='peak'?72:45}t,0r`;
  $('li').href=`https://www.instagram.com/explore/tags/${tag}/`;
- $('lw').href=`https://en.wikipedia.org/wiki/Special:Search?search=${encodeURIComponent(short(d.n))}`;
+ $('lw').href=`https://www.youtube.com/results?search_query=${encodeURIComponent(short(d.n)+(d.kind==='trek'?' trek':' mountain'))}`;
  $('mbl').textContent=d.kind==='trek'?'Trekked it':'Seen it';
  $('mw').setAttribute('aria-pressed',marks[id]==='w');$('mb').setAttribute('aria-pressed',marks[id]==='b');
  $('d3').hidden=!in3d(d);$('dflt').textContent=`${fmt(km)} km from Bengaluru`;
