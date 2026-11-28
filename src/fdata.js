@@ -56,7 +56,16 @@ function permitsOf(d){const c=d.c||'',n=d.n,r=d.r||'',L=[];
  else if(/China/.test(c))L.push(['Tibet permits','Tibet Travel Permit and, outside Lhasa, an Aliens\' Travel Permit; travel only on a guided tour. Kailash needs extra permits.']);
  else L.push(['Check locally','Park or route fees may apply.']);
  return L}
-const COST={Nepal:[3500,7000],India:[1800,4000],Bhutan:[8000,15000],Pakistan:[4000,9000],China:[9000,18000]};
+/* rough on-the-ground cost per person per day in ₹ (guide or agency, stays, food, permits; no flights) */
+const COST={Nepal:[3500,7000],India:[1800,4000],Bhutan:[8000,15000],Pakistan:[4000,9000],China:[9000,18000],
+ 'Sri Lanka':[2500,6000],Myanmar:[4000,9000],Thailand:[3500,8000],Vietnam:[3000,7000],Laos:[3000,7000],Cambodia:[3000,7000],Malaysia:[4000,9000],Indonesia:[4000,9500],Philippines:[3500,8000],'Timor-Leste':[4000,9000],
+ Japan:[7000,15000],'South Korea':[6000,13000],Taiwan:[6000,13000],Mongolia:[5000,11000],Russia:[5000,12000],Kazakhstan:[4000,9000],Kyrgyzstan:[3500,8000],Tajikistan:[3500,8500],Uzbekistan:[3500,8000],Turkmenistan:[5000,11000],Afghanistan:[5000,12000],
+ Georgia:[3500,8000],Armenia:[3500,8000],Azerbaijan:[4000,9000],Iran:[3500,8000],Turkey:[4000,9000],Lebanon:[5000,11000],Jordan:[6000,13000],Israel:[8000,17000],Oman:[7000,15000],'Saudi Arabia':[8000,17000],'United Arab Emirates':[8000,17000],Yemen:[6000,13000],Iraq:[5000,11000],
+ Tanzania:[18000,35000],Kenya:[12000,25000],Uganda:[15000,30000],Rwanda:[15000,30000],Ethiopia:[5000,11000],Morocco:[3500,8000],Egypt:[4000,9000],'South Africa':[5000,11000],Lesotho:[4000,9000],Namibia:[7000,15000],Madagascar:[5000,11000],Cameroon:[6000,13000],
+ 'United States':[9000,20000],Canada:[9000,20000],Mexico:[4500,10000],Guatemala:[4000,9000],'Costa Rica':[6000,13000],Peru:[5000,12000],Bolivia:[4500,10000],Ecuador:[5000,11000],Colombia:[4500,10000],Venezuela:[5000,11000],Argentina:[8000,18000],Chile:[8000,18000],Brazil:[6000,13000],
+ Switzerland:[14000,28000],France:[9000,20000],Italy:[9000,20000],Austria:[9000,19000],Germany:[9000,19000],Spain:[7000,16000],Portugal:[6000,13000],Andorra:[8000,17000],Norway:[11000,24000],Sweden:[10000,22000],Iceland:[12000,26000],'United Kingdom':[9000,20000],Ireland:[9000,19000],
+ Slovenia:[6000,13000],Slovakia:[4500,10000],Czechia:[5000,11000],Poland:[4500,10000],Romania:[4000,9000],Bulgaria:[4000,9000],Greece:[6000,13000],Albania:[3500,8000],Montenegro:[4000,9000],Serbia:[4000,9000],Macedonia:[3500,8000],Bosnia:[3500,8000],Kosovo:[3500,8000],Hungary:[4500,10000],Ukraine:[3500,8000],
+ 'New Zealand':[9000,20000],Australia:[9000,20000],'Papua New Guinea':[10000,22000],Fiji:[7000,15000]};
 function costOf(d,days){const k=Object.keys(COST).find(k=>(d.c||'').includes(k));if(!k)return null;const [a,b]=COST[k];return[a*days,b*days,k]}
 /* nature calendar: month numbers 1-12 */
 const NATURE=[
