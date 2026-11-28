@@ -217,7 +217,7 @@ $('bt').onclick=mine;
 /* ---------- 20 · offline ---------- */
 async function saveOffline(){if(!('serviceWorker' in navigator)||!navigator.serviceWorker.controller&&location.protocol!=='https:'){toast('Offline saving works on the GitHub site, opened in a browser');return}
  try{await navigator.serviceWorker.ready;const c=await caches.open('summit-img');const urls=[...P.filter(p=>p.pk).flatMap(p=>[PH(p),PHS(p)])];let k=0;const todo=urls.slice();const worker=async()=>{while(todo.length){const u=todo.shift();try{if(!(await c.match(u)))await c.add(u)}catch(e){}k++;if(k%20==0||k===urls.length)$('offs').textContent=`Saving photos… ${k}/${urls.length}`}};await Promise.all([1,2,3,4,5,6].map(worker));$('offs').textContent='Saved. The app and all photos now work offline on this device.';toast('Saved for offline')}catch(e){toast('Could not save offline here')}}
-if('serviceWorker' in navigator&&location.protocol==='https:'&&!/claude\.ai|claudeusercontent/.test(location.host)){try{navigator.serviceWorker.register('sw.js').catch(()=>{})}catch(e){}}
+if('serviceWorker' in navigator&&location.protocol==='https:'&&!/claude\.ai|claudeusercontent/.test(location.host)){try{const had=!!navigator.serviceWorker.controller;let done=false;navigator.serviceWorker.addEventListener('controllerchange',()=>{if(had&&!done){done=true;location.reload()}});navigator.serviceWorker.register('sw.js',{updateViaCache:'none'}).then(r=>{r.update().catch(()=>{});document.addEventListener('visibilitychange',()=>{if(document.visibilityState==='visible')r.update().catch(()=>{})})}).catch(()=>{})}catch(e){}}
 
 nature();
 window.SA={P,openD,st,apply,get F(){return F},byId};
