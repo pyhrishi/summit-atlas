@@ -567,3 +567,10 @@ xHome();
  document.addEventListener('touchmove',e=>{if(e.scale!==undefined&&e.scale!==1)e.preventDefault()},{passive:false});
  // if the page was ever left zoomed or shifted sideways, put it back
  const fixX=()=>{if(window.scrollX)window.scrollTo(0,window.scrollY)};addEventListener('scroll',fixX,{passive:true});addEventListener('resize',fixX)}
+
+/* ---------- open one peak or trek from a link: #go=Name@lat,lon (used by The Great Atlas) ---------- */
+{const go=()=>{const m=/^#go=(.+)$/.exec(location.hash);if(!m)return;history.replaceState(null,'',location.pathname+location.search);
+  let v='';try{v=decodeURIComponent(m[1])}catch(e){return}const at=v.lastIndexOf('@'),n=(at>0?v.slice(0,at):v).trim().toLowerCase(),[la,lo]=at>0?v.slice(at+1).split(',').map(Number):[NaN,NaN];
+  const L=Object.values(byId).filter(d=>d.n.toLowerCase()===n);if(!L.length)return;const far=d=>isFinite(la)&&isFinite(lo)&&d.lat!=null?Math.hypot(d.lat-la,d.lon-lo):0;
+  openD(L.sort((a,b)=>far(a)-far(b))[0].id)};
+ setTimeout(go,900);addEventListener('hashchange',go)}
