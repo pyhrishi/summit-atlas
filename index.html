@@ -572,6 +572,8 @@ html{overflow-x:hidden;overflow-x:clip;overscroll-behavior-x:none;touch-action:p
 body{overflow-x:hidden;overflow-x:clip;max-width:100%;overscroll-behavior-x:none}
 button,a,.chip,.card,.col,.xt{touch-action:manipulation}
 input,select,textarea{font-size:16px!important}
+/* On the iPhone Home Screen iOS opens the page one status bar short and leaves an empty strip at the bottom, unless the page asks for the whole screen (WebKit bug 301108) */
+@media (display-mode:standalone),(display-mode:fullscreen){html{min-height:100vh}.story section{min-height:100dvh}}
 
 .cic.ph{overflow:hidden;padding:0}.cic.ph img{width:100%;height:100%;object-fit:cover;display:block}
 .pc img.lq{filter:blur(6px);transform:scale(1.04)}.pc img.hq{opacity:0;transition:opacity .25s}.pc img.hq.on{opacity:1}
