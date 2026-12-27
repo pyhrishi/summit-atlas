@@ -646,20 +646,9 @@
 "n": "Puy Mary",
 "slug": "puy-mary",
 "fail": [
-"distance 0.7 vs 6.5 expected"
+"no start: Mandailles-Saint-Julien"
 ],
-"start": {
-"sc": 0.992,
-"sim": 1,
-"k": "saddle",
-"ll": [
-45.1141,
-2.67175
-],
-"label": "Pas de Peyrol",
-"off": 0.64,
-"ele": "1588"
-},
+"start": null,
 "stops": [
 {
 "sc": 1.049,
@@ -674,49 +663,10 @@
 "ele": "1783"
 }
 ],
-"pts": [
-[
-45.1141,
-2.67175
-],
-[
-45.10931,
-2.67625
-]
-],
-"s0": "Pas de Peyrol",
-"routed": "1/1",
-"km": 0.7,
-"exp": 6.5,
-"ratio": 0.11,
-"hi": 1698,
-"e": 1783,
-"ele": 1783,
-"gain": 124,
-"loss": 12,
-"gaps": [
-0.0,
-0.01
-],
-"foot": 0.7,
-"road": 0.0,
-"gap": 0,
-"size": 77367,
 "second": {
 "n": "Puy Mary",
 "slug": "puy-mary",
-"start": {
-"sc": 0.992,
-"sim": 1,
-"k": "saddle",
-"ll": [
-45.1141,
-2.67175
-],
-"label": "Pas de Peyrol",
-"off": 0.64,
-"ele": "1588"
-},
+"start": null,
 "stops": [
 {
 "sc": 1.049,
@@ -1394,14 +1344,9 @@ null
 {
 "n": "Pointe du Raz",
 "slug": "pointe-du-raz",
-"fail": [
-"distance 3.0 vs 9.0 expected"
-],
-"skipped": [
-"Pointe du Van"
-],
+"fail": [],
 "start": {
-"sc": 1.026,
+"sc": 1.001,
 "sim": 1,
 "k": "place",
 "ll": [
@@ -1439,8 +1384,8 @@ null
 "s0": "Baie des Trépassés",
 "routed": "1/1",
 "km": 3.0,
-"exp": 9.0,
-"ratio": 0.33,
+"exp": 3.0,
+"ratio": 1.0,
 "hi": 58,
 "e": 80,
 "ele": null,
