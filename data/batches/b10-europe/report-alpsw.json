@@ -6561,10 +6561,16 @@
 {
 "n": "Lötschental High Trail",
 "slug": "lotschental-high-trail",
-"fail": [
-"no start: Fafleralp"
+"fail": [],
+"start": {
+"k": "wiki",
+"ll": [
+46.437,
+7.857
 ],
-"start": null,
+"label": "Fafleralp",
+"off": 0
+},
 "stops": [
 {
 "k": "wiki",
@@ -6576,54 +6582,34 @@
 "off": 0
 }
 ],
-"second": {
-"n": "Lötschental High Trail",
-"slug": "lotschental-high-trail",
-"start": null,
-"stops": [
-{
-"k": "wiki",
-"ll": [
-46.4135,
-7.7685
-],
-"label": "Lauchernalp",
-"off": 0
-}
-],
-"fail": [
-"distance 0.2 vs 11.0 expected"
-],
-"roadhead": 1,
 "pts": [
 [
-46.41492,
-7.76961
+46.437,
+7.857
 ],
 [
 46.4135,
 7.7685
 ]
 ],
-"s0": "Trailhead near Steinegga",
+"s0": "Fafleralp",
 "routed": "1/1",
-"km": 0.2,
+"km": 9.2,
 "exp": 11.0,
-"ratio": 0.02,
-"hi": 2105,
+"ratio": 0.84,
+"hi": 2137,
 "e": 2110,
 "ele": null,
-"gain": 0,
-"loss": 14,
+"gain": 437,
+"loss": 194,
 "gaps": [
-0.0,
+0.02,
 0.01
 ],
-"foot": 0.2,
-"road": 0,
+"foot": 9.1,
+"road": 0.1,
 "gap": 0,
-"size": 140268
-}
+"size": 314589
 },
 {
 "n": "Aletsch Forest",
