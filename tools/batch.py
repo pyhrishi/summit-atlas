@@ -172,6 +172,8 @@ def sim(a, b):
         return 1
     x, y = squash(a), squash(b)
     r = .98 if x == y and x else ratio(x, y)
+    if len(a) > 7 and ' ' in a and set(a.split()) <= set(b.split()):  # 'rifugio sella' in 'rifugio quintino sella al monviso'
+        r = max(r, .93)
     ga, gb = re.sub(GEN, ' ', a).split(), re.sub(GEN, ' ', b).split()
     if ga and gb:
         ga, gb = squash(''.join(ga)), squash(''.join(gb))

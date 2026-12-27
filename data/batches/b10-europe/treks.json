@@ -6699,5 +6699,4983 @@
 "d": "Above Lake Iseo to a monument and a hut, with views to the Adamello.",
 "st": "Italy",
 "near": 1.5
+},
+{
+"grp": "alpse",
+"n": "Alta Via 1 (Dolomites)",
+"start": {
+"names": [
+"Lago di Braies",
+"Pragser Wildsee"
+]
+},
+"stops": [
+{
+"names": [
+"Rifugio Sennes",
+"Senneshütte"
+],
+"ll": [
+46.65,
+12.05
+]
+},
+{
+"names": [
+"Rifugio Fanes",
+"Faneshütte"
+],
+"ll": [
+46.612,
+12.007
+]
+},
+{
+"names": [
+"Rifugio Lagazuoi"
+],
+"ll": [
+46.527,
+12.008
+]
+},
+{
+"names": [
+"Rifugio Nuvolau"
+],
+"ll": [
+46.495,
+12.04
+]
+},
+{
+"names": [
+"Rifugio Coldai",
+"Rifugio Sonino al Coldai"
+],
+"ll": [
+46.395,
+12.07
+]
+},
+{
+"names": [
+"Rifugio Vazzoler"
+],
+"ll": [
+46.355,
+12.04
+]
+},
+{
+"names": [
+"Rifugio Carestiato"
+],
+"ll": [
+46.297,
+12.075
+]
+},
+{
+"names": [
+"La Pissa"
+],
+"ll": [
+46.21,
+12.22
+]
+}
+],
+"days": 9,
+"km": 115.0,
+"e": 2752,
+"dif": 3,
+"m": "Jun–Sep",
+"shape": "t",
+"c": "Italy",
+"r": "Dolomites",
+"g": "Alps & Dolomites",
+"t": 1,
+"w": "Alta Via 1",
+"d": "The classic hut-to-hut crossing of the Dolomites, north to south from Lago di Braies towards Belluno.",
+"st": "Italy",
+"near": 0.9,
+"rel": [
+"Alta Via 1",
+"Alta Via n. 1",
+"Dolomiten-Höhenweg 1",
+"Alta Via delle Dolomiti n. 1"
+]
+},
+{
+"grp": "alpse",
+"n": "Alta Via 2 (Dolomites)",
+"start": {
+"names": [
+"Brixen",
+"Bressanone"
+]
+},
+"stops": [
+{
+"names": [
+"Plose-Hütte",
+"Rifugio Plose",
+"Plosehütte"
+],
+"ll": [
+46.697,
+11.73
+]
+},
+{
+"names": [
+"Schlüterhütte",
+"Rifugio Genova"
+],
+"ll": [
+46.64,
+11.77
+]
+},
+{
+"names": [
+"Puezhütte",
+"Rifugio Puez"
+],
+"ll": [
+46.587,
+11.822
+]
+},
+{
+"names": [
+"Rifugio Pisciadù"
+],
+"ll": [
+46.536,
+11.82
+]
+},
+{
+"names": [
+"Passo Pordoi"
+],
+"ll": [
+46.488,
+11.812
+]
+},
+{
+"names": [
+"Passo San Pellegrino"
+],
+"ll": [
+46.379,
+11.79
+]
+},
+{
+"names": [
+"Rifugio Rosetta",
+"Rifugio Pedrotti alla Rosetta"
+],
+"ll": [
+46.268,
+11.838
+]
+},
+{
+"names": [
+"Rifugio Treviso"
+],
+"ll": [
+46.222,
+11.88
+]
+},
+{
+"names": [
+"Rifugio Boz"
+],
+"ll": [
+46.1,
+11.92
+]
+},
+{
+"names": [
+"Feltre"
+],
+"ll": [
+46.02,
+11.907
+]
+}
+],
+"days": 13,
+"km": 160.0,
+"e": 2932,
+"dif": 5,
+"m": "Jul–Sep",
+"shape": "t",
+"c": "Italy",
+"r": "Dolomites",
+"g": "Alps & Dolomites",
+"t": 1,
+"w": "Alta Via 2",
+"d": "Harder and higher than Alta Via 1, with cabled passages across the Puez, Sella, Marmolada and Pale groups.",
+"st": "Italy",
+"near": 0.9,
+"rel": [
+"Alta Via 2",
+"Alta Via n. 2",
+"Dolomiten-Höhenweg 2",
+"Alta Via delle Dolomiti n. 2"
+]
+},
+{
+"grp": "alpse",
+"n": "Tre Cime di Lavaredo Loop",
+"start": {
+"names": [
+"Rifugio Auronzo"
+]
+},
+"stops": [
+{
+"names": [
+"Rifugio Lavaredo"
+],
+"ll": [
+46.614,
+12.311
+]
+},
+{
+"names": [
+"Rifugio Locatelli",
+"Dreizinnenhütte",
+"Rifugio Antonio Locatelli"
+],
+"ll": [
+46.637,
+12.31
+]
+},
+{
+"names": [
+"Malga Langalm",
+"Langalm"
+],
+"ll": [
+46.624,
+12.284
+]
+}
+],
+"days": 1,
+"km": 10.0,
+"e": 2454,
+"dif": 2,
+"m": "Jun–Oct",
+"shape": "l",
+"c": "Italy",
+"r": "Dolomites",
+"g": "Alps & Dolomites",
+"t": 1,
+"w": "Tre Cime di Lavaredo",
+"d": "Round the most famous three towers in the Dolomites, best seen from the Locatelli hut.",
+"st": "Italy",
+"near": 1.5
+},
+{
+"grp": "alpse",
+"n": "Croda da Lago and Lago Federa",
+"start": {
+"names": [
+"Ponte de Ru Curto",
+"Ponte di Rocurto"
+]
+},
+"stops": [
+{
+"names": [
+"Rifugio Croda da Lago",
+"Rifugio Palmieri",
+"Lago Federa",
+"Lago di Federa"
+],
+"ll": [
+46.483,
+12.107
+]
+},
+{
+"names": [
+"Forcella Ambrizzola"
+],
+"ll": [
+46.468,
+12.1
+]
+}
+],
+"days": 1,
+"km": 15.0,
+"e": 2277,
+"dif": 2,
+"m": "Jun–Oct",
+"shape": "o",
+"c": "Italy",
+"r": "Dolomites",
+"g": "Alps & Dolomites",
+"t": 1,
+"w": "Croda da Lago",
+"d": "A larch-ringed lake under a rock wall, at its best when the trees turn gold in October.",
+"st": "Italy",
+"near": 1.5
+},
+{
+"grp": "alpse",
+"n": "Nuvolau and Cinque Torri",
+"start": {
+"names": [
+"Rifugio Cinque Torri"
+]
+},
+"stops": [
+{
+"names": [
+"Rifugio Averau"
+],
+"ll": [
+46.5,
+12.037
+]
+},
+{
+"names": [
+"Rifugio Nuvolau"
+],
+"ll": [
+46.495,
+12.04
+]
+}
+],
+"days": 1,
+"km": 6.0,
+"e": 2575,
+"dif": 2,
+"m": "Jun–Oct",
+"shape": "o",
+"c": "Italy",
+"r": "Dolomites",
+"g": "Alps & Dolomites",
+"t": 1,
+"w": "Cinque Torri",
+"d": "Leaning towers with First World War trenches, then the oldest hut in the Dolomites on its rock prow.",
+"st": "Italy",
+"near": 1.5
+},
+{
+"grp": "alpse",
+"n": "Lago di Sorapis",
+"start": {
+"names": [
+"Passo Tre Croci"
+]
+},
+"stops": [
+{
+"names": [
+"Rifugio Vandelli",
+"Rifugio Alfonso Vandelli",
+"Lago di Sorapiss",
+"Lago del Sorapis"
+],
+"ll": [
+46.52,
+12.222
+]
+}
+],
+"days": 1,
+"km": 13.0,
+"e": 1928,
+"dif": 3,
+"m": "Jun–Oct",
+"shape": "o",
+"c": "Italy",
+"r": "Dolomites",
+"g": "Alps & Dolomites",
+"t": 1,
+"w": "Lago di Sorapis",
+"d": "A milky-blue lake below the Finger of God, reached on a cabled ledge path from Passo Tre Croci.",
+"st": "Italy",
+"near": 1.5
+},
+{
+"grp": "alpse",
+"n": "Lagazuoi",
+"start": {
+"names": [
+"Passo Falzarego"
+]
+},
+"stops": [
+{
+"names": [
+"Rifugio Lagazuoi"
+],
+"ll": [
+46.527,
+12.008
+]
+}
+],
+"days": 1,
+"km": 8.0,
+"e": 2752,
+"dif": 3,
+"m": "Jun–Oct",
+"shape": "o",
+"c": "Italy",
+"r": "Dolomites",
+"g": "Alps & Dolomites",
+"t": 1,
+"w": "Lagazuoi",
+"d": "To a terrace over the whole Dolomites, by a mountain tunnelled by soldiers in the First World War.",
+"st": "Italy",
+"near": 1.5
+},
+{
+"grp": "alpse",
+"n": "Giussani Hut, Tofane",
+"start": {
+"names": [
+"Rifugio Dibona",
+"Rifugio Angelo Dibona"
+]
+},
+"stops": [
+{
+"names": [
+"Rifugio Giussani",
+"Rifugio Camillo Giussani"
+],
+"ll": [
+46.542,
+12.06
+]
+}
+],
+"days": 1,
+"km": 7.0,
+"e": 2580,
+"dif": 2,
+"m": "Jun–Sep",
+"shape": "o",
+"c": "Italy",
+"r": "Dolomites",
+"g": "Alps & Dolomites",
+"t": 2,
+"w": "Tofane",
+"d": "A zigzag path into the saddle between the giant walls of the Tofane.",
+"st": "Italy",
+"near": 1.5
+},
+{
+"grp": "alpse",
+"n": "Fanes Valley",
+"start": {
+"names": [
+"Pederü",
+"Rifugio Pederü"
+]
+},
+"stops": [
+{
+"names": [
+"Rifugio Fanes",
+"Faneshütte"
+],
+"ll": [
+46.612,
+12.007
+]
+},
+{
+"names": [
+"Lago di Limo",
+"Limosee"
+],
+"ll": [
+46.605,
+12.012
+]
+}
+],
+"days": 1,
+"km": 15.0,
+"e": 2174,
+"dif": 2,
+"m": "Jun–Oct",
+"shape": "o",
+"c": "Italy",
+"r": "Dolomites",
+"g": "Alps & Dolomites",
+"t": 1,
+"w": "Fanes-Sennes-Prags Nature Park",
+"d": "High pastures and pale rock that are home to the Ladin legend of the Kingdom of Fanes.",
+"st": "Italy",
+"near": 1.5
+},
+{
+"grp": "alpse",
+"n": "Cadini di Misurina Viewpoint",
+"start": {
+"names": [
+"Rifugio Auronzo"
+]
+},
+"stops": [
+{
+"names": [
+"Cadini di Misurina Viewpoint",
+"Belvedere Cadini di Misurina",
+"Cadini di Misurina"
+],
+"ll": [
+46.602,
+12.297
+]
+}
+],
+"days": 1,
+"km": 3.0,
+"e": 2370,
+"dif": 2,
+"m": "Jun–Oct",
+"shape": "o",
+"c": "Italy",
+"r": "Dolomites",
+"g": "Alps & Dolomites",
+"t": 1,
+"w": "Cadini di Misurina",
+"d": "A short spur path to a natural balcony in front of a forest of rock spires.",
+"st": "Italy",
+"near": 1.5
+},
+{
+"grp": "alpse",
+"n": "Monte Piana",
+"start": {
+"names": [
+"Misurina"
+]
+},
+"stops": [
+{
+"names": [
+"Rifugio Bosi",
+"Rifugio Maggiore Angelo Bosi"
+],
+"ll": [
+46.612,
+12.247
+]
+},
+{
+"names": [
+"Monte Piana"
+],
+"ll": [
+46.618,
+12.245
+]
+}
+],
+"days": 1,
+"km": 13.0,
+"e": 2324,
+"dif": 2,
+"m": "Jun–Oct",
+"shape": "o",
+"c": "Italy",
+"r": "Dolomites",
+"g": "Alps & Dolomites",
+"t": 2,
+"w": "Monte Piana",
+"d": "An open-air museum of First World War trenches facing the Tre Cime.",
+"st": "Italy",
+"near": 1.5
+},
+{
+"grp": "alpse",
+"n": "Coldai Hut and Lake",
+"start": {
+"names": [
+"Palafavera",
+"Pecol"
+]
+},
+"stops": [
+{
+"names": [
+"Rifugio Coldai",
+"Rifugio Sonino al Coldai"
+],
+"ll": [
+46.395,
+12.07
+]
+},
+{
+"names": [
+"Lago Coldai"
+],
+"ll": [
+46.392,
+12.063
+]
+}
+],
+"days": 1,
+"km": 12.0,
+"e": 2191,
+"dif": 2,
+"m": "Jun–Oct",
+"shape": "o",
+"c": "Italy",
+"r": "Dolomites",
+"g": "Alps & Dolomites",
+"t": 1,
+"w": "Civetta (mountain)",
+"d": "To a small lake at the start of Civetta's north-west wall, the wall of walls.",
+"st": "Italy",
+"near": 1.5
+},
+{
+"grp": "alpse",
+"n": "Monte Pelmo Circuit",
+"start": {
+"names": [
+"Passo Staulanza"
+]
+},
+"stops": [
+{
+"names": [
+"Rifugio Venezia"
+],
+"ll": [
+46.413,
+12.16
+]
+},
+{
+"names": [
+"Forcella Val d'Arcia"
+],
+"ll": [
+46.432,
+12.135
+]
+}
+],
+"days": 1,
+"km": 14.0,
+"e": 2476,
+"dif": 4,
+"m": "Jul–Sep",
+"shape": "l",
+"c": "Italy",
+"r": "Dolomites",
+"g": "Alps & Dolomites",
+"t": 2,
+"w": "Monte Pelmo",
+"d": "All the way round the mountain nicknamed God's armchair, with dinosaur footprints on the way.",
+"st": "Italy",
+"near": 1.5
+},
+{
+"grp": "alpse",
+"n": "Viel del Pan",
+"start": {
+"names": [
+"Passo Pordoi"
+]
+},
+"stops": [
+{
+"names": [
+"Rifugio Viel del Pan",
+"Rifugio Viel dal Pan"
+],
+"ll": [
+46.467,
+11.863
+]
+},
+{
+"names": [
+"Passo Fedaia",
+"Lago di Fedaia"
+],
+"ll": [
+46.457,
+11.872
+]
+}
+],
+"days": 1,
+"km": 10.0,
+"e": 2432,
+"dif": 2,
+"m": "Jun–Oct",
+"shape": "t",
+"c": "Italy",
+"r": "Dolomites",
+"g": "Alps & Dolomites",
+"t": 1,
+"w": "Marmolada",
+"d": "The old bread smugglers' path, facing the Marmolada glacier across the valley the whole way.",
+"st": "Italy",
+"near": 1.5
+},
+{
+"grp": "alpse",
+"n": "Contrin Hut",
+"start": {
+"names": [
+"Alba"
+]
+},
+"stops": [
+{
+"names": [
+"Rifugio Contrin"
+],
+"ll": [
+46.432,
+11.815
+]
+}
+],
+"days": 1,
+"km": 12.0,
+"e": 2016,
+"dif": 1,
+"m": "Jun–Oct",
+"shape": "o",
+"c": "Italy",
+"r": "Dolomites",
+"g": "Alps & Dolomites",
+"t": 2,
+"w": "Marmolada",
+"d": "A wide path up a green valley to a hut below the south wall of the Marmolada.",
+"st": "Italy",
+"near": 1.5
+},
+{
+"grp": "alpse",
+"n": "Piz Boè",
+"start": {
+"names": [
+"Passo Pordoi"
+]
+},
+"stops": [
+{
+"names": [
+"Rifugio Forcella Pordoi"
+],
+"ll": [
+46.499,
+11.818
+]
+},
+{
+"names": [
+"Piz Boè"
+],
+"ll": [
+46.509,
+11.828
+]
+}
+],
+"days": 1,
+"km": 10.0,
+"e": 3152,
+"dif": 4,
+"m": "Jul–Sep",
+"shape": "o",
+"c": "Italy",
+"r": "Dolomites",
+"g": "Alps & Dolomites",
+"t": 1,
+"w": "Piz Boè",
+"d": "One of the easier 3,000 m summits in the Dolomites, over the moonscape of the Sella.",
+"st": "Italy",
+"near": 1.5
+},
+{
+"grp": "alpse",
+"n": "Seceda Ridge",
+"start": {
+"names": [
+"Seceda"
+]
+},
+"stops": [
+{
+"names": [
+"Regensburger Hütte",
+"Rifugio Firenze"
+],
+"ll": [
+46.587,
+11.757
+]
+},
+{
+"names": [
+"St. Christina",
+"Santa Cristina",
+"St. Christina in Gröden"
+],
+"ll": [
+46.56,
+11.72
+]
+}
+],
+"days": 1,
+"km": 9.0,
+"e": 2519,
+"dif": 2,
+"m": "Jun–Oct",
+"shape": "t",
+"c": "Italy",
+"r": "Dolomites",
+"g": "Alps & Dolomites",
+"t": 1,
+"w": "Seceda",
+"d": "Tilted meadows ending in thin air beside the Odle spires, then down past an old alpine hut.",
+"st": "Italy",
+"near": 1.5
+},
+{
+"grp": "alpse",
+"n": "Adolf Munkel Trail",
+"start": {
+"names": [
+"Zanser Alm",
+"Zannes"
+]
+},
+"stops": [
+{
+"names": [
+"Gschnagenhardt Alm",
+"Gschnagenhardtalm"
+],
+"ll": [
+46.62,
+11.74
+]
+},
+{
+"names": [
+"Geisleralm",
+"Rifugio delle Odle"
+],
+"ll": [
+46.618,
+11.735
+]
+}
+],
+"days": 1,
+"km": 9.0,
+"e": 2010,
+"dif": 1,
+"m": "Jun–Oct",
+"shape": "l",
+"c": "Italy",
+"r": "Dolomites",
+"g": "Alps & Dolomites",
+"t": 1,
+"w": "Odle",
+"d": "Forest and meadow right under the north walls of the Odle in the Funes valley.",
+"st": "Italy",
+"near": 1.5
+},
+{
+"grp": "alpse",
+"n": "Sassolungo Circuit",
+"start": {
+"names": [
+"Passo Sella",
+"Sellajoch"
+]
+},
+"stops": [
+{
+"names": [
+"Rifugio Friedrich August",
+"Friedrich-August-Hütte"
+],
+"ll": [
+46.504,
+11.745
+]
+},
+{
+"names": [
+"Rifugio Sasso Piatto",
+"Plattkofelhütte"
+],
+"ll": [
+46.507,
+11.717
+]
+},
+{
+"names": [
+"Rifugio Comici",
+"Comici-Hütte"
+],
+"ll": [
+46.527,
+11.755
+]
+}
+],
+"days": 1,
+"km": 17.0,
+"e": 2300,
+"dif": 3,
+"m": "Jun–Oct",
+"shape": "l",
+"c": "Italy",
+"r": "Dolomites",
+"g": "Alps & Dolomites",
+"t": 1,
+"w": "Langkofel Group",
+"d": "A full lap of the Langkofel group between the Alpe di Siusi and the Sella.",
+"st": "Italy",
+"near": 1.5
+},
+{
+"grp": "alpse",
+"n": "Schlern from the Alpe di Siusi",
+"start": {
+"names": [
+"Compatsch",
+"Compaccio"
+]
+},
+"stops": [
+{
+"names": [
+"Saltner Hütte",
+"Saltnerhütte"
+],
+"ll": [
+46.525,
+11.6
+]
+},
+{
+"names": [
+"Schlernhaus",
+"Rifugio Bolzano"
+],
+"ll": [
+46.512,
+11.577
+]
+},
+{
+"names": [
+"Petz",
+"Monte Pez",
+"Monte Petz"
+],
+"ll": [
+46.511,
+11.574
+]
+}
+],
+"days": 1,
+"km": 17.0,
+"e": 2563,
+"dif": 3,
+"m": "Jun–Oct",
+"shape": "o",
+"c": "Italy",
+"r": "Dolomites",
+"g": "Alps & Dolomites",
+"t": 1,
+"w": "Schlern",
+"d": "From Europe's largest high alpine meadow to the flat top that is South Tyrol's emblem.",
+"st": "Italy",
+"near": 1.5
+},
+{
+"grp": "alpse",
+"n": "Vajolet Towers and Re Alberto Hut",
+"start": {
+"names": [
+"Gardeccia",
+"Rifugio Gardeccia"
+]
+},
+"stops": [
+{
+"names": [
+"Rifugio Vajolet"
+],
+"ll": [
+46.459,
+11.632
+]
+},
+{
+"names": [
+"Rifugio Re Alberto I",
+"Gartlhütte",
+"Rifugio Re Alberto"
+],
+"ll": [
+46.457,
+11.624
+]
+}
+],
+"days": 1,
+"km": 7.0,
+"e": 2621,
+"dif": 4,
+"m": "Jun–Sep",
+"shape": "o",
+"c": "Italy",
+"r": "Dolomites",
+"g": "Alps & Dolomites",
+"t": 1,
+"w": "Vajolet Towers",
+"d": "A steep, cabled gully to a hut at the foot of the Vajolet Towers in the Rosengarten.",
+"st": "Italy",
+"near": 1.5
+},
+{
+"grp": "alpse",
+"n": "Puez Hut via Vallunga",
+"start": {
+"names": [
+"Selva",
+"Wolkenstein in Gröden",
+"Wolkenstein"
+]
+},
+"stops": [
+{
+"names": [
+"Puezhütte",
+"Rifugio Puez"
+],
+"ll": [
+46.587,
+11.822
+]
+}
+],
+"days": 1,
+"km": 17.0,
+"e": 2475,
+"dif": 3,
+"m": "Jun–Oct",
+"shape": "o",
+"c": "Italy",
+"r": "Dolomites",
+"g": "Alps & Dolomites",
+"t": 2,
+"w": "Puez-Geisler Nature Park",
+"d": "Up the silent glacial trough of Vallunga to a hut on the Puez plateau.",
+"st": "Italy",
+"near": 1.5
+},
+{
+"grp": "alpse",
+"n": "Rosetta and the Pale Plateau",
+"start": {
+"names": [
+"San Martino di Castrozza"
+]
+},
+"stops": [
+{
+"names": [
+"Rifugio Rosetta",
+"Rifugio Pedrotti alla Rosetta"
+],
+"ll": [
+46.268,
+11.838
+]
+}
+],
+"days": 1,
+"km": 13.0,
+"e": 2581,
+"dif": 3,
+"m": "Jun–Sep",
+"shape": "o",
+"c": "Italy",
+"r": "Dolomites",
+"g": "Alps & Dolomites",
+"t": 2,
+"w": "Pale di San Martino",
+"d": "From forest to a high desert of bare rock on the largest plateau in the Dolomites.",
+"st": "Italy",
+"near": 1.5
+},
+{
+"grp": "alpse",
+"n": "Baita Segantini",
+"start": {
+"names": [
+"Passo Rolle"
+]
+},
+"stops": [
+{
+"names": [
+"Baita Segantini"
+],
+"ll": [
+46.302,
+11.803
+]
+}
+],
+"days": 1,
+"km": 6.0,
+"e": 2174,
+"dif": 1,
+"m": "Jun–Oct",
+"shape": "o",
+"c": "Italy",
+"r": "Dolomites",
+"g": "Alps & Dolomites",
+"t": 1,
+"w": "Passo Rolle",
+"d": "A pond, a wooden hut and the Cimon della Pala: one of the best short walks in the Alps.",
+"st": "Italy",
+"near": 1.5
+},
+{
+"grp": "alpse",
+"n": "Colbricon Lakes",
+"start": {
+"names": [
+"Passo Rolle",
+"Malga Rolle"
+]
+},
+"stops": [
+{
+"names": [
+"Laghi di Colbricon",
+"Rifugio Colbricon"
+],
+"ll": [
+46.285,
+11.767
+]
+}
+],
+"days": 1,
+"km": 6.0,
+"e": 1927,
+"dif": 1,
+"m": "May–Nov",
+"shape": "o",
+"c": "Italy",
+"r": "Dolomites",
+"g": "Alps & Dolomites",
+"t": 2,
+"w": "Lagorai",
+"d": "Two forest lakes where Stone Age hunters camped some nine thousand years ago.",
+"st": "Italy",
+"near": 1.5
+},
+{
+"grp": "alpse",
+"n": "Brenta: Tuckett and Brentei Huts",
+"start": {
+"names": [
+"Vallesinella",
+"Rifugio Vallesinella"
+]
+},
+"stops": [
+{
+"names": [
+"Rifugio Casinei"
+],
+"ll": [
+46.19,
+10.86
+]
+},
+{
+"names": [
+"Rifugio Tuckett"
+],
+"ll": [
+46.18,
+10.887
+]
+},
+{
+"names": [
+"Rifugio Maria e Alberto ai Brentei",
+"Rifugio Brentei"
+],
+"ll": [
+46.165,
+10.885
+]
+}
+],
+"days": 1,
+"km": 15.0,
+"e": 2272,
+"dif": 3,
+"m": "Jun–Sep",
+"shape": "l",
+"c": "Italy",
+"r": "Dolomites",
+"g": "Alps & Dolomites",
+"t": 1,
+"w": "Brenta Group",
+"d": "Above the Vallesinella waterfalls to two huts among the towers of the Brenta Dolomites.",
+"st": "Italy",
+"near": 1.5
+},
+{
+"grp": "alpse",
+"n": "Monte Specie",
+"start": {
+"names": [
+"Plätzwiese",
+"Prato Piazza"
+]
+},
+"stops": [
+{
+"names": [
+"Strudelkopf",
+"Monte Specie"
+],
+"ll": [
+46.647,
+12.21
+]
+}
+],
+"days": 1,
+"km": 9.0,
+"e": 2307,
+"dif": 1,
+"m": "Jun–Oct",
+"shape": "o",
+"c": "Italy",
+"r": "Dolomites",
+"g": "Alps & Dolomites",
+"t": 1,
+"w": "",
+"d": "An easy old military road to a grass top looking straight at the Tre Cime and Cristallo.",
+"st": "Italy",
+"near": 1.5
+},
+{
+"grp": "alpse",
+"n": "Sesto Dolomites Loop",
+"start": {
+"names": [
+"Fischleinboden",
+"Talschlusshütte"
+]
+},
+"stops": [
+{
+"names": [
+"Zsigmondyhütte",
+"Rifugio Comici-Zsigmondy",
+"Zsigmondy-Comici-Hütte"
+],
+"ll": [
+46.632,
+12.348
+]
+},
+{
+"names": [
+"Büllelejochhütte",
+"Rifugio Pian di Cengia"
+],
+"ll": [
+46.632,
+12.33
+]
+},
+{
+"names": [
+"Dreizinnenhütte",
+"Rifugio Locatelli"
+],
+"ll": [
+46.637,
+12.31
+]
+}
+],
+"days": 1,
+"km": 19.0,
+"e": 2528,
+"dif": 3,
+"m": "Jul–Sep",
+"shape": "l",
+"c": "Italy",
+"r": "Dolomites",
+"g": "Alps & Dolomites",
+"t": 1,
+"w": "Sexten Dolomites",
+"d": "From the Fischlein valley past three huts and the back of the Tre Cime.",
+"st": "Italy",
+"near": 1.5
+},
+{
+"grp": "alpse",
+"n": "Merano High Trail",
+"start": {
+"names": [
+"Katharinaberg"
+]
+},
+"stops": [
+{
+"names": [
+"Unser Frau in Schnals",
+"Unser Frau"
+],
+"ll": [
+46.715,
+10.86
+]
+},
+{
+"names": [
+"Eishof"
+],
+"ll": [
+46.753,
+10.97
+]
+},
+{
+"names": [
+"Stettiner Hütte",
+"Eisjöchl"
+],
+"ll": [
+46.765,
+11.01
+]
+},
+{
+"names": [
+"Pfelders"
+],
+"ll": [
+46.795,
+11.08
+]
+},
+{
+"names": [
+"Ulfas",
+"Christl"
+],
+"ll": [
+46.8,
+11.2
+]
+},
+{
+"names": [
+"Hochmuth"
+],
+"ll": [
+46.69,
+11.13
+]
+},
+{
+"names": [
+"Hochganghaus"
+],
+"ll": [
+46.697,
+11.08
+]
+},
+{
+"names": [
+"Giggelberg"
+],
+"ll": [
+46.68,
+11.03
+]
+}
+],
+"days": 6,
+"km": 95.0,
+"e": 2895,
+"dif": 3,
+"m": "Jun–Oct",
+"shape": "l",
+"c": "Italy",
+"r": "South Tyrol & Trentino",
+"g": "Alps & Dolomites",
+"t": 1,
+"w": "Meran",
+"d": "Round the Texel group in a week: sunny farms on one side, a high pass and glaciers on the other.",
+"st": "Italy",
+"near": 0.9,
+"rel": [
+"Meraner Höhenweg"
+]
+},
+{
+"grp": "alpse",
+"n": "Spronser Lakes",
+"start": {
+"names": [
+"Leiteralm",
+"Vellau"
+]
+},
+"stops": [
+{
+"names": [
+"Hochganghaus"
+],
+"ll": [
+46.697,
+11.08
+]
+},
+{
+"names": [
+"Langsee"
+],
+"ll": [
+46.723,
+11.065
+]
+},
+{
+"names": [
+"Grünsee"
+],
+"ll": [
+46.727,
+11.075
+]
+}
+],
+"days": 1,
+"km": 16.0,
+"e": 2440,
+"dif": 3,
+"m": "Jun–Oct",
+"shape": "o",
+"c": "Italy",
+"r": "South Tyrol & Trentino",
+"g": "Alps & Dolomites",
+"t": 2,
+"w": "Texel Group",
+"d": "The largest group of high alpine lakes in South Tyrol, above Merano.",
+"st": "Italy",
+"near": 1.5
+},
+{
+"grp": "alpse",
+"n": "Latzfons Cross",
+"start": {
+"names": [
+"Latzfons",
+"Kühhof"
+]
+},
+"stops": [
+{
+"names": [
+"Latzfonser Kreuz"
+],
+"ll": [
+46.69,
+11.505
+]
+}
+],
+"days": 1,
+"km": 14.0,
+"e": 2311,
+"dif": 2,
+"m": "May–Oct",
+"shape": "o",
+"c": "Italy",
+"r": "South Tyrol & Trentino",
+"g": "Alps & Dolomites",
+"t": 2,
+"w": "",
+"d": "Across the Sarntal pastures to one of the highest pilgrim churches in Europe.",
+"st": "Italy",
+"near": 1.5
+},
+{
+"grp": "alpse",
+"n": "Larcher Hut and Cevedale Lakes",
+"start": {
+"names": [
+"Malga Mare"
+]
+},
+"stops": [
+{
+"names": [
+"Rifugio Larcher al Cevedale",
+"Rifugio Guido Larcher al Cevedale",
+"Rifugio Larcher"
+],
+"ll": [
+46.43,
+10.665
+]
+},
+{
+"names": [
+"Lago delle Marmotte"
+],
+"ll": [
+46.423,
+10.675
+]
+},
+{
+"names": [
+"Lago Lungo"
+],
+"ll": [
+46.415,
+10.675
+]
+}
+],
+"days": 1,
+"km": 13.0,
+"e": 2700,
+"dif": 3,
+"m": "Jun–Sep",
+"shape": "l",
+"c": "Italy",
+"r": "South Tyrol & Trentino",
+"g": "Alps & Dolomites",
+"t": 1,
+"w": "Stelvio National Park",
+"d": "Glacier views and a chain of lakes at the head of the Val di Pejo.",
+"st": "Italy",
+"near": 1.5
+},
+{
+"grp": "alpse",
+"n": "Saent Falls",
+"start": {
+"names": [
+"Rabbi",
+"Coler"
+]
+},
+"stops": [
+{
+"names": [
+"Cascate di Saent",
+"Cascata di Saent"
+],
+"ll": [
+46.43,
+10.785
+]
+}
+],
+"days": 1,
+"km": 9.0,
+"e": 0,
+"dif": 1,
+"m": "May–Oct",
+"shape": "o",
+"c": "Italy",
+"r": "South Tyrol & Trentino",
+"g": "Alps & Dolomites",
+"t": 2,
+"w": "Stelvio National Park",
+"d": "Two falls and a staircase of ancient larches in the Trentino corner of Stelvio.",
+"st": "Italy",
+"near": 1.5
+},
+{
+"grp": "alpse",
+"n": "Mandrone Hut and Val Genova",
+"start": {
+"names": [
+"Malga Bedole",
+"Rifugio Bedole"
+]
+},
+"stops": [
+{
+"names": [
+"Rifugio Mandrone",
+"Rifugio Città di Trento al Mandrone",
+"Rifugio Mandron Città di Trento"
+],
+"ll": [
+46.2,
+10.57
+]
+}
+],
+"days": 1,
+"km": 11.0,
+"e": 2449,
+"dif": 3,
+"m": "Jun–Sep",
+"shape": "o",
+"c": "Italy",
+"r": "South Tyrol & Trentino",
+"g": "Alps & Dolomites",
+"t": 2,
+"w": "Adamello-Presanella Alps",
+"d": "From a valley of waterfalls to a hut facing the ice of the Adamello.",
+"st": "Italy",
+"near": 1.5
+},
+{
+"grp": "alpse",
+"n": "Cinque Laghi, Madonna di Campiglio",
+"start": {
+"names": [
+"Rifugio Cinque Laghi",
+"Rifugio 5 Laghi"
+]
+},
+"stops": [
+{
+"names": [
+"Lago Ritorto"
+],
+"ll": [
+46.226,
+10.793
+]
+},
+{
+"names": [
+"Lago Nambino"
+],
+"ll": [
+46.24,
+10.8
+]
+}
+],
+"days": 1,
+"km": 11.0,
+"e": 2370,
+"dif": 3,
+"m": "Jun–Oct",
+"shape": "t",
+"c": "Italy",
+"r": "South Tyrol & Trentino",
+"g": "Alps & Dolomites",
+"t": 2,
+"w": "Madonna di Campiglio",
+"d": "Five lakes strung along the granite Presanella side with the Brenta towers facing you.",
+"st": "Italy",
+"near": 1.5
+},
+{
+"grp": "alpse",
+"n": "Ponale Trail",
+"start": {
+"names": [
+"Riva del Garda"
+]
+},
+"stops": [
+{
+"names": [
+"Pregasina"
+],
+"ll": [
+45.85,
+10.83
+]
+}
+],
+"days": 1,
+"km": 10.0,
+"e": 540,
+"dif": 1,
+"m": "Mar–Nov",
+"shape": "o",
+"c": "Italy",
+"r": "South Tyrol & Trentino",
+"g": "Alps & Dolomites",
+"t": 1,
+"w": "Lake Garda",
+"d": "An abandoned road of tunnels cut into the cliffs above the windiest corner of Lake Garda.",
+"st": "Italy",
+"near": 1.5
+},
+{
+"grp": "alpse",
+"n": "Pasubio: Road of 52 Tunnels",
+"start": {
+"names": [
+"Bocchetta Campiglia",
+"Passo Xomo"
+]
+},
+"stops": [
+{
+"names": [
+"Rifugio Achille Papa",
+"Rifugio Generale Achille Papa"
+],
+"ll": [
+45.785,
+11.186
+]
+}
+],
+"days": 1,
+"km": 13.0,
+"e": 1928,
+"dif": 3,
+"m": "Jun–Oct",
+"shape": "o",
+"c": "Italy",
+"r": "South Tyrol & Trentino",
+"g": "Alps & Dolomites",
+"t": 1,
+"w": "Strada delle 52 Gallerie",
+"d": "A supply path built in 1917 with 52 tunnels through the rock, one of them a spiral. Bring a torch.",
+"st": "Italy",
+"near": 1.5
+},
+{
+"grp": "alpse",
+"n": "Monte Baldo Ridge",
+"start": {
+"names": [
+"Tratto Spino",
+"Bocca di Navene"
+]
+},
+"stops": [
+{
+"names": [
+"Cima del Longino"
+],
+"ll": [
+45.742,
+10.85
+]
+},
+{
+"names": [
+"Cima Valdritta"
+],
+"ll": [
+45.725,
+10.838
+]
+}
+],
+"days": 1,
+"km": 14.0,
+"e": 2218,
+"dif": 4,
+"m": "Jun–Oct",
+"shape": "o",
+"c": "Italy",
+"r": "South Tyrol & Trentino",
+"g": "Alps & Dolomites",
+"t": 1,
+"w": "Monte Baldo",
+"d": "A narrow crest with Lake Garda two kilometres below on one side.",
+"st": "Italy",
+"near": 1.5
+},
+{
+"grp": "alpse",
+"n": "Cima Carega",
+"start": {
+"names": [
+"Rifugio Campogrosso",
+"Campogrosso"
+]
+},
+"stops": [
+{
+"names": [
+"Rifugio Fraccaroli"
+],
+"ll": [
+45.725,
+11.133
+]
+},
+{
+"names": [
+"Cima Carega"
+],
+"ll": [
+45.723,
+11.13
+]
+}
+],
+"days": 1,
+"km": 12.0,
+"e": 2259,
+"dif": 3,
+"m": "Jun–Oct",
+"shape": "o",
+"c": "Italy",
+"r": "South Tyrol & Trentino",
+"g": "Alps & Dolomites",
+"t": 2,
+"w": "Cima Carega",
+"d": "The little Dolomites near Verona, up a scree corridor to a hut on the summit.",
+"st": "Italy",
+"near": 1.5
+},
+{
+"grp": "alpse",
+"n": "Rilke Trail and Val Rosandra",
+"start": {
+"names": [
+"Bagnoli della Rosandra",
+"Bagnoli Superiore"
+]
+},
+"stops": [
+{
+"names": [
+"Bottazzo"
+],
+"ll": [
+45.622,
+13.885
+]
+}
+],
+"days": 1,
+"km": 7.0,
+"e": 0,
+"dif": 2,
+"m": "Mar–Nov",
+"shape": "o",
+"c": "Italy",
+"r": "South Tyrol & Trentino",
+"g": "Alps & Dolomites",
+"t": 2,
+"w": "Rosandra",
+"d": "A limestone gorge, a waterfall and a Roman aqueduct minutes from Trieste.",
+"st": "Italy",
+"near": 1.5
+},
+{
+"grp": "alpse",
+"n": "Fusine Lakes and Zacchi Hut",
+"start": {
+"names": [
+"Laghi di Fusine",
+"Lago Superiore di Fusine",
+"Lago Inferiore di Fusine"
+]
+},
+"stops": [
+{
+"names": [
+"Rifugio Luigi Zacchi",
+"Rifugio Zacchi"
+],
+"ll": [
+46.463,
+13.665
+]
+}
+],
+"days": 1,
+"km": 8.0,
+"e": 1380,
+"dif": 2,
+"m": "May–Oct",
+"shape": "o",
+"c": "Italy",
+"r": "South Tyrol & Trentino",
+"g": "Alps & Dolomites",
+"t": 2,
+"w": "Fusine Lakes",
+"d": "Two forest lakes under Mangart, close to where Italy, Austria and Slovenia meet.",
+"st": "Italy",
+"near": 1.5
+},
+{
+"grp": "alpse",
+"n": "Monte Coglians",
+"start": {
+"names": [
+"Rifugio Tolazzi"
+]
+},
+"stops": [
+{
+"names": [
+"Rifugio Marinelli",
+"Rifugio Giovanni e Olinto Marinelli"
+],
+"ll": [
+46.608,
+12.893
+]
+},
+{
+"names": [
+"Monte Coglians",
+"Hohe Warte"
+],
+"ll": [
+46.607,
+12.883
+]
+}
+],
+"days": 1,
+"km": 14.0,
+"e": 2780,
+"dif": 4,
+"m": "Jul–Sep",
+"shape": "o",
+"c": "Italy",
+"r": "South Tyrol & Trentino",
+"g": "Alps & Dolomites",
+"t": 2,
+"w": "Hohe Warte (Carnic Alps)",
+"d": "The highest summit of the Carnic Alps, on the Italian–Austrian ridge.",
+"st": "Italy",
+"near": 1.5
+},
+{
+"grp": "alpse",
+"n": "Stubai High Trail",
+"start": {
+"names": [
+"Neder",
+"Neustift im Stubaital"
+]
+},
+"stops": [
+{
+"names": [
+"Innsbrucker Hütte"
+],
+"ll": [
+47.025,
+11.307
+]
+},
+{
+"names": [
+"Bremer Hütte"
+],
+"ll": [
+46.985,
+11.26
+]
+},
+{
+"names": [
+"Nürnberger Hütte"
+],
+"ll": [
+46.983,
+11.215
+]
+},
+{
+"names": [
+"Sulzenauhütte"
+],
+"ll": [
+46.99,
+11.18
+]
+},
+{
+"names": [
+"Dresdner Hütte"
+],
+"ll": [
+46.997,
+11.14
+]
+},
+{
+"names": [
+"Neue Regensburger Hütte"
+],
+"ll": [
+47.05,
+11.15
+]
+},
+{
+"names": [
+"Franz-Senn-Hütte"
+],
+"ll": [
+47.085,
+11.17
+]
+},
+{
+"names": [
+"Starkenburger Hütte"
+],
+"ll": [
+47.128,
+11.285
+]
+}
+],
+"days": 7,
+"km": 80.0,
+"e": 2880,
+"dif": 4,
+"m": "Jul–Sep",
+"shape": "t",
+"c": "Austria",
+"r": "Tyrol",
+"g": "Alps & Dolomites",
+"t": 1,
+"w": "Stubai High Trail",
+"d": "Eight huts and a high pass every day around the glaciers of the Stubai valley.",
+"st": "Austria",
+"near": 0.9,
+"rel": [
+"Stubaier Höhenweg"
+]
+},
+{
+"grp": "alpse",
+"n": "Berlin High Trail",
+"start": {
+"names": [
+"Finkenberg"
+]
+},
+"stops": [
+{
+"names": [
+"Gamshütte"
+],
+"ll": [
+47.13,
+11.79
+]
+},
+{
+"names": [
+"Friesenberghaus"
+],
+"ll": [
+47.065,
+11.7
+]
+},
+{
+"names": [
+"Olpererhütte"
+],
+"ll": [
+47.043,
+11.687
+]
+},
+{
+"names": [
+"Furtschaglhaus"
+],
+"ll": [
+47.0,
+11.745
+]
+},
+{
+"names": [
+"Berliner Hütte"
+],
+"ll": [
+47.022,
+11.815
+]
+},
+{
+"names": [
+"Greizer Hütte"
+],
+"ll": [
+47.02,
+11.87
+]
+},
+{
+"names": [
+"Kasseler Hütte"
+],
+"ll": [
+47.04,
+11.93
+]
+},
+{
+"names": [
+"Karl-von-Edel-Hütte",
+"Edelhütte"
+],
+"ll": [
+47.115,
+11.9
+]
+}
+],
+"days": 8,
+"km": 80.0,
+"e": 3134,
+"dif": 4,
+"m": "Jul–Sep",
+"shape": "t",
+"c": "Austria",
+"r": "Tyrol",
+"g": "Alps & Dolomites",
+"t": 1,
+"w": "Zillertal Alps",
+"d": "The great hut tour of the Zillertal Alps, over the 3,134 m Schönbichler Horn.",
+"st": "Austria",
+"near": 0.9,
+"rel": [
+"Berliner Höhenweg"
+]
+},
+{
+"grp": "alpse",
+"n": "Olpererhütte Bridge",
+"start": {
+"names": [
+"Schlegeisspeicher",
+"Dominikushütte",
+"Zamsgatterl"
+]
+},
+"stops": [
+{
+"names": [
+"Olpererhütte"
+],
+"ll": [
+47.043,
+11.687
+]
+}
+],
+"days": 1,
+"km": 7.0,
+"e": 2389,
+"dif": 2,
+"m": "Jun–Oct",
+"shape": "o",
+"c": "Austria",
+"r": "Tyrol",
+"g": "Alps & Dolomites",
+"t": 1,
+"w": "Olperer",
+"d": "The little bridge over a turquoise reservoir that half the internet has seen, by a fine glass-fronted hut.",
+"st": "Austria",
+"near": 1.5
+},
+{
+"grp": "alpse",
+"n": "Berliner Hütte and Schwarzsee",
+"start": {
+"names": [
+"Breitlahner"
+]
+},
+"stops": [
+{
+"names": [
+"Berliner Hütte"
+],
+"ll": [
+47.022,
+11.815
+]
+},
+{
+"names": [
+"Schwarzsee"
+],
+"ll": [
+47.03,
+11.837
+]
+}
+],
+"days": 2,
+"km": 26.0,
+"e": 2472,
+"dif": 3,
+"m": "Jun–Sep",
+"shape": "o",
+"c": "Austria",
+"r": "Tyrol",
+"g": "Alps & Dolomites",
+"t": 2,
+"w": "Berliner Hütte",
+"d": "To a hut like a grand hotel from 1879, then a black lake with glaciers in it.",
+"st": "Austria",
+"near": 1.5
+},
+{
+"grp": "alpse",
+"n": "Stripsenjoch",
+"start": {
+"names": [
+"Griesneralm",
+"Griesner Alm"
+]
+},
+"stops": [
+{
+"names": [
+"Stripsenjochhaus"
+],
+"ll": [
+47.577,
+12.31
+]
+}
+],
+"days": 1,
+"km": 8.0,
+"e": 1577,
+"dif": 2,
+"m": "May–Oct",
+"shape": "o",
+"c": "Austria",
+"r": "Tyrol",
+"g": "Alps & Dolomites",
+"t": 1,
+"w": "Kaiser Mountains",
+"d": "Up into the rock gate of the Wilder Kaiser, between its two best climbing walls.",
+"st": "Austria",
+"near": 1.5
+},
+{
+"grp": "alpse",
+"n": "Gruttenhütte and the Wilder Kaiser",
+"start": {
+"names": [
+"Wochenbrunner Alm"
+]
+},
+"stops": [
+{
+"names": [
+"Gruttenhütte"
+],
+"ll": [
+47.555,
+12.317
+]
+},
+{
+"names": [
+"Gaudeamushütte"
+],
+"ll": [
+47.552,
+12.327
+]
+}
+],
+"days": 1,
+"km": 7.0,
+"e": 1620,
+"dif": 2,
+"m": "May–Oct",
+"shape": "l",
+"c": "Austria",
+"r": "Tyrol",
+"g": "Alps & Dolomites",
+"t": 1,
+"w": "Kaiser Mountains",
+"d": "Two huts on the sunny side under the jagged south walls of the Kaiser.",
+"st": "Austria",
+"near": 1.5
+},
+{
+"grp": "alpse",
+"n": "Gaisalm, Achensee",
+"start": {
+"names": [
+"Pertisau"
+]
+},
+"stops": [
+{
+"names": [
+"Gaisalm"
+],
+"ll": [
+47.462,
+11.69
+]
+},
+{
+"names": [
+"Achenkirch"
+],
+"ll": [
+47.525,
+11.705
+]
+}
+],
+"days": 1,
+"km": 12.0,
+"e": 1000,
+"dif": 2,
+"m": "Apr–Nov",
+"shape": "t",
+"c": "Austria",
+"r": "Tyrol",
+"g": "Alps & Dolomites",
+"t": 2,
+"w": "Achen Lake",
+"d": "A ledge path along Tyrol's biggest lake to an alp that no road reaches.",
+"st": "Austria",
+"near": 1.5
+},
+{
+"grp": "alpse",
+"n": "Karwendel Traverse",
+"start": {
+"names": [
+"Scharnitz"
+]
+},
+"stops": [
+{
+"names": [
+"Karwendelhaus"
+],
+"ll": [
+47.423,
+11.42
+]
+},
+{
+"names": [
+"Falkenhütte"
+],
+"ll": [
+47.418,
+11.49
+]
+},
+{
+"names": [
+"Eng"
+],
+"ll": [
+47.4,
+11.565
+]
+},
+{
+"names": [
+"Lamsenjochhütte"
+],
+"ll": [
+47.385,
+11.608
+]
+},
+{
+"names": [
+"Pertisau"
+],
+"ll": [
+47.438,
+11.7
+]
+}
+],
+"days": 3,
+"km": 50.0,
+"e": 1953,
+"dif": 3,
+"m": "Jun–Sep",
+"shape": "t",
+"c": "Austria",
+"r": "Tyrol",
+"g": "Alps & Dolomites",
+"t": 1,
+"w": "Karwendel",
+"d": "Across Austria's largest nature park by great grey walls and the old maples of the Ahornboden.",
+"st": "Austria",
+"near": 0.9
+},
+{
+"grp": "alpse",
+"n": "Goetheweg, Innsbruck",
+"start": {
+"names": [
+"Hafelekar"
+]
+},
+"stops": [
+{
+"names": [
+"Pfeishütte"
+],
+"ll": [
+47.328,
+11.42
+]
+}
+],
+"days": 1,
+"km": 11.0,
+"e": 2277,
+"dif": 2,
+"m": "Jun–Oct",
+"shape": "o",
+"c": "Austria",
+"r": "Tyrol",
+"g": "Alps & Dolomites",
+"t": 1,
+"w": "Nordkette",
+"d": "From a cable car above Innsbruck straight into the lonely Karwendel.",
+"st": "Austria",
+"near": 1.5
+},
+{
+"grp": "alpse",
+"n": "Zirbenweg",
+"start": {
+"names": [
+"Patscherkofel"
+]
+},
+"stops": [
+{
+"names": [
+"Tulfeinalm"
+],
+"ll": [
+47.222,
+11.552
+]
+}
+],
+"days": 1,
+"km": 7.0,
+"e": 2035,
+"dif": 1,
+"m": "Jun–Oct",
+"shape": "t",
+"c": "Austria",
+"r": "Tyrol",
+"g": "Alps & Dolomites",
+"t": 2,
+"w": "Patscherkofel",
+"d": "A level walk through one of the largest and oldest stone pine woods in Europe.",
+"st": "Austria",
+"near": 1.5
+},
+{
+"grp": "alpse",
+"n": "Serles",
+"start": {
+"names": [
+"Maria Waldrast"
+]
+},
+"stops": [
+{
+"names": [
+"Serlesjöchl"
+],
+"ll": [
+47.125,
+11.375
+]
+},
+{
+"names": [
+"Serles"
+],
+"ll": [
+47.124,
+11.38
+]
+}
+],
+"days": 1,
+"km": 9.0,
+"e": 2717,
+"dif": 4,
+"m": "Jun–Oct",
+"shape": "o",
+"c": "Austria",
+"r": "Tyrol",
+"g": "Alps & Dolomites",
+"t": 2,
+"w": "Serles",
+"d": "The high altar of Tyrol, towering over Innsbruck, with a few cables near the top.",
+"st": "Austria",
+"near": 1.5
+},
+{
+"grp": "alpse",
+"n": "Lech Trail",
+"start": {
+"names": [
+"Formarinsee"
+]
+},
+"stops": [
+{
+"names": [
+"Lech",
+"Lech am Arlberg"
+],
+"ll": [
+47.21,
+10.142
+]
+},
+{
+"names": [
+"Warth"
+],
+"ll": [
+47.255,
+10.185
+]
+},
+{
+"names": [
+"Steeg"
+],
+"ll": [
+47.243,
+10.293
+]
+},
+{
+"names": [
+"Holzgau"
+],
+"ll": [
+47.262,
+10.342
+]
+},
+{
+"names": [
+"Elbigenalp"
+],
+"ll": [
+47.29,
+10.435
+]
+},
+{
+"names": [
+"Stanzach"
+],
+"ll": [
+47.385,
+10.56
+]
+},
+{
+"names": [
+"Reutte"
+],
+"ll": [
+47.487,
+10.72
+]
+},
+{
+"names": [
+"Füssen"
+],
+"ll": [
+47.57,
+10.7
+]
+}
+],
+"days": 7,
+"km": 125.0,
+"e": 1870,
+"dif": 2,
+"m": "Jun–Oct",
+"shape": "t",
+"c": "Austria",
+"r": "Tyrol",
+"g": "Alps & Dolomites",
+"t": 1,
+"w": "Lech (river)",
+"d": "From a mountain lake to the Lechfall at Füssen along one of the last wild rivers of the Alps.",
+"st": "Austria",
+"near": 0.9,
+"rel": [
+"Lechweg"
+]
+},
+{
+"grp": "alpse",
+"n": "Holzgau Suspension Bridge",
+"start": {
+"names": [
+"Holzgau"
+]
+},
+"stops": [
+{
+"names": [
+"Hängebrücke Holzgau",
+"Holzgauer Hängebrücke"
+],
+"ll": [
+47.267,
+10.345
+]
+},
+{
+"names": [
+"Simms-Wasserfall",
+"Simmswasserfall"
+],
+"ll": [
+47.273,
+10.343
+]
+}
+],
+"days": 1,
+"km": 5.0,
+"e": 1300,
+"dif": 1,
+"m": "May–Oct",
+"shape": "o",
+"c": "Austria",
+"r": "Tyrol",
+"g": "Alps & Dolomites",
+"t": 2,
+"w": "",
+"d": "A long footbridge over a gorge in the Lech valley, then a waterfall made by dynamite.",
+"st": "Austria",
+"near": 1.5
+},
+{
+"grp": "alpse",
+"n": "Stuibenfall",
+"start": {
+"names": [
+"Umhausen"
+]
+},
+"stops": [
+{
+"names": [
+"Stuibenfall"
+],
+"ll": [
+47.128,
+10.945
+]
+}
+],
+"days": 1,
+"km": 6.0,
+"e": 1500,
+"dif": 2,
+"m": "May–Oct",
+"shape": "o",
+"c": "Austria",
+"r": "Tyrol",
+"g": "Alps & Dolomites",
+"t": 1,
+"w": "Stuibenfall",
+"d": "Tyrol's tallest waterfall, seen from steel stairs and a hanging bridge.",
+"st": "Austria",
+"near": 1.5
+},
+{
+"grp": "alpse",
+"n": "Fuldaer Höhenweg",
+"start": {
+"names": [
+"Riffelsee",
+"Rifflsee",
+"Mandarfen"
+]
+},
+"stops": [
+{
+"names": [
+"Riffelseehütte"
+],
+"ll": [
+46.96,
+10.845
+]
+},
+{
+"names": [
+"Taschachhaus"
+],
+"ll": [
+46.9,
+10.845
+]
+}
+],
+"days": 1,
+"km": 10.0,
+"e": 2434,
+"dif": 2,
+"m": "Jul–Sep",
+"shape": "t",
+"c": "Austria",
+"r": "Tyrol",
+"g": "Alps & Dolomites",
+"t": 2,
+"w": "",
+"d": "From the Rifflsee along a balcony facing the Wildspitze's glaciers.",
+"st": "Austria",
+"near": 1.5
+},
+{
+"grp": "alpse",
+"n": "Wiesbadener Hütte, Silvretta",
+"start": {
+"names": [
+"Bielerhöhe"
+]
+},
+"stops": [
+{
+"names": [
+"Wiesbadener Hütte"
+],
+"ll": [
+46.868,
+10.115
+]
+}
+],
+"days": 1,
+"km": 15.0,
+"e": 2443,
+"dif": 2,
+"m": "Jun–Sep",
+"shape": "o",
+"c": "Austria",
+"r": "Tyrol",
+"g": "Alps & Dolomites",
+"t": 1,
+"w": "Silvretta Alps",
+"d": "Round the Silvretta reservoir and up to a hut in front of Piz Buin.",
+"st": "Austria",
+"near": 1.5
+},
+{
+"grp": "alpse",
+"n": "Seebensee and Drachensee",
+"start": {
+"names": [
+"Ehrwalder Alm"
+]
+},
+"stops": [
+{
+"names": [
+"Seebensee"
+],
+"ll": [
+47.368,
+10.935
+]
+},
+{
+"names": [
+"Coburger Hütte"
+],
+"ll": [
+47.36,
+10.93
+]
+}
+],
+"days": 1,
+"km": 15.0,
+"e": 1917,
+"dif": 2,
+"m": "Jun–Oct",
+"shape": "o",
+"c": "Austria",
+"r": "Tyrol",
+"g": "Alps & Dolomites",
+"t": 1,
+"w": "Mieming Range",
+"d": "A famous mirror for the Zugspitze, and a second lake under the Sonnenspitze.",
+"st": "Austria",
+"near": 1.5
+},
+{
+"grp": "alpse",
+"n": "Vilsalpsee to Landsberger Hütte",
+"start": {
+"names": [
+"Vilsalpsee"
+]
+},
+"stops": [
+{
+"names": [
+"Traualpsee"
+],
+"ll": [
+47.452,
+10.52
+]
+},
+{
+"names": [
+"Landsberger Hütte"
+],
+"ll": [
+47.445,
+10.525
+]
+}
+],
+"days": 1,
+"km": 12.0,
+"e": 1805,
+"dif": 2,
+"m": "Jun–Oct",
+"shape": "o",
+"c": "Austria",
+"r": "Tyrol",
+"g": "Alps & Dolomites",
+"t": 2,
+"w": "Vilsalpsee",
+"d": "Lake above lake in the Tannheim valley, with a steep step in between.",
+"st": "Austria",
+"near": 1.5
+},
+{
+"grp": "alpse",
+"n": "Stüdl Hut",
+"start": {
+"names": [
+"Lucknerhaus"
+]
+},
+"stops": [
+{
+"names": [
+"Lucknerhütte"
+],
+"ll": [
+47.037,
+12.69
+]
+},
+{
+"names": [
+"Stüdlhütte"
+],
+"ll": [
+47.055,
+12.68
+]
+}
+],
+"days": 1,
+"km": 10.0,
+"e": 2801,
+"dif": 2,
+"m": "Jun–Sep",
+"shape": "o",
+"c": "Austria",
+"r": "Tyrol",
+"g": "Alps & Dolomites",
+"t": 1,
+"w": "Grossglockner",
+"d": "To the base hut of the Grossglockner, Austria's highest mountain.",
+"st": "Austria",
+"near": 1.5
+},
+{
+"grp": "alpse",
+"n": "Innergschlöss Glacier Trail",
+"start": {
+"names": [
+"Matreier Tauernhaus"
+]
+},
+"stops": [
+{
+"names": [
+"Venedigerhaus",
+"Venedigerhaus Innergschlöss"
+],
+"ll": [
+47.12,
+12.455
+]
+},
+{
+"names": [
+"Salzbodensee"
+],
+"ll": [
+47.11,
+12.425
+]
+}
+],
+"days": 1,
+"km": 17.0,
+"e": 2140,
+"dif": 3,
+"m": "Jun–Oct",
+"shape": "o",
+"c": "Austria",
+"r": "Tyrol",
+"g": "Alps & Dolomites",
+"t": 1,
+"w": "Großvenediger",
+"d": "Past a chapel in a boulder to lakes and polished rock below the Venediger ice.",
+"st": "Austria",
+"near": 1.5
+},
+{
+"grp": "alpse",
+"n": "Umbal Falls",
+"start": {
+"names": [
+"Ströden"
+]
+},
+"stops": [
+{
+"names": [
+"Umbalfälle",
+"Umbal-Wasserfälle",
+"Islitzer Alm"
+],
+"ll": [
+47.022,
+12.315
+]
+},
+{
+"names": [
+"Clarahütte"
+],
+"ll": [
+47.04,
+12.275
+]
+}
+],
+"days": 1,
+"km": 13.0,
+"e": 2036,
+"dif": 2,
+"m": "Jun–Oct",
+"shape": "o",
+"c": "Austria",
+"r": "Tyrol",
+"g": "Alps & Dolomites",
+"t": 1,
+"w": "Umbal Falls",
+"d": "Along one of Europe's first water nature trails beside the young Isel.",
+"st": "Austria",
+"near": 1.5
+},
+{
+"grp": "alpse",
+"n": "Venediger High Trail",
+"start": {
+"names": [
+"Ströden"
+]
+},
+"stops": [
+{
+"names": [
+"Essener-Rostocker Hütte",
+"Rostocker Hütte"
+],
+"ll": [
+47.058,
+12.298
+]
+},
+{
+"names": [
+"Johannishütte"
+],
+"ll": [
+47.07,
+12.335
+]
+},
+{
+"names": [
+"Eisseehütte"
+],
+"ll": [
+47.06,
+12.39
+]
+},
+{
+"names": [
+"Bonn-Matreier Hütte"
+],
+"ll": [
+47.045,
+12.42
+]
+},
+{
+"names": [
+"Badener Hütte"
+],
+"ll": [
+47.075,
+12.45
+]
+},
+{
+"names": [
+"Matreier Tauernhaus"
+],
+"ll": [
+47.12,
+12.5
+]
+}
+],
+"days": 5,
+"km": 58.0,
+"e": 2962,
+"dif": 4,
+"m": "Jul–Sep",
+"shape": "t",
+"c": "Austria",
+"r": "Tyrol",
+"g": "Alps & Dolomites",
+"t": 2,
+"w": "Venediger Group",
+"d": "Hut to hut round the south side of the Großvenediger, over several passes near 3,000 m.",
+"st": "Austria",
+"near": 0.9,
+"rel": [
+"Venediger Höhenweg"
+]
+},
+{
+"grp": "alpse",
+"n": "Karlsbader Hütte, Lienz Dolomites",
+"start": {
+"names": [
+"Lienzer Dolomitenhütte"
+]
+},
+"stops": [
+{
+"names": [
+"Karlsbader Hütte"
+],
+"ll": [
+46.765,
+12.803
+]
+}
+],
+"days": 1,
+"km": 11.0,
+"e": 2261,
+"dif": 2,
+"m": "Jun–Oct",
+"shape": "o",
+"c": "Austria",
+"r": "Tyrol",
+"g": "Alps & Dolomites",
+"t": 1,
+"w": "Lienz Dolomites",
+"d": "A hut by a small lake in a ring of pale towers above Lienz.",
+"st": "Austria",
+"near": 1.5
+},
+{
+"grp": "alpse",
+"n": "Peace Trail, Carnic Alps",
+"start": {
+"names": [
+"Sillian"
+]
+},
+"stops": [
+{
+"names": [
+"Sillianer Hütte"
+],
+"ll": [
+46.71,
+12.4
+]
+},
+{
+"names": [
+"Obstansersee-Hütte"
+],
+"ll": [
+46.683,
+12.49
+]
+},
+{
+"names": [
+"Porzehütte"
+],
+"ll": [
+46.665,
+12.585
+]
+},
+{
+"names": [
+"Hochweißsteinhaus"
+],
+"ll": [
+46.64,
+12.735
+]
+},
+{
+"names": [
+"Wolayersee Hütte",
+"Wolayerseehütte"
+],
+"ll": [
+46.612,
+12.87
+]
+},
+{
+"names": [
+"Plöckenpass"
+],
+"ll": [
+46.603,
+12.945
+]
+},
+{
+"names": [
+"Nassfeld"
+],
+"ll": [
+46.56,
+13.277
+]
+}
+],
+"days": 8,
+"km": 105.0,
+"e": 2678,
+"dif": 4,
+"m": "Jul–Sep",
+"shape": "t",
+"c": "Austria",
+"r": "Tyrol",
+"g": "Alps & Dolomites",
+"t": 1,
+"w": "Carnic Alps",
+"d": "Along the old front line of the First World War, now a border you cross without noticing.",
+"st": "Austria",
+"near": 0.9,
+"rel": [
+"Karnischer Höhenweg",
+"Friedensweg"
+]
+},
+{
+"grp": "alpse",
+"n": "Krimml Waterfalls",
+"start": {
+"names": [
+"Krimml"
+]
+},
+"stops": [
+{
+"names": [
+"Krimmler Wasserfälle",
+"Krimmler Wasserfall"
+],
+"ll": [
+47.2,
+12.17
+]
+},
+{
+"names": [
+"Krimmler Tauernhaus"
+],
+"ll": [
+47.15,
+12.182
+]
+}
+],
+"days": 1,
+"km": 20.0,
+"e": 1631,
+"dif": 2,
+"m": "May–Oct",
+"shape": "o",
+"c": "Austria",
+"r": "Salzburg & Upper Austria",
+"g": "Alps & Dolomites",
+"t": 1,
+"w": "Krimml Waterfalls",
+"d": "Beside Austria's highest waterfall, then along the flat valley it falls from.",
+"st": "Austria",
+"near": 1.5
+},
+{
+"grp": "alpse",
+"n": "Gosau Lakes",
+"start": {
+"names": [
+"Gosausee",
+"Vorderer Gosausee"
+]
+},
+"stops": [
+{
+"names": [
+"Hinterer Gosausee"
+],
+"ll": [
+47.51,
+13.545
+]
+}
+],
+"days": 1,
+"km": 13.0,
+"e": 1156,
+"dif": 1,
+"m": "May–Oct",
+"shape": "o",
+"c": "Austria",
+"r": "Salzburg & Upper Austria",
+"g": "Alps & Dolomites",
+"t": 1,
+"w": "Gosausee",
+"d": "A lake with the Dachstein glacier in it, then a wilder one behind.",
+"st": "Austria",
+"near": 1.5
+},
+{
+"grp": "alpse",
+"n": "Waldbachstrub, Hallstatt",
+"start": {
+"names": [
+"Hallstatt"
+]
+},
+"stops": [
+{
+"names": [
+"Waldbachstrub"
+],
+"ll": [
+47.548,
+13.625
+]
+}
+],
+"days": 1,
+"km": 8.0,
+"e": 0,
+"dif": 1,
+"m": "Apr–Nov",
+"shape": "o",
+"c": "Austria",
+"r": "Salzburg & Upper Austria",
+"g": "Alps & Dolomites",
+"t": 1,
+"w": "Hallstatt",
+"d": "From the lakeside village up a cliffbound valley that drew Romantic painters.",
+"st": "Austria",
+"near": 1.5
+},
+{
+"grp": "alpse",
+"n": "Heilbronn Trail, Dachstein",
+"start": {
+"names": [
+"Krippenstein"
+]
+},
+"stops": [
+{
+"names": [
+"Heilbronner Kreuz"
+],
+"ll": [
+47.505,
+13.69
+]
+},
+{
+"names": [
+"Gjaidalm",
+"Schilcherhaus"
+],
+"ll": [
+47.515,
+13.655
+]
+}
+],
+"days": 1,
+"km": 10.0,
+"e": 2100,
+"dif": 2,
+"m": "Jun–Sep",
+"shape": "l",
+"c": "Austria",
+"r": "Salzburg & Upper Austria",
+"g": "Alps & Dolomites",
+"t": 2,
+"w": "Dachstein Mountains",
+"d": "A loop over bare karst on the Dachstein plateau, in memory of a school party lost in a storm.",
+"st": "Austria",
+"near": 1.5
+},
+{
+"grp": "alpse",
+"n": "Schafberg",
+"start": {
+"names": [
+"St. Wolfgang",
+"St. Wolfgang im Salzkammergut"
+]
+},
+"stops": [
+{
+"names": [
+"Schafbergalpe"
+],
+"ll": [
+47.763,
+13.43
+]
+},
+{
+"names": [
+"Schafberg"
+],
+"ll": [
+47.776,
+13.434
+]
+}
+],
+"days": 1,
+"km": 13.0,
+"e": 1782,
+"dif": 3,
+"m": "May–Oct",
+"shape": "o",
+"c": "Austria",
+"r": "Salzburg & Upper Austria",
+"g": "Alps & Dolomites",
+"t": 1,
+"w": "Schafberg",
+"d": "Up beside a steam rack railway to a cliff edge over the lakes of the Salzkammergut.",
+"st": "Austria",
+"near": 1.5
+},
+{
+"grp": "alpse",
+"n": "Hochkönig",
+"start": {
+"names": [
+"Arthurhaus"
+]
+},
+"stops": [
+{
+"names": [
+"Mitterfeldalm"
+],
+"ll": [
+47.395,
+13.115
+]
+},
+{
+"names": [
+"Matrashaus",
+"Hochkönig"
+],
+"ll": [
+47.42,
+13.062
+]
+}
+],
+"days": 2,
+"km": 22.0,
+"e": 2941,
+"dif": 4,
+"m": "Jul–Sep",
+"shape": "o",
+"c": "Austria",
+"r": "Salzburg & Upper Austria",
+"g": "Alps & Dolomites",
+"t": 1,
+"w": "Hochkönig",
+"d": "Past the Torsäule and over a stony plateau to a hut on the very summit.",
+"st": "Austria",
+"near": 1.5
+},
+{
+"grp": "alpse",
+"n": "Bockhart Lakes",
+"start": {
+"names": [
+"Sportgastein",
+"Valeriehaus"
+]
+},
+"stops": [
+{
+"names": [
+"Unterer Bockhartsee"
+],
+"ll": [
+47.078,
+13.055
+]
+},
+{
+"names": [
+"Oberer Bockhartsee"
+],
+"ll": [
+47.09,
+13.03
+]
+}
+],
+"days": 1,
+"km": 11.0,
+"e": 2070,
+"dif": 2,
+"m": "Jun–Oct",
+"shape": "o",
+"c": "Austria",
+"r": "Salzburg & Upper Austria",
+"g": "Alps & Dolomites",
+"t": 2,
+"w": "Bad Gastein",
+"d": "Old gold-mining country above Gastein, with two lakes and a small hut.",
+"st": "Austria",
+"near": 1.5
+},
+{
+"grp": "alpse",
+"n": "Untersberg",
+"start": {
+"names": [
+"Glanegg"
+]
+},
+"stops": [
+{
+"names": [
+"Zeppezauerhaus"
+],
+"ll": [
+47.735,
+13.005
+]
+},
+{
+"names": [
+"Geiereck",
+"Salzburger Hochthron"
+],
+"ll": [
+47.728,
+13.005
+]
+}
+],
+"days": 1,
+"km": 13.0,
+"e": 1853,
+"dif": 4,
+"m": "May–Oct",
+"shape": "o",
+"c": "Austria",
+"r": "Salzburg & Upper Austria",
+"g": "Alps & Dolomites",
+"t": 2,
+"w": "Untersberg",
+"d": "Salzburg's legendary home mountain, where an emperor is said to sleep inside.",
+"st": "Austria",
+"near": 1.5
+},
+{
+"grp": "alpse",
+"n": "Traunstein",
+"start": {
+"names": [
+"Gmunden"
+]
+},
+"stops": [
+{
+"names": [
+"Gmundner Hütte"
+],
+"ll": [
+47.873,
+13.835
+]
+},
+{
+"names": [
+"Traunstein"
+],
+"ll": [
+47.872,
+13.84
+]
+}
+],
+"days": 1,
+"km": 11.0,
+"e": 1691,
+"dif": 4,
+"m": "May–Oct",
+"shape": "o",
+"c": "Austria",
+"r": "Salzburg & Upper Austria",
+"g": "Alps & Dolomites",
+"t": 2,
+"w": "Traunstein (mountain)",
+"d": "A steep guardian over Lake Traun, with cables and ladders on the way up.",
+"st": "Austria",
+"near": 1.5
+},
+{
+"grp": "alpse",
+"n": "Hesshütte, Gesäuse",
+"start": {
+"names": [
+"Johnsbach"
+]
+},
+"stops": [
+{
+"names": [
+"Hesshütte",
+"Heßhütte"
+],
+"ll": [
+47.56,
+14.655
+]
+}
+],
+"days": 1,
+"km": 13.0,
+"e": 1699,
+"dif": 2,
+"m": "May–Oct",
+"shape": "o",
+"c": "Austria",
+"r": "Styria, Carinthia & Lower Austria",
+"g": "Alps & Dolomites",
+"t": 1,
+"w": "Gesäuse National Park",
+"d": "Waterfalls and wide alp below the huge walls of the Hochtor.",
+"st": "Austria",
+"near": 1.5
+},
+{
+"grp": "alpse",
+"n": "Riesachsee and Preintaler Hut",
+"start": {
+"names": [
+"Wilde Wasser",
+"Gfölleralm"
+]
+},
+"stops": [
+{
+"names": [
+"Riesachsee"
+],
+"ll": [
+47.322,
+13.838
+]
+},
+{
+"names": [
+"Preintalerhütte"
+],
+"ll": [
+47.303,
+13.845
+]
+}
+],
+"days": 1,
+"km": 15.0,
+"e": 1657,
+"dif": 2,
+"m": "May–Oct",
+"shape": "o",
+"c": "Austria",
+"r": "Styria, Carinthia & Lower Austria",
+"g": "Alps & Dolomites",
+"t": 1,
+"w": "Schladming Tauern",
+"d": "Through a gorge with a hanging bridge to the loveliest lake of the Schladming Tauern.",
+"st": "Austria",
+"near": 1.5
+},
+{
+"grp": "alpse",
+"n": "Klafferkessel",
+"start": {
+"names": [
+"Gfölleralm",
+"Riesachfall"
+]
+},
+"stops": [
+{
+"names": [
+"Preintalerhütte"
+],
+"ll": [
+47.303,
+13.845
+]
+},
+{
+"names": [
+"Greifenberg"
+],
+"ll": [
+47.29,
+13.82
+]
+},
+{
+"names": [
+"Gollinghütte"
+],
+"ll": [
+47.29,
+13.785
+]
+}
+],
+"days": 2,
+"km": 24.0,
+"e": 2618,
+"dif": 4,
+"m": "Jul–Sep",
+"shape": "t",
+"c": "Austria",
+"r": "Styria, Carinthia & Lower Austria",
+"g": "Alps & Dolomites",
+"t": 1,
+"w": "Schladming Tauern",
+"d": "A bowl of more than thirty small lakes left by the ice, below the Hochgolling.",
+"st": "Austria",
+"near": 1.5
+},
+{
+"grp": "alpse",
+"n": "Hochschwab",
+"start": {
+"names": [
+"Aflenzer Bürgeralm",
+"Seewiesen"
+]
+},
+"stops": [
+{
+"names": [
+"Schiestlhaus"
+],
+"ll": [
+47.62,
+15.147
+]
+},
+{
+"names": [
+"Hochschwab"
+],
+"ll": [
+47.618,
+15.142
+]
+}
+],
+"days": 1,
+"km": 20.0,
+"e": 2277,
+"dif": 3,
+"m": "Jun–Oct",
+"shape": "o",
+"c": "Austria",
+"r": "Styria, Carinthia & Lower Austria",
+"g": "Alps & Dolomites",
+"t": 1,
+"w": "Hochschwab",
+"d": "A broad limestone upland full of chamois that supplies Vienna's drinking water.",
+"st": "Austria",
+"near": 1.5
+},
+{
+"grp": "alpse",
+"n": "Rax Plateau",
+"start": {
+"names": [
+"Raxseilbahn Bergstation",
+"Raxalm-Berggasthof"
+]
+},
+"stops": [
+{
+"names": [
+"Ottohaus"
+],
+"ll": [
+47.717,
+15.758
+]
+},
+{
+"names": [
+"Karl-Ludwig-Haus"
+],
+"ll": [
+47.692,
+15.698
+]
+},
+{
+"names": [
+"Heukuppe"
+],
+"ll": [
+47.69,
+15.69
+]
+}
+],
+"days": 1,
+"km": 17.0,
+"e": 2007,
+"dif": 2,
+"m": "May–Oct",
+"shape": "o",
+"c": "Austria",
+"r": "Styria, Carinthia & Lower Austria",
+"g": "Alps & Dolomites",
+"t": 1,
+"w": "Rax",
+"d": "Vienna's favourite high plateau, where Sigmund Freud liked to spend his summers.",
+"st": "Austria",
+"near": 1.5
+},
+{
+"grp": "alpse",
+"n": "Schneeberg",
+"start": {
+"names": [
+"Losenheim"
+]
+},
+"stops": [
+{
+"names": [
+"Fischerhütte"
+],
+"ll": [
+47.768,
+15.808
+]
+},
+{
+"names": [
+"Klosterwappen"
+],
+"ll": [
+47.767,
+15.805
+]
+}
+],
+"days": 1,
+"km": 12.0,
+"e": 2076,
+"dif": 3,
+"m": "May–Oct",
+"shape": "o",
+"c": "Austria",
+"r": "Styria, Carinthia & Lower Austria",
+"g": "Alps & Dolomites",
+"t": 1,
+"w": "Schneeberg (Alps)",
+"d": "The highest mountain in Lower Austria and the easternmost 2,000 m summit of the Alps.",
+"st": "Austria",
+"near": 1.5
+},
+{
+"grp": "alpse",
+"n": "Ötscher Gorge",
+"start": {
+"names": [
+"Wienerbruck"
+]
+},
+"stops": [
+{
+"names": [
+"Ötscherhias"
+],
+"ll": [
+47.85,
+15.265
+]
+},
+{
+"names": [
+"Mirafall"
+],
+"ll": [
+47.845,
+15.245
+]
+}
+],
+"days": 1,
+"km": 14.0,
+"e": 0,
+"dif": 2,
+"m": "Apr–Nov",
+"shape": "o",
+"c": "Austria",
+"r": "Styria, Carinthia & Lower Austria",
+"g": "Alps & Dolomites",
+"t": 1,
+"w": "Ötscher",
+"d": "The Grand Canyon of Austria: turquoise water, mossy falls and a mill turned inn.",
+"st": "Austria",
+"near": 1.5
+},
+{
+"grp": "alpse",
+"n": "Dürnstein and the Wachau",
+"start": {
+"names": [
+"Dürnstein"
+]
+},
+"stops": [
+{
+"names": [
+"Ruine Dürnstein",
+"Burgruine Dürnstein"
+],
+"ll": [
+48.398,
+15.52
+]
+},
+{
+"names": [
+"Fesslhütte",
+"Fesslhütte"
+],
+"ll": [
+48.41,
+15.53
+]
+}
+],
+"days": 1,
+"km": 7.0,
+"e": 550,
+"dif": 2,
+"m": "Mar–Nov",
+"shape": "l",
+"c": "Austria",
+"r": "Styria, Carinthia & Lower Austria",
+"g": "Alps & Dolomites",
+"t": 1,
+"w": "Dürnstein",
+"d": "Above the Danube vineyards to the castle where Richard the Lionheart was held.",
+"st": "Austria",
+"near": 1.5
+},
+{
+"grp": "alpse",
+"n": "Dobratsch",
+"start": {
+"names": [
+"Rosstratte"
+]
+},
+"stops": [
+{
+"names": [
+"Dobratsch"
+],
+"ll": [
+46.603,
+13.671
+]
+}
+],
+"days": 1,
+"km": 10.0,
+"e": 2166,
+"dif": 1,
+"m": "May–Nov",
+"shape": "o",
+"c": "Austria",
+"r": "Styria, Carinthia & Lower Austria",
+"g": "Alps & Dolomites",
+"t": 2,
+"w": "Dobratsch",
+"d": "To two old pilgrim churches on the edge of a mountain that collapsed in 1348.",
+"st": "Austria",
+"near": 1.5
+},
+{
+"grp": "alpse",
+"n": "Tscheppa Gorge",
+"start": {
+"names": [
+"Unterloibl",
+"Tscheppaschlucht"
+]
+},
+"stops": [
+{
+"names": [
+"Tschaukofall",
+"Tschaukowasserfall"
+],
+"ll": [
+46.483,
+14.28
+]
+}
+],
+"days": 1,
+"km": 8.0,
+"e": 0,
+"dif": 2,
+"m": "May–Oct",
+"shape": "o",
+"c": "Austria",
+"r": "Styria, Carinthia & Lower Austria",
+"g": "Alps & Dolomites",
+"t": 2,
+"w": "Tscheppaschlucht",
+"d": "Ladders, footbridges and a hanging bridge up to a tall fall near the Slovenian border.",
+"st": "Austria",
+"near": 1.5
+},
+{
+"grp": "alpse",
+"n": "Schesaplana",
+"start": {
+"names": [
+"Lünerseebahn Bergstation",
+"Lünerseebahn",
+"Douglasshütte"
+]
+},
+"stops": [
+{
+"names": [
+"Totalphütte"
+],
+"ll": [
+47.05,
+9.73
+]
+},
+{
+"names": [
+"Schesaplana"
+],
+"ll": [
+47.053,
+9.707
+]
+}
+],
+"days": 1,
+"km": 13.0,
+"e": 2965,
+"dif": 4,
+"m": "Jul–Sep",
+"shape": "o",
+"c": "Austria",
+"r": "Vorarlberg & Rätikon",
+"g": "Alps & Dolomites",
+"t": 1,
+"w": "Schesaplana",
+"d": "Past the Lünersee to the top of the Rätikon, on the Swiss border.",
+"st": "Austria",
+"near": 1.5
+},
+{
+"grp": "alpse",
+"n": "Kanisfluh",
+"start": {
+"names": [
+"Schnepfau",
+"Au"
+]
+},
+"stops": [
+{
+"names": [
+"Kanisfluh",
+"Holenke"
+],
+"ll": [
+47.335,
+9.925
+]
+}
+],
+"days": 1,
+"km": 11.0,
+"e": 2044,
+"dif": 3,
+"m": "May–Oct",
+"shape": "o",
+"c": "Austria",
+"r": "Vorarlberg & Rätikon",
+"g": "Alps & Dolomites",
+"t": 1,
+"w": "Kanisfluh",
+"d": "Gentle alps on one side, a kilometre of cliff on the other, over the Bregenz Forest.",
+"st": "Austria",
+"near": 1.5
+},
+{
+"grp": "alpse",
+"n": "Körbersee",
+"start": {
+"names": [
+"Hochtannbergpass",
+"Schröcken"
+]
+},
+"stops": [
+{
+"names": [
+"Körbersee"
+],
+"ll": [
+47.255,
+10.115
+]
+}
+],
+"days": 1,
+"km": 8.0,
+"e": 1700,
+"dif": 1,
+"m": "Jun–Oct",
+"shape": "o",
+"c": "Austria",
+"r": "Vorarlberg & Rätikon",
+"g": "Alps & Dolomites",
+"t": 2,
+"w": "Körbersee",
+"d": "A small lake near Schröcken once voted the most beautiful place in Austria.",
+"st": "Austria",
+"near": 1.5
+},
+{
+"grp": "alpse",
+"n": "Fürstensteig and Three Sisters",
+"start": {
+"names": [
+"Gaflei"
+]
+},
+"stops": [
+{
+"names": [
+"Kuhgrat"
+],
+"ll": [
+47.165,
+9.56
+]
+},
+{
+"names": [
+"Drei Schwestern"
+],
+"ll": [
+47.175,
+9.567
+]
+}
+],
+"days": 1,
+"km": 11.0,
+"e": 2123,
+"dif": 4,
+"m": "Jun–Oct",
+"shape": "o",
+"c": "Liechtenstein",
+"r": "Vorarlberg & Rätikon",
+"g": "Alps & Dolomites",
+"t": 1,
+"w": "Drei Schwestern",
+"d": "A path the princes had cut into the cliff in 1898, then the ridge above all of Liechtenstein.",
+"st": "Liechtenstein",
+"near": 1.5
+},
+{
+"grp": "alpse",
+"n": "Triglav",
+"start": {
+"names": [
+"Rudno Polje"
+]
+},
+"stops": [
+{
+"names": [
+"Vodnikov dom",
+"Vodnikov dom na Velem polju"
+],
+"ll": [
+46.36,
+13.87
+]
+},
+{
+"names": [
+"Triglavski dom na Kredarici",
+"Triglavski dom"
+],
+"ll": [
+46.379,
+13.849
+]
+},
+{
+"names": [
+"Triglav"
+],
+"ll": [
+46.378,
+13.836
+]
+}
+],
+"days": 2,
+"km": 27.0,
+"e": 2864,
+"dif": 5,
+"m": "Jul–Sep",
+"shape": "o",
+"c": "Slovenia",
+"r": "Julian Alps",
+"g": "Alps & Dolomites",
+"t": 1,
+"w": "Triglav",
+"d": "The three-headed summit on Slovenia's flag, with a cabled ridge to finish.",
+"st": "Slovenia",
+"near": 1.5
+},
+{
+"grp": "alpse",
+"n": "Triglav Lakes Valley",
+"start": {
+"names": [
+"Dom Savica",
+"Savica"
+]
+},
+"stops": [
+{
+"names": [
+"Črno jezero"
+],
+"ll": [
+46.3,
+13.795
+]
+},
+{
+"names": [
+"Koča pri Triglavskih jezerih"
+],
+"ll": [
+46.317,
+13.785
+]
+}
+],
+"days": 2,
+"km": 20.0,
+"e": 1685,
+"dif": 3,
+"m": "Jun–Sep",
+"shape": "o",
+"c": "Slovenia",
+"r": "Julian Alps",
+"g": "Alps & Dolomites",
+"t": 1,
+"w": "Triglav Lakes Valley",
+"d": "Up the Komarča wall to a high valley of seven lakes between limestone shelves.",
+"st": "Slovenia",
+"near": 1.5
+},
+{
+"grp": "alpse",
+"n": "Mostnica Gorge and Voje",
+"start": {
+"names": [
+"Stara Fužina"
+]
+},
+"stops": [
+{
+"names": [
+"Mostnica"
+],
+"ll": [
+46.3,
+13.89
+]
+},
+{
+"names": [
+"Slap Mostnice",
+"Mostniški slap",
+"Slap Voje",
+"Slap Mostnica"
+],
+"ll": [
+46.325,
+13.86
+]
+}
+],
+"days": 1,
+"km": 13.0,
+"e": 0,
+"dif": 1,
+"m": "Apr–Nov",
+"shape": "o",
+"c": "Slovenia",
+"r": "Julian Alps",
+"g": "Alps & Dolomites",
+"t": 2,
+"w": "Mostnica",
+"d": "A narrow gorge with a stone elephant, then a long meadow valley to a waterfall.",
+"st": "Slovenia",
+"near": 1.5
+},
+{
+"grp": "alpse",
+"n": "Vogel",
+"start": {
+"names": [
+"Rjava skala",
+"Vogel"
+]
+},
+"stops": [
+{
+"names": [
+"Vogel"
+],
+"ll": [
+46.262,
+13.84
+]
+}
+],
+"days": 1,
+"km": 10.0,
+"e": 1922,
+"dif": 2,
+"m": "Jun–Oct",
+"shape": "o",
+"c": "Slovenia",
+"r": "Julian Alps",
+"g": "Alps & Dolomites",
+"t": 2,
+"w": "Vogel Ski Resort",
+"d": "A ridge above Lake Bohinj with Triglav on one side and the sea haze on the other.",
+"st": "Slovenia",
+"near": 1.5
+},
+{
+"grp": "alpse",
+"n": "Krn",
+"start": {
+"names": [
+"Dom dr. Klementa Juga",
+"Lepena"
+]
+},
+"stops": [
+{
+"names": [
+"Krnsko jezero"
+],
+"ll": [
+46.285,
+13.685
+]
+},
+{
+"names": [
+"Krn"
+],
+"ll": [
+46.266,
+13.66
+]
+}
+],
+"days": 2,
+"km": 24.0,
+"e": 2244,
+"dif": 3,
+"m": "Jun–Oct",
+"shape": "o",
+"c": "Slovenia",
+"r": "Julian Alps",
+"g": "Alps & Dolomites",
+"t": 1,
+"w": "Krn (mountain)",
+"d": "Past Slovenia's largest mountain lake to a summit stormed at night in 1915.",
+"st": "Slovenia",
+"near": 1.5
+},
+{
+"grp": "alpse",
+"n": "Soča Trail",
+"start": {
+"names": [
+"Izvir Soče",
+"Trenta"
+]
+},
+"stops": [
+{
+"names": [
+"Trenta"
+],
+"ll": [
+46.38,
+13.755
+]
+},
+{
+"names": [
+"Velika korita Soče",
+"Velika korita"
+],
+"ll": [
+46.34,
+13.65
+]
+},
+{
+"names": [
+"Bovec"
+],
+"ll": [
+46.338,
+13.552
+]
+}
+],
+"days": 2,
+"km": 26.0,
+"e": 0,
+"dif": 1,
+"m": "Apr–Nov",
+"shape": "t",
+"c": "Slovenia",
+"r": "Julian Alps",
+"g": "Alps & Dolomites",
+"t": 1,
+"w": "Soča",
+"d": "Beside the emerald Soča from its source, crossing it on swaying footbridges.",
+"st": "Slovenia",
+"near": 0.9,
+"rel": [
+"Soška pot"
+]
+},
+{
+"grp": "alpse",
+"n": "Slemenova Špica",
+"start": {
+"names": [
+"Vršič"
+]
+},
+"stops": [
+{
+"names": [
+"Slemenova špica"
+],
+"ll": [
+46.435,
+13.722
+]
+}
+],
+"days": 1,
+"km": 7.0,
+"e": 1911,
+"dif": 1,
+"m": "Jun–Oct",
+"shape": "o",
+"c": "Slovenia",
+"r": "Julian Alps",
+"g": "Alps & Dolomites",
+"t": 1,
+"w": "Vršič Pass",
+"d": "An easy path from the Vršič Pass to a meadow with larches in front of Jalovec.",
+"st": "Slovenia",
+"near": 1.5
+},
+{
+"grp": "alpse",
+"n": "Mala Mojstrovka",
+"start": {
+"names": [
+"Vršič"
+]
+},
+"stops": [
+{
+"names": [
+"Mala Mojstrovka"
+],
+"ll": [
+46.442,
+13.733
+]
+}
+],
+"days": 1,
+"km": 5.0,
+"e": 2332,
+"dif": 4,
+"m": "Jul–Sep",
+"shape": "o",
+"c": "Slovenia",
+"r": "Julian Alps",
+"g": "Alps & Dolomites",
+"t": 2,
+"w": "Mojstrovka",
+"d": "A short, steep and partly cabled climb from the highest road pass in Slovenia.",
+"st": "Slovenia",
+"near": 1.5
+},
+{
+"grp": "alpse",
+"n": "Vrata Valley and Peričnik Falls",
+"start": {
+"names": [
+"Mojstrana"
+]
+},
+"stops": [
+{
+"names": [
+"Slap Peričnik"
+],
+"ll": [
+46.438,
+13.895
+]
+},
+{
+"names": [
+"Aljažev dom v Vratih",
+"Aljažev dom"
+],
+"ll": [
+46.41,
+13.848
+]
+}
+],
+"days": 1,
+"km": 21.0,
+"e": 1015,
+"dif": 1,
+"m": "May–Oct",
+"shape": "o",
+"c": "Slovenia",
+"r": "Julian Alps",
+"g": "Alps & Dolomites",
+"t": 1,
+"w": "Peričnik Falls",
+"d": "Walk behind a waterfall on the way to the foot of Triglav's north face.",
+"st": "Slovenia",
+"near": 1.5
+},
+{
+"grp": "alpse",
+"n": "Golica",
+"start": {
+"names": [
+"Planina pod Golico"
+]
+},
+"stops": [
+{
+"names": [
+"Koča na Golici"
+],
+"ll": [
+46.487,
+14.055
+]
+},
+{
+"names": [
+"Golica"
+],
+"ll": [
+46.49,
+14.055
+]
+}
+],
+"days": 1,
+"km": 9.0,
+"e": 1835,
+"dif": 2,
+"m": "Apr–Nov",
+"shape": "o",
+"c": "Slovenia",
+"r": "Julian Alps",
+"g": "Alps & Dolomites",
+"t": 1,
+"w": "Golica (mountain)",
+"d": "Whole hillsides turn white with wild narcissus here in May.",
+"st": "Slovenia",
+"near": 1.5
+},
+{
+"grp": "alpse",
+"n": "Stol",
+"start": {
+"names": [
+"Valvasorjev dom",
+"Valvasorjev dom pod Stolom"
+]
+},
+"stops": [
+{
+"names": [
+"Prešernova koča"
+],
+"ll": [
+46.433,
+14.17
+]
+},
+{
+"names": [
+"Stol"
+],
+"ll": [
+46.434,
+14.173
+]
+}
+],
+"days": 1,
+"km": 10.0,
+"e": 2236,
+"dif": 3,
+"m": "May–Oct",
+"shape": "o",
+"c": "Slovenia",
+"r": "Julian Alps",
+"g": "Alps & Dolomites",
+"t": 2,
+"w": "Hochstuhl",
+"d": "The top of the Karawanks, named for its chair shape, above Bled.",
+"st": "Slovenia",
+"near": 1.5
+},
+{
+"grp": "alpse",
+"n": "Velika Planina",
+"start": {
+"names": [
+"Stahovica",
+"Kamniška Bistrica"
+]
+},
+"stops": [
+{
+"names": [
+"Velika planina"
+],
+"ll": [
+46.295,
+14.645
+]
+}
+],
+"days": 1,
+"km": 14.0,
+"e": 1666,
+"dif": 2,
+"m": "Apr–Nov",
+"shape": "o",
+"c": "Slovenia",
+"r": "Kamnik Alps & Karst",
+"g": "Alps & Dolomites",
+"t": 1,
+"w": "Velika Planina",
+"d": "One of Europe's last big herders' villages, with shingle roofs that reach the ground.",
+"st": "Slovenia",
+"near": 1.5
+},
+{
+"grp": "alpse",
+"n": "Kamnik Saddle",
+"start": {
+"names": [
+"Kamniška Bistrica"
+]
+},
+"stops": [
+{
+"names": [
+"Kamniško sedlo",
+"Kamniška koča na Kamniškem sedlu"
+],
+"ll": [
+46.36,
+14.6
+]
+}
+],
+"days": 1,
+"km": 10.0,
+"e": 1903,
+"dif": 3,
+"m": "Jun–Oct",
+"shape": "o",
+"c": "Slovenia",
+"r": "Kamnik Alps & Karst",
+"g": "Alps & Dolomites",
+"t": 1,
+"w": "Kamnik Saddle",
+"d": "From a spring in the woods to a notch between the great walls of Brana and Planjava.",
+"st": "Slovenia",
+"near": 1.5
+},
+{
+"grp": "alpse",
+"n": "Okrešelj and Rinka Falls",
+"start": {
+"names": [
+"Logarska Dolina",
+"Dom Planincev"
+]
+},
+"stops": [
+{
+"names": [
+"Slap Rinka"
+],
+"ll": [
+46.37,
+14.6
+]
+},
+{
+"names": [
+"Frischaufov dom na Okrešlju",
+"Okrešelj"
+],
+"ll": [
+46.363,
+14.59
+]
+}
+],
+"days": 1,
+"km": 11.0,
+"e": 1396,
+"dif": 2,
+"m": "Apr–Nov",
+"shape": "o",
+"c": "Slovenia",
+"r": "Kamnik Alps & Karst",
+"g": "Alps & Dolomites",
+"t": 1,
+"w": "Rinka Falls",
+"d": "Through the Logar Valley's meadows to a high waterfall and the bowl above it.",
+"st": "Slovenia",
+"near": 1.5
+},
+{
+"grp": "alpse",
+"n": "Grintovec",
+"start": {
+"names": [
+"Kamniška Bistrica"
+]
+},
+"stops": [
+{
+"names": [
+"Cojzova koča na Kokrskem sedlu",
+"Cojzova koča"
+],
+"ll": [
+46.343,
+14.55
+]
+},
+{
+"names": [
+"Grintovec"
+],
+"ll": [
+46.357,
+14.536
+]
+}
+],
+"days": 1,
+"km": 16.0,
+"e": 2558,
+"dif": 4,
+"m": "Jul–Sep",
+"shape": "o",
+"c": "Slovenia",
+"r": "Kamnik Alps & Karst",
+"g": "Alps & Dolomites",
+"t": 2,
+"w": "Grintovec",
+"d": "A long pull from the valley to the highest summit of the Kamnik Alps.",
+"st": "Slovenia",
+"near": 1.5
+},
+{
+"grp": "alpse",
+"n": "Šmarna Gora",
+"start": {
+"names": [
+"Tacen"
+]
+},
+"stops": [
+{
+"names": [
+"Šmarna gora"
+],
+"ll": [
+46.13,
+14.466
+]
+}
+],
+"days": 1,
+"km": 5.0,
+"e": 669,
+"dif": 1,
+"m": "All year",
+"shape": "o",
+"c": "Slovenia",
+"r": "Kamnik Alps & Karst",
+"g": "Alps & Dolomites",
+"t": 1,
+"w": "Šmarna Gora",
+"d": "Ljubljana's own hill, climbed all year, with a wishing bell at the top.",
+"st": "Slovenia",
+"near": 1.5
+},
+{
+"grp": "alpse",
+"n": "Nanos",
+"start": {
+"names": [
+"Razdrto"
+]
+},
+"stops": [
+{
+"names": [
+"Vojkova koča na Nanosu",
+"Nanos",
+"Pleša"
+],
+"ll": [
+45.773,
+14.055
+]
+}
+],
+"days": 1,
+"km": 9.0,
+"e": 1262,
+"dif": 3,
+"m": "Apr–Nov",
+"shape": "o",
+"c": "Slovenia",
+"r": "Kamnik Alps & Karst",
+"g": "Alps & Dolomites",
+"t": 2,
+"w": "Nanos (plateau)",
+"d": "A cliff-edged karst plateau where the wind called the burja can knock you over.",
+"st": "Slovenia",
+"near": 1.5
+},
+{
+"grp": "alpse",
+"n": "Snežnik",
+"start": {
+"names": [
+"Sviščaki"
+]
+},
+"stops": [
+{
+"names": [
+"Veliki Snežnik",
+"Snežnik",
+"Koča Draga Karolina na Velikem Snežniku"
+],
+"ll": [
+45.588,
+14.447
+]
+}
+],
+"days": 1,
+"km": 11.0,
+"e": 1796,
+"dif": 2,
+"m": "May–Oct",
+"shape": "o",
+"c": "Slovenia",
+"r": "Kamnik Alps & Karst",
+"g": "Alps & Dolomites",
+"t": 2,
+"w": "Snežnik (plateau)",
+"d": "A bare cone above endless bear forest, the highest non-alpine mountain in Slovenia.",
+"st": "Slovenia",
+"near": 1.5
 }
 ]
