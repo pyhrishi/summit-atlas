@@ -21,3 +21,16 @@ Live site: GitHub Pages from `main` (index.html is the whole app).
 - Back on `main`: `tools/merge_batch.py`, then `tools/publish_data.py <version>`, then `tools/rebuild_html.py`, then bump `SHELL`.
 - Keep batch folders off `main`: they hold hundreds of candidate photos and GitHub Pages stops at 1 GB.
 - Offline trail maps are lossless WebP in whole metres (`tools/shrink_dem.py`); never write PNG ones again.
+
+## Batches outside India (tools/batch.py by region)
+- Use the "Trek batch by region" job (`.github/workflows/batch-regions.yml`). Map extracts per group are in `tools/extracts.json`;
+  add a group there for a new region. Each trek in `treks.json` carries `grp`.
+- Start it by pushing `data/batches/<name>/go-regions.json`: `{"at": "<new time>", "groups": ["alpsw"], "media": false}`.
+  Put trek names in `only.json` to redo just those; delete that file for a full run. Results: `report-<group>.json`.
+- `"media": true` collects text and photos for those groups. With `"groups": [], "media": true, "retry": true` it searches again
+  for the treks in `photo-retry.json` (`{name: [lat, lon, "search words", ...]}`).
+- Stops and starts: `names` plus `ll`. `src: "wiki"` uses the coordinate if no name matches, `src: "fix"` always uses the coordinate.
+  Long waymarked trails: give the route's map name in `rel` and the line follows it.
+- Before `tools/merge_batch.py`, join the per-group files into `report.json`, `media.json` and `wiki.json` in the batch folder.
+- Check Wikipedia extracts for wrong topics (Lusen gave Lüsen, Macun gave a sweet): set `w` to "" for those.
+- The site was about 640 MB after Europe. GitHub Pages stops at 1 GB; `img/` and `packs/` (about 240 MB) are not used by the live app.

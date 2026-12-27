@@ -1,0 +1,13 @@
+{
+ "alpsw": ["france/rhone_alpes", "france/provence_alpes_cote_d_azur", "france/franche_comte", "switzerland", "italy/valle_aosta", "italy/piemonte", "italy/lombardia"],
+ "alpse": ["austria", "italy/trentino_alto_adige", "italy/veneto", "italy/friuli_venezia_giulia", "gf:europe/slovenia", "gf:europe/liechtenstein"],
+ "pyr": ["france/midi_pyrenees", "france/aquitaine", "france/languedoc_roussillon", "spain/aragon", "spain/catalunya", "spain/comunidad_foral_de_navarra", "spain/euskadi", "andorra"],
+ "iberia": ["spain", "portugal", "portugal/azores", "portugal/madeira", "gf:africa/canary-islands"],
+ "uk": ["united_kingdom", "ireland"],
+ "nordic": ["norway", "sweden", "finland", "gf:europe/iceland", "gf:europe/faroe-islands"],
+ "carp": ["slovakia", "poland/malopolskie", "poland/podkarpackie", "poland/slaskie", "poland/dolnoslaskie", "poland/swietokrzyskie", "czech_republic", "gf:europe/hungary", "gf:europe/romania"],
+ "balkan": ["gf:europe/albania", "gf:europe/montenegro", "gf:europe/kosovo", "gf:europe/macedonia", "gf:europe/bosnia-herzegovina", "gf:europe/serbia", "gf:europe/croatia", "gf:europe/bulgaria", "gf:europe/greece", "gf:europe/cyprus"],
+ "italy": ["italy/liguria", "italy/toscana", "italy/emilia_romagna", "italy/umbria", "italy/marche", "italy/lazio", "italy/abruzzo", "italy/campania", "italy/basilicata", "italy/calabria", "italy/sicilia", "italy/sardegna", "france/corse"],
+ "germany": ["germany", "austria/tirol", "austria/salzburg", "austria/vorarlberg", "luxembourg", "belgium"],
+ "france": ["france/alsace", "france/lorraine", "france/auvergne", "france/languedoc_roussillon", "france/rhone_alpes", "france/bretagne", "france/basse_normandie", "france/haute_normandie", "france/nord_pas_de_calais"]
+}

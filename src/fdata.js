@@ -35,6 +35,7 @@ const IT={
 };
 /* permits: rules of thumb as of 2026 — always confirm with the official office */
 const RESTRICTED_NP=/Upper Mustang|Manaslu|Tsum|Nar Phu|Upper Dolpo|Lower Dolpo|Kanchenjunga|Limi|Api|Humla|Ruby Valley/;
+const SCHENGEN=/France|Italy|Switzerland|Austria|Germany|Spain|Portugal|Andorra|Norway|Sweden|Finland|Iceland|Slovenia|Slovakia|Czechia|Poland|Hungary|Romania|Bulgaria|Greece|Croatia|Luxembourg|Belgium|Liechtenstein/,EUROPE=new RegExp(SCHENGEN.source+'|United Kingdom|Ireland|Faroe|Albania|Montenegro|Kosovo|Macedonia|Bosnia|Serbia|Cyprus');
 function permitsOf(d){const c=d.c||'',n=d.n,r=d.r||'',L=[];
  if(/Nepal/.test(c)){
   if(RESTRICTED_NP.test(n))L.push(['Restricted Area Permit','Issued only through a registered Nepali agency; at least two trekkers with a licensed guide.']);
@@ -54,6 +55,13 @@ function permitsOf(d){const c=d.c||'',n=d.n,r=d.r||'',L=[];
  else if(/Bhutan/.test(c))L.push(['Bhutan rules','A licensed Bhutanese operator, trekking permit and guide are required; a daily Sustainable Development Fee applies (lower for Indian citizens).']);
  else if(/Pakistan/.test(c))L.push([/K2|Concordia|Snow Lake|Gondogoro|Baltoro/.test(n)?'Restricted zone permit':'Open zone',/K2|Concordia|Snow Lake|Gondogoro|Baltoro/.test(n)?'Trekking permit through a registered Pakistani operator; a liaison officer may be required.':'No special permit for most open-zone treks; carry ID and register locally.']);
  else if(/China/.test(c))L.push(['Tibet permits','Tibet Travel Permit and, outside Lhasa, an Aliens\' Travel Permit; travel only on a guided tour. Kailash needs extra permits.']);
+ else if(EUROPE.test(c)){
+  L.push(['No trekking permit','Most European trails are free to walk. A few popular ones sell day slots or cap numbers, and mountain huts fill up early for July and August.']);
+  if(/United Kingdom/.test(c))L.push(['UK visa','Indian citizens need a visitor visa.']);
+  else if(/Ireland/.test(c))L.push(['Irish visa','Indian citizens need a visitor visa.']);
+  else if(SCHENGEN.test(c))L.push(['Schengen visa','Indian citizens need one; the same visa covers all the Schengen countries.']);
+  else if(/Faroe/.test(c))L.push(['Schengen visa','Ask for one marked as valid for the Faroe Islands too.']);
+  else L.push(['Entry rules',/Cyprus/.test(c)?'Check the visa rule for your passport before you book.':'Check the visa rule for your passport. Several Balkan countries accept a valid Schengen visa.'])}
  else L.push(['Check locally','Park or route fees may apply.']);
  return L}
 /* rough on-the-ground cost per person per day in ₹ (guide or agency, stays, food, permits; no flights) */
@@ -64,7 +72,7 @@ const COST={Nepal:[3500,7000],India:[1800,4000],Bhutan:[8000,15000],Pakistan:[40
  Tanzania:[18000,35000],Kenya:[12000,25000],Uganda:[15000,30000],Rwanda:[15000,30000],Ethiopia:[5000,11000],Morocco:[3500,8000],Egypt:[4000,9000],'South Africa':[5000,11000],Lesotho:[4000,9000],Namibia:[7000,15000],Madagascar:[5000,11000],Cameroon:[6000,13000],
  'United States':[9000,20000],Canada:[9000,20000],Mexico:[4500,10000],Guatemala:[4000,9000],'Costa Rica':[6000,13000],Peru:[5000,12000],Bolivia:[4500,10000],Ecuador:[5000,11000],Colombia:[4500,10000],Venezuela:[5000,11000],Argentina:[8000,18000],Chile:[8000,18000],Brazil:[6000,13000],
  Switzerland:[14000,28000],France:[9000,20000],Italy:[9000,20000],Austria:[9000,19000],Germany:[9000,19000],Spain:[7000,16000],Portugal:[6000,13000],Andorra:[8000,17000],Norway:[11000,24000],Sweden:[10000,22000],Iceland:[12000,26000],'United Kingdom':[9000,20000],Ireland:[9000,19000],
- Slovenia:[6000,13000],Slovakia:[4500,10000],Czechia:[5000,11000],Poland:[4500,10000],Romania:[4000,9000],Bulgaria:[4000,9000],Greece:[6000,13000],Albania:[3500,8000],Montenegro:[4000,9000],Serbia:[4000,9000],Macedonia:[3500,8000],Bosnia:[3500,8000],Kosovo:[3500,8000],Hungary:[4500,10000],Ukraine:[3500,8000],
+ Slovenia:[6000,13000],Slovakia:[4500,10000],Czechia:[5000,11000],Poland:[4500,10000],Romania:[4000,9000],Bulgaria:[4000,9000],Greece:[6000,13000],Albania:[3500,8000],Montenegro:[4000,9000],Serbia:[4000,9000],Macedonia:[3500,8000],Bosnia:[3500,8000],Kosovo:[3500,8000],Hungary:[4500,10000],Ukraine:[3500,8000],Croatia:[6000,13000],Finland:[10000,22000],'Faroe Islands':[12000,26000],Cyprus:[6000,13000],Liechtenstein:[13000,27000],Luxembourg:[9000,19000],Belgium:[8000,18000],
  'New Zealand':[9000,20000],Australia:[9000,20000],'Papua New Guinea':[10000,22000],Fiji:[7000,15000]};
 function costOf(d,days){const k=Object.keys(COST).find(k=>(d.c||'').includes(k));if(!k)return null;const [a,b]=COST[k];return[a*days,b*days,k]}
 /* nature calendar: month numbers 1-12 */
