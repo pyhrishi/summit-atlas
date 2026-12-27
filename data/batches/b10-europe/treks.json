@@ -26107,7 +26107,12 @@
 "start": {
 "names": [
 "Palenica Białczańska"
-]
+],
+"ll": [
+49.2545,
+20.103
+],
+"src": "fix"
 },
 "stops": [
 {
@@ -26160,7 +26165,12 @@
 "start": {
 "names": [
 "Palenica Białczańska"
-]
+],
+"ll": [
+49.2545,
+20.103
+],
+"src": "fix"
 },
 "stops": [
 {
@@ -26174,37 +26184,27 @@
 },
 {
 "names": [
-"Schronisko PTTK w Dolinie Pięciu Stawów Polskich",
-"Przedni Staw Polski"
+"Schronisko w Dolinie Pięciu Stawów"
 ],
 "ll": [
-49.213,
-20.048
-]
-},
-{
-"names": [
-"Morskie Oko",
-"Schronisko PTTK Morskie Oko"
+49.2133,
+20.0487
 ],
-"ll": [
-49.2,
-20.07
-]
+"src": "fix"
 }
 ],
 "days": 1,
-"km": 16.0,
-"e": 1890,
+"km": 19.0,
+"e": 0,
 "dif": 3,
 "m": "Jun–Oct",
-"shape": "t",
+"shape": "o",
 "c": "Poland",
 "r": "Tatras & Carpathians",
 "g": "Rest of Europe",
 "t": 1,
 "w": "Valley of the Five Polish Lakes",
-"d": "Beside Poland's biggest waterfall to a high valley of lakes, then over to Morskie Oko.",
+"d": "Beside Poland's biggest waterfall to a high valley of lakes and the highest mountain hut in the country.",
 "st": "Poland",
 "near": 1.5
 },
@@ -26259,7 +26259,12 @@
 "start": {
 "names": [
 "Kasprowy Wierch"
-]
+],
+"ll": [
+49.2319,
+19.9817
+],
+"src": "fix"
 },
 "stops": [
 {
@@ -26276,18 +26281,20 @@
 "Małołączniak"
 ],
 "ll": [
-49.236,
-19.918
-]
+49.2358,
+19.9189
+],
+"src": "fix"
 },
 {
 "names": [
 "Ciemniak"
 ],
 "ll": [
-49.232,
-19.903
-]
+49.2311,
+19.9017
+],
+"src": "fix"
 },
 {
 "names": [
@@ -26582,7 +26589,8 @@
 },
 {
 "names": [
-"Śnieżka"
+"Śnieżka",
+"Sněžka"
 ],
 "ll": [
 50.736,
@@ -26660,13 +26668,13 @@
 },
 {
 "names": [
-"Śnieżnik",
-"Králický Sněžník"
+"Śnieżnik"
 ],
 "ll": [
-50.207,
-16.847
-]
+50.2077,
+16.8474
+],
+"src": "fix"
 }
 ],
 "days": 1,
@@ -26827,7 +26835,7 @@
 },
 {
 "names": [
-"Sedlo pod Ostrvou"
+"Ostrva"
 ],
 "ll": [
 49.145,
@@ -26837,7 +26845,7 @@
 ],
 "days": 1,
 "km": 13.0,
-"e": 1966,
+"e": 1980,
 "dif": 3,
 "m": "Jun–Oct",
 "shape": "o",
@@ -27118,17 +27126,6 @@
 48.95,
 20.41
 ]
-},
-{
-"names": [
-"Hrdlo Hornádu",
-"Letanovský mlyn",
-"Letanovský Mlyn"
-],
-"ll": [
-48.96,
-20.43
-]
 }
 ],
 "days": 1,
@@ -27262,29 +27259,20 @@
 49.17,
 18.59
 ]
-},
-{
-"names": [
-"Súľovský hrad"
-],
-"ll": [
-49.172,
-18.592
-]
 }
 ],
 "days": 1,
-"km": 7.0,
+"km": 5.0,
 "e": 650,
 "dif": 2,
 "m": "Mar–Nov",
-"shape": "l",
+"shape": "o",
 "c": "Slovakia",
 "r": "Tatras & Carpathians",
 "g": "Rest of Europe",
 "t": 1,
 "w": "Súľov Rocks",
-"d": "Conglomerate towers, a natural gothic gate and a castle hidden among them.",
+"d": "Conglomerate towers and a natural gothic gate above a quiet village.",
 "st": "Slovakia",
 "near": 1.5
 },
@@ -27387,8 +27375,7 @@
 "stops": [
 {
 "names": [
-"Obří důl",
-"Bouda pod Sněžkou"
+"Obří důl"
 ],
 "ll": [
 50.715,
@@ -27397,16 +27384,7 @@
 },
 {
 "names": [
-"Slezský dům",
-"Schronisko Dom Śląski"
-],
-"ll": [
-50.739,
-15.73
-]
-},
-{
-"names": [
+"Śnieżka",
 "Sněžka"
 ],
 "ll": [
@@ -27609,8 +27587,7 @@
 "stops": [
 {
 "names": [
-"Propast Macocha",
-"Macocha"
+"Horní můstek"
 ],
 "ll": [
 49.373,
@@ -27769,7 +27746,6 @@
 "n": "Moldoveanu Peak",
 "start": {
 "names": [
-"Cabana Podragu",
 "Victoria"
 ]
 },
