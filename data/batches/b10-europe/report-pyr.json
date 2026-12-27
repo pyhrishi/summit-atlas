@@ -2489,20 +2489,15 @@
 {
 "n": "Garrotxa Volcanoes",
 "slug": "garrotxa-volcanoes",
-"fail": [
-"distance 28.0 vs 11.0 expected"
-],
+"fail": [],
 "start": {
-"sc": 0.913,
-"sim": 0.93,
-"k": "place",
+"k": "wiki",
 "ll": [
-42.07773,
-2.59158
+42.1525,
+2.5117
 ],
-"label": "Serra de Can Mitjana",
-"off": 8.1,
-"ele": null
+"label": "Can Serra",
+"off": 0
 },
 "stops": [
 {
@@ -2532,8 +2527,8 @@
 ],
 "pts": [
 [
-42.07587,
-2.58037
+42.1525,
+2.5117
 ],
 [
 42.14142,
@@ -2544,32 +2539,32 @@
 2.53605
 ],
 [
-42.07587,
-2.58037
+42.1525,
+2.5117
 ]
 ],
-"s0": "Trailhead near Bosc dels Crous",
+"s0": "Can Serra",
 "routed": "3/3",
-"km": 28.0,
+"km": 10.9,
 "exp": 11.0,
-"ratio": 2.55,
-"hi": 886,
+"ratio": 0.99,
+"hi": 772,
 "e": 700,
 "ele": 789,
-"gain": 1073,
-"loss": 1072,
+"gain": 364,
+"loss": 362,
 "gaps": [
+0.09,
 0.0,
 0.0,
 0.0,
 0.0,
-0.0,
-0.0
+0.09
 ],
-"foot": 26.0,
-"road": 2.0,
+"foot": 9.5,
+"road": 1.2,
 "gap": 0,
-"size": 262281
+"size": 188925
 },
 {
 "n": "Sant Jeroni, Montserrat",
@@ -3666,5 +3661,86 @@
 "road": 0.5,
 "gap": 0,
 "size": 72036
+},
+{
+"n": "Camino over the Pyrenees",
+"slug": "camino-over-the-pyrenees",
+"fail": [],
+"skipped": [
+"Orisson"
+],
+"start": {
+"sc": 0.985,
+"sim": 1,
+"k": "place",
+"ll": [
+43.16295,
+-1.23805
+],
+"label": "Saint-Jean-Pied-de-Port",
+"off": 15.91,
+"ele": null
+},
+"stops": [
+{
+"sc": 1.034,
+"sim": 1,
+"k": "saddle",
+"ll": [
+43.02619,
+-1.29545
+],
+"label": "Lepoeder",
+"off": 0.78,
+"ele": "1429"
+},
+{
+"sc": 0.965,
+"sim": 0.96,
+"k": "saddle",
+"ll": [
+43.01972,
+-1.324
+],
+"label": "Roncesvalles Pass",
+"off": 1.26,
+"ele": "1057"
+}
+],
+"on": 0.98,
+"pts": [
+[
+43.16295,
+-1.23805
+],
+[
+43.02619,
+-1.29545
+],
+[
+43.01972,
+-1.324
+]
+],
+"s0": "Saint-Jean-Pied-de-Port",
+"routed": "2/2",
+"km": 23.2,
+"exp": 25.0,
+"ratio": 0.93,
+"hi": 1431,
+"e": 1430,
+"ele": 1057,
+"gain": 1327,
+"loss": 430,
+"gaps": [
+0.01,
+0.0,
+0.0,
+0.0
+],
+"foot": 8.2,
+"road": 14.9,
+"gap": 0.2,
+"size": 330336
 }
 ]
