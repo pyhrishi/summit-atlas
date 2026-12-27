@@ -524,43 +524,7 @@
 {
 "n": "Tour des Dents du Midi",
 "slug": "tour-des-dents-du-midi",
-"fail": [
-"no match: Mex"
-],
-"near": [
-[
-[
-0.2,
-"Mex VS",
-"place"
-],
-[
-0.6,
-"La Chaux",
-"place"
-],
-[
-0.7,
-"Les Hautes",
-"place"
-],
-[
-0.7,
-"Ave Rex",
-"historic"
-],
-[
-1.1,
-"Chez Fraret",
-"place"
-],
-[
-1.1,
-"La Rasse",
-"place"
-]
-]
-],
+"fail": [],
 "start": {
 "sc": 1.04,
 "sim": 1,
@@ -598,8 +562,66 @@
 "off": 0.89,
 "ele": null
 },
-null
+{
+"sc": 0.956,
+"sim": 1,
+"k": "place",
+"ll": [
+46.18502,
+6.99995
+],
+"label": "Mex VS",
+"off": 0.22,
+"ele": "1118"
+}
+],
+"on": 0.81,
+"pts": [
+[
+46.175,
+6.87137
+],
+[
+46.13943,
+6.8981
+],
+[
+46.14529,
+6.95398
+],
+[
+46.18502,
+6.99995
+],
+[
+46.175,
+6.87137
 ]
+],
+"s0": "Champéry",
+"routed": "4/4",
+"km": 52.2,
+"exp": 46.0,
+"ratio": 1.13,
+"hi": 2433,
+"e": 2494,
+"ele": 1118,
+"gain": 3598,
+"loss": 3606,
+"gaps": [
+0.01,
+0.01,
+0.01,
+0.06,
+0.06,
+0.01,
+0.01,
+0.01
+],
+"foot": 50.3,
+"road": 1.7,
+"gap": 0,
+"size": 351008
 },
 {
 "n": "Strada Alta Leventina",
@@ -1011,9 +1033,8 @@ null
 {
 "n": "Europaweg",
 "slug": "europaweg",
-"fail": [
-"height 2327 vs 2690"
-],
+"fail": [],
+"norel": 1,
 "start": {
 "sc": 1.018,
 "sim": 1,
@@ -1052,6 +1073,7 @@ null
 "ele": "1608"
 }
 ],
+"on": 0.0,
 "pts": [
 [
 46.19602,
@@ -1072,7 +1094,7 @@ null
 "exp": 34.0,
 "ratio": 0.89,
 "hi": 2327,
-"e": 2690,
+"e": 0,
 "ele": 1608,
 "gain": 1654,
 "loss": 1681,
@@ -1936,46 +1958,79 @@ null
 {
 "n": "Curò Hut and Barbellino Lakes",
 "slug": "curo-hut-and-barbellino-lakes",
-"fail": [
-"no match: Lago Naturale del Barbellino"
+"fail": [],
+"start": {
+"sc": 1.013,
+"sim": 1,
+"k": "place",
+"ll": [
+46.03419,
+10.00586
 ],
-"skipped": [
-"Rifugio Curò"
+"label": "Valbondione",
+"off": 4.47,
+"ele": null
+},
+"stops": [
+{
+"sc": 0.913,
+"sim": 0.93,
+"k": "alpine_hut",
+"ll": [
+46.06189,
+10.04779
 ],
-"near": [
+"label": "Rifugio Antonio Curò",
+"off": 0.83,
+"ele": "1915"
+},
+{
+"sc": 0.963,
+"sim": 1,
+"k": "alpine_hut",
+"ll": [
+46.07657,
+10.07966
+],
+"label": "Rifugio Barbellino",
+"off": 1.84,
+"ele": "2127"
+}
+],
+"pts": [
 [
-[
-0.5,
-"Bocchetta del Lago",
-"saddle"
+46.03678,
+10.01236
 ],
 [
-0.6,
-"Malga di Pila",
-"place"
+46.06189,
+10.04779
 ],
 [
-0.6,
-"Pizzo Strinato",
-"peak"
-],
-[
-0.7,
-"q. 2728",
-"saddle"
-],
-[
-0.9,
-"Monte Costone",
-"peak"
-],
-[
-1.0,
-"Monte Trobio",
-"peak"
+46.07657,
+10.07966
 ]
-]
-]
+],
+"s0": "Trailhead near Beltrame",
+"routed": "2/2",
+"km": 9.4,
+"exp": 11.0,
+"ratio": 0.85,
+"hi": 2129,
+"e": 2130,
+"ele": 2127,
+"gain": 1212,
+"loss": 27,
+"gaps": [
+0.0,
+0.02,
+0.02,
+0.01
+],
+"foot": 9.1,
+"road": 0.2,
+"gap": 0,
+"size": 291620
 },
 {
 "n": "Mettelhorn",
@@ -2978,11 +3033,8 @@ null
 {
 "n": "Nivolet Plain",
 "slug": "nivolet-plain",
-"fail": [
-"height 2990 vs 2612"
-],
 "start": {
-"sc": 0.961,
+"sc": 0.977,
 "sim": 1,
 "k": "place",
 "ll": [
@@ -2990,10 +3042,19 @@ null
 7.11371
 ],
 "label": "Pont",
-"off": 9.25,
+"off": 7.57,
 "ele": "1794"
 },
 "stops": [
+{
+"k": "wiki",
+"ll": [
+45.503,
+7.167
+],
+"label": "Piano del Nivolet",
+"off": 0
+},
 {
 "sc": 1.028,
 "sim": 1,
@@ -3007,68 +3068,42 @@ null
 "ele": "2612"
 }
 ],
+"fail": [],
+"roadhead": 1,
 "pts": [
 [
-45.55992,
-7.11371
+45.49262,
+7.1495
+],
+[
+45.503,
+7.167
 ],
 [
 45.47921,
 7.14232
 ]
 ],
-"s0": "Pont",
-"routed": "1/1",
-"km": 13.8,
+"s0": "Trailhead near Plan de Rosset",
+"routed": "2/2",
+"km": 6.9,
 "exp": 9.0,
-"ratio": 1.53,
-"hi": 2990,
+"ratio": 0.77,
+"hi": 2609,
 "e": 2612,
 "ele": 2612,
-"gain": 1233,
-"loss": 425,
+"gain": 218,
+"loss": 129,
 "gaps": [
-0.01,
+0.0,
+0.09,
+0.09,
 0.0
 ],
-"foot": 13.4,
-"road": 0.4,
+"foot": 6.4,
+"road": 0.3,
 "gap": 0,
-"size": 221742,
-"second": {
-"n": "Nivolet Plain",
-"slug": "nivolet-plain",
-"start": {
-"sc": 0.961,
-"sim": 1,
-"k": "place",
-"ll": [
-45.55992,
-7.11371
-],
-"label": "Pont",
-"off": 9.25,
-"ele": "1794"
-},
-"stops": [
-{
-"sc": 1.028,
-"sim": 1,
-"k": "saddle",
-"ll": [
-45.47921,
-7.14232
-],
-"label": "Colle del Nivolet",
-"off": 0.09,
-"ele": "2612"
-}
-],
-"fail": [
-"road goes to the top"
-],
-"roadhead": 1
-}
+"size": 152122
 },
 {
 "n": "Monte Chaberton",
@@ -3371,43 +3406,7 @@ null
 {
 "n": "Lötschen Pass",
 "slug": "lotschen-pass",
-"fail": [
-"no match: Lauchernalp"
-],
-"near": [
-[
-[
-0.2,
-"Stafel",
-"station"
-],
-[
-0.2,
-"Stafel",
-"station"
-],
-[
-0.3,
-"Kapelle Hockenalp",
-"temple"
-],
-[
-0.4,
-"Niklaus von Flüe",
-"temple"
-],
-[
-0.5,
-"Lauchernalp",
-"station"
-],
-[
-0.5,
-"Lauchernalp",
-"station"
-]
-]
-],
+"fail": [],
 "start": {
 "sc": 1.03,
 "sim": 1,
@@ -3433,8 +3432,50 @@ null
 "off": 0.2,
 "ele": "2690"
 },
-null
+{
+"k": "wiki",
+"ll": [
+46.4135,
+7.7685
+],
+"label": "Lauchernalp",
+"off": 0
+}
+],
+"pts": [
+[
+46.44514,
+7.72562
+],
+[
+46.41625,
+7.71672
+],
+[
+46.4135,
+7.7685
 ]
+],
+"s0": "Selden",
+"routed": "2/2",
+"km": 11.4,
+"exp": 16.0,
+"ratio": 0.71,
+"hi": 2687,
+"e": 2690,
+"ele": null,
+"gain": 1128,
+"loss": 589,
+"gaps": [
+0.02,
+0.0,
+0.0,
+0.01
+],
+"foot": 11.2,
+"road": 0.1,
+"gap": 0,
+"size": 245437
 },
 {
 "n": "Schynige Platte to First",
@@ -3534,43 +3575,61 @@ null
 {
 "n": "Vens Lakes",
 "slug": "vens-lakes",
-"fail": [
-"no match: Refuge de Vens"
+"fail": [],
+"start": {
+"sc": 1.008,
+"sim": 1,
+"k": "place",
+"ll": [
+44.32233,
+6.88498
 ],
-"near": [
+"label": "Le Pra",
+"off": 4.01,
+"ele": null
+},
+"stops": [
+{
+"sc": 1.027,
+"sim": 1,
+"k": "lake",
+"ll": [
+44.31156,
+6.93303
+],
+"label": "Lacs de Vens",
+"off": 0.25,
+"ele": null
+}
+],
+"pts": [
 [
-[
-0.3,
-"Lac des Babarottes",
-"lake"
+44.32233,
+6.88498
 ],
 [
-0.4,
-"Claï Inférieur",
-"peak"
-],
-[
-0.5,
-"Baussajer",
-"place"
-],
-[
-0.8,
-"Cime des Babarottes",
-"peak"
-],
-[
-0.9,
-"Cime de Fourchas",
-"peak"
-],
-[
-0.9,
-"Cime de Chausette",
-"peak"
+44.31156,
+6.93303
 ]
-]
-]
+],
+"s0": "Le Pra",
+"routed": "1/1",
+"km": 8.4,
+"exp": 8.0,
+"ratio": 1.05,
+"hi": 2428,
+"e": 2380,
+"ele": null,
+"gain": 798,
+"loss": 131,
+"gaps": [
+0.02,
+0.03
+],
+"foot": 7.9,
+"road": 0.4,
+"gap": 0,
+"size": 146354
 },
 {
 "n": "Gspon High Trail",
@@ -3830,34 +3889,34 @@ null
 "near": [
 [
 [
-1.4,
+1.3,
+"Piz dals Buochs",
+"peak"
+],
+[
+1.7,
+"Pizzo Cassana",
+"peak"
+],
+[
+1.7,
 "Pizzo Fier",
 "peak"
 ],
 [
-1.5,
-"Cima Dei Buoi",
+1.8,
+"Passo Tropione",
+"saddle"
+],
+[
+1.9,
+"Punta Tropione",
 "peak"
 ],
 [
-1.6,
-"Passo dei Mesceut",
-"saddle"
-],
-[
-1.6,
-"Fuorcla Val Mela",
-"saddle"
-],
-[
-1.7,
-"Lai da Müschauns",
-"lake"
-],
-[
-2.1,
-"Fuorcla Val Sassa",
-"saddle"
+2.0,
+"Monte Saliente",
+"peak"
 ]
 ]
 ]
@@ -4432,43 +4491,61 @@ null
 {
 "n": "Roseg Valley",
 "slug": "roseg-valley",
-"fail": [
-"no match: Hotel Roseg"
+"fail": [],
+"start": {
+"sc": 0.977,
+"sim": 1,
+"k": "station",
+"ll": [
+46.4907,
+9.8964
 ],
-"near": [
+"label": "Pontresina",
+"off": 6.32,
+"ele": "1774"
+},
+"stops": [
+{
+"sc": 0.929,
+"sim": 1,
+"k": "place",
+"ll": [
+46.4378,
+9.86619
+],
+"label": "Roseg",
+"off": 0.57,
+"ele": "1999"
+}
+],
+"pts": [
 [
-[
-0.2,
-"Alp Surovel",
-"place"
+46.4907,
+9.8964
 ],
 [
-0.4,
-"Blais Surovel",
-"place"
-],
-[
-0.6,
-"Roseg",
-"place"
-],
-[
-0.9,
-"Margun Surovel",
-"place"
-],
-[
-1.1,
-"Muot da Crasta",
-"place"
-],
-[
-1.5,
-"Corn d'Arlas",
-"peak"
+46.4378,
+9.86619
 ]
-]
-]
+],
+"s0": "Pontresina",
+"routed": "1/1",
+"km": 7.1,
+"exp": 7.0,
+"ratio": 1.01,
+"hi": 2021,
+"e": 2000,
+"ele": 1999,
+"gain": 244,
+"loss": 12,
+"gaps": [
+0.01,
+0.0
+],
+"foot": 6.0,
+"road": 1.0,
+"gap": 0.0,
+"size": 173072
 },
 {
 "n": "Piz Languard",
@@ -5671,43 +5748,7 @@ null
 {
 "n": "Rifugio Bertone to Bonatti",
 "slug": "rifugio-bertone-to-bonatti",
-"fail": [
-"no match: Rifugio Bonatti"
-],
-"near": [
-[
-[
-0.0,
-"Rifugio Walter Bonatti",
-"alpine_hut"
-],
-[
-0.2,
-"Malatrà Desot",
-"place"
-],
-[
-0.4,
-"Giué Desot",
-"place"
-],
-[
-0.7,
-"Malatra Damon",
-"place"
-],
-[
-0.7,
-"Sécheron",
-"place"
-],
-[
-0.9,
-"Lavachey",
-"place"
-]
-]
-],
+"fail": [],
 "start": {
 "sc": 1.012,
 "sim": 1,
@@ -5733,8 +5774,53 @@ null
 "off": 0.28,
 "ele": null
 },
-null
+{
+"sc": 0.999,
+"sim": 1,
+"k": "alpine_hut",
+"ll": [
+45.8469,
+7.03362
+],
+"label": "Rifugio Walter Bonatti",
+"off": 0.05,
+"ele": "2030"
+}
+],
+"pts": [
+[
+45.78742,
+6.97306
+],
+[
+45.80925,
+6.97886
+],
+[
+45.8469,
+7.03362
 ]
+],
+"s0": "Courmayeur",
+"routed": "2/2",
+"km": 12.6,
+"exp": 13.0,
+"ratio": 0.97,
+"hi": 2034,
+"e": 2030,
+"ele": 2030,
+"gain": 1022,
+"loss": 245,
+"gaps": [
+0.02,
+0.02,
+0.02,
+0.01
+],
+"foot": 11.8,
+"road": 0.7,
+"gap": 0,
+"size": 315024
 },
 {
 "n": "Alpe Veglia",
@@ -5916,9 +6002,7 @@ null
 {
 "n": "Engstligenalp",
 "slug": "engstligenalp",
-"fail": [
-"height 1601 vs 1965"
-],
+"fail": [],
 "start": {
 "sc": 0.995,
 "sim": 1,
@@ -5945,16 +6029,13 @@ null
 "ele": null
 },
 {
-"sc": 0.953,
-"sim": 0.92,
-"k": "attraction",
+"k": "wiki",
 "ll": [
-46.45391,
-7.56081
+46.4465,
+7.558
 ],
-"label": "Engstligenfall",
-"off": 0.99,
-"ele": null
+"label": "Engstligenalp",
+"off": 0
 }
 ],
 "pts": [
@@ -5967,111 +6048,30 @@ null
 7.56176
 ],
 [
-46.45391,
-7.56081
+46.4465,
+7.558
 ]
 ],
 "s0": "Adelboden",
 "routed": "2/2",
-"km": 6.0,
+"km": 8.4,
 "exp": 6.0,
-"ratio": 1.0,
-"hi": 1601,
+"ratio": 1.4,
+"hi": 1941,
 "e": 1965,
 "ele": null,
-"gain": 413,
-"loss": 293,
+"gain": 906,
+"loss": 310,
 "gaps": [
 0.01,
 0.06,
 0.06,
-0.01
+0.22
 ],
-"foot": 4.4,
+"foot": 6.6,
 "road": 1.5,
 "gap": 0,
-"size": 176443,
-"second": {
-"n": "Engstligenalp",
-"slug": "engstligenalp",
-"start": {
-"sc": 0.995,
-"sim": 1,
-"k": "station",
-"ll": [
-46.49037,
-7.55666
-],
-"label": "Adelboden",
-"off": 4.25,
-"ele": "1351"
-},
-"stops": [
-{
-"sc": 1.032,
-"sim": 1,
-"k": "fall",
-"ll": [
-46.45229,
-7.56176
-],
-"label": "Engstligenfälle",
-"off": 0.89,
-"ele": null
-},
-{
-"sc": 0.953,
-"sim": 0.92,
-"k": "attraction",
-"ll": [
-46.45391,
-7.56081
-],
-"label": "Engstligenfall",
-"off": 0.99,
-"ele": null
-}
-],
-"fail": [
-"distance 1.5 vs 6.0 expected",
-"height 1601 vs 1965"
-],
-"roadhead": 1,
-"pts": [
-[
-46.45872,
-7.56689
-],
-[
-46.45229,
-7.56176
-],
-[
-46.45391,
-7.56081
-]
-],
-"s0": "Trailhead near Unter dem Birg",
-"routed": "2/2",
-"km": 1.5,
-"exp": 6.0,
-"ratio": 0.25,
-"hi": 1601,
-"e": 1965,
-"ele": null,
-"gain": 200,
-"loss": 135,
-"gaps": [
-0.0,
-0.06,
-0.06,
-0.01
-],
-"foot": 1.3,
-"road": 0,
-"gap": 0,
-"size": 94589
-}
+"size": 186690
 },
 {
 "n": "Boval Hut and Morteratsch Glacier",
@@ -6484,43 +6484,7 @@ null
 {
 "n": "Alpe Devero and Codelago",
 "slug": "alpe-devero-and-codelago",
-"fail": [
-"no match: Lago di Devero"
-],
-"near": [
-[
-[
-0.5,
-"Lago di Devero - Codelago",
-"lake"
-],
-[
-0.5,
-"Alpe Codelago",
-"place"
-],
-[
-0.5,
-"Alpe di Valdeserta",
-"place"
-],
-[
-0.9,
-"Montorfano",
-"place"
-],
-[
-1.0,
-"Pizzo Fizzi",
-"peak"
-],
-[
-1.3,
-"Montorfano",
-"peak"
-]
-]
-],
+"fail": [],
 "start": {
 "sc": 1.023,
 "sim": 1,
@@ -6546,49 +6510,120 @@ null
 "off": 0.91,
 "ele": "1767"
 },
-null
+{
+"sc": 1.04,
+"sim": 1,
+"k": "lake",
+"ll": [
+46.34,
+8.29065
+],
+"label": "Lago di Devero - Codelago",
+"off": 0.49,
+"ele": "1856"
+}
+],
+"pts": [
+[
+46.31459,
+8.25954
+],
+[
+46.32696,
+8.2794
+],
+[
+46.34,
+8.29065
 ]
+],
+"s0": "Alpe Devero",
+"routed": "2/2",
+"km": 4.5,
+"exp": 6.0,
+"ratio": 0.75,
+"hi": 1900,
+"e": 1870,
+"ele": 1856,
+"gain": 247,
+"loss": 16,
+"gaps": [
+0.02,
+0.01,
+0.01,
+0.1
+],
+"foot": 4.3,
+"road": 0,
+"gap": 0,
+"size": 161800
 },
 {
 "n": "Lötschental High Trail",
 "slug": "lotschental-high-trail",
 "fail": [
-"no match: Lauchernalp"
+"no start: Fafleralp"
 ],
-"near": [
+"start": null,
+"stops": [
+{
+"k": "wiki",
+"ll": [
+46.4135,
+7.7685
+],
+"label": "Lauchernalp",
+"off": 0
+}
+],
+"second": {
+"n": "Lötschental High Trail",
+"slug": "lotschental-high-trail",
+"start": null,
+"stops": [
+{
+"k": "wiki",
+"ll": [
+46.4135,
+7.7685
+],
+"label": "Lauchernalp",
+"off": 0
+}
+],
+"fail": [
+"distance 0.2 vs 11.0 expected"
+],
+"roadhead": 1,
+"pts": [
 [
-[
-0.2,
-"Stafel",
-"station"
+46.41492,
+7.76961
 ],
 [
-0.2,
-"Stafel",
-"station"
-],
-[
-0.3,
-"Kapelle Hockenalp",
-"temple"
-],
-[
-0.4,
-"Niklaus von Flüe",
-"temple"
-],
-[
-0.5,
-"Lauchernalp",
-"station"
-],
-[
-0.5,
-"Lauchernalp",
-"station"
+46.4135,
+7.7685
 ]
-]
-]
+],
+"s0": "Trailhead near Steinegga",
+"routed": "1/1",
+"km": 0.2,
+"exp": 11.0,
+"ratio": 0.02,
+"hi": 2105,
+"e": 2110,
+"ele": null,
+"gain": 0,
+"loss": 14,
+"gaps": [
+0.0,
+0.01
+],
+"foot": 0.2,
+"road": 0,
+"gap": 0,
+"size": 140268
+}
 },
 {
 "n": "Aletsch Forest",
@@ -6731,7 +6766,7 @@ null
 "exp": 5.5,
 "ratio": 1.51,
 "hi": 1736,
-"e": 1870,
+"e": 1740,
 "ele": null,
 "gain": 901,
 "loss": 137,
@@ -7673,43 +7708,7 @@ null
 {
 "n": "Zamboni-Zappa Hut",
 "slug": "zamboni-zappa-hut",
-"fail": [
-"no match: Rifugio Zamboni-Zappa"
-],
-"near": [
-[
-[
-0.1,
-"Morena del Ghiacciaio Belvedere",
-"place"
-],
-[
-0.4,
-"Cappella Pisati",
-"historic"
-],
-[
-0.6,
-"Alpe Pedriola",
-"place"
-],
-[
-0.6,
-"Rifugio Rodolfo Zamboni e Mario Zappa",
-"alpine_hut"
-],
-[
-0.7,
-"Cappella Mazza",
-"historic"
-],
-[
-0.7,
-"Zona del \"Lago Effimero\"",
-"place"
-]
-]
-],
+"fail": [],
 "start": {
 "sc": 1.002,
 "sim": 1,
@@ -7735,8 +7734,53 @@ null
 "off": 0.43,
 "ele": "1932"
 },
-null
+{
+"sc": 0.987,
+"sim": 1,
+"k": "alpine_hut",
+"ll": [
+45.95316,
+7.9179
+],
+"label": "Rifugio Rodolfo Zamboni e Mario Zappa",
+"off": 0.64,
+"ele": "2066"
+}
+],
+"pts": [
+[
+45.9699,
+7.965
+],
+[
+45.96454,
+7.91993
+],
+[
+45.95316,
+7.9179
 ]
+],
+"s0": "Macugnaga",
+"routed": "2/2",
+"km": 6.3,
+"exp": 5.5,
+"ratio": 1.15,
+"hi": 2054,
+"e": 2070,
+"ele": 2066,
+"gain": 731,
+"loss": 0,
+"gaps": [
+0.0,
+0.04,
+0.04,
+0.01
+],
+"foot": 5.8,
+"road": 0.4,
+"gap": 0,
+"size": 177220
 },
 {
 "n": "Five Lakes Walk, Zermatt",
@@ -7872,20 +7916,18 @@ null
 {
 "n": "Niesen",
 "slug": "niesen",
-"fail": [
-"distance 3.3 vs 10.0 expected"
-],
+"fail": [],
 "start": {
-"sc": 1.022,
+"sc": 1.021,
 "sim": 1,
-"k": "station",
+"k": "place",
 "ll": [
-46.63803,
-7.69126
+46.67343,
+7.63681
 ],
-"label": "Mülenen",
-"off": 3.1,
-"ele": "692"
+"label": "Wimmis",
+"off": 3.25,
+"ele": null
 },
 "stops": [
 {
@@ -7903,32 +7945,32 @@ null
 ],
 "pts": [
 [
-46.63803,
-7.69126
+46.66871,
+7.63724
 ],
 [
 46.64619,
 7.65237
 ]
 ],
-"s0": "Mülenen",
+"s0": "Trailhead near Halten",
 "routed": "1/1",
-"km": 3.3,
+"km": 6.5,
 "exp": 10.0,
-"ratio": 0.33,
-"hi": 2311,
+"ratio": 0.65,
+"hi": 2323,
 "e": 2362,
 "ele": 2362,
-"gain": 1619,
-"loss": 0,
+"gain": 1639,
+"loss": 13,
 "gaps": [
-0.01,
+0.0,
 0.01
 ],
-"foot": 3.1,
-"road": 0.0,
-"gap": 0.2,
-"size": 168005
+"foot": 6.5,
+"road": 0,
+"gap": 0,
+"size": 179057
 },
 {
 "n": "Lauenen Lake",
@@ -8531,16 +8573,9 @@ null
 {
 "n": "Trient Glacier",
 "slug": "trient-glacier",
-"fail": [
-"trail stops 0.61 km short",
-"distance 10.8 vs 4.5 expected",
-"height 2792 vs 1700"
-],
-"skipped": [
-"Refuge du Glacier"
-],
+"fail": [],
 "start": {
-"sc": 0.963,
+"sc": 1.008,
 "sim": 1,
 "k": "place",
 "ll": [
@@ -8548,21 +8583,18 @@ null
 7.00114
 ],
 "label": "Col de la Forclaz",
-"off": 5.58,
+"off": 2.67,
 "ele": null
 },
 "stops": [
 {
-"sc": 1.028,
-"sim": 1,
-"k": "glacier",
+"k": "wiki",
 "ll": [
-46.01124,
-7.02727
+46.0345,
+7.0085
 ],
-"label": "Glacier du Trient",
-"off": 1.12,
-"ele": null
+"label": "Chalet du Glacier",
+"off": 0
 }
 ],
 "pts": [
@@ -8571,94 +8603,28 @@ null
 7.00114
 ],
 [
-46.01124,
-7.02727
+46.0345,
+7.0085
 ]
 ],
 "s0": "Col de la Forclaz",
 "routed": "1/1",
-"km": 10.8,
+"km": 3.4,
 "exp": 4.5,
-"ratio": 2.4,
-"hi": 2792,
-"e": 1700,
+"ratio": 0.76,
+"hi": 1626,
+"e": 0,
 "ele": null,
-"gain": 1624,
-"loss": 558,
+"gain": 125,
+"loss": 30,
 "gaps": [
 0.01,
-0.61
+0.19
 ],
-"foot": 10.1,
+"foot": 3.1,
 "road": 0.0,
 "gap": 0,
-"size": 171400,
-"second": {
-"n": "Trient Glacier",
-"slug": "trient-glacier",
-"start": {
-"sc": 0.963,
-"sim": 1,
-"k": "place",
-"ll": [
-46.05798,
-7.00114
-],
-"label": "Col de la Forclaz",
-"off": 5.58,
-"ele": null
-},
-"stops": [
-{
-"sc": 1.028,
-"sim": 1,
-"k": "glacier",
-"ll": [
-46.01124,
-7.02727
-],
-"label": "Glacier du Trient",
-"off": 1.12,
-"ele": null
-}
-],
-"skipped": [
-"Refuge du Glacier"
-],
-"fail": [
-"trail stops 0.61 km short",
-"height 2792 vs 1700"
-],
-"roadhead": 1,
-"pts": [
-[
-46.02952,
-7.09275
-],
-[
-46.01124,
-7.02727
-]
-],
-"s0": "Trailhead near Arpette",
-"routed": "1/1",
-"km": 6.5,
-"exp": 4.5,
-"ratio": 1.44,
-"hi": 2792,
-"e": 1700,
-"ele": null,
-"gain": 1142,
-"loss": 194,
-"gaps": [
-0.0,
-0.61
-],
-"foot": 5.9,
-"road": 0,
-"gap": 0,
-"size": 157658
-}
+"size": 121899
 },
 {
 "n": "Mount Rigi from Weggis",
@@ -9502,43 +9468,61 @@ null
 {
 "n": "Lac Goillet",
 "slug": "lac-goillet",
-"fail": [
-"no match: Lago Goillet"
+"fail": [],
+"start": {
+"sc": 1.008,
+"sim": 1,
+"k": "place",
+"ll": [
+45.9356,
+7.63044
 ],
-"near": [
+"label": "Breuil-Cervinia",
+"off": 2.73,
+"ele": "2050"
+},
+"stops": [
+{
+"sc": 1.045,
+"sim": 1,
+"k": "lake",
+"ll": [
+45.92977,
+7.66474
+],
+"label": "Lago Diga del Goillet",
+"off": 0.25,
+"ele": "2516"
+}
+],
+"pts": [
 [
-[
-0.2,
-"Lago Diga del Goillet",
-"lake"
+45.9356,
+7.63044
 ],
 [
-0.8,
-"Goilette",
-"place"
-],
-[
-1.0,
-"Lac du Tramail",
-"lake"
-],
-[
-1.2,
-"Tza De Vieille",
-"place"
-],
-[
-1.2,
-"Lago Goillet",
-"station"
-],
-[
-1.2,
-"Cime Bianche Laghi",
-"station"
+45.92977,
+7.66474
 ]
-]
-]
+],
+"s0": "Breuil-Cervinia",
+"routed": "1/1",
+"km": 4.1,
+"exp": 4.5,
+"ratio": 0.91,
+"hi": 2522,
+"e": 2526,
+"ele": 2516,
+"gain": 510,
+"loss": 0,
+"gaps": [
+0.0,
+0.25
+],
+"foot": 3.5,
+"road": 0.3,
+"gap": 0.1,
+"size": 155199
 },
 {
 "n": "Monte Grona",
@@ -9679,11 +9663,9 @@ null
 {
 "n": "Monte Resegone",
 "slug": "monte-resegone",
-"fail": [
-"height 1136 vs 1875"
-],
+"fail": [],
 "start": {
-"sc": 0.994,
+"sc": 1.011,
 "sim": 1,
 "k": "place",
 "ll": [
@@ -9691,21 +9673,21 @@ null
 9.50055
 ],
 "label": "Brumano",
-"off": 3.59,
+"off": 2.48,
 "ele": null
 },
 "stops": [
 {
-"sc": 0.762,
-"sim": 0.9,
-"k": "trail",
+"sc": 0.97,
+"sim": 0.93,
+"k": "peak",
 "ll": [
-45.82292,
-9.50483
+45.85841,
+9.46886
 ],
-"label": "Via Monte Resegone",
-"off": 4.74,
-"ele": null
+"label": "Punta Cermenati (Monte Resegone)",
+"off": 0.17,
+"ele": "1875"
 }
 ],
 "pts": [
@@ -9714,62 +9696,28 @@ null
 9.50055
 ],
 [
-45.82292,
-9.50483
+45.85841,
+9.46886
 ]
 ],
 "s0": "Brumano",
 "routed": "1/1",
-"km": 6.6,
+"km": 4.6,
 "exp": 4.5,
-"ratio": 1.47,
-"hi": 1136,
+"ratio": 1.02,
+"hi": 1822,
 "e": 1875,
-"ele": null,
-"gain": 285,
-"loss": 629,
+"ele": 1875,
+"gain": 914,
+"loss": 0,
 "gaps": [
 0.01,
 0.0
 ],
-"foot": 6.2,
-"road": 0.4,
+"foot": 4.3,
+"road": 0.3,
 "gap": 0,
-"size": 229356,
-"second": {
-"n": "Monte Resegone",
-"slug": "monte-resegone",
-"start": {
-"sc": 0.994,
-"sim": 1,
-"k": "place",
-"ll": [
-45.85508,
-9.50055
-],
-"label": "Brumano",
-"off": 3.59,
-"ele": null
-},
-"stops": [
-{
-"sc": 0.762,
-"sim": 0.9,
-"k": "trail",
-"ll": [
-45.82292,
-9.50483
-],
-"label": "Via Monte Resegone",
-"off": 4.74,
-"ele": null
-}
-],
-"fail": [
-"road goes to the top"
-],
-"roadhead": 1
-}
+"size": 187858
 },
 {
 "n": "Forni Glacier Trail",
@@ -9892,46 +9840,79 @@ null
 {
 "n": "Mürren Northface Trail",
 "slug": "murren-northface-trail",
-"fail": [
-"no match: Schiltalp"
+"fail": [],
+"start": {
+"sc": 1.041,
+"sim": 1,
+"k": "place",
+"ll": [
+46.55914,
+7.89288
 ],
-"skipped": [
-"Allmendhubel"
+"label": "Mürren",
+"off": 0.88,
+"ele": "1650"
+},
+"stops": [
+{
+"k": "wiki",
+"ll": [
+46.5655,
+7.886
 ],
-"near": [
+"label": "Allmendhubel",
+"off": 0
+},
+{
+"k": "wiki",
+"ll": [
+46.5535,
+7.866
+],
+"label": "Schiltalp",
+"off": 0
+}
+],
+"pts": [
 [
-[
-0.2,
-"Gimmela",
-"place"
+46.55914,
+7.89288
 ],
 [
-0.3,
-"Donneren",
-"place"
+46.5655,
+7.886
 ],
 [
-0.4,
-"Gimmelenweid",
-"place"
+46.5535,
+7.866
 ],
 [
-0.4,
-"Gimmeln",
-"station"
-],
-[
-0.5,
-"Stutz",
-"place"
-],
-[
-0.5,
-"Widderfeld",
-"place"
+46.55914,
+7.89288
 ]
-]
-]
+],
+"s0": "Mürren",
+"routed": "3/3",
+"km": 7.8,
+"exp": 8.0,
+"ratio": 0.97,
+"hi": 1958,
+"e": 1975,
+"ele": null,
+"gain": 353,
+"loss": 350,
+"gaps": [
+0.01,
+0.01,
+0.01,
+0.01,
+0.01,
+0.01
+],
+"foot": 6.9,
+"road": 0.8,
+"gap": 0,
+"size": 169578
 },
 {
 "n": "Gelmer Lake",
@@ -10599,10 +10580,16 @@ null
 {
 "n": "Grand Balcon Nord",
 "slug": "grand-balcon-nord",
-"fail": [
-"no start: Plan de l'Aiguille"
+"fail": [],
+"start": {
+"k": "wiki",
+"ll": [
+45.9035,
+6.8835
 ],
-"start": null,
+"label": "Plan de l'Aiguille",
+"off": 0
+},
 "stops": [
 {
 "sc": 0.959,
@@ -10617,57 +10604,34 @@ null
 "ele": null
 }
 ],
-"second": {
-"n": "Grand Balcon Nord",
-"slug": "grand-balcon-nord",
-"start": null,
-"stops": [
-{
-"sc": 0.959,
-"sim": 1,
-"k": "place",
-"ll": [
-45.93218,
-6.91672
-],
-"label": "Montenvers",
-"off": 0.03,
-"ele": null
-}
-],
-"fail": [
-"height 1924 vs 2310"
-],
-"roadhead": 1,
 "pts": [
 [
-45.9431,
-6.89948
+45.9035,
+6.8835
 ],
 [
 45.93218,
 6.91672
 ]
 ],
-"s0": "Trailhead near Les Bois",
+"s0": "Plan de l'Aiguille",
 "routed": "1/1",
-"km": 4.9,
+"km": 5.6,
 "exp": 7.0,
-"ratio": 0.7,
-"hi": 1924,
+"ratio": 0.8,
+"hi": 2256,
 "e": 2310,
 "ele": null,
-"gain": 821,
-"loss": 0,
+"gain": 74,
+"loss": 408,
 "gaps": [
-0.0,
+0.03,
 0.0
 ],
-"foot": 4.9,
+"foot": 5.6,
 "road": 0,
 "gap": 0,
-"size": 163981
-}
+"size": 184146
 },
 {
 "n": "Chamechaude",
