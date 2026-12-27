@@ -426,9 +426,6 @@
 {
 "n": "Kartik Swami",
 "slug": "kartik-swami",
-"fail": [
-"no start: Kanakchauri"
-],
 "start": null,
 "stops": [
 {
@@ -444,27 +441,7 @@
 "ele": null
 }
 ],
-"second": {
-"n": "Kartik Swami",
-"slug": "kartik-swami",
-"start": null,
-"stops": [
-{
-"sc": 0.994,
-"sim": 1,
-"k": "temple",
-"ll": [
-30.38584,
-79.09853
-],
-"label": "Kartik Swami Temple",
-"off": 3.25,
-"ele": null
-}
-],
-"fail": [
-"height 2545 vs 3050"
-],
+"fail": [],
 "roadhead": 1,
 "pts": [
 [
@@ -479,10 +456,10 @@
 "s0": "Trailhead",
 "routed": "1/1",
 "km": 2.6,
-"exp": 3.0,
-"ratio": 0.87,
+"exp": 2.5,
+"ratio": 1.04,
 "hi": 2545,
-"e": 3050,
+"e": 0,
 "ele": null,
 "gain": 302,
 "loss": 0,
@@ -494,7 +471,6 @@
 "road": 0,
 "gap": 0,
 "size": 92393
-}
 },
 {
 "n": "Kunjapuri to Rishikesh",
@@ -3926,11 +3902,9 @@
 {
 "n": "Rasol Village",
 "slug": "rasol-village",
-"fail": [
-"height 2343 vs 2900"
-],
+"fail": [],
 "start": {
-"sc": 1.005,
+"sc": 0.994,
 "sim": 0.98,
 "k": "place",
 "ll": [
@@ -3968,10 +3942,10 @@
 "s0": "Chhalaal",
 "routed": "1/1",
 "km": 3.2,
-"exp": 7.0,
-"ratio": 0.46,
+"exp": 4.0,
+"ratio": 0.8,
 "hi": 2343,
-"e": 2900,
+"e": 0,
 "ele": null,
 "gain": 787,
 "loss": 26,
@@ -3982,69 +3956,7 @@
 "foot": 2.9,
 "road": 0,
 "gap": 0,
-"size": 106960,
-"second": {
-"n": "Rasol Village",
-"slug": "rasol-village",
-"start": {
-"sc": 1.005,
-"sim": 0.98,
-"k": "place",
-"ll": [
-32.01337,
-77.29987
-],
-"label": "Chhalaal",
-"off": 2.15,
-"ele": null
-},
-"stops": [
-{
-"sc": 0.937,
-"sim": 1,
-"k": "place",
-"ll": [
-32.03159,
-77.29209
-],
-"label": "Rasol",
-"off": 1.7,
-"ele": null
-}
-],
-"fail": [
-"height 2343 vs 2900"
-],
-"roadhead": 1,
-"pts": [
-[
-32.01061,
-77.31602
-],
-[
-32.03159,
-77.29209
-]
-],
-"s0": "Trailhead near Kasol",
-"routed": "1/1",
-"km": 5.2,
-"exp": 7.0,
-"ratio": 0.74,
-"hi": 2343,
-"e": 2900,
-"ele": null,
-"gain": 815,
-"loss": 65,
-"gaps": [
-0.0,
-0.25
-],
-"foot": 4.9,
-"road": 0,
-"gap": 0,
-"size": 125625
-}
+"size": 106960
 },
 {
 "n": "Kamrunag Lake",
@@ -6550,8 +6462,7 @@ null
 "n": "Parwanoo to Kasauli",
 "slug": "parwanoo-to-kasauli",
 "fail": [
-"distance 1.7 vs 12.0 expected",
-"height 1348 vs 1850"
+"distance 1.7 vs 12.0 expected"
 ],
 "start": {
 "sc": 1.007,
@@ -6567,8 +6478,8 @@ null
 },
 "stops": [
 {
-"sc": 0.978,
-"sim": 0.96,
+"sc": 1.018,
+"sim": 1,
 "k": "peak",
 "ll": [
 30.88681,
@@ -6595,7 +6506,7 @@ null
 "exp": 12.0,
 "ratio": 0.14,
 "hi": 1348,
-"e": 1850,
+"e": 0,
 "ele": 1908,
 "gain": 375,
 "loss": 0,
@@ -6606,7 +6517,7 @@ null
 "foot": 1.7,
 "road": 0,
 "gap": 0,
-"size": 125458
+"size": 125463
 },
 {
 "n": "Chitkul to Rani Kanda",
@@ -7527,9 +7438,7 @@ null
 {
 "n": "Kausar Nag",
 "slug": "kausar-nag",
-"fail": [
-"trail stops 1.34 km short"
-],
+"fail": [],
 "start": {
 "sc": 0.875,
 "sim": 0.96,
@@ -7583,40 +7492,7 @@ null
 "foot": 16.8,
 "road": 0,
 "gap": 0,
-"size": 200176,
-"second": {
-"n": "Kausar Nag",
-"slug": "kausar-nag",
-"start": {
-"sc": 0.875,
-"sim": 0.96,
-"k": "fall",
-"ll": [
-33.64873,
-74.78347
-],
-"label": "Aharbal Waterfall",
-"off": 15.34,
-"ele": null
-},
-"stops": [
-{
-"sc": 1.045,
-"sim": 1,
-"k": "lake",
-"ll": [
-33.51115,
-74.77094
-],
-"label": "Kausar Nag",
-"off": 0.24,
-"ele": null
-}
-],
-"fail": [
-"no roadhead"
-]
-}
+"size": 200176
 },
 {
 "n": "Vaishno Devi",
@@ -8108,11 +7984,9 @@ null
 {
 "n": "Tosamaidan",
 "slug": "tosamaidan",
-"fail": [
-"distance 15.9 vs 8.0 expected"
-],
+"fail": [],
 "start": {
-"sc": 0.871,
+"sc": 0.891,
 "sim": 0.89,
 "k": "place",
 "ll": [
@@ -8150,8 +8024,8 @@ null
 "s0": "Trailhead near Sutaharan",
 "routed": "1/1",
 "km": 15.9,
-"exp": 8.0,
-"ratio": 1.99,
+"exp": 16.0,
+"ratio": 0.99,
 "hi": 3173,
 "e": 3100,
 "ele": null,
@@ -8164,69 +8038,7 @@ null
 "foot": 15.9,
 "road": 0,
 "gap": 0,
-"size": 99034,
-"second": {
-"n": "Tosamaidan",
-"slug": "tosamaidan",
-"start": {
-"sc": 0.871,
-"sim": 0.89,
-"k": "place",
-"ll": [
-33.92462,
-74.55803
-],
-"label": "Sutaharan",
-"off": 4.53,
-"ele": null
-},
-"stops": [
-{
-"sc": 0.901,
-"sim": 0.98,
-"k": "place",
-"ll": [
-33.91465,
-74.51039
-],
-"label": "Tosa Maidan",
-"off": 1.97,
-"ele": null
-}
-],
-"fail": [
-"distance 15.9 vs 8.0 expected"
-],
-"roadhead": 1,
-"pts": [
-[
-33.91747,
-74.5567
-],
-[
-33.91465,
-74.51039
-]
-],
-"s0": "Trailhead near Sutaharan",
-"routed": "1/1",
-"km": 15.9,
-"exp": 8.0,
-"ratio": 1.99,
-"hi": 3173,
-"e": 3100,
-"ele": null,
-"gain": 1029,
-"loss": 221,
-"gaps": [
-0.0,
-0.02
-],
-"foot": 15.9,
-"road": 0,
-"gap": 0,
-"size": 99034
-}
+"size": 150029
 },
 {
 "n": "Sham Valley",
@@ -8929,11 +8741,9 @@ null
 {
 "n": "Ensa Gompa",
 "slug": "ensa-gompa",
-"fail": [
-"distance 0.9 vs 5.0 expected"
-],
+"fail": [],
 "start": {
-"sc": 1.018,
+"sc": 1.006,
 "sim": 1,
 "k": "place",
 "ll": [
@@ -8971,10 +8781,10 @@ null
 "s0": "Trailhead near Panamik",
 "routed": "1/1",
 "km": 0.9,
-"exp": 5.0,
-"ratio": 0.18,
+"exp": 1.0,
+"ratio": 0.9,
 "hi": 3422,
-"e": 3500,
+"e": 0,
 "ele": null,
 "gain": 226,
 "loss": 0,
@@ -8985,69 +8795,7 @@ null
 "foot": 0.8,
 "road": 0.0,
 "gap": 0,
-"size": 74245,
-"second": {
-"n": "Ensa Gompa",
-"slug": "ensa-gompa",
-"start": {
-"sc": 1.018,
-"sim": 1,
-"k": "place",
-"ll": [
-34.78799,
-77.53374
-],
-"label": "Panamik",
-"off": 2.22,
-"ele": null
-},
-"stops": [
-{
-"sc": 0.974,
-"sim": 1,
-"k": "temple",
-"ll": [
-34.77529,
-77.51494
-],
-"label": "Ensa Gompa",
-"off": 2.79,
-"ele": null
-}
-],
-"fail": [
-"distance 0.2 vs 5.0 expected"
-],
-"roadhead": 1,
-"pts": [
-[
-34.77658,
-77.51527
-],
-[
-34.77529,
-77.51494
-]
-],
-"s0": "Trailhead near Panamik",
-"routed": "1/1",
-"km": 0.2,
-"exp": 5.0,
-"ratio": 0.04,
-"hi": 3428,
-"e": 3500,
-"ele": null,
-"gain": 40,
-"loss": 0,
-"gaps": [
-0.0,
-0.02
-],
-"foot": 0.2,
-"road": 0,
-"gap": 0.0,
-"size": 71379
-}
+"size": 74245
 },
 {
 "n": "Dzongri",
@@ -9370,9 +9118,7 @@ null
 {
 "n": "Maenam Hill",
 "slug": "maenam-hill",
-"fail": [
-"trail stops 0.61 km short"
-],
+"fail": [],
 "start": {
 "sc": 1.013,
 "sim": 1,
@@ -9423,66 +9169,7 @@ null
 "foot": 3.8,
 "road": 0.6,
 "gap": 0.2,
-"size": 182130,
-"second": {
-"n": "Maenam Hill",
-"slug": "maenam-hill",
-"start": {
-"sc": 1.013,
-"sim": 1,
-"k": "place",
-"ll": [
-27.30513,
-88.36447
-],
-"label": "Ravangla",
-"off": 4.21,
-"ele": null
-},
-"stops": [
-{
-"k": "wiki",
-"ll": [
-27.338,
-88.3856
-],
-"label": "Maenam Hill",
-"off": 0
-}
-],
-"fail": [
-"trail stops 0.61 km short"
-],
-"roadhead": 1,
-"pts": [
-[
-27.31201,
-88.36499
-],
-[
-27.338,
-88.3856
-]
-],
-"s0": "Trailhead near Ravangla",
-"routed": "1/1",
-"km": 4.4,
-"exp": 10.0,
-"ratio": 0.44,
-"hi": 3170,
-"e": 3200,
-"ele": null,
-"gain": 1001,
-"loss": 0,
-"gaps": [
-0.0,
-0.61
-],
-"foot": 3.8,
-"road": 0,
-"gap": 0,
-"size": 176316
-}
+"size": 182130
 },
 {
 "n": "Bhaley Dhunga",
@@ -9715,9 +9402,7 @@ null
 {
 "n": "Yuksom to Tashiding",
 "slug": "yuksom-to-tashiding",
-"fail": [
-"height 2151 vs 1900"
-],
+"fail": [],
 "start": {
 "sc": 1.029,
 "sim": 1,
@@ -9776,7 +9461,7 @@ null
 "exp": 18.0,
 "ratio": 1.38,
 "hi": 2151,
-"e": 1900,
+"e": 0,
 "ele": null,
 "gain": 808,
 "loss": 1132,
@@ -11566,9 +11251,7 @@ null
 {
 "n": "Sandhan Valley",
 "slug": "sandhan-valley",
-"fail": [
-"height 755 vs 1000"
-],
+"fail": [],
 "start": {
 "sc": 1.033,
 "sim": 1,
@@ -11611,7 +11294,7 @@ null
 "exp": 2.5,
 "ratio": 0.36,
 "hi": 755,
-"e": 1000,
+"e": 0,
 "ele": null,
 "gain": 0,
 "loss": 13,
@@ -11622,69 +11305,7 @@ null
 "foot": 0.9,
 "road": 0,
 "gap": 0,
-"size": 87507,
-"second": {
-"n": "Sandhan Valley",
-"slug": "sandhan-valley",
-"start": {
-"sc": 1.033,
-"sim": 1,
-"k": "place",
-"ll": [
-19.52581,
-73.68286
-],
-"label": "Samrad",
-"off": 0.87,
-"ele": null
-},
-"stops": [
-{
-"sc": 0.966,
-"sim": 1,
-"k": "attraction",
-"ll": [
-19.51881,
-73.68661
-],
-"label": "Sandhan Valley",
-"off": 4.22,
-"ele": null
-}
-],
-"fail": [
-"height 754 vs 1000"
-],
-"roadhead": 1,
-"pts": [
-[
-19.52616,
-73.68341
-],
-[
-19.51881,
-73.68661
-]
-],
-"s0": "Samrad",
-"routed": "1/1",
-"km": 1.0,
-"exp": 2.5,
-"ratio": 0.4,
-"hi": 754,
-"e": 1000,
-"ele": null,
-"gain": 0,
-"loss": 12,
-"gaps": [
-0.0,
-0.02
-],
-"foot": 1.0,
-"road": 0,
-"gap": 0,
-"size": 87410
-}
+"size": 87507
 },
 {
 "n": "Mahuli Fort",
@@ -16199,9 +15820,7 @@ null
 {
 "n": "Lonar Crater Descent",
 "slug": "lonar-crater-descent",
-"fail": [
-"trail stops 0.64 km short"
-],
+"fail": [],
 "start": {
 "sc": 1.014,
 "sim": 1,
@@ -16255,69 +15874,7 @@ null
 "foot": 2.6,
 "road": 0.2,
 "gap": 0,
-"size": 48374,
-"second": {
-"n": "Lonar Crater Descent",
-"slug": "lonar-crater-descent",
-"start": {
-"sc": 1.014,
-"sim": 1,
-"k": "place",
-"ll": [
-19.9851,
-76.5227
-],
-"label": "Lonar",
-"off": 1.8,
-"ele": null
-},
-"stops": [
-{
-"sc": 1.007,
-"sim": 1,
-"k": "lake",
-"ll": [
-19.9766,
-76.50804
-],
-"label": "Lonar Lake",
-"off": 0.13,
-"ele": null
-}
-],
-"fail": [
-"trail stops 0.64 km short"
-],
-"roadhead": 1,
-"pts": [
-[
-19.97053,
-76.51608
-],
-[
-19.9766,
-76.50804
-]
-],
-"s0": "Trailhead near Lonar",
-"routed": "1/1",
-"km": 1.9,
-"exp": 2.5,
-"ratio": 0.76,
-"hi": 595,
-"e": 600,
-"ele": null,
-"gain": 0,
-"loss": 111,
-"gaps": [
-0.0,
-0.64
-],
-"foot": 1.2,
-"road": 0,
-"gap": 0,
-"size": 39029
-}
+"size": 48374
 },
 {
 "n": "Daulatabad Fort",
@@ -17442,9 +16999,6 @@ null
 {
 "n": "Gangadikal",
 "slug": "gangadikal",
-"fail": [
-"no start: Kudremukh"
-],
 "start": null,
 "stops": [
 {
@@ -17460,27 +17014,7 @@ null
 "ele": "1465"
 }
 ],
-"second": {
-"n": "Gangadikal",
-"slug": "gangadikal",
-"start": null,
-"stops": [
-{
-"sc": 0.99,
-"sim": 1,
-"k": "peak",
-"ll": [
-13.24878,
-75.18354
-],
-"label": "Gangadikal",
-"off": 5.47,
-"ele": "1465"
-}
-],
-"fail": [
-"trail stops 0.62 km short"
-],
+"fail": [],
 "roadhead": 1,
 "pts": [
 [
@@ -17510,7 +17044,6 @@ null
 "road": 0,
 "gap": 0,
 "size": 64110
-}
 },
 {
 "n": "Kodachadri via Hidlumane Falls",
@@ -17741,9 +17274,7 @@ null
 {
 "n": "Hebbe Falls",
 "slug": "hebbe-falls",
-"fail": [
-"trail stops 0.77 km short"
-],
+"fail": [],
 "start": {
 "sc": 1.018,
 "sim": 1,
@@ -17770,67 +17301,6 @@ null
 "ele": null
 }
 ],
-"pts": [
-[
-13.54169,
-75.7473
-],
-[
-13.5414,
-75.72537
-]
-],
-"s0": "Trailhead near Kemmannagundi",
-"routed": "1/1",
-"km": 5.5,
-"exp": 8.0,
-"ratio": 0.69,
-"hi": 1430,
-"e": 1400,
-"ele": null,
-"gain": 0,
-"loss": 355,
-"gaps": [
-0.0,
-0.77
-],
-"foot": 4.7,
-"road": 0,
-"gap": 0,
-"size": 62363,
-"second": {
-"n": "Hebbe Falls",
-"slug": "hebbe-falls",
-"start": {
-"sc": 1.018,
-"sim": 1,
-"k": "place",
-"ll": [
-13.54733,
-75.75295
-],
-"label": "Kemmannagundi",
-"off": 3.05,
-"ele": null
-},
-"stops": [
-{
-"sc": 1.038,
-"sim": 1,
-"k": "attraction",
-"ll": [
-13.5414,
-75.72537
-],
-"label": "Hebbe falls",
-"off": 0.6,
-"ele": null
-}
-],
-"fail": [
-"trail stops 0.77 km short"
-],
-"roadhead": 1,
 "pts": [
 [
 13.54169,
@@ -17859,7 +17329,6 @@ null
 "road": 0,
 "gap": 0,
 "size": 62363
-}
 },
 {
 "n": "Kavaledurga",
@@ -19692,11 +19161,9 @@ null
 {
 "n": "Nagamale",
 "slug": "nagamale",
-"fail": [
-"distance 3.9 vs 14.0 expected"
-],
+"fail": [],
 "start": {
-"sc": 0.982,
+"sc": 0.912,
 "sim": 1,
 "k": "place",
 "ll": [
@@ -19734,8 +19201,8 @@ null
 "s0": "Trailhead near Indiganatta",
 "routed": "1/1",
 "km": 3.9,
-"exp": 14.0,
-"ratio": 0.28,
+"exp": 4.0,
+"ratio": 0.97,
 "hi": 989,
 "e": 0,
 "ele": null,
@@ -19748,76 +19215,12 @@ null
 "foot": 3.9,
 "road": 0,
 "gap": 0,
-"size": 98864,
-"second": {
-"n": "Nagamale",
-"slug": "nagamale",
-"start": {
-"sc": 0.982,
-"sim": 1,
-"k": "place",
-"ll": [
-12.03331,
-77.5893
-],
-"label": "Male Mahadeswara Betta",
-"off": 7.08,
-"ele": null
-},
-"stops": [
-{
-"sc": 0.971,
-"sim": 1,
-"k": "temple",
-"ll": [
-12.02936,
-77.65432
-],
-"label": "Nagamalai",
-"off": 6.34,
-"ele": null
-}
-],
-"fail": [
-"distance 3.9 vs 14.0 expected"
-],
-"roadhead": 1,
-"pts": [
-[
-12.02417,
-77.63189
-],
-[
-12.02936,
-77.65432
-]
-],
-"s0": "Trailhead near Indiganatta",
-"routed": "1/1",
-"km": 3.9,
-"exp": 14.0,
-"ratio": 0.28,
-"hi": 989,
-"e": 0,
-"ele": null,
-"gain": 244,
-"loss": 175,
-"gaps": [
-0.0,
-0.01
-],
-"foot": 3.9,
-"road": 0,
-"gap": 0,
-"size": 98864
-}
+"size": 59272
 },
 {
 "n": "Chitradurga Fort",
 "slug": "chitradurga-fort",
-"fail": [
-"distance 0.6 vs 2.5 expected"
-],
+"fail": [],
 "start": {
 "sc": 1.024,
 "sim": 1,
@@ -19857,71 +19260,10 @@ null
 "s0": "Trailhead",
 "routed": "1/1",
 "km": 0.6,
-"exp": 2.5,
-"ratio": 0.24,
+"exp": 1.0,
+"ratio": 0.6,
 "hi": 828,
-"e": 970,
-"ele": null,
-"gain": 54,
-"loss": 0,
-"gaps": [
-0.0,
-0.02
-],
-"foot": 0.6,
-"road": 0,
-"gap": 0,
-"size": 68953,
-"second": {
-"n": "Chitradurga Fort",
-"slug": "chitradurga-fort",
-"start": {
-"sc": 1.024,
-"sim": 1,
-"k": "place",
-"ll": [
-14.22664,
-76.40051
-],
-"label": "Chitradurga",
-"off": 1.31,
-"ele": null
-},
-"stops": [
-{
-"sc": 1.023,
-"sim": 1,
-"k": "temple",
-"ll": [
-14.21608,
-76.39522
-],
-"label": "Ekanatheshwari Temple",
-"off": 0.34,
-"ele": null
-}
-],
-"fail": [
-"distance 0.6 vs 2.5 expected"
-],
-"roadhead": 1,
-"pts": [
-[
-14.2159,
-76.3993
-],
-[
-14.21608,
-76.39522
-]
-],
-"s0": "Trailhead",
-"routed": "1/1",
-"km": 0.6,
-"exp": 2.5,
-"ratio": 0.24,
-"hi": 828,
-"e": 970,
+"e": 0,
 "ele": null,
 "gain": 54,
 "loss": 0,
@@ -19933,7 +19275,6 @@ null
 "road": 0,
 "gap": 0,
 "size": 68953
-}
 },
 {
 "n": "Matanga Hill, Hampi",
@@ -19997,11 +19338,9 @@ null
 {
 "n": "Anjanadri Hill",
 "slug": "anjanadri-hill",
-"fail": [
-"distance 0.7 vs 3.5 expected"
-],
+"fail": [],
 "start": {
-"sc": 1.015,
+"sc": 1.013,
 "sim": 1,
 "k": "place",
 "ll": [
@@ -20039,10 +19378,10 @@ null
 "s0": "Trailhead near Anjanadri Hills",
 "routed": "1/1",
 "km": 0.7,
-"exp": 3.5,
-"ratio": 0.2,
+"exp": 1.0,
+"ratio": 0.7,
 "hi": 510,
-"e": 560,
+"e": 0,
 "ele": null,
 "gain": 75,
 "loss": 0,
@@ -20053,76 +19392,12 @@ null
 "foot": 0.4,
 "road": 0.3,
 "gap": 0,
-"size": 79403,
-"second": {
-"n": "Anjanadri Hill",
-"slug": "anjanadri-hill",
-"start": {
-"sc": 1.015,
-"sim": 1,
-"k": "place",
-"ll": [
-15.34806,
-76.46586
-],
-"label": "Hanumanahalli",
-"off": 0.84,
-"ele": null
-},
-"stops": [
-{
-"sc": 0.963,
-"sim": 1,
-"k": "temple",
-"ll": [
-15.3546,
-76.46973
-],
-"label": "Hanuman temple",
-"off": 0.34,
-"ele": null
-}
-],
-"fail": [
-"distance 0.4 vs 3.5 expected"
-],
-"roadhead": 1,
-"pts": [
-[
-15.35289,
-76.4699
-],
-[
-15.3546,
-76.46973
-]
-],
-"s0": "Trailhead near Anjanadri Hills",
-"routed": "1/1",
-"km": 0.4,
-"exp": 3.5,
-"ratio": 0.11,
-"hi": 510,
-"e": 560,
-"ele": null,
-"gain": 78,
-"loss": 0,
-"gaps": [
-0.0,
-0.01
-],
-"foot": 0.4,
-"road": 0,
-"gap": 0,
-"size": 78118
-}
+"size": 79403
 },
 {
 "n": "Badami Forts and Bhutanatha",
 "slug": "badami-forts-and-bhutanatha",
-"fail": [
-"distance 0.6 vs 2.0 expected"
-],
+"fail": [],
 "start": {
 "sc": 1.042,
 "sim": 1,
@@ -20162,10 +19437,10 @@ null
 "s0": "Badami",
 "routed": "1/1",
 "km": 0.6,
-"exp": 2.0,
-"ratio": 0.3,
+"exp": 1.0,
+"ratio": 0.6,
 "hi": 639,
-"e": 680,
+"e": 0,
 "ele": null,
 "gain": 50,
 "loss": 0,
@@ -20176,69 +19451,7 @@ null
 "foot": 0.6,
 "road": 0,
 "gap": 0,
-"size": 52601,
-"second": {
-"n": "Badami Forts and Bhutanatha",
-"slug": "badami-forts-and-bhutanatha",
-"start": {
-"sc": 1.042,
-"sim": 1,
-"k": "place",
-"ll": [
-15.92039,
-75.68079
-],
-"label": "Badami",
-"off": 0.41,
-"ele": null
-},
-"stops": [
-{
-"sc": 1.008,
-"sim": 1,
-"k": "fort",
-"ll": [
-15.92241,
-75.68399
-],
-"label": "Upper Shivalaya",
-"off": 0.12,
-"ele": null
-}
-],
-"fail": [
-"distance 0.5 vs 2.0 expected"
-],
-"roadhead": 1,
-"pts": [
-[
-15.92212,
-75.68599
-],
-[
-15.92241,
-75.68399
-]
-],
-"s0": "Trailhead near Badami",
-"routed": "1/1",
-"km": 0.5,
-"exp": 2.0,
-"ratio": 0.25,
-"hi": 635,
-"e": 680,
-"ele": null,
-"gain": 40,
-"loss": 0,
-"gaps": [
-0.0,
-0.01
-],
-"foot": 0.5,
-"road": 0,
-"gap": 0,
-"size": 51220
-}
+"size": 52601
 },
 {
 "n": "Velliangiri Hills",
@@ -20808,9 +20021,7 @@ null
 {
 "n": "Arunachala Hill Path",
 "slug": "arunachala-hill-path",
-"fail": [
-"distance 0.8 vs 2.5 expected"
-],
+"fail": [],
 "start": {
 "sc": 0.996,
 "sim": 1,
@@ -20866,10 +20077,10 @@ null
 "s0": "Trailhead near Tiruvannamalai",
 "routed": "2/2",
 "km": 0.8,
-"exp": 2.5,
-"ratio": 0.32,
+"exp": 1.0,
+"ratio": 0.8,
 "hi": 337,
-"e": 400,
+"e": 0,
 "ele": null,
 "gain": 123,
 "loss": 48,
@@ -20882,87 +20093,7 @@ null
 "foot": 0.8,
 "road": 0,
 "gap": 0,
-"size": 77497,
-"second": {
-"n": "Arunachala Hill Path",
-"slug": "arunachala-hill-path",
-"start": {
-"sc": 0.996,
-"sim": 1,
-"k": "place",
-"ll": [
-12.23432,
-79.0762
-],
-"label": "Tiruvannamalai",
-"off": 1.69,
-"ele": null
-},
-"stops": [
-{
-"sc": 1.004,
-"sim": 1,
-"k": "temple",
-"ll": [
-12.2345,
-79.06069
-],
-"label": "Skanda Ashram",
-"off": 0.31,
-"ele": null
-},
-{
-"sc": 1.042,
-"sim": 1,
-"k": "cave",
-"ll": [
-12.23386,
-79.06167
-],
-"label": "Virupaksha cave",
-"off": 0.38,
-"ele": null
-}
-],
-"fail": [
-"distance 0.7 vs 2.5 expected"
-],
-"roadhead": 1,
-"pts": [
-[
-12.23364,
-79.06401
-],
-[
-12.2345,
-79.06069
-],
-[
-12.23386,
-79.06167
-]
-],
-"s0": "Trailhead near Tiruvannamalai",
-"routed": "2/2",
-"km": 0.7,
-"exp": 2.5,
-"ratio": 0.28,
-"hi": 337,
-"e": 400,
-"ele": null,
-"gain": 109,
-"loss": 48,
-"gaps": [
-0.0,
-0.01,
-0.01,
-0.0
-],
-"foot": 0.7,
-"road": 0,
-"gap": 0,
-"size": 75489
-}
+"size": 77497
 },
 {
 "n": "Gingee Fort (Rajagiri)",
@@ -22632,20 +21763,17 @@ null
 {
 "n": "Ahobilam Nava Narasimha Trail",
 "slug": "ahobilam-nava-narasimha-trail",
-"fail": [
-"distance 1.4 vs 4.5 expected",
-"height 570 vs 750"
-],
+"fail": [],
 "start": {
-"sc": 0.913,
-"sim": 1,
+"sc": 0.899,
+"sim": 0.87,
 "k": "place",
 "ll": [
-15.13375,
-78.67488
+15.12477,
+78.7349
 ],
-"label": "Ahobilam",
-"off": 7.5,
+"label": "Pedda Ahobilam",
+"off": 1.02,
 "ele": null
 },
 "stops": [
@@ -22664,21 +21792,21 @@ null
 ],
 "pts": [
 [
-15.12469,
-78.73496
+15.12477,
+78.7349
 ],
 [
 15.12598,
 78.74432
 ]
 ],
-"s0": "Trailhead near Pedda Ahobilam",
+"s0": "Pedda Ahobilam",
 "routed": "1/1",
 "km": 1.4,
-"exp": 4.5,
-"ratio": 0.31,
+"exp": 1.5,
+"ratio": 0.93,
 "hi": 570,
-"e": 750,
+"e": 0,
 "ele": null,
 "gain": 176,
 "loss": 0,
@@ -22687,71 +21815,9 @@ null
 0.0
 ],
 "foot": 1.4,
-"road": 0,
+"road": 0.0,
 "gap": 0,
-"size": 48867,
-"second": {
-"n": "Ahobilam Nava Narasimha Trail",
-"slug": "ahobilam-nava-narasimha-trail",
-"start": {
-"sc": 0.913,
-"sim": 1,
-"k": "place",
-"ll": [
-15.13375,
-78.67488
-],
-"label": "Ahobilam",
-"off": 7.5,
-"ele": null
-},
-"stops": [
-{
-"sc": 0.993,
-"sim": 1,
-"k": "temple",
-"ll": [
-15.12598,
-78.74432
-],
-"label": "JWALA NARASIMHA SWAMY TEMPLE",
-"off": 1.84,
-"ele": null
-}
-],
-"fail": [
-"height 570 vs 750"
-],
-"roadhead": 1,
-"pts": [
-[
-15.12469,
-78.73496
-],
-[
-15.12598,
-78.74432
-]
-],
-"s0": "Trailhead near Pedda Ahobilam",
-"routed": "1/1",
-"km": 1.4,
-"exp": 4.5,
-"ratio": 0.31,
-"hi": 570,
-"e": 750,
-"ele": null,
-"gain": 176,
-"loss": 0,
-"gaps": [
-0.0,
-0.0
-],
-"foot": 1.4,
-"road": 0,
-"gap": 0,
-"size": 48867
-}
+"size": 48886
 },
 {
 "n": "Talakona Waterfall Trail",
@@ -27687,10 +26753,18 @@ null
 {
 "n": "Lum Sohpetbneng",
 "slug": "lum-sohpetbneng",
-"fail": [
-"no start: Umiam"
+"start": {
+"sc": 0.849,
+"sim": 0.96,
+"k": "lake",
+"ll": [
+25.64976,
+91.87496
 ],
-"start": null,
+"label": "Umiam Lake",
+"off": 8.12,
+"ele": null
+},
 "stops": [
 {
 "sc": 1.004,
@@ -27705,27 +26779,7 @@ null
 "ele": null
 }
 ],
-"second": {
-"n": "Lum Sohpetbneng",
-"slug": "lum-sohpetbneng",
-"start": null,
-"stops": [
-{
-"sc": 1.004,
-"sim": 0.98,
-"k": "temple",
-"ll": [
-25.70871,
-91.92284
-],
-"label": "Lum Sohpet Bneng",
-"off": 1.29,
-"ele": null
-}
-],
-"fail": [
-"distance 5.4 vs 2.5 expected"
-],
+"fail": [],
 "roadhead": 1,
 "pts": [
 [
@@ -27740,8 +26794,8 @@ null
 "s0": "Trailhead near Sumer Village",
 "routed": "1/1",
 "km": 5.4,
-"exp": 2.5,
-"ratio": 2.16,
+"exp": 5.5,
+"ratio": 0.98,
 "hi": 1339,
 "e": 1343,
 "ele": null,
@@ -27755,7 +26809,6 @@ null
 "road": 0,
 "gap": 0,
 "size": 108025
-}
 },
 {
 "n": "Reiek Tlang",
@@ -31297,5 +30350,9554 @@ null
 ],
 "roadhead": 1
 }
+},
+{
+"n": "Sunderdhunga Valley",
+"slug": "sunderdhunga-valley",
+"start": {
+"sc": 1.009,
+"sim": 1,
+"k": "place",
+"ll": [
+30.11209,
+79.94006
+],
+"label": "Khati",
+"off": 3.88,
+"ele": null
+},
+"stops": [
+{
+"sc": 0.906,
+"sim": 1,
+"k": "place",
+"ll": [
+30.14373,
+79.92306
+],
+"label": "Jatoli",
+"off": 2.69,
+"ele": null
+},
+{
+"sc": 0.993,
+"sim": 1,
+"k": "camp_site",
+"ll": [
+30.21992,
+79.91857
+],
+"label": "Kathalia",
+"off": 2.84,
+"ele": null
+}
+],
+"fail": [],
+"roadhead": 1,
+"pts": [
+[
+30.10181,
+79.91606
+],
+[
+30.14373,
+79.92306
+],
+[
+30.21992,
+79.91857
+]
+],
+"s0": "Trailhead near Umula",
+"routed": "2/2",
+"km": 18.8,
+"exp": 18.0,
+"ratio": 1.04,
+"hi": 3238,
+"e": 0,
+"ele": null,
+"gain": 1922,
+"loss": 668,
+"gaps": [
+0.0,
+0.04,
+0.04,
+0.1
+],
+"foot": 18.7,
+"road": 0,
+"gap": 0,
+"size": 222909
+},
+{
+"n": "Grahan Village",
+"slug": "grahan-village",
+"fail": [],
+"start": {
+"sc": 1.0,
+"sim": 1,
+"k": "place",
+"ll": [
+32.01043,
+77.3166
+],
+"label": "Kasol",
+"off": 5.16,
+"ele": null
+},
+"stops": [
+{
+"sc": 0.861,
+"sim": 0.92,
+"k": "place",
+"ll": [
+31.97178,
+77.34683
+],
+"label": "Garahan",
+"off": 1.12,
+"ele": null
+}
+],
+"pts": [
+[
+32.01043,
+77.3166
+],
+[
+31.97178,
+77.34683
+]
+],
+"s0": "Kasol",
+"routed": "1/1",
+"km": 8.5,
+"exp": 9.0,
+"ratio": 0.94,
+"hi": 2294,
+"e": 2350,
+"ele": null,
+"gain": 1200,
+"loss": 489,
+"gaps": [
+0.03,
+0.02
+],
+"foot": 8.2,
+"road": 0.2,
+"gap": 0,
+"size": 155162
+},
+{
+"n": "Kasol to Malana over Rashol Pass",
+"slug": "kasol-to-malana-over-rashol-pass",
+"fail": [
+"not joined up on the map"
+],
+"start": {
+"sc": 1.018,
+"sim": 0.98,
+"k": "place",
+"ll": [
+32.01337,
+77.29987
+],
+"label": "Chhalaal",
+"off": 2.15,
+"ele": null
+},
+"stops": [
+{
+"sc": 0.926,
+"sim": 1,
+"k": "place",
+"ll": [
+32.03159,
+77.29209
+],
+"label": "Rasol",
+"off": 1.7,
+"ele": null
+},
+{
+"sc": 0.873,
+"sim": 0.96,
+"k": "place",
+"ll": [
+32.03159,
+77.29209
+],
+"label": "Rasol",
+"off": 2.34,
+"ele": null
+},
+{
+"sc": 0.957,
+"sim": 1,
+"k": "place",
+"ll": [
+32.0618,
+77.26002
+],
+"label": "Malana",
+"off": 0.13,
+"ele": null
+}
+],
+"pts": [
+[
+32.01337,
+77.29987
+],
+[
+32.03159,
+77.29209
+],
+[
+32.03159,
+77.29209
+],
+[
+32.0618,
+77.26002
+]
+],
+"s0": "Chhalaal",
+"routed": "2/3",
+"km": 10.9,
+"exp": 18.0,
+"ratio": 0.61,
+"hi": 3232,
+"e": 0,
+"ele": null,
+"gain": 1937,
+"loss": 857,
+"gaps": [
+0.03,
+0.25,
+0.25,
+0.01
+],
+"foot": 10.4,
+"road": 0,
+"gap": 0,
+"size": 258201
+},
+{
+"n": "Kutla Meadow",
+"slug": "kutla-meadow",
+"fail": [],
+"start": {
+"sc": 1.014,
+"sim": 1,
+"k": "place",
+"ll": [
+32.0144,
+77.45186
+],
+"label": "Tosh",
+"off": 2.47,
+"ele": null
+},
+"stops": [
+{
+"sc": 1.048,
+"sim": 1,
+"k": "camp_site",
+"ll": [
+32.02953,
+77.47107
+],
+"label": "Kutla",
+"off": 0.11,
+"ele": null
+}
+],
+"pts": [
+[
+32.0144,
+77.45186
+],
+[
+32.02953,
+77.47107
+]
+],
+"s0": "Tosh",
+"routed": "1/1",
+"km": 2.9,
+"exp": 5.0,
+"ratio": 0.58,
+"hi": 2806,
+"e": 0,
+"ele": null,
+"gain": 345,
+"loss": 0,
+"gaps": [
+0.04,
+0.24
+],
+"foot": 2.6,
+"road": 0,
+"gap": 0,
+"size": 107629
+},
+{
+"n": "Bhagsu Waterfall",
+"slug": "bhagsu-waterfall",
+"fail": [],
+"start": {
+"sc": 1.015,
+"sim": 1,
+"k": "place",
+"ll": [
+32.23527,
+76.32624
+],
+"label": "McLeod Ganj",
+"off": 1.77,
+"ele": null
+},
+"stops": [
+{
+"sc": 1.049,
+"sim": 1,
+"k": "fall",
+"ll": [
+32.24747,
+76.33835
+],
+"label": "Bhagsu Waterfall",
+"off": 0.06,
+"ele": null
+}
+],
+"pts": [
+[
+32.23527,
+76.32624
+],
+[
+32.24747,
+76.33835
+]
+],
+"s0": "McLeod Ganj",
+"routed": "1/1",
+"km": 2.6,
+"exp": 2.0,
+"ratio": 1.3,
+"hi": 1841,
+"e": 0,
+"ele": null,
+"gain": 200,
+"loss": 110,
+"gaps": [
+0.0,
+0.01
+],
+"foot": 1.4,
+"road": 1.2,
+"gap": 0,
+"size": 170479
+},
+{
+"n": "Himani Chamunda",
+"slug": "himani-chamunda",
+"fail": [],
+"start": {
+"sc": 1.009,
+"sim": 1,
+"k": "place",
+"ll": [
+32.15828,
+76.45751
+],
+"label": "Jia",
+"off": 3.86,
+"ele": null
+},
+"stops": [
+{
+"sc": 1.026,
+"sim": 1,
+"k": "peak",
+"ll": [
+32.19241,
+76.44973
+],
+"label": "Himani Chamunda",
+"off": 2.04,
+"ele": "3000"
+}
+],
+"pts": [
+[
+32.16492,
+76.45887
+],
+[
+32.19241,
+76.44973
+]
+],
+"s0": "Trailhead near Kharti",
+"routed": "1/1",
+"km": 5.4,
+"exp": 8.0,
+"ratio": 0.68,
+"hi": 2794,
+"e": 3185,
+"ele": 3000,
+"gain": 1447,
+"loss": 0,
+"gaps": [
+0.0,
+0.05
+],
+"foot": 5.4,
+"road": 0,
+"gap": 0,
+"size": 108434
+},
+{
+"n": "Baleni Pass",
+"slug": "baleni-pass",
+"fail": [],
+"skipped": [
+"Kareri Lake"
+],
+"start": {
+"sc": 0.999,
+"sim": 1,
+"k": "place",
+"ll": [
+32.28022,
+76.28021
+],
+"label": "Kareri",
+"off": 8.93,
+"ele": null
+},
+"stops": [
+{
+"sc": 1.003,
+"sim": 1,
+"k": "saddle",
+"ll": [
+32.36039,
+76.28558
+],
+"label": "Baleni Pass",
+"off": 2.37,
+"ele": "3737"
+}
+],
+"pts": [
+[
+32.28022,
+76.28021
+],
+[
+32.36039,
+76.28558
+]
+],
+"s0": "Kareri",
+"routed": "1/1",
+"km": 20.7,
+"exp": 17.0,
+"ratio": 1.22,
+"hi": 4114,
+"e": 0,
+"ele": 3737,
+"gain": 3100,
+"loss": 1178,
+"gaps": [
+0.02,
+0.01
+],
+"foot": 20.6,
+"road": 0.1,
+"gap": 0,
+"size": 258012
+},
+{
+"n": "Churdhar via Sarain",
+"slug": "churdhar-via-sarain",
+"start": {
+"sc": 0.988,
+"sim": 1,
+"k": "place",
+"ll": [
+30.90309,
+77.51355
+],
+"label": "Sarain",
+"off": 4.81,
+"ele": null
+},
+"stops": [
+{
+"sc": 1.04,
+"sim": 1,
+"k": "peak",
+"ll": [
+30.87055,
+77.4804
+],
+"label": "Churdhar",
+"off": 0.51,
+"ele": "3648"
+}
+],
+"fail": [],
+"roadhead": 1,
+"pts": [
+[
+30.82605,
+77.42393
+],
+[
+30.87055,
+77.4804
+]
+],
+"s0": "Trailhead near eran",
+"routed": "1/1",
+"km": 9.9,
+"exp": 6.0,
+"ratio": 1.65,
+"hi": 3621,
+"e": 3647,
+"ele": 3648,
+"gain": 1006,
+"loss": 0,
+"gaps": [
+0.0,
+0.01
+],
+"foot": 9.9,
+"road": 0,
+"gap": 0,
+"size": 166326
+},
+{
+"n": "Yulla Kanda",
+"slug": "yulla-kanda",
+"fail": [],
+"start": {
+"sc": 0.973,
+"sim": 0.98,
+"k": "place",
+"ll": [
+31.54743,
+78.137
+],
+"label": "Yula",
+"off": 4.81,
+"ele": null
+},
+"stops": [
+{
+"sc": 0.975,
+"sim": 1,
+"k": "lake",
+"ll": [
+31.59057,
+78.14084
+],
+"label": "Yulla kanda",
+"off": 8.76,
+"ele": null
+}
+],
+"pts": [
+[
+31.54743,
+78.137
+],
+[
+31.59057,
+78.14084
+]
+],
+"s0": "Yula",
+"routed": "1/1",
+"km": 9.2,
+"exp": 12.0,
+"ratio": 0.77,
+"hi": 3890,
+"e": 0,
+"ele": null,
+"gain": 1508,
+"loss": 88,
+"gaps": [
+0.03,
+0.01
+],
+"foot": 9.2,
+"road": 0,
+"gap": 0,
+"size": 188905
+},
+{
+"n": "Sangla Kanda",
+"slug": "sangla-kanda",
+"fail": [],
+"start": {
+"sc": 1.001,
+"sim": 1,
+"k": "place",
+"ll": [
+31.42588,
+78.26373
+],
+"label": "Sangla",
+"off": 4.19,
+"ele": null
+},
+"stops": [
+{
+"sc": 0.883,
+"sim": 1,
+"k": "place",
+"ll": [
+31.39822,
+78.23374
+],
+"label": "Sangla Kanda",
+"off": 5.79,
+"ele": null
+}
+],
+"pts": [
+[
+31.4186,
+78.26525
+],
+[
+31.39822,
+78.23374
+]
+],
+"s0": "Trailhead near Chamalang",
+"routed": "1/1",
+"km": 4.2,
+"exp": 7.0,
+"ratio": 0.6,
+"hi": 3349,
+"e": 0,
+"ele": null,
+"gain": 638,
+"loss": 0,
+"gaps": [
+0.0,
+0.2
+],
+"foot": 4.0,
+"road": 0,
+"gap": 0,
+"size": 111936
+},
+{
+"n": "Kunzum La to Chandratal",
+"slug": "kunzum-la-to-chandratal",
+"fail": [],
+"start": {
+"sc": 0.912,
+"sim": 1,
+"k": "saddle",
+"ll": [
+32.39457,
+77.63507
+],
+"label": "Kunzum La",
+"off": 9.95,
+"ele": "4551"
+},
+"stops": [
+{
+"sc": 1.009,
+"sim": 0.96,
+"k": "lake",
+"ll": [
+32.48241,
+77.61505
+],
+"label": "Chandratal Lake",
+"off": 0.07,
+"ele": "4270"
+}
+],
+"pts": [
+[
+32.39457,
+77.63507
+],
+[
+32.48241,
+77.61505
+]
+],
+"s0": "Kunzum La",
+"routed": "1/1",
+"km": 11.2,
+"exp": 10.0,
+"ratio": 1.12,
+"hi": 4667,
+"e": 4600,
+"ele": 4270,
+"gain": 186,
+"loss": 455,
+"gaps": [
+0.0,
+0.08
+],
+"foot": 10.9,
+"road": 0.3,
+"gap": 0,
+"size": 189892
+},
+{
+"n": "Lambhri Ridge",
+"slug": "lambhri-ridge",
+"fail": [],
+"start": {
+"sc": 0.983,
+"sim": 1,
+"k": "place",
+"ll": [
+31.5376,
+77.37242
+],
+"label": "Jalori",
+"off": 6.17,
+"ele": null
+},
+"stops": [
+{
+"sc": 0.945,
+"sim": 1,
+"k": "peak",
+"ll": [
+31.58756,
+77.40073
+],
+"label": "Lambri",
+"off": 7.05,
+"ele": "3594"
+}
+],
+"pts": [
+[
+31.5376,
+77.37242
+],
+[
+31.58756,
+77.40073
+]
+],
+"s0": "Jalori",
+"routed": "1/1",
+"km": 14.3,
+"exp": 12.0,
+"ratio": 1.19,
+"hi": 3576,
+"e": 0,
+"ele": 3594,
+"gain": 662,
+"loss": 230,
+"gaps": [
+0.03,
+0.08
+],
+"foot": 14.1,
+"road": 0.0,
+"gap": 0,
+"size": 229870
+},
+{
+"n": "Jakhu Hill",
+"slug": "jakhu-hill",
+"fail": [
+"distance 3.0 vs 1.5 expected",
+"mostly road"
+],
+"start": {
+"sc": 1.024,
+"sim": 1,
+"k": "place",
+"ll": [
+31.10404,
+77.17079
+],
+"label": "Shimla",
+"off": 1.3,
+"ele": null
+},
+"stops": [
+{
+"sc": 1.029,
+"sim": 0.98,
+"k": "temple",
+"ll": [
+31.10112,
+77.18398
+],
+"label": "Jakhoo Temple",
+"off": 0.05,
+"ele": null
+}
+],
+"pts": [
+[
+31.10404,
+77.17079
+],
+[
+31.10112,
+77.18398
+]
+],
+"s0": "Shimla",
+"routed": "1/1",
+"km": 3.0,
+"exp": 1.5,
+"ratio": 2.0,
+"hi": 2451,
+"e": 2455,
+"ele": null,
+"gain": 326,
+"loss": 13,
+"gaps": [
+0.01,
+0.01
+],
+"foot": 0.4,
+"road": 2.6,
+"gap": 0,
+"size": 126341,
+"second": {
+"n": "Jakhu Hill",
+"slug": "jakhu-hill",
+"start": {
+"sc": 1.024,
+"sim": 1,
+"k": "place",
+"ll": [
+31.10404,
+77.17079
+],
+"label": "Shimla",
+"off": 1.3,
+"ele": null
+},
+"stops": [
+{
+"sc": 1.029,
+"sim": 0.98,
+"k": "temple",
+"ll": [
+31.10112,
+77.18398
+],
+"label": "Jakhoo Temple",
+"off": 0.05,
+"ele": null
+}
+],
+"fail": [
+"distance 0.2 vs 1.5 expected"
+],
+"roadhead": 1,
+"pts": [
+[
+31.1002,
+77.18301
+],
+[
+31.10112,
+77.18398
+]
+],
+"s0": "Trailhead near The Lift",
+"routed": "1/1",
+"km": 0.2,
+"exp": 1.5,
+"ratio": 0.13,
+"hi": 2451,
+"e": 2455,
+"ele": null,
+"gain": 13,
+"loss": 0,
+"gaps": [
+0.0,
+0.01
+],
+"foot": 0.2,
+"road": 0,
+"gap": 0,
+"size": 103169
+}
+},
+{
+"n": "Hanumangarh from Billing",
+"slug": "hanumangarh-from-billing",
+"fail": [],
+"start": {
+"sc": 1.017,
+"sim": 1,
+"k": "place",
+"ll": [
+32.05843,
+76.74463
+],
+"label": "Billing",
+"off": 2.84,
+"ele": null
+},
+"stops": [
+{
+"sc": 1.022,
+"sim": 1,
+"k": "temple",
+"ll": [
+32.08215,
+76.75573
+],
+"label": "Hanuman Garh",
+"off": 0.59,
+"ele": "3050"
+}
+],
+"pts": [
+[
+32.05843,
+76.74463
+],
+[
+32.08215,
+76.75573
+]
+],
+"s0": "Billing",
+"routed": "1/1",
+"km": 9.0,
+"exp": 7.0,
+"ratio": 1.29,
+"hi": 3079,
+"e": 0,
+"ele": 3050,
+"gain": 941,
+"loss": 263,
+"gaps": [
+0.01,
+0.03
+],
+"foot": 3.5,
+"road": 5.4,
+"gap": 0,
+"size": 137820
+},
+{
+"n": "Dehnasar Lake",
+"slug": "dehnasar-lake",
+"fail": [
+"not joined up on the map"
+],
+"start": {
+"sc": 0.995,
+"sim": 1,
+"k": "place",
+"ll": [
+32.03773,
+76.84521
+],
+"label": "Barot",
+"off": 11.96,
+"ele": null
+},
+"stops": [
+{
+"sc": 0.935,
+"sim": 1,
+"k": "lake",
+"ll": [
+32.1138,
+76.93494
+],
+"label": "Dehnasar Lake",
+"off": 12.73,
+"ele": "4280"
+}
+],
+"pts": [
+[
+32.03773,
+76.84521
+],
+[
+32.1138,
+76.93494
+]
+],
+"s0": "Barot",
+"routed": "0/1",
+"km": 12.0,
+"exp": 22.0,
+"ratio": 0.55,
+"hi": 4253,
+"e": 0,
+"ele": 4280,
+"gain": 3071,
+"loss": 686,
+"gaps": [
+0.01,
+0.1
+],
+"foot": 0,
+"road": 0,
+"gap": 0,
+"size": 337314,
+"second": {
+"n": "Dehnasar Lake",
+"slug": "dehnasar-lake",
+"start": {
+"sc": 0.995,
+"sim": 1,
+"k": "place",
+"ll": [
+32.03773,
+76.84521
+],
+"label": "Barot",
+"off": 11.96,
+"ele": null
+},
+"stops": [
+{
+"sc": 0.935,
+"sim": 1,
+"k": "lake",
+"ll": [
+32.1138,
+76.93494
+],
+"label": "Dehnasar Lake",
+"off": 12.73,
+"ele": "4280"
+}
+],
+"fail": [
+"no roadhead"
+]
+}
+},
+{
+"n": "Khanpari Tibba",
+"slug": "khanpari-tibba",
+"fail": [],
+"start": {
+"sc": 1.008,
+"sim": 1,
+"k": "place",
+"ll": [
+32.24546,
+77.18729
+],
+"label": "Manali",
+"off": 5.78,
+"ele": null
+},
+"stops": [
+{
+"sc": 1.01,
+"sim": 1,
+"k": "peak",
+"ll": [
+32.22389,
+77.13137
+],
+"label": "Khanpari Tibba",
+"off": 3.97,
+"ele": "4025"
+}
+],
+"pts": [
+[
+32.24284,
+77.1865
+],
+[
+32.22389,
+77.13137
+]
+],
+"s0": "Manali",
+"routed": "1/1",
+"km": 9.3,
+"exp": 13.0,
+"ratio": 0.72,
+"hi": 4025,
+"e": 4025,
+"ele": 4025,
+"gain": 2179,
+"loss": 50,
+"gaps": [
+0.0,
+0.02
+],
+"foot": 9.3,
+"road": 0,
+"gap": 0,
+"size": 335041
+},
+{
+"n": "Lidderwat",
+"slug": "lidderwat",
+"fail": [],
+"start": {
+"sc": 0.984,
+"sim": 1,
+"k": "place",
+"ll": [
+34.09029,
+75.26244
+],
+"label": "Aru",
+"off": 8.03,
+"ele": null
+},
+"stops": [
+{
+"sc": 1.024,
+"sim": 1,
+"k": "camp_site",
+"ll": [
+34.16069,
+75.24287
+],
+"label": "Lidderwat Base Camp",
+"off": 0.28,
+"ele": null
+}
+],
+"pts": [
+[
+34.09029,
+75.26244
+],
+[
+34.16069,
+75.24287
+]
+],
+"s0": "Aru",
+"routed": "1/1",
+"km": 9.2,
+"exp": 11.0,
+"ratio": 0.84,
+"hi": 2774,
+"e": 0,
+"ele": null,
+"gain": 426,
+"loss": 76,
+"gaps": [
+0.03,
+0.06
+],
+"foot": 8.8,
+"road": 0.3,
+"gap": 0,
+"size": 217720
+},
+{
+"n": "Amarnath via Baltal",
+"slug": "amarnath-via-baltal",
+"fail": [
+"trail stops 1.46 km short"
+],
+"start": {
+"sc": 0.998,
+"sim": 1,
+"k": "place",
+"ll": [
+34.25657,
+75.41709
+],
+"label": "Baltal",
+"off": 7.72,
+"ele": null
+},
+"stops": [
+{
+"sc": 0.982,
+"sim": 0.96,
+"k": "peak",
+"ll": [
+34.2251,
+75.49197
+],
+"label": "Amarnath Peak",
+"off": 1.4,
+"ele": "5186"
+}
+],
+"pts": [
+[
+34.23614,
+75.41297
+],
+[
+34.2251,
+75.49197
+]
+],
+"s0": "Trailhead near Baltal",
+"routed": "1/1",
+"km": 11.7,
+"exp": 14.0,
+"ratio": 0.84,
+"hi": 5041,
+"e": 3888,
+"ele": 5186,
+"gain": 2236,
+"loss": 120,
+"gaps": [
+0.0,
+1.46
+],
+"foot": 10.3,
+"road": 0,
+"gap": 0,
+"size": 225712,
+"second": {
+"n": "Amarnath via Baltal",
+"slug": "amarnath-via-baltal",
+"start": {
+"sc": 0.998,
+"sim": 1,
+"k": "place",
+"ll": [
+34.25657,
+75.41709
+],
+"label": "Baltal",
+"off": 7.72,
+"ele": null
+},
+"stops": [
+{
+"sc": 0.982,
+"sim": 0.96,
+"k": "peak",
+"ll": [
+34.2251,
+75.49197
+],
+"label": "Amarnath Peak",
+"off": 1.4,
+"ele": "5186"
+}
+],
+"fail": [
+"no roadhead"
+]
+}
+},
+{
+"n": "Yusmarg to Nilnag",
+"slug": "yusmarg-to-nilnag",
+"fail": [
+"no match: Nilnag"
+],
+"near": [
+[
+[
+0.3,
+"Gogajipathar",
+"place"
+],
+[
+1.0,
+"Wangwas",
+"place"
+],
+[
+1.2,
+"Paharpur",
+"place"
+],
+[
+1.2,
+"Krishtwar",
+"place"
+],
+[
+1.5,
+"Kutabal",
+"place"
+],
+[
+1.6,
+"Buzagu",
+"place"
+]
+]
+]
+},
+{
+"n": "Lama Top, Harsil",
+"slug": "lama-top-harsil",
+"fail": [
+"no match: Lama Top"
+],
+"near": [
+[
+[
+0.1,
+"Bagori",
+"place"
+],
+[
+0.6,
+"Harshil Campsite",
+"camp_site"
+],
+[
+1.0,
+"Harsil",
+"place"
+],
+[
+1.7,
+"Halunga",
+"place"
+],
+[
+1.7,
+"Bagori",
+"place"
+],
+[
+2.0,
+"Mukhba",
+"place"
+]
+]
+]
+},
+{
+"n": "Sattal Lakes, Dharali",
+"slug": "sattal-lakes-dharali",
+"fail": [
+"no match: Sattal"
+],
+"near": [
+[
+[
+2.5,
+"Dharali",
+"place"
+],
+[
+2.9,
+"Mukhba",
+"place"
+],
+[
+3.5,
+"Harshil Campsite",
+"camp_site"
+],
+[
+3.7,
+"Bagori",
+"place"
+],
+[
+4.2,
+"Harsil",
+"place"
+],
+[
+4.7,
+"Halunga",
+"place"
+]
+]
+]
+},
+{
+"n": "Gartang Gali",
+"slug": "gartang-gali",
+"fail": [
+"no match: Gartang Gali"
+],
+"near": [
+[
+[
+1.1,
+"Lanka",
+"place"
+],
+[
+1.5,
+"Bhaironghati",
+"place"
+],
+[
+4.0,
+"Dakhani",
+"peak"
+],
+[
+5.3,
+"Karchha",
+"place"
+],
+[
+6.9,
+"Cave",
+"attraction"
+],
+[
+7.9,
+"Bhairon Jhamp",
+"peak"
+]
+]
+]
+},
+{
+"n": "Dodital to Hanuman Chatti",
+"slug": "dodital-to-hanuman-chatti",
+"fail": [],
+"start": {
+"sc": 1.027,
+"sim": 1,
+"k": "place",
+"ll": [
+30.83588,
+78.45063
+],
+"label": "Sangamchatti",
+"off": 9.92,
+"ele": null
+},
+"stops": [
+{
+"sc": 0.889,
+"sim": 1,
+"k": "place",
+"ll": [
+30.89725,
+78.52606
+],
+"label": "Dodi tal",
+"off": 2.54,
+"ele": null
+},
+{
+"sc": 1.011,
+"sim": 1,
+"k": "saddle",
+"ll": [
+30.91411,
+78.51179
+],
+"label": "Darwa Pass",
+"off": 1.93,
+"ele": null
+},
+{
+"sc": 0.957,
+"sim": 1,
+"k": "place",
+"ll": [
+30.93117,
+78.39956
+],
+"label": "Hanuman Chatti",
+"off": 0.14,
+"ele": null
+}
+],
+"pts": [
+[
+30.83588,
+78.45063
+],
+[
+30.89725,
+78.52606
+],
+[
+30.91411,
+78.51179
+],
+[
+30.92278,
+78.41943
+]
+],
+"s0": "Sangamchatti",
+"routed": "3/3",
+"km": 30.3,
+"exp": 46.0,
+"ratio": 0.66,
+"hi": 3978,
+"e": 4150,
+"ele": null,
+"gain": 2596,
+"loss": 1615,
+"gaps": [
+0.02,
+0.02,
+0.02,
+0.0,
+0.0,
+0.0
+],
+"foot": 30.0,
+"road": 0.1,
+"gap": 0.2,
+"size": 363238
+},
+{
+"n": "Deoria Tal to Chandrashila",
+"slug": "deoria-tal-to-chandrashila",
+"fail": [],
+"skipped": [
+"Chopta"
+],
+"start": {
+"sc": 1.047,
+"sim": 1,
+"k": "place",
+"ll": [
+30.51688,
+79.13526
+],
+"label": "Sari",
+"off": 0.94,
+"ele": null
+},
+"stops": [
+{
+"sc": 1.049,
+"sim": 1,
+"k": "lake",
+"ll": [
+30.52225,
+79.1277
+],
+"label": "Deoria Tal",
+"off": 0.04,
+"ele": null
+},
+{
+"sc": 0.981,
+"sim": 0.93,
+"k": "temple",
+"ll": [
+30.48831,
+79.21673
+],
+"label": "Tunganath",
+"off": 0.1,
+"ele": null
+},
+{
+"sc": 1.048,
+"sim": 1,
+"k": "viewpoint",
+"ll": [
+30.48646,
+79.22123
+],
+"label": "Chandrashila",
+"off": 0.1,
+"ele": null
+}
+],
+"pts": [
+[
+30.51688,
+79.13526
+],
+[
+30.52225,
+79.1277
+],
+[
+30.48831,
+79.21673
+],
+[
+30.48646,
+79.22123
+]
+],
+"s0": "Sari",
+"routed": "3/3",
+"km": 19.1,
+"exp": 28.0,
+"ratio": 0.68,
+"hi": 3639,
+"e": 4000,
+"ele": null,
+"gain": 1984,
+"loss": 331,
+"gaps": [
+0.05,
+0.06,
+0.06,
+0.03,
+0.03,
+0.0
+],
+"foot": 17.5,
+"road": 1.4,
+"gap": 0,
+"size": 339472
+},
+{
+"n": "Charan Paduka",
+"slug": "charan-paduka",
+"fail": [
+"no match: Charan Paduka"
+],
+"near": [
+[
+[
+1.2,
+"Shiva Mandir",
+"temple"
+],
+[
+1.6,
+"Laxmi Temple",
+"temple"
+],
+[
+1.6,
+"Badrinath Badrinarayana Temple",
+"temple"
+],
+[
+1.7,
+"Adi Kedareshwar Temple",
+"temple"
+],
+[
+1.7,
+"Narad Kund",
+"temple"
+],
+[
+1.7,
+"Varah Shila",
+"temple"
+]
+]
+]
+},
+{
+"n": "Neelkanth Base Camp",
+"slug": "neelkanth-base-camp",
+"fail": [
+"not joined up on the map",
+"trail stops 9 km short"
+],
+"start": {
+"sc": 0.95,
+"sim": 1,
+"k": "place",
+"ll": [
+30.74233,
+79.49303
+],
+"label": "Badrinath",
+"off": 8.58,
+"ele": null
+},
+"stops": [
+{
+"sc": 0.901,
+"sim": 0.96,
+"k": "peak",
+"ll": [
+30.73092,
+79.4042
+],
+"label": "Nilkantha",
+"off": 3.45,
+"ele": "6596"
+}
+],
+"pts": [
+[
+30.74233,
+79.49303
+],
+[
+30.73092,
+79.4042
+]
+],
+"s0": "Badrinath",
+"routed": "0/1",
+"km": 8.6,
+"exp": 7.0,
+"ratio": 1.23,
+"hi": 6415,
+"e": 0,
+"ele": 6596,
+"gain": 3336,
+"loss": 23,
+"gaps": [
+0.03,
+9
+],
+"foot": 0,
+"road": 0,
+"gap": 0,
+"size": 156612,
+"second": {
+"n": "Neelkanth Base Camp",
+"slug": "neelkanth-base-camp",
+"start": {
+"sc": 0.95,
+"sim": 1,
+"k": "place",
+"ll": [
+30.74233,
+79.49303
+],
+"label": "Badrinath",
+"off": 8.58,
+"ele": null
+},
+"stops": [
+{
+"sc": 0.901,
+"sim": 0.96,
+"k": "peak",
+"ll": [
+30.73092,
+79.4042
+],
+"label": "Nilkantha",
+"off": 3.45,
+"ele": "6596"
+}
+],
+"fail": [
+"no roadhead"
+]
+}
+},
+{
+"n": "Dhakuri Pass",
+"slug": "dhakuri-pass",
+"fail": [],
+"start": {
+"sc": 1.008,
+"sim": 1,
+"k": "place",
+"ll": [
+30.03675,
+79.93782
+],
+"label": "Lohārkhet",
+"off": 4.31,
+"ele": null
+},
+"stops": [
+{
+"sc": 0.985,
+"sim": 1,
+"k": "saddle",
+"ll": [
+30.07233,
+79.92005
+],
+"label": "Dhakuri Khal",
+"off": 0.26,
+"ele": null
+}
+],
+"pts": [
+[
+30.04594,
+79.93771
+],
+[
+30.07233,
+79.92005
+]
+],
+"s0": "Trailhead near Dhakuri",
+"routed": "1/1",
+"km": 6.2,
+"exp": 9.0,
+"ratio": 0.69,
+"hi": 2907,
+"e": 2900,
+"ele": null,
+"gain": 864,
+"loss": 27,
+"gaps": [
+0.0,
+0.04
+],
+"foot": 6.2,
+"road": 0,
+"gap": 0,
+"size": 118461
+},
+{
+"n": "Pandukholi",
+"slug": "pandukholi",
+"fail": [],
+"start": {
+"sc": 0.992,
+"sim": 0.98,
+"k": "place",
+"ll": [
+29.84024,
+79.45175
+],
+"label": "Kukuchinna",
+"off": 2.1,
+"ele": null
+},
+"stops": [
+{
+"sc": 0.971,
+"sim": 0.96,
+"k": "temple",
+"ll": [
+29.83385,
+79.47221
+],
+"label": "Pandavkholi Temple",
+"off": 1.45,
+"ele": null
+}
+],
+"pts": [
+[
+29.84024,
+79.45175
+],
+[
+29.83385,
+79.47221
+]
+],
+"s0": "Kukuchinna",
+"routed": "1/1",
+"km": 3.1,
+"exp": 3.5,
+"ratio": 0.89,
+"hi": 2542,
+"e": 2650,
+"ele": null,
+"gain": 394,
+"loss": 0,
+"gaps": [
+0.03,
+0.03
+],
+"foot": 3.0,
+"road": 0.0,
+"gap": 0,
+"size": 91434
+},
+{
+"n": "Vriddha Jageshwar",
+"slug": "vriddha-jageshwar",
+"fail": [],
+"start": {
+"sc": 1.019,
+"sim": 1,
+"k": "place",
+"ll": [
+29.63837,
+79.85413
+],
+"label": "Jageshwar",
+"off": 1.75,
+"ele": null
+},
+"stops": [
+{
+"sc": 0.988,
+"sim": 0.96,
+"k": "temple",
+"ll": [
+29.65397,
+79.85649
+],
+"label": "Vriddha Jageshwar Temple",
+"off": 1.65,
+"ele": null
+}
+],
+"pts": [
+[
+29.63837,
+79.85413
+],
+[
+29.65397,
+79.85649
+]
+],
+"s0": "Jageshwar",
+"routed": "1/1",
+"km": 2.3,
+"exp": 3.5,
+"ratio": 0.66,
+"hi": 2244,
+"e": 0,
+"ele": null,
+"gain": 426,
+"loss": 0,
+"gaps": [
+0.02,
+0.03
+],
+"foot": 2.3,
+"road": 0,
+"gap": 0,
+"size": 86847
+},
+{
+"n": "Syahi Devi",
+"slug": "syahi-devi",
+"fail": [],
+"start": {
+"sc": 0.991,
+"sim": 1,
+"k": "place",
+"ll": [
+29.59442,
+79.54376
+],
+"label": "Shitlakhet",
+"off": 1.97,
+"ele": null
+},
+"stops": [
+{
+"sc": 0.93,
+"sim": 1,
+"k": "place",
+"ll": [
+29.58015,
+79.55591
+],
+"label": "syahi devi",
+"off": 2.28,
+"ele": null
+}
+],
+"pts": [
+[
+29.58273,
+79.54963
+],
+[
+29.58015,
+79.55591
+]
+],
+"s0": "Trailhead near syahi devi",
+"routed": "1/1",
+"km": 1.9,
+"exp": 3.0,
+"ratio": 0.63,
+"hi": 2182,
+"e": 0,
+"ele": null,
+"gain": 155,
+"loss": 59,
+"gaps": [
+0.0,
+0.4
+],
+"foot": 1.5,
+"road": 0,
+"gap": 0,
+"size": 74224
+},
+{
+"n": "Snow View, Nainital",
+"slug": "snow-view-nainital",
+"fail": [
+"distance 0.2 vs 2.0 expected"
+],
+"start": {
+"sc": 1.034,
+"sim": 1,
+"k": "place",
+"ll": [
+29.39221,
+79.45476
+],
+"label": "Mallital",
+"off": 0.78,
+"ele": null
+},
+"stops": [
+{
+"sc": 1.019,
+"sim": 1,
+"k": "viewpoint",
+"ll": [
+29.39523,
+79.462
+],
+"label": "Snow View",
+"off": 0.57,
+"ele": null
+}
+],
+"pts": [
+[
+29.39553,
+79.46052
+],
+[
+29.39523,
+79.462
+]
+],
+"s0": "Trailhead near Snowview",
+"routed": "1/1",
+"km": 0.2,
+"exp": 2.0,
+"ratio": 0.1,
+"hi": 2273,
+"e": 2270,
+"ele": null,
+"gain": 0,
+"loss": 0,
+"gaps": [
+0.0,
+0.09
+],
+"foot": 0.1,
+"road": 0,
+"gap": 0,
+"size": 86199,
+"second": {
+"n": "Snow View, Nainital",
+"slug": "snow-view-nainital",
+"start": {
+"sc": 1.034,
+"sim": 1,
+"k": "place",
+"ll": [
+29.39221,
+79.45476
+],
+"label": "Mallital",
+"off": 0.78,
+"ele": null
+},
+"stops": [
+{
+"sc": 1.019,
+"sim": 1,
+"k": "viewpoint",
+"ll": [
+29.39523,
+79.462
+],
+"label": "Snow View",
+"off": 0.57,
+"ele": null
+}
+],
+"fail": [
+"road goes to the top"
+],
+"roadhead": 1
+}
+},
+{
+"n": "Banasur Fort",
+"slug": "banasur-fort",
+"start": null,
+"stops": [
+{
+"sc": 0.927,
+"sim": 1,
+"k": "fort",
+"ll": [
+29.40741,
+80.05012
+],
+"label": "Banasur Fort",
+"off": 7.74,
+"ele": null
+}
+],
+"fail": [],
+"roadhead": 1,
+"pts": [
+[
+29.40383,
+80.04673
+],
+[
+29.40741,
+80.05012
+]
+],
+"s0": "Trailhead near Suie",
+"routed": "1/1",
+"km": 0.9,
+"exp": 2.0,
+"ratio": 0.45,
+"hi": 1875,
+"e": 1859,
+"ele": null,
+"gain": 138,
+"loss": 0,
+"gaps": [
+0.0,
+0.02
+],
+"foot": 0.8,
+"road": 0,
+"gap": 0,
+"size": 66458
+},
+{
+"n": "Dhwaj Temple",
+"slug": "dhwaj-temple",
+"fail": [
+"no start: Totanaula"
+],
+"start": null,
+"stops": [
+{
+"sc": 1.019,
+"sim": 1,
+"k": "peak",
+"ll": [
+29.64783,
+80.28879
+],
+"label": "Dhwaj",
+"off": 3.06,
+"ele": "2455"
+}
+],
+"second": {
+"n": "Dhwaj Temple",
+"slug": "dhwaj-temple",
+"start": null,
+"stops": [
+{
+"sc": 1.019,
+"sim": 1,
+"k": "peak",
+"ll": [
+29.64783,
+80.28879
+],
+"label": "Dhwaj",
+"off": 3.06,
+"ele": "2455"
+}
+],
+"fail": [
+"trail stops 0.93 km short",
+"distance 0.9 vs 4.0 expected"
+],
+"roadhead": 1,
+"pts": [
+[
+29.63983,
+80.29155
+],
+[
+29.64783,
+80.28879
+]
+],
+"s0": "Trailhead near Madmanley",
+"routed": "1/1",
+"km": 0.9,
+"exp": 4.0,
+"ratio": 0.23,
+"hi": 2352,
+"e": 2100,
+"ele": 2455,
+"gain": 415,
+"loss": 0,
+"gaps": [
+0.0,
+0.93
+],
+"foot": 0,
+"road": 0,
+"gap": 0,
+"size": 66397
+}
+},
+{
+"n": "Thamri Kund",
+"slug": "thamri-kund",
+"start": {
+"sc": 0.965,
+"sim": 0.98,
+"k": "place",
+"ll": [
+30.06546,
+80.23453
+],
+"label": "Munsyari",
+"off": 3.33,
+"ele": null
+},
+"stops": [
+{
+"sc": 0.952,
+"sim": 0.96,
+"k": "lake",
+"ll": [
+30.03698,
+80.2452
+],
+"label": "Thamri Tal",
+"off": 2.83,
+"ele": null
+}
+],
+"fail": [],
+"roadhead": 1,
+"pts": [
+[
+30.04842,
+80.22725
+],
+[
+30.03698,
+80.2452
+]
+],
+"s0": "Trailhead near Balanti",
+"routed": "1/1",
+"km": 2.4,
+"exp": 3.0,
+"ratio": 0.8,
+"hi": 2838,
+"e": 0,
+"ele": null,
+"gain": 118,
+"loss": 59,
+"gaps": [
+0.0,
+0.12
+],
+"foot": 2.2,
+"road": 0,
+"gap": 0.0,
+"size": 91380
+},
+{
+"n": "Patna Waterfall",
+"slug": "patna-waterfall",
+"fail": [],
+"start": {
+"sc": 1.023,
+"sim": 1,
+"k": "place",
+"ll": [
+30.11172,
+78.36335
+],
+"label": "Patna",
+"off": 0.34,
+"ele": null
+},
+"stops": [
+{
+"sc": 0.981,
+"sim": 0.96,
+"k": "fall",
+"ll": [
+30.11431,
+78.36519
+],
+"label": "Patna Waterfalls",
+"off": 2.16,
+"ele": null
+}
+],
+"pts": [
+[
+30.11172,
+78.36335
+],
+[
+30.11431,
+78.36519
+]
+],
+"s0": "Patna",
+"routed": "1/1",
+"km": 1.0,
+"exp": 2.0,
+"ratio": 0.5,
+"hi": 656,
+"e": 0,
+"ele": null,
+"gain": 0,
+"loss": 129,
+"gaps": [
+0.02,
+0.04
+],
+"foot": 1.0,
+"road": 0,
+"gap": 0,
+"size": 87786
+},
+{
+"n": "Chandi Devi",
+"slug": "chandi-devi",
+"fail": [
+"mostly road"
+],
+"start": {
+"sc": 0.993,
+"sim": 1,
+"k": "station",
+"ll": [
+29.94747,
+78.15433
+],
+"label": "Haridwar",
+"off": 2.93,
+"ele": null
+},
+"stops": [
+{
+"sc": 1.047,
+"sim": 1,
+"k": "temple",
+"ll": [
+29.93355,
+78.18013
+],
+"label": "Chandi Devi Temple",
+"off": 0.16,
+"ele": null
+}
+],
+"pts": [
+[
+29.94747,
+78.15433
+],
+[
+29.93355,
+78.18013
+]
+],
+"s0": "Haridwar",
+"routed": "1/1",
+"km": 4.3,
+"exp": 3.0,
+"ratio": 1.43,
+"hi": 483,
+"e": 0,
+"ele": null,
+"gain": 194,
+"loss": 12,
+"gaps": [
+0.03,
+0.06
+],
+"foot": 0.6,
+"road": 3.3,
+"gap": 0.2,
+"size": 119686,
+"second": {
+"n": "Chandi Devi",
+"slug": "chandi-devi",
+"start": {
+"sc": 0.993,
+"sim": 1,
+"k": "station",
+"ll": [
+29.94747,
+78.15433
+],
+"label": "Haridwar",
+"off": 2.93,
+"ele": null
+},
+"stops": [
+{
+"sc": 1.047,
+"sim": 1,
+"k": "temple",
+"ll": [
+29.93355,
+78.18013
+],
+"label": "Chandi Devi Temple",
+"off": 0.16,
+"ele": null
+}
+],
+"fail": [
+"distance 0.8 vs 3.0 expected"
+],
+"roadhead": 1,
+"pts": [
+[
+29.93032,
+78.17493
+],
+[
+29.93355,
+78.18013
+]
+],
+"s0": "Trailhead",
+"routed": "1/1",
+"km": 0.8,
+"exp": 3.0,
+"ratio": 0.27,
+"hi": 483,
+"e": 0,
+"ele": null,
+"gain": 174,
+"loss": 0,
+"gaps": [
+0.0,
+0.06
+],
+"foot": 0.5,
+"road": 0,
+"gap": 0.2,
+"size": 77888
+}
+},
+{
+"n": "Ganda La",
+"slug": "ganda-la",
+"fail": [],
+"start": {
+"sc": 1.014,
+"sim": 1,
+"k": "place",
+"ll": [
+34.10158,
+77.41049
+],
+"label": "Zinchen",
+"off": 5.58,
+"ele": null
+},
+"stops": [
+{
+"sc": 0.935,
+"sim": 1,
+"k": "place",
+"ll": [
+34.05452,
+77.4316
+],
+"label": "Rumbak",
+"off": 1.23,
+"ele": null
+},
+{
+"sc": 1.044,
+"sim": 1,
+"k": "saddle",
+"ll": [
+34.04171,
+77.36277
+],
+"label": "Ganda La",
+"off": 0.32,
+"ele": "4980"
+},
+{
+"sc": 0.914,
+"sim": 0.98,
+"k": "place",
+"ll": [
+33.97689,
+77.27658
+],
+"label": "Skyu",
+"off": 1.29,
+"ele": null
+}
+],
+"pts": [
+[
+34.10158,
+77.41049
+],
+[
+34.05452,
+77.4316
+],
+[
+34.04171,
+77.36277
+],
+[
+33.97938,
+77.26126
+]
+],
+"s0": "Zinchen",
+"routed": "3/3",
+"km": 28.7,
+"exp": 36.0,
+"ratio": 0.8,
+"hi": 4962,
+"e": 4980,
+"ele": null,
+"gain": 1637,
+"loss": 1664,
+"gaps": [
+0.02,
+0.02,
+0.02,
+0.01,
+0.01,
+0.0
+],
+"foot": 26.4,
+"road": 2.2,
+"gap": 0,
+"size": 367935
+},
+{
+"n": "Kongmaru La and Nimaling",
+"slug": "kongmaru-la-and-nimaling",
+"fail": [],
+"start": {
+"sc": 0.992,
+"sim": 1,
+"k": "place",
+"ll": [
+33.83044,
+77.66908
+],
+"label": "Chogdo",
+"off": 6.53,
+"ele": "3950"
+},
+"stops": [
+{
+"sc": 0.918,
+"sim": 1,
+"k": "place",
+"ll": [
+33.79039,
+77.61739
+],
+"label": "Konmaru La East",
+"off": 1.1,
+"ele": "5260"
+},
+{
+"sc": 1.023,
+"sim": 1,
+"k": "camp_site",
+"ll": [
+33.7865,
+77.59409
+],
+"label": "Nimaling Campground",
+"off": 1.36,
+"ele": null
+}
+],
+"pts": [
+[
+33.83065,
+77.66292
+],
+[
+33.79039,
+77.61739
+],
+[
+33.7865,
+77.59409
+]
+],
+"s0": "Trailhead near Chukirmo",
+"routed": "2/2",
+"km": 11.0,
+"exp": 17.0,
+"ratio": 0.65,
+"hi": 5262,
+"e": 5260,
+"ele": null,
+"gain": 1275,
+"loss": 412,
+"gaps": [
+0.0,
+0.01,
+0.01,
+0.03
+],
+"foot": 11.0,
+"road": 0,
+"gap": 0,
+"size": 233649
+},
+{
+"n": "Dzukou via Jakhama",
+"slug": "dzukou-via-jakhama",
+"fail": [],
+"start": {
+"sc": 0.989,
+"sim": 1,
+"k": "place",
+"ll": [
+25.58454,
+94.13502
+],
+"label": "Jakhama",
+"off": 6.37,
+"ele": null
+},
+"stops": [
+{
+"sc": 1.035,
+"sim": 1,
+"k": "viewpoint",
+"ll": [
+25.56053,
+94.07739
+],
+"label": "Dzukou Valley Viewpoint",
+"off": 0.74,
+"ele": null
+}
+],
+"pts": [
+[
+25.57243,
+94.1212
+],
+[
+25.56053,
+94.07739
+]
+],
+"s0": "Trailhead near Jakhama HQ",
+"routed": "1/1",
+"km": 6.7,
+"exp": 9.0,
+"ratio": 0.74,
+"hi": 2737,
+"e": 2737,
+"ele": null,
+"gain": 1136,
+"loss": 132,
+"gaps": [
+0.0,
+0.06
+],
+"foot": 6.6,
+"road": 0,
+"gap": 0,
+"size": 108020
+},
+{
+"n": "Damsang Fort",
+"slug": "damsang-fort",
+"fail": [
+"mostly road"
+],
+"start": {
+"sc": 1.01,
+"sim": 1,
+"k": "place",
+"ll": [
+27.15513,
+88.6118
+],
+"label": "Pedong",
+"off": 2.24,
+"ele": null
+},
+"stops": [
+{
+"sc": 1.034,
+"sim": 1,
+"k": "attraction",
+"ll": [
+27.14129,
+88.59536
+],
+"label": "Damsang Fort",
+"off": 1.34,
+"ele": null
+}
+],
+"pts": [
+[
+27.15513,
+88.6118
+],
+[
+27.14129,
+88.59536
+]
+],
+"s0": "Pedong",
+"routed": "1/1",
+"km": 6.4,
+"exp": 3.5,
+"ratio": 1.83,
+"hi": 1816,
+"e": 0,
+"ele": null,
+"gain": 348,
+"loss": 0,
+"gaps": [
+0.04,
+0.28
+],
+"foot": 0,
+"road": 6.1,
+"gap": 0,
+"size": 86853,
+"second": {
+"n": "Damsang Fort",
+"slug": "damsang-fort",
+"start": {
+"sc": 1.01,
+"sim": 1,
+"k": "place",
+"ll": [
+27.15513,
+88.6118
+],
+"label": "Pedong",
+"off": 2.24,
+"ele": null
+},
+"stops": [
+{
+"sc": 1.034,
+"sim": 1,
+"k": "attraction",
+"ll": [
+27.14129,
+88.59536
+],
+"label": "Damsang Fort",
+"off": 1.34,
+"ele": null
+}
+],
+"fail": [
+"distance 0.3 vs 3.5 expected"
+],
+"roadhead": 1,
+"pts": [
+[
+27.14351,
+88.59405
+],
+[
+27.14129,
+88.59536
+]
+],
+"s0": "Trailhead near Sillery Gaon",
+"routed": "1/1",
+"km": 0.3,
+"exp": 3.5,
+"ratio": 0.09,
+"hi": 1816,
+"e": 0,
+"ele": null,
+"gain": 0,
+"loss": 0,
+"gaps": [
+0.0,
+0.28
+],
+"foot": 0,
+"road": 0,
+"gap": 0,
+"size": 59488
+}
+},
+{
+"n": "Tiffin Dara, Rishyap",
+"slug": "tiffin-dara-rishyap",
+"fail": [
+"no match: Tiffin Dara"
+],
+"near": [
+[
+[
+0.1,
+"Risop",
+"place"
+],
+[
+0.4,
+"Kanchenjunga Viewpoint",
+"viewpoint"
+],
+[
+2.4,
+"Lava",
+"peak"
+],
+[
+2.9,
+"Lava",
+"place"
+],
+[
+5.7,
+"Gumbadara Monastery",
+"temple"
+],
+[
+5.8,
+"Ugen Mindrol Samten Ling Monastery",
+"temple"
+]
+]
+]
+},
+{
+"n": "Rajmachi from Karjat",
+"slug": "rajmachi-from-karjat",
+"fail": [],
+"start": {
+"sc": 0.922,
+"sim": 1,
+"k": "station",
+"ll": [
+18.90997,
+73.32096
+],
+"label": "Karjat",
+"off": 10.3,
+"ele": "51.75"
+},
+"stops": [
+{
+"sc": 1.041,
+"sim": 1,
+"k": "fort",
+"ll": [
+18.83943,
+73.38446
+],
+"label": "Kondana Caves",
+"off": 0.47,
+"ele": null
+},
+{
+"sc": 1.043,
+"sim": 1,
+"k": "fort",
+"ll": [
+18.82676,
+73.3999
+],
+"label": "Shrivardhan Fort",
+"off": 0.36,
+"ele": null
+}
+],
+"pts": [
+[
+18.84463,
+73.37603
+],
+[
+18.83943,
+73.38446
+],
+[
+18.82676,
+73.3999
+]
+],
+"s0": "Trailhead near Thakurwadi",
+"routed": "2/2",
+"km": 5.4,
+"exp": 8.0,
+"ratio": 0.68,
+"hi": 779,
+"e": 830,
+"ele": null,
+"gain": 709,
+"loss": 36,
+"gaps": [
+0.0,
+0.03,
+0.03,
+0.02
+],
+"foot": 5.3,
+"road": 0,
+"gap": 0,
+"size": 103380
+},
+{
+"n": "Kondana Caves",
+"slug": "kondana-caves",
+"start": null,
+"stops": [
+{
+"sc": 1.041,
+"sim": 1,
+"k": "fort",
+"ll": [
+18.83943,
+73.38446
+],
+"label": "Kondana Caves",
+"off": 0.47,
+"ele": null
+}
+],
+"fail": [],
+"roadhead": 1,
+"pts": [
+[
+18.84463,
+73.37603
+],
+[
+18.83943,
+73.38446
+]
+],
+"s0": "Trailhead near Thakurwadi",
+"routed": "1/1",
+"km": 1.3,
+"exp": 2.0,
+"ratio": 0.65,
+"hi": 242,
+"e": 0,
+"ele": null,
+"gain": 160,
+"loss": 0,
+"gaps": [
+0.0,
+0.03
+],
+"foot": 1.3,
+"road": 0,
+"gap": 0,
+"size": 72271
+},
+{
+"n": "Bhivgad",
+"slug": "bhivgad",
+"fail": [
+"no match: Bhivgad"
+],
+"near": [
+[
+[
+2.4,
+"Vadap",
+"place"
+],
+[
+2.6,
+"Ulhas",
+"lake"
+],
+[
+2.6,
+"Vadap",
+"place"
+],
+[
+2.6,
+"Ulhas Valley",
+"place"
+],
+[
+4.0,
+"Kadav",
+"place"
+],
+[
+4.4,
+"Karjat",
+"place"
+]
+]
+]
+},
+{
+"n": "Ghosalgad",
+"slug": "ghosalgad",
+"start": null,
+"stops": [
+{
+"sc": 0.975,
+"sim": 1,
+"k": "peak",
+"ll": [
+18.36387,
+73.09093
+],
+"label": "Ghosalgad",
+"off": 7.52,
+"ele": "260"
+}
+],
+"fail": [],
+"roadhead": 1,
+"pts": [
+[
+18.3666,
+73.09134
+],
+[
+18.36387,
+73.09093
+]
+],
+"s0": "Trailhead",
+"routed": "1/1",
+"km": 0.7,
+"exp": 1.5,
+"ratio": 0.47,
+"hi": 202,
+"e": 0,
+"ele": 260,
+"gain": 82,
+"loss": 0,
+"gaps": [
+0.0,
+0.02
+],
+"foot": 0.7,
+"road": 0,
+"gap": 0,
+"size": 42292
+},
+{
+"n": "Talagad",
+"slug": "talagad",
+"fail": [],
+"start": {
+"sc": 1.04,
+"sim": 1,
+"k": "place",
+"ll": [
+18.29223,
+73.14023
+],
+"label": "Tala",
+"off": 0.5,
+"ele": null
+},
+"stops": [
+{
+"sc": 1.03,
+"sim": 1,
+"k": "peak",
+"ll": [
+18.29234,
+73.13547
+],
+"label": "Talagad",
+"off": 1.65,
+"ele": "304"
+}
+],
+"pts": [
+[
+18.29223,
+73.14023
+],
+[
+18.29234,
+73.13547
+]
+],
+"s0": "Tala",
+"routed": "1/1",
+"km": 1.0,
+"exp": 1.5,
+"ratio": 0.67,
+"hi": 257,
+"e": 0,
+"ele": 304,
+"gain": 122,
+"loss": 0,
+"gaps": [
+0.05,
+0.02
+],
+"foot": 0.7,
+"road": 0.3,
+"gap": 0,
+"size": 54859
+},
+{
+"n": "Sagargad",
+"slug": "sagargad",
+"start": null,
+"stops": [
+{
+"sc": 1.006,
+"sim": 1,
+"k": "fort",
+"ll": [
+18.65282,
+72.95922
+],
+"label": "Sagargad Fort",
+"off": 1.82,
+"ele": null
+}
+],
+"fail": [],
+"roadhead": 1,
+"pts": [
+[
+18.6596,
+72.94606
+],
+[
+18.65282,
+72.95922
+]
+],
+"s0": "Trailhead",
+"routed": "1/1",
+"km": 2.6,
+"exp": 4.5,
+"ratio": 0.58,
+"hi": 405,
+"e": 0,
+"ele": null,
+"gain": 105,
+"loss": 55,
+"gaps": [
+0.0,
+0.16
+],
+"foot": 2.4,
+"road": 0,
+"gap": 0,
+"size": 47130
+},
+{
+"n": "Kankeshwar",
+"slug": "kankeshwar",
+"start": null,
+"stops": [
+{
+"sc": 0.994,
+"sim": 1,
+"k": "temple",
+"ll": [
+18.7425,
+72.91823
+],
+"label": "Kankeshwar Temple",
+"off": 2.37,
+"ele": null
+}
+],
+"fail": [],
+"roadhead": 1,
+"pts": [
+[
+18.72771,
+72.90703
+],
+[
+18.7425,
+72.91823
+]
+],
+"s0": "Trailhead",
+"routed": "1/1",
+"km": 2.3,
+"exp": 2.5,
+"ratio": 0.92,
+"hi": 329,
+"e": 0,
+"ele": null,
+"gain": 275,
+"loss": 0,
+"gaps": [
+0.0,
+0.04
+],
+"foot": 2.3,
+"road": 0,
+"gap": 0,
+"size": 60214
+},
+{
+"n": "Surgad",
+"slug": "surgad",
+"fail": [
+"no match: Surgad"
+],
+"near": [
+[
+[
+1.7,
+"Pugaon",
+"place"
+],
+[
+1.7,
+"Kolad",
+"place"
+],
+[
+3.6,
+"Khamb",
+"place"
+],
+[
+4.0,
+"Kolad",
+"station"
+],
+[
+4.8,
+"Ghera Surgad Fort",
+"fort"
+],
+[
+6.2,
+"Sangade",
+"place"
+]
+]
+]
+},
+{
+"n": "Mrugagad",
+"slug": "mrugagad",
+"fail": [],
+"start": {
+"sc": 1.03,
+"sim": 1,
+"k": "place",
+"ll": [
+18.68227,
+73.35798
+],
+"label": "Bheliv",
+"off": 1.0,
+"ele": null
+},
+"stops": [
+{
+"sc": 0.992,
+"sim": 1,
+"k": "peak",
+"ll": [
+18.68872,
+73.36462
+],
+"label": "Mrugagad",
+"off": 4.85,
+"ele": "533"
+}
+],
+"pts": [
+[
+18.68227,
+73.35798
+],
+[
+18.68872,
+73.36462
+]
+],
+"s0": "Bheliv",
+"routed": "1/1",
+"km": 1.6,
+"exp": 2.5,
+"ratio": 0.64,
+"hi": 245,
+"e": 0,
+"ele": 533,
+"gain": 158,
+"loss": 0,
+"gaps": [
+0.07,
+0.0
+],
+"foot": 1.5,
+"road": 0.0,
+"gap": 0,
+"size": 63262
+},
+{
+"n": "Sankshi Fort",
+"slug": "sankshi-fort",
+"fail": [],
+"start": {
+"sc": 0.957,
+"sim": 1,
+"k": "place",
+"ll": [
+18.79425,
+73.09807
+],
+"label": "Balavali",
+"off": 3.66,
+"ele": null
+},
+"stops": [
+{
+"sc": 0.983,
+"sim": 1,
+"k": "fort",
+"ll": [
+18.78661,
+73.13188
+],
+"label": "Sankshi fort",
+"off": 6.68,
+"ele": null
+}
+],
+"pts": [
+[
+18.7935,
+73.12094
+],
+[
+18.78661,
+73.13188
+]
+],
+"s0": "Trailhead near Durgawadi",
+"routed": "1/1",
+"km": 2.0,
+"exp": 2.5,
+"ratio": 0.8,
+"hi": 217,
+"e": 0,
+"ele": null,
+"gain": 107,
+"loss": 0,
+"gaps": [
+0.0,
+0.0
+],
+"foot": 2.0,
+"road": 0,
+"gap": 0,
+"size": 51620
+},
+{
+"n": "Dhakoba",
+"slug": "dhakoba",
+"fail": [],
+"start": {
+"sc": 0.998,
+"sim": 1,
+"k": "place",
+"ll": [
+19.23403,
+73.70522
+],
+"label": "Amboli",
+"off": 3.78,
+"ele": null
+},
+"stops": [
+{
+"sc": 0.975,
+"sim": 0.96,
+"k": "temple",
+"ll": [
+19.22901,
+73.66958
+],
+"label": "Dhakoba Temple",
+"off": 2.95,
+"ele": null
+}
+],
+"pts": [
+[
+19.23793,
+73.69245
+],
+[
+19.22901,
+73.66958
+]
+],
+"s0": "Trailhead near Ganapatchiwadi",
+"routed": "1/1",
+"km": 3.4,
+"exp": 5.5,
+"ratio": 0.62,
+"hi": 1118,
+"e": 1264,
+"ele": null,
+"gain": 307,
+"loss": 12,
+"gaps": [
+0.0,
+0.01
+],
+"foot": 3.4,
+"road": 0,
+"gap": 0,
+"size": 85206
+},
+{
+"n": "Ghanchakkar",
+"slug": "ghanchakkar",
+"fail": [
+"no match: Ghanchakkar"
+],
+"near": [
+[
+[
+1.9,
+"Bhairavgad (Shirpunji)",
+"fort"
+],
+[
+2.0,
+"Bhairavgad(Shirpunji)",
+"temple"
+],
+[
+2.0,
+"Shirpunje Budruk",
+"place"
+],
+[
+2.0,
+"Bhairavgad (Shirpunji)",
+"peak"
+],
+[
+2.2,
+"Ambit",
+"place"
+],
+[
+2.8,
+"Ambavchiwadi",
+"place"
+]
+]
+]
+},
+{
+"n": "Pabargad",
+"slug": "pabargad",
+"fail": [],
+"start": {
+"sc": 1.008,
+"sim": 1,
+"k": "place",
+"ll": [
+19.53237,
+73.78744
+],
+"label": "Guhire",
+"off": 2.33,
+"ele": null
+},
+"stops": [
+{
+"sc": 1.011,
+"sim": 1,
+"k": "peak",
+"ll": [
+19.51338,
+73.77814
+],
+"label": "Pabargad",
+"off": 2.94,
+"ele": null
+}
+],
+"pts": [
+[
+19.53237,
+73.78744
+],
+[
+19.51338,
+73.77814
+]
+],
+"s0": "Guhire",
+"routed": "1/1",
+"km": 3.4,
+"exp": 3.5,
+"ratio": 0.97,
+"hi": 1293,
+"e": 0,
+"ele": null,
+"gain": 557,
+"loss": 14,
+"gaps": [
+0.06,
+0.04
+],
+"foot": 3.2,
+"road": 0.0,
+"gap": 0,
+"size": 101189
+},
+{
+"n": "Bhairavgad (Shirpunje)",
+"slug": "bhairavgad-shirpunje",
+"start": null,
+"stops": [
+{
+"sc": 0.854,
+"sim": 0.94,
+"k": "fort",
+"ll": [
+19.46848,
+73.78154
+],
+"label": "Bhairavgad (Shirpunji)",
+"off": 5.17,
+"ele": null
+}
+],
+"fail": [],
+"roadhead": 1,
+"pts": [
+[
+19.4765,
+73.78962
+],
+[
+19.46848,
+73.78154
+]
+],
+"s0": "Trailhead near Shirpunje Budruk",
+"routed": "1/1",
+"km": 2.3,
+"exp": 3.0,
+"ratio": 0.77,
+"hi": 1252,
+"e": 0,
+"ele": null,
+"gain": 345,
+"loss": 31,
+"gaps": [
+0.0,
+0.0
+],
+"foot": 2.3,
+"road": 0,
+"gap": 0,
+"size": 80060
+},
+{
+"n": "Kaladgad",
+"slug": "kaladgad",
+"fail": [
+"no match: Kaladgad"
+],
+"near": [
+[
+[
+1.2,
+"Bhairoba Dongar",
+"peak"
+],
+[
+1.4,
+"Pachnai",
+"place"
+],
+[
+2.2,
+"Vaitaal Dhar",
+"peak"
+],
+[
+2.3,
+"Pethechiwadi",
+"place"
+],
+[
+2.3,
+"Mandir",
+"temple"
+],
+[
+2.6,
+"Khodkewasti",
+"place"
+]
+]
+]
+},
+{
+"n": "Patta Fort (Vishramgad)",
+"slug": "patta-fort-vishramgad",
+"fail": [],
+"start": {
+"sc": 0.94,
+"sim": 1,
+"k": "place",
+"ll": [
+19.73181,
+73.85688
+],
+"label": "Tirde",
+"off": 3.48,
+"ele": null
+},
+"stops": [
+{
+"sc": 0.99,
+"sim": 1,
+"k": "fort",
+"ll": [
+19.70977,
+73.83328
+],
+"label": "Vishramgad fort",
+"off": 3.99,
+"ele": null
+}
+],
+"pts": [
+[
+19.70057,
+73.8467
+],
+[
+19.70977,
+73.83328
+]
+],
+"s0": "Trailhead",
+"routed": "1/1",
+"km": 2.2,
+"exp": 2.5,
+"ratio": 0.88,
+"hi": 1364,
+"e": 1392,
+"ele": null,
+"gain": 296,
+"loss": 0,
+"gaps": [
+0.0,
+0.01
+],
+"foot": 2.2,
+"road": 0,
+"gap": 0,
+"size": 58803
+},
+{
+"n": "Utwad",
+"slug": "utwad",
+"start": null,
+"stops": [
+{
+"sc": 1.03,
+"sim": 1,
+"k": "peak",
+"ll": [
+19.91263,
+73.42263
+],
+"label": "Utwad",
+"off": 1.95,
+"ele": null
+}
+],
+"fail": [],
+"roadhead": 1,
+"pts": [
+[
+19.91181,
+73.4466
+],
+[
+19.91263,
+73.42263
+]
+],
+"s0": "Trailhead near Jambhulwadi",
+"routed": "1/1",
+"km": 3.8,
+"exp": 4.0,
+"ratio": 0.95,
+"hi": 1220,
+"e": 0,
+"ele": null,
+"gain": 613,
+"loss": 99,
+"gaps": [
+0.0,
+0.05
+],
+"foot": 3.7,
+"road": 0,
+"gap": 0,
+"size": 80952
+},
+{
+"n": "Achala Fort",
+"slug": "achala-fort",
+"fail": [
+"no start: Pimpri Achala"
+],
+"start": null,
+"stops": [
+{
+"sc": 1.025,
+"sim": 1,
+"k": "fort",
+"ll": [
+20.43197,
+73.81613
+],
+"label": "Achala Fort",
+"off": 0.46,
+"ele": null
+}
+],
+"second": {
+"n": "Achala Fort",
+"slug": "achala-fort",
+"start": null,
+"stops": [
+{
+"sc": 1.025,
+"sim": 1,
+"k": "fort",
+"ll": [
+20.43197,
+73.81613
+],
+"label": "Achala Fort",
+"off": 0.46,
+"ele": null
+}
+],
+"fail": [
+"no roadhead"
+]
+}
+},
+{
+"n": "Ahivant Fort",
+"slug": "ahivant-fort",
+"fail": [
+"no start: Daregaon"
+],
+"start": null,
+"stops": [
+{
+"sc": 1.005,
+"sim": 0.96,
+"k": "fort",
+"ll": [
+20.4153,
+73.85955
+],
+"label": "Ahiwant Fort",
+"off": 0.52,
+"ele": null
+}
+],
+"second": {
+"n": "Ahivant Fort",
+"slug": "ahivant-fort",
+"start": null,
+"stops": [
+{
+"sc": 1.005,
+"sim": 0.96,
+"k": "fort",
+"ll": [
+20.4153,
+73.85955
+],
+"label": "Ahiwant Fort",
+"off": 0.52,
+"ele": null
+}
+],
+"fail": [
+"distance 7.1 vs 3.5 expected"
+],
+"roadhead": 1,
+"pts": [
+[
+20.43639,
+73.89947
+],
+[
+20.4153,
+73.85955
+]
+],
+"s0": "Trailhead",
+"routed": "1/1",
+"km": 7.1,
+"exp": 3.5,
+"ratio": 2.03,
+"hi": 1193,
+"e": 0,
+"ele": null,
+"gain": 584,
+"loss": 190,
+"gaps": [
+0.0,
+0.02
+],
+"foot": 7.1,
+"road": 0,
+"gap": 0,
+"size": 71161
+}
+},
+{
+"n": "Ravlya and Javlya",
+"slug": "ravlya-and-javlya",
+"start": null,
+"stops": [
+{
+"sc": 0.993,
+"sim": 0.96,
+"k": "peak",
+"ll": [
+20.37261,
+73.97073
+],
+"label": "Ravlya peak",
+"off": 1.39,
+"ele": null
+},
+{
+"sc": 0.988,
+"sim": 0.96,
+"k": "fort",
+"ll": [
+20.37458,
+73.95842
+],
+"label": "Jawlya fort",
+"off": 1.83,
+"ele": null
+}
+],
+"fail": [],
+"roadhead": 1,
+"pts": [
+[
+20.3802,
+73.9847
+],
+[
+20.37261,
+73.97073
+],
+[
+20.37458,
+73.95842
+]
+],
+"s0": "Trailhead",
+"routed": "2/2",
+"km": 4.3,
+"exp": 5.0,
+"ratio": 0.86,
+"hi": 1253,
+"e": 0,
+"ele": null,
+"gain": 589,
+"loss": 116,
+"gaps": [
+0.0,
+0.04,
+0.04,
+0.02
+],
+"foot": 4.2,
+"road": 0,
+"gap": 0,
+"size": 55964
+},
+{
+"n": "Rajdher Fort",
+"slug": "rajdher-fort",
+"fail": [
+"no start: Rajdherwadi"
+],
+"start": null,
+"stops": [
+{
+"sc": 0.993,
+"sim": 1,
+"k": "peak",
+"ll": [
+20.38706,
+74.19379
+],
+"label": "Rajdher fort",
+"off": 3.72,
+"ele": null
+}
+],
+"second": {
+"n": "Rajdher Fort",
+"slug": "rajdher-fort",
+"start": null,
+"stops": [
+{
+"sc": 0.993,
+"sim": 1,
+"k": "peak",
+"ll": [
+20.38706,
+74.19379
+],
+"label": "Rajdher fort",
+"off": 3.72,
+"ele": null
+}
+],
+"fail": [
+"no roadhead"
+]
+}
+},
+{
+"n": "Indrai Fort",
+"slug": "indrai-fort",
+"start": null,
+"stops": [
+{
+"sc": 0.981,
+"sim": 1,
+"k": "peak",
+"ll": [
+20.36053,
+74.20824
+],
+"label": "Indrai fort",
+"off": 4.94,
+"ele": null
+}
+],
+"fail": [],
+"roadhead": 1,
+"pts": [
+[
+20.36308,
+74.24615
+],
+[
+20.36053,
+74.20824
+]
+],
+"s0": "Trailhead",
+"routed": "1/1",
+"km": 4.9,
+"exp": 3.5,
+"ratio": 1.4,
+"hi": 1331,
+"e": 0,
+"ele": null,
+"gain": 514,
+"loss": 0,
+"gaps": [
+0.0,
+0.18
+],
+"foot": 4.7,
+"road": 0,
+"gap": 0,
+"size": 63226
+},
+{
+"n": "Kanchana Fort",
+"slug": "kanchana-fort",
+"start": null,
+"stops": [
+{
+"sc": 1.009,
+"sim": 1,
+"k": "peak",
+"ll": [
+20.37348,
+74.10931
+],
+"label": "Kanchana fort",
+"off": 2.15,
+"ele": null
+}
+],
+"fail": [],
+"roadhead": 1,
+"pts": [
+[
+20.37927,
+74.10799
+],
+[
+20.37348,
+74.10931
+]
+],
+"s0": "Trailhead",
+"routed": "1/1",
+"km": 1.4,
+"exp": 2.5,
+"ratio": 0.56,
+"hi": 1079,
+"e": 0,
+"ele": null,
+"gain": 299,
+"loss": 0,
+"gaps": [
+0.0,
+0.01
+],
+"foot": 1.4,
+"road": 0,
+"gap": 0,
+"size": 46583
+},
+{
+"n": "Chaulher Fort",
+"slug": "chaulher-fort",
+"start": null,
+"stops": [
+{
+"sc": 0.98,
+"sim": 1,
+"k": "fort",
+"ll": [
+20.57519,
+74.09978
+],
+"label": "Chaulher Fort",
+"off": 5.87,
+"ele": null
+}
+],
+"fail": [],
+"roadhead": 1,
+"pts": [
+[
+20.58623,
+74.10756
+],
+[
+20.57519,
+74.09978
+]
+],
+"s0": "Trailhead",
+"routed": "1/1",
+"km": 2.0,
+"exp": 2.5,
+"ratio": 0.8,
+"hi": 1084,
+"e": 0,
+"ele": null,
+"gain": 409,
+"loss": 13,
+"gaps": [
+0.0,
+0.0
+],
+"foot": 2.0,
+"road": 0,
+"gap": 0,
+"size": 43985
+},
+{
+"n": "Pisol Fort",
+"slug": "pisol-fort",
+"start": null,
+"stops": [
+{
+"sc": 0.989,
+"sim": 1,
+"k": "fort",
+"ll": [
+20.85101,
+74.22236
+],
+"label": "Nandin fort",
+"off": 6.13,
+"ele": null
+}
+],
+"fail": [],
+"roadhead": 1,
+"pts": [
+[
+20.84167,
+74.22406
+],
+[
+20.85101,
+74.22236
+]
+],
+"s0": "Trailhead",
+"routed": "1/1",
+"km": 1.4,
+"exp": 2.0,
+"ratio": 0.7,
+"hi": 1038,
+"e": 0,
+"ele": null,
+"gain": 315,
+"loss": 0,
+"gaps": [
+0.0,
+0.03
+],
+"foot": 1.4,
+"road": 0,
+"gap": 0,
+"size": 39364
+},
+{
+"n": "Hargad",
+"slug": "hargad",
+"fail": [],
+"start": {
+"sc": 0.994,
+"sim": 1,
+"k": "place",
+"ll": [
+20.78226,
+74.06342
+],
+"label": "Mulher",
+"off": 3.34,
+"ele": null
+},
+"stops": [
+{
+"sc": 1.007,
+"sim": 1,
+"k": "fort",
+"ll": [
+20.75741,
+74.04532
+],
+"label": "Hargad Fort",
+"off": 1.51,
+"ele": null
+}
+],
+"pts": [
+[
+20.76385,
+74.05878
+],
+[
+20.75741,
+74.04532
+]
+],
+"s0": "Trailhead near Mulher",
+"routed": "1/1",
+"km": 2.5,
+"exp": 4.0,
+"ratio": 0.62,
+"hi": 1281,
+"e": 0,
+"ele": null,
+"gain": 520,
+"loss": 13,
+"gaps": [
+0.0,
+0.0
+],
+"foot": 2.5,
+"road": 0,
+"gap": 0,
+"size": 61386
+},
+{
+"n": "Galna Fort",
+"slug": "galna-fort",
+"fail": [
+"no start: Galna"
+],
+"start": null,
+"stops": [
+{
+"sc": 1.033,
+"sim": 1,
+"k": "fort",
+"ll": [
+20.7743,
+74.53545
+],
+"label": "Galna Fort",
+"off": 1.69,
+"ele": null
+}
+],
+"second": {
+"n": "Galna Fort",
+"slug": "galna-fort",
+"start": null,
+"stops": [
+{
+"sc": 1.033,
+"sim": 1,
+"k": "fort",
+"ll": [
+20.7743,
+74.53545
+],
+"label": "Galna Fort",
+"off": 1.69,
+"ele": null
+}
+],
+"fail": [
+"distance 0.3 vs 1.5 expected"
+],
+"roadhead": 1,
+"pts": [
+[
+20.77534,
+74.5363
+],
+[
+20.7743,
+74.53545
+]
+],
+"s0": "Trailhead",
+"routed": "1/1",
+"km": 0.3,
+"exp": 1.5,
+"ratio": 0.2,
+"hi": 619,
+"e": 0,
+"ele": null,
+"gain": 76,
+"loss": 0,
+"gaps": [
+0.0,
+0.01
+],
+"foot": 0.3,
+"road": 0,
+"gap": 0.0,
+"size": 42034
+}
+},
+{
+"n": "Laling Fort",
+"slug": "laling-fort",
+"start": {
+"sc": 1.033,
+"sim": 1,
+"k": "place",
+"ll": [
+20.81674,
+74.74496
+],
+"label": "Laling",
+"off": 0.83,
+"ele": null
+},
+"stops": [
+{
+"sc": 1.023,
+"sim": 1,
+"k": "fort",
+"ll": [
+20.81152,
+74.7392
+],
+"label": "Laling Fort",
+"off": 2.06,
+"ele": null
+}
+],
+"fail": [],
+"roadhead": 1,
+"pts": [
+[
+20.81193,
+74.74462
+],
+[
+20.81152,
+74.7392
+]
+],
+"s0": "Trailhead near Laling",
+"routed": "1/1",
+"km": 0.6,
+"exp": 1.5,
+"ratio": 0.4,
+"hi": 507,
+"e": 0,
+"ele": null,
+"gain": 117,
+"loss": 0,
+"gaps": [
+0.0,
+0.57
+],
+"foot": 0,
+"road": 0,
+"gap": 0,
+"size": 35507
+},
+{
+"n": "Antur Fort",
+"slug": "antur-fort",
+"fail": [
+"not joined up on the map",
+"trail stops 1.34 km short"
+],
+"start": {
+"sc": 0.827,
+"sim": 0.88,
+"k": "place",
+"ll": [
+20.44921,
+75.21987
+],
+"label": "Bhopewadi",
+"off": 2.89,
+"ele": null
+},
+"stops": [
+{
+"sc": 1.019,
+"sim": 1,
+"k": "fort",
+"ll": [
+20.42785,
+75.23562
+],
+"label": "Antur Fort",
+"off": 3.59,
+"ele": null
+}
+],
+"pts": [
+[
+20.44921,
+75.21987
+],
+[
+20.42785,
+75.23562
+]
+],
+"s0": "Bhopewadi",
+"routed": "0/1",
+"km": 2.9,
+"exp": 2.0,
+"ratio": 1.45,
+"hi": 799,
+"e": 0,
+"ele": null,
+"gain": 441,
+"loss": 0,
+"gaps": [
+0.05,
+1.34
+],
+"foot": 0,
+"road": 0,
+"gap": 0,
+"size": 51906,
+"second": {
+"n": "Antur Fort",
+"slug": "antur-fort",
+"start": {
+"sc": 0.827,
+"sim": 0.88,
+"k": "place",
+"ll": [
+20.44921,
+75.21987
+],
+"label": "Bhopewadi",
+"off": 2.89,
+"ele": null
+},
+"stops": [
+{
+"sc": 1.019,
+"sim": 1,
+"k": "fort",
+"ll": [
+20.42785,
+75.23562
+],
+"label": "Antur Fort",
+"off": 3.59,
+"ele": null
+}
+],
+"fail": [
+"no roadhead"
+]
+}
+},
+{
+"n": "Sutonda Fort",
+"slug": "sutonda-fort",
+"fail": [],
+"start": {
+"sc": 1.007,
+"sim": 1,
+"k": "place",
+"ll": [
+20.48055,
+75.35092
+],
+"label": "Naygaon",
+"off": 1.29,
+"ele": null
+},
+"stops": [
+{
+"sc": 0.959,
+"sim": 1,
+"k": "fort",
+"ll": [
+20.46961,
+75.35503
+],
+"label": "Sutonda Fort",
+"off": 8.25,
+"ele": null
+}
+],
+"pts": [
+[
+20.48055,
+75.35092
+],
+[
+20.46961,
+75.35503
+]
+],
+"s0": "Naygaon",
+"routed": "1/1",
+"km": 1.5,
+"exp": 3.5,
+"ratio": 0.43,
+"hi": 508,
+"e": 0,
+"ele": null,
+"gain": 138,
+"loss": 0,
+"gaps": [
+0.02,
+0.14
+],
+"foot": 1.3,
+"road": 0,
+"gap": 0,
+"size": 40307
+},
+{
+"n": "Vetalwadi Fort",
+"slug": "vetalwadi-fort",
+"fail": [
+"no match: Vetalwadi Fort"
+],
+"near": [
+[
+[
+1.6,
+"Janjala",
+"place"
+],
+[
+2.3,
+"Baitulwadi Kila",
+"fort"
+],
+[
+2.8,
+"Wetalwadi",
+"place"
+],
+[
+3.3,
+"Sonsawadi",
+"place"
+],
+[
+4.0,
+"Galwada (Soegaon)",
+"place"
+],
+[
+4.6,
+"Halda",
+"place"
+]
+]
+]
+},
+{
+"n": "Dategad",
+"slug": "dategad",
+"fail": [],
+"start": {
+"sc": 0.953,
+"sim": 1,
+"k": "place",
+"ll": [
+17.37644,
+73.90031
+],
+"label": "Patan",
+"off": 3.85,
+"ele": null
+},
+"stops": [
+{
+"sc": 1.025,
+"sim": 1,
+"k": "peak",
+"ll": [
+17.37945,
+73.86412
+],
+"label": "Dategad",
+"off": 2.05,
+"ele": "152"
+}
+],
+"pts": [
+[
+17.37743,
+73.8713
+],
+[
+17.37945,
+73.86412
+]
+],
+"s0": "Trailhead",
+"routed": "1/1",
+"km": 1.4,
+"exp": 2.0,
+"ratio": 0.7,
+"hi": 1005,
+"e": 0,
+"ele": 152,
+"gain": 95,
+"loss": 0,
+"gaps": [
+0.0,
+0.04
+],
+"foot": 1.3,
+"road": 0,
+"gap": 0,
+"size": 47036
+},
+{
+"n": "Jangli Jaigad",
+"slug": "jangli-jaigad",
+"fail": [],
+"start": {
+"sc": 1.0,
+"sim": 1,
+"k": "place",
+"ll": [
+17.43594,
+73.71898
+],
+"label": "Navja",
+"off": 3.41,
+"ele": null
+},
+"stops": [
+{
+"sc": 1.0,
+"sim": 0.98,
+"k": "peak",
+"ll": [
+17.45379,
+73.69287
+],
+"label": "Jangli Jaygad",
+"off": 2.52,
+"ele": null
+}
+],
+"pts": [
+[
+17.4487,
+73.70827
+],
+[
+17.45379,
+73.69287
+]
+],
+"s0": "Trailhead near Navja",
+"routed": "1/1",
+"km": 2.1,
+"exp": 5.0,
+"ratio": 0.42,
+"hi": 956,
+"e": 0,
+"ele": null,
+"gain": 194,
+"loss": 97,
+"gaps": [
+0.0,
+0.02
+],
+"foot": 2.1,
+"road": 0,
+"gap": 0,
+"size": 67218
+},
+{
+"n": "Vasantgad",
+"slug": "vasantgad",
+"start": null,
+"stops": [
+{
+"sc": 1.007,
+"sim": 1,
+"k": "fort",
+"ll": [
+17.33085,
+74.10482
+],
+"label": "Vasantgad",
+"off": 3.6,
+"ele": null
+}
+],
+"fail": [],
+"roadhead": 1,
+"pts": [
+[
+17.33781,
+74.10925
+],
+[
+17.33085,
+74.10482
+]
+],
+"s0": "Trailhead",
+"routed": "1/1",
+"km": 1.1,
+"exp": 2.0,
+"ratio": 0.55,
+"hi": 895,
+"e": 0,
+"ele": null,
+"gain": 221,
+"loss": 0,
+"gaps": [
+0.0,
+0.03
+],
+"foot": 1.1,
+"road": 0,
+"gap": 0,
+"size": 41263
+},
+{
+"n": "Vardhangad",
+"slug": "vardhangad",
+"fail": [],
+"start": {
+"sc": 1.037,
+"sim": 1,
+"k": "place",
+"ll": [
+17.72192,
+74.26803
+],
+"label": "Vardhangad",
+"off": 0.63,
+"ele": null
+},
+"stops": [
+{
+"sc": 0.907,
+"sim": 0.96,
+"k": "fort",
+"ll": [
+17.72591,
+74.26382
+],
+"label": "Vardhangad Killa",
+"off": 8.57,
+"ele": null
+}
+],
+"pts": [
+[
+17.72192,
+74.26803
+],
+[
+17.72591,
+74.26382
+]
+],
+"s0": "Vardhangad",
+"routed": "1/1",
+"km": 1.1,
+"exp": 1.5,
+"ratio": 0.73,
+"hi": 1042,
+"e": 0,
+"ele": null,
+"gain": 163,
+"loss": 0,
+"gaps": [
+0.03,
+0.04
+],
+"foot": 0.9,
+"road": 0.1,
+"gap": 0.0,
+"size": 36592
+},
+{
+"n": "Santoshgad",
+"slug": "santoshgad",
+"start": null,
+"stops": [
+{
+"sc": 0.939,
+"sim": 1,
+"k": "fort",
+"ll": [
+17.85828,
+74.32275
+],
+"label": "Santoshgad Fort",
+"off": 9.09,
+"ele": null
+}
+],
+"fail": [],
+"roadhead": 1,
+"pts": [
+[
+17.86139,
+74.32277
+],
+[
+17.85828,
+74.32275
+]
+],
+"s0": "Trailhead",
+"routed": "1/1",
+"km": 0.7,
+"exp": 1.5,
+"ratio": 0.47,
+"hi": 887,
+"e": 0,
+"ele": null,
+"gain": 143,
+"loss": 0,
+"gaps": [
+0.0,
+0.02
+],
+"foot": 0.7,
+"road": 0,
+"gap": 0,
+"size": 36652
+},
+{
+"n": "Vajrai Waterfall",
+"slug": "vajrai-waterfall",
+"fail": [
+"no match: Vajrai Waterfall"
+],
+"near": [
+[
+[
+3.9,
+"Kaas Lake",
+"lake"
+],
+[
+4.3,
+"Bamnoli",
+"place"
+],
+[
+4.6,
+"Khirkinde",
+"place"
+],
+[
+4.7,
+"Vasota",
+"place"
+],
+[
+6.2,
+"Shivasagar Lake",
+"lake"
+],
+[
+6.2,
+"Tambi",
+"place"
+]
+]
+]
+},
+{
+"n": "Manohar–Mansantoshgad",
+"slug": "manoharmansantoshgad",
+"fail": [
+"no match: Manohargad"
+],
+"near": [
+[
+[
+1.6,
+"Tergalwadi",
+"place"
+],
+[
+3.2,
+"Upavde",
+"place"
+],
+[
+3.4,
+"Verle",
+"place"
+],
+[
+3.5,
+"Sakirde",
+"place"
+],
+[
+4.1,
+"Manohargarh Fort",
+"cliff"
+],
+[
+4.4,
+"Vasoli",
+"place"
+]
+]
+]
+},
+{
+"n": "Kalanandigad",
+"slug": "kalanandigad",
+"fail": [
+"no match: Kalanandigad"
+],
+"near": [
+[
+[
+0.8,
+"Parle",
+"place"
+],
+[
+1.7,
+"Kalasgade",
+"place"
+],
+[
+1.8,
+"Motanwadi",
+"place"
+],
+[
+2.3,
+"Raindewadi",
+"place"
+],
+[
+2.7,
+"Jelugade",
+"place"
+],
+[
+3.3,
+"Patane",
+"place"
+]
+]
+]
+},
+{
+"n": "Sindola Fort",
+"slug": "sindola-fort",
+"fail": [],
+"start": {
+"sc": 0.944,
+"sim": 1,
+"k": "place",
+"ll": [
+19.30189,
+73.82559
+],
+"label": "Madh",
+"off": 3.31,
+"ele": null
+},
+"stops": [
+{
+"sc": 1.025,
+"sim": 1,
+"k": "peak",
+"ll": [
+19.32187,
+73.80222
+],
+"label": "Sindola",
+"off": 1.84,
+"ele": null
+}
+],
+"pts": [
+[
+19.32026,
+73.81467
+],
+[
+19.32187,
+73.80222
+]
+],
+"s0": "Trailhead near Bagadwadi",
+"routed": "1/1",
+"km": 2.2,
+"exp": 2.5,
+"ratio": 0.88,
+"hi": 1014,
+"e": 0,
+"ele": null,
+"gain": 316,
+"loss": 27,
+"gaps": [
+0.0,
+0.04
+],
+"foot": 2.1,
+"road": 0,
+"gap": 0,
+"size": 72305
+},
+{
+"n": "Narayangad",
+"slug": "narayangad",
+"fail": [
+"no start: Khodad"
+],
+"start": null,
+"stops": [
+{
+"sc": 0.985,
+"sim": 1,
+"k": "fort",
+"ll": [
+19.1156,
+74.03338
+],
+"label": "Narayangad Fort",
+"off": 4.52,
+"ele": null
+}
+],
+"second": {
+"n": "Narayangad",
+"slug": "narayangad",
+"start": null,
+"stops": [
+{
+"sc": 0.985,
+"sim": 1,
+"k": "fort",
+"ll": [
+19.1156,
+74.03338
+],
+"label": "Narayangad Fort",
+"off": 4.52,
+"ele": null
+}
+],
+"fail": [
+"distance 0.4 vs 1.5 expected"
+],
+"roadhead": 1,
+"pts": [
+[
+19.11366,
+74.03336
+],
+[
+19.1156,
+74.03338
+]
+],
+"s0": "Trailhead",
+"routed": "1/1",
+"km": 0.4,
+"exp": 1.5,
+"ratio": 0.27,
+"hi": 784,
+"e": 0,
+"ele": null,
+"gain": 63,
+"loss": 0,
+"gaps": [
+0.0,
+0.01
+],
+"foot": 0.4,
+"road": 0,
+"gap": 0.0,
+"size": 37070
+}
+},
+{
+"n": "Kailasgad",
+"slug": "kailasgad",
+"start": null,
+"stops": [
+{
+"sc": 0.954,
+"sim": 1,
+"k": "fort",
+"ll": [
+18.51871,
+73.47907
+],
+"label": "Kailasgad Fort",
+"off": 6.35,
+"ele": null
+}
+],
+"fail": [],
+"roadhead": 1,
+"pts": [
+[
+18.52532,
+73.48683
+],
+[
+18.51871,
+73.47907
+]
+],
+"s0": "Trailhead",
+"routed": "1/1",
+"km": 1.4,
+"exp": 1.5,
+"ratio": 0.93,
+"hi": 998,
+"e": 0,
+"ele": null,
+"gain": 277,
+"loss": 0,
+"gaps": [
+0.0,
+0.05
+],
+"foot": 1.4,
+"road": 0,
+"gap": 0,
+"size": 78248
+},
+{
+"n": "Gambhirgad",
+"slug": "gambhirgad",
+"start": null,
+"stops": [
+{
+"sc": 1.027,
+"sim": 1,
+"k": "fort",
+"ll": [
+20.05432,
+73.04817
+],
+"label": "Gambhirgad",
+"off": 2.71,
+"ele": null
+}
+],
+"fail": [],
+"roadhead": 1,
+"pts": [
+[
+20.03885,
+73.04503
+],
+[
+20.05432,
+73.04817
+]
+],
+"s0": "Trailhead",
+"routed": "1/1",
+"km": 2.5,
+"exp": 3.5,
+"ratio": 0.71,
+"hi": 647,
+"e": 0,
+"ele": null,
+"gain": 447,
+"loss": 0,
+"gaps": [
+0.0,
+0.03
+],
+"foot": 2.4,
+"road": 0,
+"gap": 0,
+"size": 52690
+},
+{
+"n": "Segwah Fort",
+"slug": "segwah-fort",
+"start": null,
+"stops": [
+{
+"sc": 0.893,
+"sim": 0.96,
+"k": "fort",
+"ll": [
+20.00562,
+72.94798
+],
+"label": "Segvagad Fort",
+"off": 5.7,
+"ele": null
+}
+],
+"fail": [],
+"roadhead": 1,
+"pts": [
+[
+20.01286,
+72.93702
+],
+[
+20.00562,
+72.94798
+]
+],
+"s0": "Trailhead",
+"routed": "1/1",
+"km": 1.8,
+"exp": 2.0,
+"ratio": 0.9,
+"hi": 355,
+"e": 0,
+"ele": null,
+"gain": 234,
+"loss": 0,
+"gaps": [
+0.0,
+0.02
+],
+"foot": 1.7,
+"road": 0,
+"gap": 0,
+"size": 45522
+},
+{
+"n": "Kudlu Theertha Falls",
+"slug": "kudlu-theertha-falls",
+"fail": [
+"no start: Hebri"
+],
+"start": null,
+"stops": [
+{
+"sc": 0.995,
+"sim": 0.96,
+"k": "fall",
+"ll": [
+13.41039,
+75.12189
+],
+"label": "Kudluteertha Falls",
+"off": 1.29,
+"ele": null
+}
+],
+"second": {
+"n": "Kudlu Theertha Falls",
+"slug": "kudlu-theertha-falls",
+"start": null,
+"stops": [
+{
+"sc": 0.995,
+"sim": 0.96,
+"k": "fall",
+"ll": [
+13.41039,
+75.12189
+],
+"label": "Kudluteertha Falls",
+"off": 1.29,
+"ele": null
+}
+],
+"fail": [
+"no roadhead"
+]
+}
+},
+{
+"n": "Onake Abbi Falls",
+"slug": "onake-abbi-falls",
+"fail": [
+"no match: Onake Abbi Falls"
+],
+"near": [
+[
+[
+1.5,
+"Malanduru",
+"place"
+],
+[
+3.7,
+"Jogi Gundi",
+"attraction"
+],
+[
+5.0,
+"Agumbe",
+"place"
+],
+[
+5.2,
+"Agumbe Sunset Point",
+"viewpoint"
+],
+[
+6.1,
+"Narasimha Parvata",
+"peak"
+],
+[
+6.1,
+"Ganapathi Temple",
+"temple"
+]
+]
+]
+},
+{
+"n": "Rani Jhari Edge Point",
+"slug": "rani-jhari-edge-point",
+"start": {
+"sc": 0.949,
+"sim": 1,
+"k": "place",
+"ll": [
+13.15841,
+75.4464
+],
+"label": "Sunkasale",
+"off": 4.15,
+"ele": null
+},
+"stops": [
+{
+"sc": 1.02,
+"sim": 1,
+"k": "viewpoint",
+"ll": [
+13.14934,
+75.40924
+],
+"label": "Rani Jhari",
+"off": 2.48,
+"ele": null
+}
+],
+"fail": [],
+"roadhead": 1,
+"pts": [
+[
+13.14366,
+75.41025
+],
+[
+13.14934,
+75.40924
+]
+],
+"s0": "Trailhead near Bettagere",
+"routed": "1/1",
+"km": 1.0,
+"exp": 3.0,
+"ratio": 0.33,
+"hi": 1344,
+"e": 0,
+"ele": null,
+"gain": 131,
+"loss": 0,
+"gaps": [
+0.0,
+0.03
+],
+"foot": 0.9,
+"road": 0,
+"gap": 0,
+"size": 54591
+},
+{
+"n": "Deviramma Betta",
+"slug": "deviramma-betta",
+"fail": [],
+"start": {
+"sc": 0.992,
+"sim": 1,
+"k": "place",
+"ll": [
+13.41781,
+75.79012
+],
+"label": "Bindiga",
+"off": 1.94,
+"ele": null
+},
+"stops": [
+{
+"sc": 0.978,
+"sim": 0.96,
+"k": "temple",
+"ll": [
+13.42569,
+75.77411
+],
+"label": "Deviramma Betta Temple",
+"off": 2.68,
+"ele": null
+}
+],
+"pts": [
+[
+13.42842,
+75.78112
+],
+[
+13.42569,
+75.77411
+]
+],
+"s0": "Trailhead near Bindiga",
+"routed": "1/1",
+"km": 1.4,
+"exp": 3.0,
+"ratio": 0.47,
+"hi": 1759,
+"e": 0,
+"ele": null,
+"gain": 414,
+"loss": 15,
+"gaps": [
+0.0,
+0.01
+],
+"foot": 1.4,
+"road": 0,
+"gap": 0,
+"size": 51768
+},
+{
+"n": "Nishani Motte",
+"slug": "nishani-motte",
+"fail": [
+"no match: Nishani Motte"
+],
+"near": [
+[
+[
+0.8,
+"Chettimani",
+"place"
+],
+[
+2.1,
+"Thunthuru Eco camp",
+"camp_site"
+],
+[
+3.0,
+"Ayyangeri",
+"place"
+],
+[
+3.1,
+"Korangala",
+"place"
+],
+[
+3.1,
+"Sanna Pulikotu",
+"place"
+],
+[
+3.2,
+"Kopatti",
+"peak"
+]
+]
+]
+},
+{
+"n": "Kopatty Hill",
+"slug": "kopatty-hill",
+"fail": [
+"trail stops 0.83 km short"
+],
+"start": {
+"sc": 0.934,
+"sim": 1,
+"k": "place",
+"ll": [
+12.38573,
+75.52902
+],
+"label": "Bhagamandala",
+"off": 7.45,
+"ele": null
+},
+"stops": [
+{
+"sc": 0.952,
+"sim": 1,
+"k": "peak",
+"ll": [
+12.40473,
+75.59479
+],
+"label": "Kopatti",
+"off": 8.14,
+"ele": null
+}
+],
+"pts": [
+[
+12.38812,
+75.59223
+],
+[
+12.40473,
+75.59479
+]
+],
+"s0": "Trailhead near Chettimani",
+"routed": "1/1",
+"km": 2.4,
+"exp": 4.5,
+"ratio": 0.53,
+"hi": 1417,
+"e": 0,
+"ele": null,
+"gain": 366,
+"loss": 0,
+"gaps": [
+0.0,
+0.83
+],
+"foot": 1.6,
+"road": 0,
+"gap": 0,
+"size": 61686,
+"second": {
+"n": "Kopatty Hill",
+"slug": "kopatty-hill",
+"start": {
+"sc": 0.934,
+"sim": 1,
+"k": "place",
+"ll": [
+12.38573,
+75.52902
+],
+"label": "Bhagamandala",
+"off": 7.45,
+"ele": null
+},
+"stops": [
+{
+"sc": 0.952,
+"sim": 1,
+"k": "peak",
+"ll": [
+12.40473,
+75.59479
+],
+"label": "Kopatti",
+"off": 8.14,
+"ele": null
+}
+],
+"fail": [
+"trail stops 0.83 km short"
+],
+"roadhead": 1,
+"pts": [
+[
+12.38812,
+75.59223
+],
+[
+12.40473,
+75.59479
+]
+],
+"s0": "Trailhead near Chettimani",
+"routed": "1/1",
+"km": 2.4,
+"exp": 4.5,
+"ratio": 0.53,
+"hi": 1417,
+"e": 0,
+"ele": null,
+"gain": 366,
+"loss": 0,
+"gaps": [
+0.0,
+0.83
+],
+"foot": 1.6,
+"road": 0,
+"gap": 0,
+"size": 61686
+}
+},
+{
+"n": "Mandalpatti",
+"slug": "mandalpatti",
+"start": null,
+"stops": [
+{
+"sc": 1.031,
+"sim": 1,
+"k": "peak",
+"ll": [
+12.54605,
+75.70192
+],
+"label": "Mandalapatti",
+"off": 1.56,
+"ele": null
+}
+],
+"fail": [],
+"roadhead": 1,
+"pts": [
+[
+12.52079,
+75.72066
+],
+[
+12.54605,
+75.70192
+]
+],
+"s0": "Trailhead near Kaluru",
+"routed": "1/1",
+"km": 3.8,
+"exp": 5.0,
+"ratio": 0.76,
+"hi": 1287,
+"e": 0,
+"ele": null,
+"gain": 92,
+"loss": 40,
+"gaps": [
+0.0,
+0.43
+],
+"foot": 3.4,
+"road": 0,
+"gap": 0,
+"size": 75628
+},
+{
+"n": "Tilmati Beach",
+"slug": "tilmati-beach",
+"fail": [
+"no match: Tilmati Beach"
+],
+"near": [
+[
+[
+0.5,
+"Polem beach",
+"beach"
+],
+[
+0.7,
+"Dad Dev Temple",
+"temple"
+],
+[
+0.8,
+"Polem",
+"place"
+],
+[
+1.0,
+"Polem Hidden Beach",
+"beach"
+],
+[
+1.9,
+"Gabitawada",
+"place"
+],
+[
+2.7,
+"Majali",
+"place"
+]
+]
+]
+},
+{
+"n": "Pavagada Fort",
+"slug": "pavagada-fort",
+"fail": [],
+"start": {
+"sc": 1.032,
+"sim": 1,
+"k": "place",
+"ll": [
+14.09942,
+77.2804
+],
+"label": "Pavagada",
+"off": 0.89,
+"ele": null
+},
+"stops": [
+{
+"sc": 0.998,
+"sim": 0.96,
+"k": "peak",
+"ll": [
+14.10545,
+77.27505
+],
+"label": "Pavagada",
+"off": 0.61,
+"ele": "918"
+}
+],
+"pts": [
+[
+14.1005,
+77.27764
+],
+[
+14.10545,
+77.27505
+]
+],
+"s0": "Pavagada",
+"routed": "1/1",
+"km": 0.7,
+"exp": 1.5,
+"ratio": 0.47,
+"hi": 827,
+"e": 0,
+"ele": 918,
+"gain": 172,
+"loss": 0,
+"gaps": [
+0.0,
+0.52
+],
+"foot": 0.1,
+"road": 0.1,
+"gap": 0,
+"size": 45919
+},
+{
+"n": "Midigeshi Fort",
+"slug": "midigeshi-fort",
+"fail": [
+"trail stops 0.73 km short",
+"mostly road"
+],
+"start": {
+"sc": 1.014,
+"sim": 0.98,
+"k": "place",
+"ll": [
+13.83235,
+77.20063
+],
+"label": "Midigesi",
+"off": 0.78,
+"ele": null
+},
+"stops": [
+{
+"sc": 1.016,
+"sim": 1,
+"k": "fort",
+"ll": [
+13.83204,
+77.19342
+],
+"label": "Medigeshi Fort",
+"off": 1.13,
+"ele": null
+}
+],
+"pts": [
+[
+13.83235,
+77.20063
+],
+[
+13.83204,
+77.19342
+]
+],
+"s0": "Midigesi",
+"routed": "1/1",
+"km": 1.5,
+"exp": 2.0,
+"ratio": 0.75,
+"hi": 937,
+"e": 0,
+"ele": null,
+"gain": 212,
+"loss": 13,
+"gaps": [
+0.11,
+0.73
+],
+"foot": 0,
+"road": 0.7,
+"gap": 0,
+"size": 40268,
+"second": {
+"n": "Midigeshi Fort",
+"slug": "midigeshi-fort",
+"start": {
+"sc": 1.014,
+"sim": 0.98,
+"k": "place",
+"ll": [
+13.83235,
+77.20063
+],
+"label": "Midigesi",
+"off": 0.78,
+"ele": null
+},
+"stops": [
+{
+"sc": 1.016,
+"sim": 1,
+"k": "fort",
+"ll": [
+13.83204,
+77.19342
+],
+"label": "Medigeshi Fort",
+"off": 1.13,
+"ele": null
+}
+],
+"fail": [
+"trail stops 0.73 km short"
+],
+"roadhead": 1,
+"pts": [
+[
+13.83763,
+77.19694
+],
+[
+13.83204,
+77.19342
+]
+],
+"s0": "Trailhead near Midigesi",
+"routed": "1/1",
+"km": 0.7,
+"exp": 2.0,
+"ratio": 0.35,
+"hi": 937,
+"e": 0,
+"ele": null,
+"gain": 212,
+"loss": 0,
+"gaps": [
+0.0,
+0.73
+],
+"foot": 0,
+"road": 0,
+"gap": 0,
+"size": 40346
+}
+},
+{
+"n": "Avani Betta",
+"slug": "avani-betta",
+"start": {
+"sc": 1.028,
+"sim": 1,
+"k": "place",
+"ll": [
+13.10739,
+78.33004
+],
+"label": "Avani",
+"off": 1.12,
+"ele": null
+},
+"stops": [
+{
+"sc": 0.982,
+"sim": 1,
+"k": "peak",
+"ll": [
+13.10828,
+78.31973
+],
+"label": "Avani Betta",
+"off": 3.38,
+"ele": null
+}
+],
+"fail": [],
+"roadhead": 1,
+"pts": [
+[
+13.10415,
+78.32152
+],
+[
+13.10828,
+78.31973
+]
+],
+"s0": "Trailhead near Avani",
+"routed": "1/1",
+"km": 0.5,
+"exp": 1.5,
+"ratio": 0.33,
+"hi": 895,
+"e": 0,
+"ele": null,
+"gain": 61,
+"loss": 0,
+"gaps": [
+0.0,
+0.5
+],
+"foot": 0,
+"road": 0,
+"gap": 0,
+"size": 30819
+},
+{
+"n": "Mulbagal Hill Fort",
+"slug": "mulbagal-hill-fort",
+"fail": [
+"trail stops 0.73 km short",
+"mostly road"
+],
+"start": {
+"sc": 1.022,
+"sim": 1,
+"k": "place",
+"ll": [
+13.16605,
+78.39272
+],
+"label": "Mulabagilu",
+"off": 1.42,
+"ele": null
+},
+"stops": [
+{
+"sc": 0.992,
+"sim": 0.96,
+"k": "peak",
+"ll": [
+13.17013,
+78.38025
+],
+"label": "Mulbagal Betta",
+"off": 1.06,
+"ele": null
+}
+],
+"pts": [
+[
+13.16605,
+78.39272
+],
+[
+13.17013,
+78.38025
+]
+],
+"s0": "Mulabagilu",
+"routed": "1/1",
+"km": 1.9,
+"exp": 1.5,
+"ratio": 1.27,
+"hi": 991,
+"e": 0,
+"ele": null,
+"gain": 137,
+"loss": 0,
+"gaps": [
+0.04,
+0.73
+],
+"foot": 0,
+"road": 1.1,
+"gap": 0,
+"size": 49700,
+"second": {
+"n": "Mulbagal Hill Fort",
+"slug": "mulbagal-hill-fort",
+"start": {
+"sc": 1.022,
+"sim": 1,
+"k": "place",
+"ll": [
+13.16605,
+78.39272
+],
+"label": "Mulabagilu",
+"off": 1.42,
+"ele": null
+},
+"stops": [
+{
+"sc": 0.992,
+"sim": 0.96,
+"k": "peak",
+"ll": [
+13.17013,
+78.38025
+],
+"label": "Mulbagal Betta",
+"off": 1.06,
+"ele": null
+}
+],
+"fail": [
+"trail stops 0.73 km short"
+],
+"roadhead": 1,
+"pts": [
+[
+13.16468,
+78.38396
+],
+[
+13.17013,
+78.38025
+]
+],
+"s0": "Trailhead near Mulabagilu",
+"routed": "1/1",
+"km": 0.7,
+"exp": 1.5,
+"ratio": 0.47,
+"hi": 991,
+"e": 0,
+"ele": null,
+"gain": 140,
+"loss": 0,
+"gaps": [
+0.0,
+0.73
+],
+"foot": 0,
+"road": 0,
+"gap": 0,
+"size": 44218
+}
+},
+{
+"n": "Ambaji Durga",
+"slug": "ambaji-durga",
+"fail": [],
+"start": {
+"sc": 0.97,
+"sim": 1,
+"k": "place",
+"ll": [
+13.39866,
+78.05331
+],
+"label": "Chintamani",
+"off": 4.0,
+"ele": null
+},
+"stops": [
+{
+"sc": 1.034,
+"sim": 1,
+"k": "peak",
+"ll": [
+13.3934,
+78.01672
+],
+"label": "Ambaji Durga",
+"off": 1.61,
+"ele": null
+}
+],
+"pts": [
+[
+13.38883,
+78.02557
+],
+[
+13.3934,
+78.01672
+]
+],
+"s0": "Trailhead near Narayanahalli",
+"routed": "1/1",
+"km": 4.1,
+"exp": 2.5,
+"ratio": 1.64,
+"hi": 1314,
+"e": 0,
+"ele": null,
+"gain": 337,
+"loss": 15,
+"gaps": [
+0.0,
+0.03
+],
+"foot": 4.1,
+"road": 0,
+"gap": 0,
+"size": 68434
+},
+{
+"n": "Ballari Fort",
+"slug": "ballari-fort",
+"fail": [
+"not joined up on the map"
+],
+"start": {
+"sc": 1.031,
+"sim": 1,
+"k": "place",
+"ll": [
+15.14302,
+76.91733
+],
+"label": "Ballari",
+"off": 0.96,
+"ele": "485"
+},
+"stops": [
+{
+"sc": 0.975,
+"sim": 1,
+"k": "peak",
+"ll": [
+15.14931,
+76.91116
+],
+"label": "Ballari Gudda",
+"off": 0.73,
+"ele": "602"
+}
+],
+"pts": [
+[
+15.14302,
+76.91733
+],
+[
+15.14931,
+76.91116
+]
+],
+"s0": "Ballari",
+"routed": "0/1",
+"km": 1.0,
+"exp": 1.5,
+"ratio": 0.67,
+"hi": 540,
+"e": 0,
+"ele": 602,
+"gain": 75,
+"loss": 0,
+"gaps": [
+0.1,
+0.13
+],
+"foot": 0,
+"road": 0,
+"gap": 0,
+"size": 86556,
+"second": {
+"n": "Ballari Fort",
+"slug": "ballari-fort",
+"start": {
+"sc": 1.031,
+"sim": 1,
+"k": "place",
+"ll": [
+15.14302,
+76.91733
+],
+"label": "Ballari",
+"off": 0.96,
+"ele": "485"
+},
+"stops": [
+{
+"sc": 0.975,
+"sim": 1,
+"k": "peak",
+"ll": [
+15.14931,
+76.91116
+],
+"label": "Ballari Gudda",
+"off": 0.73,
+"ele": "602"
+}
+],
+"fail": [
+"no roadhead"
+]
+}
+},
+{
+"n": "Koppal Fort",
+"slug": "koppal-fort",
+"fail": [
+"mostly road"
+],
+"start": {
+"sc": 1.027,
+"sim": 1,
+"k": "place",
+"ll": [
+15.34841,
+76.15474
+],
+"label": "Koppala",
+"off": 1.16,
+"ele": null
+},
+"stops": [
+{
+"sc": 1.038,
+"sim": 1,
+"k": "fort",
+"ll": [
+15.3398,
+76.14872
+],
+"label": "Koppal Fort",
+"off": 0.67,
+"ele": null
+}
+],
+"pts": [
+[
+15.34841,
+76.15474
+],
+[
+15.3398,
+76.14872
+]
+],
+"s0": "Koppala",
+"routed": "1/1",
+"km": 1.7,
+"exp": 1.5,
+"ratio": 1.13,
+"hi": 582,
+"e": 0,
+"ele": null,
+"gain": 43,
+"loss": 0,
+"gaps": [
+0.04,
+0.21
+],
+"foot": 0,
+"road": 1.4,
+"gap": 0,
+"size": 57503,
+"second": {
+"n": "Koppal Fort",
+"slug": "koppal-fort",
+"start": {
+"sc": 1.027,
+"sim": 1,
+"k": "place",
+"ll": [
+15.34841,
+76.15474
+],
+"label": "Koppala",
+"off": 1.16,
+"ele": null
+},
+"stops": [
+{
+"sc": 1.038,
+"sim": 1,
+"k": "fort",
+"ll": [
+15.3398,
+76.14872
+],
+"label": "Koppal Fort",
+"off": 0.67,
+"ele": null
+}
+],
+"fail": [
+"distance 0.2 vs 1.5 expected"
+],
+"roadhead": 1,
+"pts": [
+[
+15.34134,
+76.14992
+],
+[
+15.3398,
+76.14872
+]
+],
+"s0": "Trailhead near Koppala",
+"routed": "1/1",
+"km": 0.2,
+"exp": 1.5,
+"ratio": 0.13,
+"hi": 584,
+"e": 0,
+"ele": null,
+"gain": 0,
+"loss": 0,
+"gaps": [
+0.0,
+0.21
+],
+"foot": 0,
+"road": 0,
+"gap": 0,
+"size": 43746
+}
+},
+{
+"n": "Uchangidurga",
+"slug": "uchangidurga",
+"fail": [
+"mostly road"
+],
+"start": {
+"sc": 1.02,
+"sim": 1,
+"k": "place",
+"ll": [
+14.56055,
+76.05329
+],
+"label": "Uchchangidurga",
+"off": 0.51,
+"ele": null
+},
+"stops": [
+{
+"sc": 0.958,
+"sim": 1,
+"k": "fort",
+"ll": [
+14.56074,
+76.04854
+],
+"label": "Uchchangidurga",
+"off": 1.04,
+"ele": null
+}
+],
+"pts": [
+[
+14.56055,
+76.05329
+],
+[
+14.56074,
+76.04854
+]
+],
+"s0": "Uchchangidurga",
+"routed": "1/1",
+"km": 1.2,
+"exp": 1.5,
+"ratio": 0.8,
+"hi": 733,
+"e": 0,
+"ele": null,
+"gain": 58,
+"loss": 0,
+"gaps": [
+0.13,
+0.36
+],
+"foot": 0,
+"road": 0.7,
+"gap": 0,
+"size": 33966,
+"second": {
+"n": "Uchangidurga",
+"slug": "uchangidurga",
+"start": {
+"sc": 1.02,
+"sim": 1,
+"k": "place",
+"ll": [
+14.56055,
+76.05329
+],
+"label": "Uchchangidurga",
+"off": 0.51,
+"ele": null
+},
+"stops": [
+{
+"sc": 0.958,
+"sim": 1,
+"k": "fort",
+"ll": [
+14.56074,
+76.04854
+],
+"label": "Uchchangidurga",
+"off": 1.04,
+"ele": null
+}
+],
+"fail": [
+"distance 0.4 vs 1.5 expected"
+],
+"roadhead": 1,
+"pts": [
+[
+14.56102,
+76.05188
+],
+[
+14.56074,
+76.04854
+]
+],
+"s0": "Uchchangidurga",
+"routed": "1/1",
+"km": 0.4,
+"exp": 1.5,
+"ratio": 0.27,
+"hi": 733,
+"e": 0,
+"ele": null,
+"gain": 16,
+"loss": 0,
+"gaps": [
+0.0,
+0.36
+],
+"foot": 0,
+"road": 0,
+"gap": 0,
+"size": 33341
+}
+},
+{
+"n": "Rangaswamy Peak",
+"slug": "rangaswamy-peak",
+"start": null,
+"stops": [
+{
+"sc": 1.03,
+"sim": 1,
+"k": "temple",
+"ll": [
+11.46014,
+76.9885
+],
+"label": "Rangaswamy Peak",
+"off": 2.34,
+"ele": null
+}
+],
+"fail": [],
+"roadhead": 1,
+"pts": [
+[
+11.45866,
+76.97874
+],
+[
+11.46014,
+76.9885
+]
+],
+"s0": "Trailhead near Paambarai",
+"routed": "1/1",
+"km": 1.5,
+"exp": 3.5,
+"ratio": 0.43,
+"hi": 1760,
+"e": 1785,
+"ele": null,
+"gain": 200,
+"loss": 0,
+"gaps": [
+0.0,
+0.02
+],
+"foot": 1.5,
+"road": 0,
+"gap": 0,
+"size": 52737
+},
+{
+"n": "Kanjamalai",
+"slug": "kanjamalai",
+"fail": [
+"trail stops 1.58 km short"
+],
+"start": {
+"sc": 0.804,
+"sim": 0.89,
+"k": "place",
+"ll": [
+11.60488,
+78.007
+],
+"label": "Elampillai",
+"off": 5.72,
+"ele": null
+},
+"stops": [
+{
+"sc": 1.024,
+"sim": 0.98,
+"k": "peak",
+"ll": [
+11.6168,
+78.05811
+],
+"label": "Kanja Malai",
+"off": 0.41,
+"ele": null
+}
+],
+"pts": [
+[
+11.59741,
+78.0623
+],
+[
+11.6168,
+78.05811
+]
+],
+"s0": "Trailhead near Veerapandi",
+"routed": "1/1",
+"km": 2.5,
+"exp": 4.0,
+"ratio": 0.62,
+"hi": 892,
+"e": 0,
+"ele": null,
+"gain": 607,
+"loss": 0,
+"gaps": [
+0.0,
+1.58
+],
+"foot": 0.9,
+"road": 0,
+"gap": 0,
+"size": 44657,
+"second": {
+"n": "Kanjamalai",
+"slug": "kanjamalai",
+"start": {
+"sc": 0.804,
+"sim": 0.89,
+"k": "place",
+"ll": [
+11.60488,
+78.007
+],
+"label": "Elampillai",
+"off": 5.72,
+"ele": null
+},
+"stops": [
+{
+"sc": 1.024,
+"sim": 0.98,
+"k": "peak",
+"ll": [
+11.6168,
+78.05811
+],
+"label": "Kanja Malai",
+"off": 0.41,
+"ele": null
+}
+],
+"fail": [
+"no roadhead"
+]
+}
+},
+{
+"n": "Sankagiri Fort",
+"slug": "sankagiri-fort",
+"fail": [
+"distance 0.2 vs 2.5 expected"
+],
+"start": {
+"sc": 1.034,
+"sim": 1,
+"k": "place",
+"ll": [
+11.47609,
+77.8704
+],
+"label": "Sankagiri",
+"off": 0.79,
+"ele": null
+},
+"stops": [
+{
+"sc": 1.036,
+"sim": 1,
+"k": "fort",
+"ll": [
+11.47923,
+77.86394
+],
+"label": "Sankagiri Fort",
+"off": 0.81,
+"ele": null
+}
+],
+"pts": [
+[
+11.47865,
+77.86516
+],
+[
+11.47923,
+77.86394
+]
+],
+"s0": "Trailhead near Sankagiri",
+"routed": "1/1",
+"km": 0.2,
+"exp": 2.5,
+"ratio": 0.08,
+"hi": 351,
+"e": 0,
+"ele": null,
+"gain": 0,
+"loss": 0,
+"gaps": [
+0.0,
+0.02
+],
+"foot": 0.1,
+"road": 0,
+"gap": 0,
+"size": 47976,
+"second": {
+"n": "Sankagiri Fort",
+"slug": "sankagiri-fort",
+"start": {
+"sc": 1.034,
+"sim": 1,
+"k": "place",
+"ll": [
+11.47609,
+77.8704
+],
+"label": "Sankagiri",
+"off": 0.79,
+"ele": null
+},
+"stops": [
+{
+"sc": 1.036,
+"sim": 1,
+"k": "fort",
+"ll": [
+11.47923,
+77.86394
+],
+"label": "Sankagiri Fort",
+"off": 0.81,
+"ele": null
+}
+],
+"fail": [
+"distance 0.2 vs 2.5 expected"
+],
+"roadhead": 1,
+"pts": [
+[
+11.47865,
+77.86516
+],
+[
+11.47923,
+77.86394
+]
+],
+"s0": "Trailhead near Sankagiri",
+"routed": "1/1",
+"km": 0.2,
+"exp": 2.5,
+"ratio": 0.08,
+"hi": 351,
+"e": 0,
+"ele": null,
+"gain": 0,
+"loss": 0,
+"gaps": [
+0.0,
+0.02
+],
+"foot": 0.1,
+"road": 0,
+"gap": 0,
+"size": 47976
+}
+},
+{
+"n": "Dindigul Fort",
+"slug": "dindigul-fort",
+"fail": [],
+"start": {
+"sc": 1.032,
+"sim": 1,
+"k": "place",
+"ll": [
+10.36565,
+77.96933
+],
+"label": "Dindigul",
+"off": 0.89,
+"ele": null
+},
+"stops": [
+{
+"sc": 1.028,
+"sim": 1,
+"k": "fort",
+"ll": [
+10.36068,
+77.96291
+],
+"label": "Dindigul Rock Fort",
+"off": 0.08,
+"ele": null
+}
+],
+"pts": [
+[
+10.36276,
+77.96591
+],
+[
+10.36068,
+77.96291
+]
+],
+"s0": "Dindigul",
+"routed": "1/1",
+"km": 0.5,
+"exp": 1.0,
+"ratio": 0.5,
+"hi": 348,
+"e": 0,
+"ele": null,
+"gain": 68,
+"loss": 0,
+"gaps": [
+0.0,
+0.02
+],
+"foot": 0.4,
+"road": 0.0,
+"gap": 0,
+"size": 77804
+},
+{
+"n": "Tiruchengode Hill Temple",
+"slug": "tiruchengode-hill-temple",
+"fail": [],
+"start": {
+"sc": 1.035,
+"sim": 1,
+"k": "place",
+"ll": [
+11.37866,
+77.89492
+],
+"label": "Tiruchengodu",
+"off": 0.74,
+"ele": null
+},
+"stops": [
+{
+"sc": 1.019,
+"sim": 1,
+"k": "historic",
+"ll": [
+11.37272,
+77.89802
+],
+"label": "Arthanareeswarar Temple",
+"off": 1.54,
+"ele": null
+}
+],
+"pts": [
+[
+11.37812,
+77.89851
+],
+[
+11.37272,
+77.89802
+]
+],
+"s0": "Tiruchengodu",
+"routed": "1/1",
+"km": 0.8,
+"exp": 1.5,
+"ratio": 0.53,
+"hi": 444,
+"e": 0,
+"ele": null,
+"gain": 179,
+"loss": 0,
+"gaps": [
+0.0,
+0.03
+],
+"foot": 0.8,
+"road": 0,
+"gap": 0,
+"size": 64601
+},
+{
+"n": "Sholinghur Narasimha Hill",
+"slug": "sholinghur-narasimha-hill",
+"fail": [],
+"start": {
+"sc": 0.99,
+"sim": 1,
+"k": "place",
+"ll": [
+13.11519,
+79.42311
+],
+"label": "Sholinghur",
+"off": 2.99,
+"ele": null
+},
+"stops": [
+{
+"sc": 0.999,
+"sim": 0.96,
+"k": "temple",
+"ll": [
+13.0887,
+79.41819
+],
+"label": "Yoga Narasimha Swamy",
+"off": 0.73,
+"ele": null
+}
+],
+"pts": [
+[
+13.09395,
+79.42392
+],
+[
+13.0887,
+79.41819
+]
+],
+"s0": "Trailhead near Sholinghur",
+"routed": "1/1",
+"km": 1.1,
+"exp": 1.5,
+"ratio": 0.73,
+"hi": 383,
+"e": 0,
+"ele": null,
+"gain": 185,
+"loss": 0,
+"gaps": [
+0.0,
+0.03
+],
+"foot": 1.1,
+"road": 0,
+"gap": 0,
+"size": 47304
+},
+{
+"n": "Shenbaga Falls, Courtallam",
+"slug": "shenbaga-falls-courtallam",
+"fail": [
+"no match: Shenbagadevi Falls"
+],
+"near": [
+[
+[
+1.1,
+"Main Falls",
+"attraction"
+],
+[
+1.1,
+"Courtallam Falls",
+"fall"
+],
+[
+1.2,
+"Sitraruvi (Small Falls)",
+"attraction"
+],
+[
+1.3,
+"Arulmigu Thirukuttralanathar Swamy Temple",
+"temple"
+],
+[
+1.3,
+"Jamia Masjid and Islamic Center",
+"temple"
+],
+[
+1.3,
+"Mooligai Vanam (Herbal Forest)",
+"attraction"
+]
+]
+]
+},
+{
+"n": "Thirumalai Nambi Trail",
+"slug": "thirumalai-nambi-trail",
+"fail": [],
+"start": {
+"sc": 0.964,
+"sim": 1,
+"k": "place",
+"ll": [
+8.43628,
+77.56568
+],
+"label": "Thirukkurungudi",
+"off": 7.38,
+"ele": null
+},
+"stops": [
+{
+"sc": 0.868,
+"sim": 0.91,
+"k": "temple",
+"ll": [
+8.43281,
+77.49864
+],
+"label": "Malaimel Nambi Temple",
+"off": 3.73,
+"ele": null
+}
+],
+"pts": [
+[
+8.43628,
+77.56568
+],
+[
+8.43281,
+77.49864
+]
+],
+"s0": "Thirukkurungudi",
+"routed": "1/1",
+"km": 8.2,
+"exp": 7.0,
+"ratio": 1.17,
+"hi": 354,
+"e": 0,
+"ele": null,
+"gain": 232,
+"loss": 0,
+"gaps": [
+0.02,
+0.02
+],
+"foot": 3.4,
+"road": 4.8,
+"gap": 0,
+"size": 84354
+},
+{
+"n": "Samanar Hills",
+"slug": "samanar-hills",
+"fail": [
+"distance 3.0 vs 1.5 expected",
+"mostly road"
+],
+"start": {
+"sc": 1.001,
+"sim": 0.98,
+"k": "place",
+"ll": [
+9.9113,
+78.04256
+],
+"label": "Kilakuyilkudi",
+"off": 1.47,
+"ele": null
+},
+"stops": [
+{
+"sc": 1.045,
+"sim": 1,
+"k": "attraction",
+"ll": [
+9.92428,
+78.04524
+],
+"label": "Samanar Hills",
+"off": 0.25,
+"ele": null
+}
+],
+"pts": [
+[
+9.9113,
+78.04256
+],
+[
+9.92428,
+78.04524
+]
+],
+"s0": "Kilakuyilkudi",
+"routed": "1/1",
+"km": 3.0,
+"exp": 1.5,
+"ratio": 2.0,
+"hi": 170,
+"e": 0,
+"ele": null,
+"gain": 14,
+"loss": 0,
+"gaps": [
+0.06,
+0.23
+],
+"foot": 0,
+"road": 2.7,
+"gap": 0,
+"size": 75133,
+"second": {
+"n": "Samanar Hills",
+"slug": "samanar-hills",
+"start": {
+"sc": 1.001,
+"sim": 0.98,
+"k": "place",
+"ll": [
+9.9113,
+78.04256
+],
+"label": "Kilakuyilkudi",
+"off": 1.47,
+"ele": null
+},
+"stops": [
+{
+"sc": 1.045,
+"sim": 1,
+"k": "attraction",
+"ll": [
+9.92428,
+78.04524
+],
+"label": "Samanar Hills",
+"off": 0.25,
+"ele": null
+}
+],
+"fail": [
+"distance 0.2 vs 1.5 expected"
+],
+"roadhead": 1,
+"pts": [
+[
+9.92613,
+78.04616
+],
+[
+9.92428,
+78.04524
+]
+],
+"s0": "Trailhead near Nagamalai Pudukkottai",
+"routed": "1/1",
+"km": 0.2,
+"exp": 1.5,
+"ratio": 0.13,
+"hi": 170,
+"e": 0,
+"ele": null,
+"gain": 0,
+"loss": 0,
+"gaps": [
+0.0,
+0.23
+],
+"foot": 0,
+"road": 0,
+"gap": 0,
+"size": 60026
+}
+},
+{
+"n": "Chitharal Jain Monuments",
+"slug": "chitharal-jain-monuments",
+"fail": [],
+"start": {
+"sc": 1.029,
+"sim": 1,
+"k": "place",
+"ll": [
+8.34031,
+77.24369
+],
+"label": "Chitharal",
+"off": 1.04,
+"ele": null
+},
+"stops": [
+{
+"sc": 0.932,
+"sim": 0.92,
+"k": "historic",
+"ll": [
+8.33246,
+77.23856
+],
+"label": "Chitharal Jain Temple",
+"off": 0.08,
+"ele": null
+}
+],
+"pts": [
+[
+8.32936,
+77.2423
+],
+[
+8.33246,
+77.23856
+]
+],
+"s0": "Trailhead near Thikurichi",
+"routed": "1/1",
+"km": 0.6,
+"exp": 1.0,
+"ratio": 0.6,
+"hi": 120,
+"e": 0,
+"ele": null,
+"gain": 70,
+"loss": 0,
+"gaps": [
+0.0,
+0.03
+],
+"foot": 0.6,
+"road": 0,
+"gap": 0,
+"size": 53422
+},
+{
+"n": "Sabarimala via Pulmedu",
+"slug": "sabarimala-via-pulmedu",
+"fail": [],
+"start": {
+"sc": 1.019,
+"sim": 1,
+"k": "place",
+"ll": [
+9.5121,
+77.08661
+],
+"label": "Sathram",
+"off": 4.35,
+"ele": null
+},
+"stops": [
+{
+"sc": 0.833,
+"sim": 0.93,
+"k": "place",
+"ll": [
+9.47376,
+77.09438
+],
+"label": "Pullumedu",
+"off": 4.05,
+"ele": null
+},
+{
+"sc": 0.955,
+"sim": 1,
+"k": "place",
+"ll": [
+9.43663,
+77.08043
+],
+"label": "Sabarimala",
+"off": 0.26,
+"ele": null
+}
+],
+"pts": [
+[
+9.5121,
+77.08661
+],
+[
+9.47376,
+77.09438
+],
+[
+9.43663,
+77.08043
+]
+],
+"s0": "Sathram",
+"routed": "2/2",
+"km": 11.1,
+"exp": 13.0,
+"ratio": 0.85,
+"hi": 1211,
+"e": 1200,
+"ele": null,
+"gain": 403,
+"loss": 741,
+"gaps": [
+0.02,
+0.05,
+0.05,
+0.03
+],
+"foot": 10.8,
+"road": 0.2,
+"gap": 0,
+"size": 202093
+},
+{
+"n": "Sabarimala by the Karimala Path",
+"slug": "sabarimala-by-the-karimala-path",
+"fail": [
+"height 557 vs 750"
+],
+"skipped": [
+"Karimala"
+],
+"start": {
+"sc": 0.946,
+"sim": 0.98,
+"k": "place",
+"ll": [
+9.48137,
+76.84489
+],
+"label": "Erumely",
+"off": 25.49,
+"ele": null
+},
+"stops": [
+{
+"sc": 0.954,
+"sim": 1,
+"k": "place",
+"ll": [
+9.4161,
+77.06765
+],
+"label": "Pamba",
+"off": 0.29,
+"ele": null
+}
+],
+"pts": [
+[
+9.47534,
+76.86678
+],
+[
+9.41731,
+77.05064
+]
+],
+"s0": "Trailhead near Travancore Rubber's Erumely Estate",
+"routed": "1/1",
+"km": 26.7,
+"exp": 32.0,
+"ratio": 0.83,
+"hi": 557,
+"e": 750,
+"ele": null,
+"gain": 1013,
+"loss": 913,
+"gaps": [
+0.0,
+0.0
+],
+"foot": 16.7,
+"road": 10.0,
+"gap": 0,
+"size": 294406
+},
+{
+"n": "Kottathalachimala",
+"slug": "kottathalachimala",
+"fail": [
+"no start: Cherupuzha"
+],
+"start": null,
+"stops": [
+{
+"sc": 0.891,
+"sim": 1,
+"k": "place",
+"ll": [
+12.27193,
+75.42884
+],
+"label": "Kottathalachi",
+"off": 0.91,
+"ele": null
+}
+],
+"second": {
+"n": "Kottathalachimala",
+"slug": "kottathalachimala",
+"start": null,
+"stops": [
+{
+"sc": 0.891,
+"sim": 1,
+"k": "place",
+"ll": [
+12.27193,
+75.42884
+],
+"label": "Kottathalachi",
+"off": 0.91,
+"ele": null
+}
+],
+"fail": [
+"road goes to the top"
+],
+"roadhead": 1
+}
+},
+{
+"n": "Posadi Gumpe",
+"slug": "posadi-gumpe",
+"fail": [
+"no match: Posadi Gumpe"
+],
+"near": [
+[
+[
+2.3,
+"Mangaladka",
+"place"
+],
+[
+2.6,
+"Pond at Pakkimoole",
+"lake"
+],
+[
+2.7,
+"Kandalayam",
+"place"
+],
+[
+2.9,
+"Challankayam",
+"place"
+],
+[
+3.0,
+"Permude",
+"place"
+],
+[
+3.2,
+"Kudalmarkala",
+"place"
+]
+]
+]
+},
+{
+"n": "Neelimala Viewpoint",
+"slug": "neelimala-viewpoint",
+"fail": [
+"distance 4.5 vs 2.0 expected",
+"mostly road"
+],
+"start": {
+"sc": 1.001,
+"sim": 1,
+"k": "place",
+"ll": [
+11.55483,
+76.2227
+],
+"label": "Vaduvanchal",
+"off": 2.44,
+"ele": null
+},
+"stops": [
+{
+"sc": 1.003,
+"sim": 1,
+"k": "viewpoint",
+"ll": [
+11.53349,
+76.2279
+],
+"label": "Neelimala viewpoint",
+"off": 2.0,
+"ele": null
+}
+],
+"pts": [
+[
+11.55483,
+76.2227
+],
+[
+11.53349,
+76.2279
+]
+],
+"s0": "Vaduvanchal",
+"routed": "1/1",
+"km": 4.5,
+"exp": 2.0,
+"ratio": 2.25,
+"hi": 983,
+"e": 0,
+"ele": null,
+"gain": 102,
+"loss": 26,
+"gaps": [
+0.03,
+0.02
+],
+"foot": 0,
+"road": 4.4,
+"gap": 0,
+"size": 95703,
+"second": {
+"n": "Neelimala Viewpoint",
+"slug": "neelimala-viewpoint",
+"start": {
+"sc": 1.001,
+"sim": 1,
+"k": "place",
+"ll": [
+11.55483,
+76.2227
+],
+"label": "Vaduvanchal",
+"off": 2.44,
+"ele": null
+},
+"stops": [
+{
+"sc": 1.003,
+"sim": 1,
+"k": "viewpoint",
+"ll": [
+11.53349,
+76.2279
+],
+"label": "Neelimala viewpoint",
+"off": 2.0,
+"ele": null
+}
+],
+"fail": [
+"road goes to the top"
+],
+"roadhead": 1
+}
+},
+{
+"n": "Chandragiri Fort",
+"slug": "chandragiri-fort",
+"fail": [],
+"start": {
+"sc": 1.025,
+"sim": 1,
+"k": "place",
+"ll": [
+13.58425,
+79.31667
+],
+"label": "Chandragiri",
+"off": 1.24,
+"ele": null
+},
+"stops": [
+{
+"sc": 1.04,
+"sim": 1,
+"k": "fort",
+"ll": [
+13.58303,
+79.30528
+],
+"label": "Chandragiri Fort",
+"off": 0.51,
+"ele": null
+}
+],
+"pts": [
+[
+13.58304,
+79.31282
+],
+[
+13.58303,
+79.30528
+]
+],
+"s0": "Chandragiri",
+"routed": "1/1",
+"km": 1.7,
+"exp": 2.0,
+"ratio": 0.85,
+"hi": 216,
+"e": 0,
+"ele": null,
+"gain": 0,
+"loss": 0,
+"gaps": [
+0.0,
+0.1
+],
+"foot": 1.5,
+"road": 0.1,
+"gap": 0,
+"size": 63578
+},
+{
+"n": "Mangalagiri Hill",
+"slug": "mangalagiri-hill",
+"fail": [],
+"start": {
+"sc": 1.028,
+"sim": 1,
+"k": "place",
+"ll": [
+16.43182,
+80.56881
+],
+"label": "Mangalagiri",
+"off": 1.1,
+"ele": null
+},
+"stops": [
+{
+"sc": 0.964,
+"sim": 1,
+"k": "peak",
+"ll": [
+16.43975,
+80.57492
+],
+"label": "MANGALAGIRI HILL",
+"off": 1.31,
+"ele": null
+}
+],
+"pts": [
+[
+16.43687,
+80.57152
+],
+[
+16.43975,
+80.57492
+]
+],
+"s0": "Trailhead",
+"routed": "1/1",
+"km": 0.7,
+"exp": 1.5,
+"ratio": 0.47,
+"hi": 229,
+"e": 0,
+"ele": null,
+"gain": 125,
+"loss": 0,
+"gaps": [
+0.0,
+0.25
+],
+"foot": 0.4,
+"road": 0,
+"gap": 0,
+"size": 79655
+},
+{
+"n": "Gooty Fort",
+"slug": "gooty-fort",
+"fail": [
+"mostly road"
+],
+"start": {
+"sc": 1.012,
+"sim": 1,
+"k": "place",
+"ll": [
+15.12279,
+77.63601
+],
+"label": "Gooty",
+"off": 1.88,
+"ele": null
+},
+"stops": [
+{
+"sc": 1.046,
+"sim": 1,
+"k": "fort",
+"ll": [
+15.11342,
+77.65062
+],
+"label": "Gooty Fort",
+"off": 0.19,
+"ele": null
+}
+],
+"pts": [
+[
+15.12279,
+77.63601
+],
+[
+15.11342,
+77.65062
+]
+],
+"s0": "Gooty",
+"routed": "1/1",
+"km": 3.5,
+"exp": 2.0,
+"ratio": 1.75,
+"hi": 521,
+"e": 0,
+"ele": null,
+"gain": 151,
+"loss": 0,
+"gaps": [
+0.02,
+0.53
+],
+"foot": 0,
+"road": 2.9,
+"gap": 0,
+"size": 56979,
+"second": {
+"n": "Gooty Fort",
+"slug": "gooty-fort",
+"start": {
+"sc": 1.012,
+"sim": 1,
+"k": "place",
+"ll": [
+15.12279,
+77.63601
+],
+"label": "Gooty",
+"off": 1.88,
+"ele": null
+},
+"stops": [
+{
+"sc": 1.046,
+"sim": 1,
+"k": "fort",
+"ll": [
+15.11342,
+77.65062
+],
+"label": "Gooty Fort",
+"off": 0.19,
+"ele": null
+}
+],
+"fail": [
+"distance 0.5 vs 2.0 expected"
+],
+"roadhead": 1,
+"pts": [
+[
+15.1102,
+77.64695
+],
+[
+15.11342,
+77.65062
+]
+],
+"s0": "Trailhead near Kothapeta",
+"routed": "1/1",
+"km": 0.5,
+"exp": 2.0,
+"ratio": 0.25,
+"hi": 521,
+"e": 0,
+"ele": null,
+"gain": 128,
+"loss": 0,
+"gaps": [
+0.0,
+0.53
+],
+"foot": 0,
+"road": 0,
+"gap": 0,
+"size": 43742
+}
+},
+{
+"n": "Adoni Fort",
+"slug": "adoni-fort",
+"fail": [
+"no match: Adoni Fort"
+],
+"near": [
+[
+[
+0.6,
+"T.G.L.K.Nagar",
+"place"
+],
+[
+0.6,
+"YMK Nagar",
+"place"
+],
+[
+0.7,
+"Hanuman Nagar",
+"place"
+],
+[
+0.8,
+"DC Nagar",
+"place"
+],
+[
+1.0,
+"Marati street",
+"place"
+],
+[
+1.0,
+"Old Town",
+"place"
+]
+]
+]
+},
+{
+"n": "Rayadurgam Fort",
+"slug": "rayadurgam-fort",
+"fail": [
+"no match: Rayadurg Fort"
+],
+"near": [
+[
+[
+0.1,
+"Ganapathi Temple",
+"temple"
+],
+[
+0.2,
+"Kothigutta",
+"place"
+],
+[
+0.6,
+"Chandrababu Naidu Colony",
+"place"
+],
+[
+0.6,
+"J.R.S Colony",
+"place"
+],
+[
+0.7,
+"Sai Baba Temple",
+"temple"
+],
+[
+0.7,
+"BAM  BAM  Swamy  temple",
+"temple"
+]
+]
+]
+},
+{
+"n": "Vanjangi Hills",
+"slug": "vanjangi-hills",
+"fail": [
+"no match: Vanjangi Hills"
+],
+"near": [
+[
+[
+0.2,
+"Vanugupalle",
+"place"
+],
+[
+0.5,
+"Tamarapalle",
+"place"
+],
+[
+1.3,
+"Birangisala",
+"place"
+],
+[
+1.3,
+"Cheedipalem Rf",
+"place"
+],
+[
+1.4,
+"Lamguda",
+"place"
+],
+[
+1.4,
+"Karakaputtu",
+"place"
+]
+]
+]
+},
+{
+"n": "Simhachalam Hill Path",
+"slug": "simhachalam-hill-path",
+"fail": [],
+"start": {
+"sc": 1.005,
+"sim": 1,
+"k": "place",
+"ll": [
+17.74745,
+83.25929
+],
+"label": "Madhavadhara",
+"off": 2.3,
+"ele": null
+},
+"stops": [
+{
+"sc": 1.048,
+"sim": 1,
+"k": "temple",
+"ll": [
+17.76641,
+83.2506
+],
+"label": "Sri Varaha Lakshmi Narasimha temple",
+"off": 0.08,
+"ele": null
+}
+],
+"pts": [
+[
+17.75605,
+83.25634
+],
+[
+17.76641,
+83.2506
+]
+],
+"s0": "Trailhead near Simhachalam Hill",
+"routed": "1/1",
+"km": 2.7,
+"exp": 3.0,
+"ratio": 0.9,
+"hi": 388,
+"e": 0,
+"ele": null,
+"gain": 273,
+"loss": 83,
+"gaps": [
+0.0,
+0.07
+],
+"foot": 1.6,
+"road": 0.7,
+"gap": 0.3,
+"size": 89387
+},
+{
+"n": "Ramagiri Fort",
+"slug": "ramagiri-fort",
+"fail": [
+"no match: Ramagiri Fort"
+],
+"near": [
+[
+[
+4.0,
+"Lonka Kesaram",
+"place"
+],
+[
+4.1,
+"Begumpet",
+"place"
+],
+[
+4.6,
+"Sukravarampeta",
+"place"
+],
+[
+4.6,
+"Nawabpet",
+"place"
+],
+[
+4.8,
+"Kalvacherla",
+"place"
+],
+[
+4.9,
+"Ratnapur",
+"place"
+]
+]
+]
+},
+{
+"n": "Elgandal Fort",
+"slug": "elgandal-fort",
+"fail": [
+"mostly road"
+],
+"start": {
+"sc": 1.034,
+"sim": 1,
+"k": "place",
+"ll": [
+18.42792,
+79.04098
+],
+"label": "Elgandal",
+"off": 0.82,
+"ele": null
+},
+"stops": [
+{
+"sc": 1.032,
+"sim": 1,
+"k": "fort",
+"ll": [
+18.42052,
+79.04152
+],
+"label": "Elgandal Fort",
+"off": 1.07,
+"ele": null
+}
+],
+"pts": [
+[
+18.42792,
+79.04098
+],
+[
+18.42052,
+79.04152
+]
+],
+"s0": "Elgandal",
+"routed": "1/1",
+"km": 1.1,
+"exp": 1.0,
+"ratio": 1.1,
+"hi": 297,
+"e": 0,
+"ele": null,
+"gain": 0,
+"loss": 0,
+"gaps": [
+0.03,
+0.21
+],
+"foot": 0,
+"road": 0.9,
+"gap": 0,
+"size": 39489,
+"second": {
+"n": "Elgandal Fort",
+"slug": "elgandal-fort",
+"start": {
+"sc": 1.034,
+"sim": 1,
+"k": "place",
+"ll": [
+18.42792,
+79.04098
+],
+"label": "Elgandal",
+"off": 0.82,
+"ele": null
+},
+"stops": [
+{
+"sc": 1.032,
+"sim": 1,
+"k": "fort",
+"ll": [
+18.42052,
+79.04152
+],
+"label": "Elgandal Fort",
+"off": 1.07,
+"ele": null
+}
+],
+"fail": [
+"distance 0.2 vs 1.0 expected"
+],
+"roadhead": 1,
+"pts": [
+[
+18.42233,
+79.04204
+],
+[
+18.42052,
+79.04152
+]
+],
+"s0": "Trailhead near Elgandal",
+"routed": "1/1",
+"km": 0.2,
+"exp": 1.0,
+"ratio": 0.2,
+"hi": 298,
+"e": 0,
+"ele": null,
+"gain": 0,
+"loss": 0,
+"gaps": [
+0.0,
+0.21
+],
+"foot": 0,
+"road": 0,
+"gap": 0,
+"size": 35205
+}
+},
+{
+"n": "Koulas Fort",
+"slug": "koulas-fort",
+"start": null,
+"stops": [
+{
+"sc": 1.02,
+"sim": 1,
+"k": "fort",
+"ll": [
+18.32249,
+77.6981
+],
+"label": "Kaulas Fort",
+"off": 0.86,
+"ele": null
+}
+],
+"fail": [],
+"roadhead": 1,
+"pts": [
+[
+18.31735,
+77.69798
+],
+[
+18.32249,
+77.6981
+]
+],
+"s0": "Trailhead near Kowlas",
+"routed": "1/1",
+"km": 0.7,
+"exp": 1.5,
+"ratio": 0.47,
+"hi": 436,
+"e": 0,
+"ele": null,
+"gain": 0,
+"loss": 0,
+"gaps": [
+0.0,
+0.12
+],
+"foot": 0.5,
+"road": 0,
+"gap": 0,
+"size": 33710
+},
+{
+"n": "Kauleshwari Hill",
+"slug": "kauleshwari-hill",
+"fail": [
+"no start: Hunterganj"
+],
+"start": null,
+"stops": [
+{
+"sc": 0.971,
+"sim": 0.97,
+"k": "temple",
+"ll": [
+24.37587,
+84.86429
+],
+"label": "Kuleshwari Devi Temple",
+"off": 3.29,
+"ele": null
+}
+],
+"second": {
+"n": "Kauleshwari Hill",
+"slug": "kauleshwari-hill",
+"start": null,
+"stops": [
+{
+"sc": 0.971,
+"sim": 0.97,
+"k": "temple",
+"ll": [
+24.37587,
+84.86429
+],
+"label": "Kuleshwari Devi Temple",
+"off": 3.29,
+"ele": null
+}
+],
+"fail": [
+"road goes to the top"
+],
+"roadhead": 1
+}
+},
+{
+"n": "Dungeshwari Caves (Pragbodhi)",
+"slug": "dungeshwari-caves-pragbodhi",
+"fail": [
+"no start: Dungeshwari"
+],
+"start": null,
+"stops": [
+{
+"sc": 1.038,
+"sim": 1,
+"k": "cave",
+"ll": [
+24.73668,
+85.04758
+],
+"label": "Dungeshwari Cave Temple",
+"off": 0.77,
+"ele": null
+}
+],
+"second": {
+"n": "Dungeshwari Caves (Pragbodhi)",
+"slug": "dungeshwari-caves-pragbodhi",
+"start": null,
+"stops": [
+{
+"sc": 1.038,
+"sim": 1,
+"k": "cave",
+"ll": [
+24.73668,
+85.04758
+],
+"label": "Dungeshwari Cave Temple",
+"off": 0.77,
+"ele": null
+}
+],
+"fail": [
+"road goes to the top"
+],
+"roadhead": 1
+}
+},
+{
+"n": "Ratnagiri Hill (Shanti Stupa)",
+"slug": "ratnagiri-hill-shanti-stupa",
+"start": {
+"sc": 0.976,
+"sim": 1,
+"k": "place",
+"ll": [
+25.03,
+85.42074
+],
+"label": "Rajgir",
+"off": 3.71,
+"ele": null
+},
+"stops": [
+{
+"sc": 0.975,
+"sim": 1,
+"k": "temple",
+"ll": [
+25.00454,
+85.44451
+],
+"label": "Vishwa Shanti Stupa",
+"off": 3.76,
+"ele": null
+}
+],
+"fail": [],
+"roadhead": 1,
+"pts": [
+[
+24.99786,
+85.44092
+],
+[
+25.00454,
+85.44451
+]
+],
+"s0": "Trailhead near Rajagirha",
+"routed": "1/1",
+"km": 1.5,
+"exp": 2.0,
+"ratio": 0.75,
+"hi": 338,
+"e": 0,
+"ele": null,
+"gain": 205,
+"loss": 0,
+"gaps": [
+0.0,
+0.01
+],
+"foot": 1.5,
+"road": 0,
+"gap": 0,
+"size": 47131
+},
+{
+"n": "Vipulgiri",
+"slug": "vipulgiri",
+"fail": [],
+"start": {
+"sc": 1.009,
+"sim": 1,
+"k": "place",
+"ll": [
+25.03,
+85.42074
+],
+"label": "Rajgir",
+"off": 2.06,
+"ele": null
+},
+"stops": [
+{
+"sc": 0.937,
+"sim": 0.96,
+"k": "peak",
+"ll": [
+25.01778,
+85.43615
+],
+"label": "Vipula",
+"off": 0.67,
+"ele": null
+}
+],
+"pts": [
+[
+25.01369,
+85.41994
+],
+[
+25.01778,
+85.43615
+]
+],
+"s0": "Trailhead near Rajagirha",
+"routed": "1/1",
+"km": 2.1,
+"exp": 1.5,
+"ratio": 1.4,
+"hi": 309,
+"e": 0,
+"ele": null,
+"gain": 222,
+"loss": 58,
+"gaps": [
+0.0,
+0.08
+],
+"foot": 2.0,
+"road": 0,
+"gap": 0,
+"size": 56996
+},
+{
+"n": "Gwalior Fort",
+"slug": "gwalior-fort",
+"fail": [
+"distance 4.1 vs 1.5 expected",
+"mostly road"
+],
+"start": {
+"sc": 1.004,
+"sim": 1,
+"k": "place",
+"ll": [
+26.20372,
+78.15736
+],
+"label": "Gwalior",
+"off": 2.32,
+"ele": null
+},
+"stops": [
+{
+"sc": 1.033,
+"sim": 1,
+"k": "fort",
+"ll": [
+26.2231,
+78.16592
+],
+"label": "Gwalior Fort",
+"off": 0.83,
+"ele": null
+}
+],
+"pts": [
+[
+26.20372,
+78.15736
+],
+[
+26.2231,
+78.16592
+]
+],
+"s0": "Gwalior",
+"routed": "1/1",
+"km": 4.1,
+"exp": 1.5,
+"ratio": 2.73,
+"hi": 307,
+"e": 0,
+"ele": null,
+"gain": 95,
+"loss": 15,
+"gaps": [
+0.02,
+0.04
+],
+"foot": 0,
+"road": 4.1,
+"gap": 0,
+"size": 188594,
+"second": {
+"n": "Gwalior Fort",
+"slug": "gwalior-fort",
+"start": {
+"sc": 1.004,
+"sim": 1,
+"k": "place",
+"ll": [
+26.20372,
+78.15736
+],
+"label": "Gwalior",
+"off": 2.32,
+"ele": null
+},
+"stops": [
+{
+"sc": 1.033,
+"sim": 1,
+"k": "fort",
+"ll": [
+26.2231,
+78.16592
+],
+"label": "Gwalior Fort",
+"off": 0.83,
+"ele": null
+}
+],
+"fail": [
+"road goes to the top"
+],
+"roadhead": 1
+}
+},
+{
+"n": "Narwar Fort",
+"slug": "narwar-fort",
+"fail": [
+"trail stops 0.7 km short",
+"distance 4.5 vs 1.5 expected",
+"mostly road"
+],
+"start": {
+"sc": 1.03,
+"sim": 1,
+"k": "place",
+"ll": [
+25.64333,
+77.91173
+],
+"label": "Narwar",
+"off": 1.01,
+"ele": null
+},
+"stops": [
+{
+"sc": 1.039,
+"sim": 1,
+"k": "fort",
+"ll": [
+25.6446,
+77.90173
+],
+"label": "Narwar Fort",
+"off": 0.62,
+"ele": null
+}
+],
+"pts": [
+[
+25.64333,
+77.91173
+],
+[
+25.6446,
+77.90173
+]
+],
+"s0": "Narwar",
+"routed": "1/1",
+"km": 4.5,
+"exp": 1.5,
+"ratio": 3.0,
+"hi": 329,
+"e": 0,
+"ele": null,
+"gain": 38,
+"loss": 0,
+"gaps": [
+0.05,
+0.7
+],
+"foot": 0,
+"road": 3.8,
+"gap": 0,
+"size": 42388,
+"second": {
+"n": "Narwar Fort",
+"slug": "narwar-fort",
+"start": {
+"sc": 1.03,
+"sim": 1,
+"k": "place",
+"ll": [
+25.64333,
+77.91173
+],
+"label": "Narwar",
+"off": 1.01,
+"ele": null
+},
+"stops": [
+{
+"sc": 1.039,
+"sim": 1,
+"k": "fort",
+"ll": [
+25.6446,
+77.90173
+],
+"label": "Narwar Fort",
+"off": 0.62,
+"ele": null
+}
+],
+"fail": [
+"trail stops 0.7 km short"
+],
+"roadhead": 1,
+"pts": [
+[
+25.64165,
+77.89556
+],
+[
+25.6446,
+77.90173
+]
+],
+"s0": "Trailhead near Urwaha",
+"routed": "1/1",
+"km": 0.7,
+"exp": 1.5,
+"ratio": 0.47,
+"hi": 329,
+"e": 0,
+"ele": null,
+"gain": 16,
+"loss": 0,
+"gaps": [
+0.0,
+0.7
+],
+"foot": 0,
+"road": 0,
+"gap": 0,
+"size": 39057
+}
+},
+{
+"n": "Chanderi Fort (Madhya Pradesh)",
+"slug": "chanderi-fort-madhya-pradesh",
+"fail": [
+"mostly road"
+],
+"start": {
+"sc": 1.033,
+"sim": 1,
+"k": "place",
+"ll": [
+24.71194,
+78.13727
+],
+"label": "Chanderi",
+"off": 0.87,
+"ele": null
+},
+"stops": [
+{
+"sc": 1.031,
+"sim": 1,
+"k": "fort",
+"ll": [
+24.70657,
+78.14357
+],
+"label": "Chanderi Fort",
+"off": 0.95,
+"ele": null
+}
+],
+"pts": [
+[
+24.71194,
+78.13727
+],
+[
+24.70657,
+78.14357
+]
+],
+"s0": "Chanderi",
+"routed": "1/1",
+"km": 2.8,
+"exp": 1.5,
+"ratio": 1.87,
+"hi": 525,
+"e": 0,
+"ele": null,
+"gain": 61,
+"loss": 0,
+"gaps": [
+0.06,
+0.42
+],
+"foot": 0,
+"road": 2.3,
+"gap": 0,
+"size": 43751,
+"second": {
+"n": "Chanderi Fort (Madhya Pradesh)",
+"slug": "chanderi-fort-madhya-pradesh",
+"start": {
+"sc": 1.033,
+"sim": 1,
+"k": "place",
+"ll": [
+24.71194,
+78.13727
+],
+"label": "Chanderi",
+"off": 0.87,
+"ele": null
+},
+"stops": [
+{
+"sc": 1.031,
+"sim": 1,
+"k": "fort",
+"ll": [
+24.70657,
+78.14357
+],
+"label": "Chanderi Fort",
+"off": 0.95,
+"ele": null
+}
+],
+"fail": [
+"distance 0.4 vs 1.5 expected"
+],
+"roadhead": 1,
+"pts": [
+[
+24.71038,
+78.1433
+],
+[
+24.70657,
+78.14357
+]
+],
+"s0": "Trailhead near Chanderi",
+"routed": "1/1",
+"km": 0.4,
+"exp": 1.5,
+"ratio": 0.27,
+"hi": 525,
+"e": 0,
+"ele": null,
+"gain": 0,
+"loss": 0,
+"gaps": [
+0.0,
+0.42
+],
+"foot": 0,
+"road": 0,
+"gap": 0,
+"size": 40077
+}
+},
+{
+"n": "Ajaygarh Fort",
+"slug": "ajaygarh-fort",
+"fail": [
+"trail stops 1.27 km short",
+"mostly road"
+],
+"start": {
+"sc": 1.009,
+"sim": 1,
+"k": "place",
+"ll": [
+24.90291,
+80.25787
+],
+"label": "Ajaigarh",
+"off": 2.04,
+"ele": null
+},
+"stops": [
+{
+"sc": 1.022,
+"sim": 1,
+"k": "fort",
+"ll": [
+24.88816,
+80.26992
+],
+"label": "Ajaigarh Fort",
+"off": 1.41,
+"ele": null
+}
+],
+"pts": [
+[
+24.90291,
+80.25787
+],
+[
+24.88816,
+80.26992
+]
+],
+"s0": "Ajaigarh",
+"routed": "1/1",
+"km": 2.3,
+"exp": 2.0,
+"ratio": 1.15,
+"hi": 456,
+"e": 0,
+"ele": null,
+"gain": 238,
+"loss": 0,
+"gaps": [
+0.09,
+1.27
+],
+"foot": 0,
+"road": 0.9,
+"gap": 0,
+"size": 51421,
+"second": {
+"n": "Ajaygarh Fort",
+"slug": "ajaygarh-fort",
+"start": {
+"sc": 1.009,
+"sim": 1,
+"k": "place",
+"ll": [
+24.90291,
+80.25787
+],
+"label": "Ajaigarh",
+"off": 2.04,
+"ele": null
+},
+"stops": [
+{
+"sc": 1.022,
+"sim": 1,
+"k": "fort",
+"ll": [
+24.88816,
+80.26992
+],
+"label": "Ajaigarh Fort",
+"off": 1.41,
+"ele": null
+}
+],
+"fail": [
+"no roadhead"
+]
+}
+},
+{
+"n": "Omkareshwar Parikrama",
+"slug": "omkareshwar-parikrama",
+"fail": [
+"no match: Siddhanath Temple"
+],
+"skipped": [
+"Gauri Somnath Temple"
+],
+"near": [
+[
+[
+0.8,
+"Omkareshwar Mahadev Temple",
+"temple"
+],
+[
+0.9,
+"Narmada Ghat",
+"attraction"
+],
+[
+1.0,
+"Mamaleshwar",
+"temple"
+],
+[
+1.0,
+"Omkareshwar",
+"place"
+],
+[
+1.1,
+"Mandhata",
+"place"
+],
+[
+1.8,
+"Moni baba Ashram",
+"temple"
+]
+]
+]
+},
+{
+"n": "Jalore Fort",
+"slug": "jalore-fort",
+"fail": [],
+"start": {
+"sc": 1.009,
+"sim": 1,
+"k": "place",
+"ll": [
+25.3476,
+72.62609
+],
+"label": "Jalore",
+"off": 2.06,
+"ele": null
+},
+"stops": [
+{
+"sc": 1.023,
+"sim": 1,
+"k": "fort",
+"ll": [
+25.33054,
+72.61808
+],
+"label": "Jalore Fort",
+"off": 1.33,
+"ele": null
+}
+],
+"pts": [
+[
+25.34374,
+72.61609
+],
+[
+25.33054,
+72.61808
+]
+],
+"s0": "Trailhead near Jalore",
+"routed": "1/1",
+"km": 2.4,
+"exp": 2.5,
+"ratio": 0.96,
+"hi": 548,
+"e": 0,
+"ele": null,
+"gain": 342,
+"loss": 0,
+"gaps": [
+0.0,
+0.19
+],
+"foot": 2.2,
+"road": 0,
+"gap": 0,
+"size": 60630
+},
+{
+"n": "Galtaji Sun Temple Walk",
+"slug": "galtaji-sun-temple-walk",
+"fail": [
+"distance 0.2 vs 2.0 expected"
+],
+"skipped": [
+"Sun Temple"
+],
+"start": {
+"sc": 0.952,
+"sim": 1,
+"k": "place",
+"ll": [
+26.91546,
+75.81898
+],
+"label": "Jaipur",
+"off": 3.89,
+"ele": "431"
+},
+"stops": [
+{
+"sc": 1.046,
+"sim": 1,
+"k": "temple",
+"ll": [
+26.91706,
+75.85822
+],
+"label": "Galtaji",
+"off": 0.19,
+"ele": null
+}
+],
+"pts": [
+[
+26.91661,
+75.86013
+],
+[
+26.91706,
+75.85822
+]
+],
+"s0": "Trailhead",
+"routed": "1/1",
+"km": 0.2,
+"exp": 2.0,
+"ratio": 0.1,
+"hi": 437,
+"e": 0,
+"ele": null,
+"gain": 0,
+"loss": 0,
+"gaps": [
+0.0,
+0.03
+],
+"foot": 0.0,
+"road": 0,
+"gap": 0.2,
+"size": 62268,
+"second": {
+"n": "Galtaji Sun Temple Walk",
+"slug": "galtaji-sun-temple-walk",
+"start": {
+"sc": 0.952,
+"sim": 1,
+"k": "place",
+"ll": [
+26.91546,
+75.81898
+],
+"label": "Jaipur",
+"off": 3.89,
+"ele": "431"
+},
+"stops": [
+{
+"sc": 1.046,
+"sim": 1,
+"k": "temple",
+"ll": [
+26.91706,
+75.85822
+],
+"label": "Galtaji",
+"off": 0.19,
+"ele": null
+}
+],
+"skipped": [
+"Sun Temple"
+],
+"fail": [
+"distance 0.2 vs 2.0 expected"
+],
+"roadhead": 1,
+"pts": [
+[
+26.91661,
+75.86013
+],
+[
+26.91706,
+75.85822
+]
+],
+"s0": "Trailhead",
+"routed": "1/1",
+"km": 0.2,
+"exp": 2.0,
+"ratio": 0.1,
+"hi": 437,
+"e": 0,
+"ele": null,
+"gain": 0,
+"loss": 0,
+"gaps": [
+0.0,
+0.03
+],
+"foot": 0.0,
+"road": 0,
+"gap": 0.2,
+"size": 62268
+}
+},
+{
+"n": "Parshuram Mahadev",
+"slug": "parshuram-mahadev",
+"start": {
+"sc": 0.927,
+"sim": 1,
+"k": "place",
+"ll": [
+25.14805,
+73.58275
+],
+"label": "Kumbhalgarh",
+"off": 5.14,
+"ele": null
+},
+"stops": [
+{
+"sc": 0.92,
+"sim": 0.96,
+"k": "temple",
+"ll": [
+25.13927,
+73.53257
+],
+"label": "Shree Parshuram Mahadev Cave Temple",
+"off": 7.51,
+"ele": null
+}
+],
+"fail": [],
+"roadhead": 1,
+"pts": [
+[
+25.13393,
+73.53404
+],
+[
+25.13927,
+73.53257
+]
+],
+"s0": "Trailhead near Udavar",
+"routed": "1/1",
+"km": 1.1,
+"exp": 2.0,
+"ratio": 0.55,
+"hi": 1072,
+"e": 0,
+"ele": null,
+"gain": 0,
+"loss": 205,
+"gaps": [
+0.0,
+0.03
+],
+"foot": 1.0,
+"road": 0,
+"gap": 0,
+"size": 62928
+},
+{
+"n": "Datar Hill",
+"slug": "datar-hill",
+"fail": [
+"no match: Datar Hill"
+],
+"near": [
+[
+[
+2.6,
+"Bordevi Mataji Temple",
+"temple"
+],
+[
+2.6,
+"Kashmiribapu Ashram",
+"temple"
+],
+[
+4.0,
+"Shri Swami Samarth Math Girnar",
+"temple"
+],
+[
+4.0,
+"Shri Lambe Hanuman Mandir Girnar",
+"temple"
+],
+[
+4.0,
+"Shri Ram Mandir",
+"temple"
+],
+[
+4.1,
+"Shri 11 Mukhi Hanuman Mandir",
+"temple"
+]
+]
+]
+},
+{
+"n": "Girnar Lili Parikrama",
+"slug": "girnar-lili-parikrama",
+"fail": [],
+"skipped": [
+"Jina Baba ni Madhi",
+"Malvela"
+],
+"start": {
+"sc": 1.035,
+"sim": 1,
+"k": "place",
+"ll": [
+21.52786,
+70.50103
+],
+"label": "Bhavnath",
+"off": 5.21,
+"ele": null
+},
+"stops": [
+{
+"sc": 0.897,
+"sim": 0.89,
+"k": "temple",
+"ll": [
+21.49309,
+70.53476
+],
+"label": "Bordevi Mataji Temple",
+"off": 2.63,
+"ele": null
+}
+],
+"pts": [
+[
+21.5255,
+70.50593
+],
+[
+21.49309,
+70.53476
+],
+[
+21.52786,
+70.50103
+]
+],
+"s0": "Trailhead",
+"routed": "2/2",
+"km": 16.1,
+"exp": 36.0,
+"ratio": 0.45,
+"hi": 356,
+"e": 0,
+"ele": null,
+"gain": 276,
+"loss": 287,
+"gaps": [
+0.0,
+0.09,
+0.09,
+0.04
+],
+"foot": 15.2,
+"road": 0.7,
+"gap": 0,
+"size": 157427
+},
+{
+"n": "Gabbar Hill",
+"slug": "gabbar-hill",
+"fail": [
+"no match: Gabbar"
+],
+"near": [
+[
+[
+1.7,
+"Kumbharia Jain Temples",
+"temple"
+],
+[
+1.8,
+"Kumbheshwar Mahadev Temple",
+"temple"
+],
+[
+2.5,
+"Ambaji Mata Temple",
+"temple"
+],
+[
+2.6,
+"Ambaji",
+"place"
+],
+[
+3.2,
+"Taleti",
+"place"
+],
+[
+4.2,
+"Vishwakarma Temple",
+"temple"
+]
+]
+]
+},
+{
+"n": "Parnera Fort",
+"slug": "parnera-fort",
+"start": null,
+"stops": [
+{
+"sc": 1.038,
+"sim": 1,
+"k": "fort",
+"ll": [
+20.54982,
+72.94843
+],
+"label": "Parnera Fort",
+"off": 0.6,
+"ele": null
+}
+],
+"fail": [],
+"roadhead": 1,
+"pts": [
+[
+20.55337,
+72.95257
+],
+[
+20.54982,
+72.94843
+]
+],
+"s0": "Trailhead",
+"routed": "1/1",
+"km": 0.6,
+"exp": 1.5,
+"ratio": 0.4,
+"hi": 123,
+"e": 0,
+"ele": null,
+"gain": 69,
+"loss": 0,
+"gaps": [
+0.0,
+0.58
+],
+"foot": 0,
+"road": 0,
+"gap": 0,
+"size": 48558
+},
+{
+"n": "Butterfly Beach",
+"slug": "butterfly-beach",
+"fail": [],
+"start": {
+"sc": 0.995,
+"sim": 1,
+"k": "place",
+"ll": [
+15.0411,
+73.98824
+],
+"label": "Agonda",
+"off": 2.8,
+"ele": null
+},
+"stops": [
+{
+"sc": 0.983,
+"sim": 1,
+"k": "beach",
+"ll": [
+15.01952,
+74.00164
+],
+"label": "Butterfly Beach",
+"off": 0.72,
+"ele": null
+}
+],
+"pts": [
+[
+15.03475,
+73.99963
+],
+[
+15.01952,
+74.00164
+]
+],
+"s0": "Trailhead near Panna",
+"routed": "1/1",
+"km": 2.1,
+"exp": 3.0,
+"ratio": 0.7,
+"hi": 49,
+"e": 0,
+"ele": null,
+"gain": 0,
+"loss": 25,
+"gaps": [
+0.0,
+0.03
+],
+"foot": 2.0,
+"road": 0,
+"gap": 0,
+"size": 55842
+},
+{
+"n": "Savari Waterfall",
+"slug": "savari-waterfall",
+"fail": [
+"distance 0.7 vs 2.5 expected"
+],
+"start": {
+"sc": 1.002,
+"sim": 1,
+"k": "place",
+"ll": [
+15.04552,
+74.24679
+],
+"label": "Verlem",
+"off": 2.38,
+"ele": null
+},
+"stops": [
+{
+"sc": 0.973,
+"sim": 0.97,
+"k": "fall",
+"ll": [
+15.06132,
+74.23179
+],
+"label": "Savari Waterfalls",
+"off": 3.18,
+"ele": null
+}
+],
+"pts": [
+[
+15.06467,
+74.23408
+],
+[
+15.06132,
+74.23179
+]
+],
+"s0": "Trailhead near Tudav",
+"routed": "1/1",
+"km": 0.7,
+"exp": 2.5,
+"ratio": 0.28,
+"hi": 271,
+"e": 0,
+"ele": null,
+"gain": 0,
+"loss": 73,
+"gaps": [
+0.0,
+0.08
+],
+"foot": 0.6,
+"road": 0,
+"gap": 0,
+"size": 60431,
+"second": {
+"n": "Savari Waterfall",
+"slug": "savari-waterfall",
+"start": {
+"sc": 1.002,
+"sim": 1,
+"k": "place",
+"ll": [
+15.04552,
+74.24679
+],
+"label": "Verlem",
+"off": 2.38,
+"ele": null
+},
+"stops": [
+{
+"sc": 0.973,
+"sim": 0.97,
+"k": "fall",
+"ll": [
+15.06132,
+74.23179
+],
+"label": "Savari Waterfalls",
+"off": 3.18,
+"ele": null
+}
+],
+"fail": [
+"distance 0.7 vs 2.5 expected"
+],
+"roadhead": 1,
+"pts": [
+[
+15.06467,
+74.23408
+],
+[
+15.06132,
+74.23179
+]
+],
+"s0": "Trailhead near Tudav",
+"routed": "1/1",
+"km": 0.7,
+"exp": 2.5,
+"ratio": 0.28,
+"hi": 271,
+"e": 0,
+"ele": null,
+"gain": 0,
+"loss": 73,
+"gaps": [
+0.0,
+0.08
+],
+"foot": 0.6,
+"road": 0,
+"gap": 0,
+"size": 60431
+}
+},
+{
+"n": "Elephant Beach",
+"slug": "elephant-beach",
+"start": {
+"sc": 0.912,
+"sim": 1,
+"k": "place",
+"ll": [
+12.03085,
+92.99489
+],
+"label": "Govind Nagar",
+"off": 5.89,
+"ele": null
+},
+"stops": [
+{
+"sc": 0.997,
+"sim": 1,
+"k": "beach",
+"ll": [
+12.00929,
+92.94542
+],
+"label": "Elephant Beach",
+"off": 0.15,
+"ele": null
+}
+],
+"fail": [],
+"roadhead": 1,
+"pts": [
+[
+12.00859,
+92.96368
+],
+[
+12.00929,
+92.94542
+]
+],
+"s0": "Trailhead near Krishna nagar village",
+"routed": "1/1",
+"km": 2.2,
+"exp": 2.0,
+"ratio": 1.1,
+"hi": 78,
+"e": 0,
+"ele": null,
+"gain": 12,
+"loss": 59,
+"gaps": [
+0.0,
+0.12
+],
+"foot": 2.1,
+"road": 0,
+"gap": 0,
+"size": 36636
+},
+{
+"n": "Amboli Kavlesad",
+"slug": "amboli-kavlesad",
+"fail": [
+"no match: Kavlesaad Point"
+],
+"near": [
+[
+[
+2.7,
+"Mahadev gad",
+"viewpoint"
+],
+[
+2.8,
+"Amboli",
+"place"
+],
+[
+2.9,
+"Mulwantwadi",
+"place"
+],
+[
+4.0,
+"Verle",
+"place"
+],
+[
+4.2,
+"Amboli waterfalls",
+"fall"
+],
+[
+4.9,
+"Hiranryakeshi Temple",
+"temple"
+]
+]
+]
 }
 ]
