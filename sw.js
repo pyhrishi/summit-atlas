@@ -3,7 +3,7 @@
    - photos (ph/*.webp)                          : cache-first, kept forever (file names never change)
    - treks saved for offline (summit-trails)     : kept across app updates, used when the network is slow or gone
 */
-const SHELL='summit-shell-v21',IMG='summit-img',TRAIL='summit-trails';
+const SHELL='summit-shell-v22',IMG='summit-img',TRAIL='summit-trails';
 const PRE=['./','cloud-sync.js','three.min.js','topo.png','manifest.json?v=2','icon-192.png?v=2'];
 self.addEventListener('install',e=>{self.skipWaiting();e.waitUntil(caches.open(SHELL).then(c=>c.addAll(PRE.map(u=>new Request(u,{cache:'reload'})))).catch(()=>{}))});
 self.addEventListener('activate',e=>e.waitUntil(caches.keys().then(ks=>Promise.all(ks.filter(k=>k.startsWith('summit-')&&k!==SHELL&&k!==IMG&&k!==TRAIL).map(k=>caches.delete(k)))).then(()=>self.clients.claim())));

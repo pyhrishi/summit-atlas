@@ -11,7 +11,7 @@ from trails import slug, rdp
 from batch import sim, nn
 
 src, batch, choices, ver = sys.argv[1:5]
-REV = {}  # optional review file: {'skip': [names], 'set': {name: {field: value}}}
+REV = {}  # optional review file: {'skip': [names], 'set': {name: {field: value}}, 'rename': {name: new name}}
 if len(sys.argv) > 5:
     REV = json.load(open(sys.argv[5], encoding='utf-8'))
 B = f'{src}/data/batches/{batch}'
@@ -43,11 +43,14 @@ for t in L:
     if not r or r['fail'] or t['n'] in REV.get('skip', []):
         continue
     t = {**t, **REV.get('set', {}).get(t['n'], {})}
-    sl = slug(t['n'])
-    if not t.get('old') and t['n'] in have:
+    sl = src_sl = slug(t['n'])
+    new = REV.get('rename', {}).get(t['n'])
+    if new:
+        sl = slug(new)
+    if not t.get('old') and (new or t['n']) in have:
         continue
     for x in ('json', 'webp'):
-        f = f'{src}/data/trails/{sl}.{x}'
+        f = f'{src}/data/trails/{src_sl}.{x}'
         if os.path.exists(f):
             shutil.copy(f, f'data/trails/{sl}.{x}')
     T = rd(f'data/trails/{sl}.json')
@@ -58,6 +61,8 @@ for t in L:
         if k and abs(k[0] - wp['lat']) + abs(k[1] - wp['lon']) < .0005 and wp['k'] != 'start':
             lab, names = by[k]
             wp['n'] = max(names, key=lambda x: sim(nn(x), nn(lab or x)))
+    if new:
+        T['n'], T['slug'] = new, sl
     json.dump(T, open(f'data/trails/{sl}.json', 'w'), separators=(',', ':'), ensure_ascii=False)
     if t.get('old'):
         fixed += 1
@@ -69,7 +74,7 @@ for t in L:
         elif not e or hi > e * 1.04 + 30:   # the way there goes higher than the goal
             e = round(hi, -1) if hi > 300 else hi
     km = T['km'] * (2 if t['shape'] == 'o' else 1)
-    p = dict(n=t['n'], pts=short(T['route']), days=t['days'], km=max(1, round(km)), e=round(e), dif=t['dif'], m=t['m'], c=t.get('c', 'India'), r=t['r'], g=t['g'], t=t['t'], d=t['d'], b=NUM)
+    p = dict(n=new or t['n'], pts=short(T['route']), days=t['days'], km=max(1, round(km)), e=round(e), dif=t['dif'], m=t['m'], c=t.get('c', 'India'), r=t['r'], g=t['g'], t=t['t'], d=t['d'], b=NUM)
     pg = W.get(t.get('w') or '')
     if pg:
         p['w'] = pg['title']
@@ -86,12 +91,12 @@ for t in L:
         p['pf'] = c['f']
         p['ph'] = 1
         p['pk'] = [0, 0, 0]
-        im = Image.open(f'{B}/cand/{sl}.{k}.webp').convert('RGB')
-        shutil.copy(f'{B}/cand/{sl}.{k}.webp', f"ph/{p['pid']}.webp")
+        im = Image.open(f'{B}/cand/{src_sl}.{k}.webp').convert('RGB')
+        shutil.copy(f'{B}/cand/{src_sl}.{k}.webp', f"ph/{p['pid']}.webp")
         im.thumbnail((360, 360), Image.LANCZOS)
         im.save(f"ph/s/{p['pid']}.webp", 'WEBP', quality=58, method=6)
     D['treks'].append(p)
-    have.add(t['n'])
+    have.add(p['n'])
     added += 1
 D['v'] = ver
 json.dump(D, open('data/summits-data.json', 'w', encoding='utf-8'), separators=(',', ':'), ensure_ascii=False)
