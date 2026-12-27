@@ -1,0 +1,3912 @@
+[
+{
+"n": "Schluchtensteig",
+"slug": "schluchtensteig",
+"fail": [],
+"start": {
+"sc": 1.038,
+"sim": 1,
+"k": "station",
+"ll": [
+47.7431,
+8.44602
+],
+"label": "Stühlingen",
+"off": 12.64,
+"ele": null
+},
+"stops": [
+{
+"sc": 0.959,
+"sim": 1,
+"k": "place",
+"ll": [
+47.84014,
+8.53408
+],
+"label": "Blumberg",
+"off": 0.07,
+"ele": "704"
+},
+{
+"sc": 0.943,
+"sim": 1,
+"k": "place",
+"ll": [
+47.84265,
+8.32064
+],
+"label": "Schattenmühle",
+"off": 0.84,
+"ele": null
+},
+{
+"sc": 0.959,
+"sim": 1,
+"k": "place",
+"ll": [
+47.8682,
+8.20228
+],
+"label": "Lenzkirch",
+"off": 0.06,
+"ele": null
+},
+{
+"sc": 1.012,
+"sim": 1,
+"k": "lake",
+"ll": [
+47.81914,
+8.15236
+],
+"label": "Schluchsee",
+"off": 1.92,
+"ele": "930"
+},
+{
+"sc": 0.957,
+"sim": 0.93,
+"k": "historic",
+"ll": [
+47.75969,
+8.12981
+],
+"label": "Kloster St. Blasien",
+"off": 0.14,
+"ele": null
+},
+{
+"sc": 0.957,
+"sim": 1,
+"k": "place",
+"ll": [
+47.73874,
+8.00136
+],
+"label": "Todtmoos",
+"off": 0.17,
+"ele": null
+},
+{
+"sc": 0.957,
+"sim": 1,
+"k": "place",
+"ll": [
+47.62861,
+7.90464
+],
+"label": "Wehr",
+"off": 0.16,
+"ele": null
+}
+],
+"on": 0.94,
+"pts": [
+[
+47.7431,
+8.44602
+],
+[
+47.84014,
+8.53408
+],
+[
+47.84265,
+8.32064
+],
+[
+47.8682,
+8.20228
+],
+[
+47.81914,
+8.15236
+],
+[
+47.75969,
+8.12981
+],
+[
+47.73874,
+8.00136
+],
+[
+47.62861,
+7.90464
+]
+],
+"s0": "Stühlingen",
+"routed": "7/7",
+"km": 125.9,
+"exp": 118.0,
+"ratio": 1.07,
+"hi": 1156,
+"e": 1200,
+"ele": null,
+"gain": 2917,
+"loss": 3004,
+"gaps": [
+0.01,
+0.03,
+0.03,
+0.01,
+0.01,
+0.01,
+0.01,
+0.44,
+0.44,
+0.06,
+0.06,
+0.02,
+0.02,
+0.01
+],
+"foot": 107.2,
+"road": 17.4,
+"gap": 0.2,
+"size": 878879
+},
+{
+"n": "Malerweg",
+"slug": "malerweg",
+"fail": [
+"not joined up on the map"
+],
+"start": {
+"sc": 1.043,
+"sim": 1,
+"k": "place",
+"ll": [
+50.96169,
+13.93866
+],
+"label": "Pirna",
+"off": 6.69,
+"ele": "118"
+},
+"stops": [
+{
+"sc": 0.975,
+"sim": 0.93,
+"k": "temple",
+"ll": [
+50.95717,
+14.03387
+],
+"label": "Kirche zu Stadt Wehlen",
+"off": 0.27,
+"ele": null
+},
+{
+"sc": 1.048,
+"sim": 1,
+"k": "peak",
+"ll": [
+50.96175,
+14.07196
+],
+"label": "Bastei",
+"off": 0.08,
+"ele": "305"
+},
+{
+"sc": 0.958,
+"sim": 1,
+"k": "place",
+"ll": [
+50.97978,
+14.11112
+],
+"label": "Hohnstein",
+"off": 0.08,
+"ele": null
+},
+{
+"sc": 0.944,
+"sim": 1,
+"k": "place",
+"ll": [
+50.93502,
+14.18216
+],
+"label": "Altendorf",
+"off": 0.78,
+"ele": null
+},
+{
+"sc": 0.959,
+"sim": 1,
+"k": "place",
+"ll": [
+50.92379,
+14.28439
+],
+"label": "Neumannmühle",
+"off": 0.05,
+"ele": null
+},
+{
+"sc": 0.956,
+"sim": 1,
+"k": "place",
+"ll": [
+50.89171,
+14.23116
+],
+"label": "Schmilka",
+"off": 0.21,
+"ele": "117"
+},
+{
+"sc": 1.03,
+"sim": 1,
+"k": "peak",
+"ll": [
+50.90109,
+14.11201
+],
+"label": "Gohrisch",
+"off": 1.0,
+"ele": "448"
+},
+{
+"sc": 1.037,
+"sim": 1,
+"k": "peak",
+"ll": [
+50.91843,
+14.06059
+],
+"label": "Königstein",
+"off": 0.66,
+"ele": "361"
+},
+{
+"sc": 0.958,
+"sim": 1,
+"k": "place",
+"ll": [
+50.96169,
+13.93866
+],
+"label": "Pirna",
+"off": 0.1,
+"ele": "118"
+}
+],
+"on": 0.82,
+"pts": [
+[
+50.96169,
+13.93866
+],
+[
+50.95717,
+14.03387
+],
+[
+50.96175,
+14.07196
+],
+[
+50.97978,
+14.11112
+],
+[
+50.93502,
+14.18216
+],
+[
+50.92379,
+14.28439
+],
+[
+50.89171,
+14.23116
+],
+[
+50.90109,
+14.11201
+],
+[
+50.91843,
+14.06059
+],
+[
+50.96169,
+13.93866
+],
+[
+50.96169,
+13.93866
+]
+],
+"s0": "Pirna",
+"routed": "9/10",
+"km": 92.6,
+"exp": 112.0,
+"ratio": 0.83,
+"hi": 546,
+"e": 560,
+"ele": 118,
+"gain": 2380,
+"loss": 2374,
+"gaps": [
+0.02,
+0.02,
+0.02,
+0.01,
+0.01,
+0.01,
+0.01,
+0.01,
+0.01,
+0.01,
+0.01,
+0.01,
+0.01,
+0.0,
+0.0,
+0.02,
+0.02,
+0.02
+],
+"foot": 72.1,
+"road": 18.3,
+"gap": 2.0,
+"size": 941366
+},
+{
+"n": "Mullerthal Trail",
+"slug": "mullerthal-trail",
+"fail": [],
+"start": {
+"sc": 1.041,
+"sim": 1,
+"k": "place",
+"ll": [
+49.8121,
+6.42149
+],
+"label": "Echternach",
+"off": 9.4,
+"ele": null
+},
+"stops": [
+{
+"sc": 0.94,
+"sim": 1,
+"k": "place",
+"ll": [
+49.74504,
+6.50126
+],
+"label": "Moersdorf",
+"off": 0.98,
+"ele": null
+},
+{
+"sc": 0.955,
+"sim": 1,
+"k": "place",
+"ll": [
+49.80476,
+6.50144
+],
+"label": "Rosport",
+"off": 0.27,
+"ele": null
+},
+{
+"sc": 0.955,
+"sim": 1,
+"k": "place",
+"ll": [
+49.82233,
+6.35096
+],
+"label": "Berdorf",
+"off": 0.27,
+"ele": null
+},
+{
+"sc": 0.957,
+"sim": 1,
+"k": "place",
+"ll": [
+49.79027,
+6.30711
+],
+"label": "Mullerthal",
+"off": 0.15,
+"ele": null
+},
+{
+"sc": 0.953,
+"sim": 1,
+"k": "place",
+"ll": [
+49.78697,
+6.21891
+],
+"label": "Larochette",
+"off": 0.33,
+"ele": null
+},
+{
+"sc": 0.956,
+"sim": 1,
+"k": "place",
+"ll": [
+49.77983,
+6.33825
+],
+"label": "Consdorf",
+"off": 0.2,
+"ele": null
+}
+],
+"on": 0.91,
+"pts": [
+[
+49.8121,
+6.42149
+],
+[
+49.74504,
+6.50126
+],
+[
+49.80476,
+6.50144
+],
+[
+49.82233,
+6.35096
+],
+[
+49.79027,
+6.30711
+],
+[
+49.78697,
+6.21891
+],
+[
+49.77983,
+6.33825
+],
+[
+49.8121,
+6.42149
+]
+],
+"s0": "Echternach",
+"routed": "7/7",
+"km": 105.7,
+"exp": 112.0,
+"ratio": 0.94,
+"hi": 416,
+"e": 410,
+"ele": null,
+"gain": 1744,
+"loss": 1737,
+"gaps": [
+0.03,
+0.01,
+0.01,
+0.02,
+0.02,
+0.02,
+0.02,
+0.02,
+0.02,
+0.01,
+0.01,
+0.01,
+0.01,
+0.03
+],
+"foot": 92.1,
+"road": 10.9,
+"gap": 2.5,
+"size": 590477
+},
+{
+"n": "Harz Witches' Trail",
+"slug": "harz-witches-trail",
+"fail": [],
+"skipped": [
+"Königshütte"
+],
+"start": {
+"sc": 1.032,
+"sim": 1,
+"k": "place",
+"ll": [
+51.72784,
+10.25082
+],
+"label": "Osterode am Harz",
+"off": 15.92,
+"ele": "220"
+},
+"stops": [
+{
+"sc": 0.957,
+"sim": 1,
+"k": "place",
+"ll": [
+51.80347,
+10.44728
+],
+"label": "Bergstadt Altenau",
+"off": 0.17,
+"ele": "513"
+},
+{
+"sc": 0.96,
+"sim": 1,
+"k": "place",
+"ll": [
+51.80216,
+10.53695
+],
+"label": "Torfhaus",
+"off": 0.02,
+"ele": "803"
+},
+{
+"sc": 1.049,
+"sim": 1,
+"k": "peak",
+"ll": [
+51.79913,
+10.61564
+],
+"label": "Brocken",
+"off": 0.03,
+"ele": "1141"
+},
+{
+"sc": 0.957,
+"sim": 1,
+"k": "place",
+"ll": [
+51.75448,
+10.84317
+],
+"label": "Rübeland",
+"off": 0.14,
+"ele": null
+},
+{
+"sc": 0.949,
+"sim": 1,
+"k": "place",
+"ll": [
+51.71626,
+10.97157
+],
+"label": "Treseburg",
+"off": 0.53,
+"ele": null
+},
+{
+"sc": 0.953,
+"sim": 1,
+"k": "place",
+"ll": [
+51.75276,
+11.03772
+],
+"label": "Thale",
+"off": 0.34,
+"ele": "156"
+}
+],
+"on": 0.93,
+"pts": [
+[
+51.72784,
+10.25082
+],
+[
+51.80347,
+10.44728
+],
+[
+51.80216,
+10.53695
+],
+[
+51.79913,
+10.61564
+],
+[
+51.75448,
+10.84317
+],
+[
+51.71626,
+10.97157
+],
+[
+51.75276,
+11.03772
+]
+],
+"s0": "Osterode am Harz",
+"routed": "6/6",
+"km": 101.2,
+"exp": 97.0,
+"ratio": 1.04,
+"hi": 1134,
+"e": 1141,
+"ele": 156,
+"gain": 1635,
+"loss": 1699,
+"gaps": [
+0.0,
+0.01,
+0.01,
+0.01,
+0.01,
+0.01,
+0.01,
+0.0,
+0.0,
+0.04,
+0.04,
+0.0
+],
+"foot": 83.1,
+"road": 17.9,
+"gap": 0.0,
+"size": 703951
+},
+{
+"n": "Heilbronn High Trail",
+"slug": "heilbronn-high-trail",
+"fail": [],
+"start": {
+"sc": 1.036,
+"sim": 1,
+"k": "place",
+"ll": [
+47.33448,
+10.26766
+],
+"label": "Birgsau",
+"off": 4.08,
+"ele": null
+},
+"stops": [
+{
+"sc": 0.974,
+"sim": 1,
+"k": "alpine_hut",
+"ll": [
+47.29851,
+10.25673
+],
+"label": "Enzianhütte",
+"off": 1.3,
+"ele": "1803"
+},
+{
+"sc": 0.985,
+"sim": 1,
+"k": "alpine_hut",
+"ll": [
+47.28898,
+10.25503
+],
+"label": "Rappenseehütte",
+"off": 0.76,
+"ele": "2091"
+},
+{
+"sc": 0.975,
+"sim": 1,
+"k": "alpine_hut",
+"ll": [
+47.31336,
+10.32779
+],
+"label": "Kemptner Hütte",
+"off": 1.27,
+"ele": "1846"
+},
+{
+"sc": 0.906,
+"sim": 1,
+"k": "place",
+"ll": [
+47.34773,
+10.30483
+],
+"label": "Spielmannsau",
+"off": 2.68,
+"ele": null
+}
+],
+"pts": [
+[
+47.33448,
+10.26766
+],
+[
+47.29851,
+10.25673
+],
+[
+47.28898,
+10.25503
+],
+[
+47.31336,
+10.32779
+],
+[
+47.34313,
+10.30458
+]
+],
+"s0": "Birgsau",
+"routed": "4/4",
+"km": 24.6,
+"exp": 30.0,
+"ratio": 0.82,
+"hi": 2598,
+"e": 2615,
+"ele": null,
+"gain": 1846,
+"loss": 1789,
+"gaps": [
+0.03,
+0.02,
+0.02,
+0.01,
+0.01,
+0.01,
+0.01,
+0.0
+],
+"foot": 22.9,
+"road": 1.6,
+"gap": 0,
+"size": 341072
+},
+{
+"n": "Zugspitze through the Reintal",
+"slug": "zugspitze-through-the-reintal",
+"fail": [],
+"skipped": [
+"Bockhütte"
+],
+"start": {
+"sc": 0.999,
+"sim": 1,
+"k": "station",
+"ll": [
+47.49154,
+11.09702
+],
+"label": "Garmisch-Partenkirchen",
+"off": 10.64,
+"ele": "708"
+},
+"stops": [
+{
+"sc": 0.986,
+"sim": 1,
+"k": "alpine_hut",
+"ll": [
+47.40534,
+11.03571
+],
+"label": "Reintalangerhütte",
+"off": 0.7,
+"ele": "1366"
+},
+{
+"sc": 0.988,
+"sim": 1,
+"k": "alpine_hut",
+"ll": [
+47.41001,
+11.01273
+],
+"label": "Knorrhütte",
+"off": 0.59,
+"ele": "2052"
+},
+{
+"sc": 1.048,
+"sim": 1,
+"k": "peak",
+"ll": [
+47.42121,
+10.9863
+],
+"label": "Zugspitze",
+"off": 0.1,
+"ele": "2962"
+}
+],
+"pts": [
+[
+47.49154,
+11.09702
+],
+[
+47.40534,
+11.03571
+],
+[
+47.41001,
+11.01273
+],
+[
+47.42121,
+10.9863
+]
+],
+"s0": "Garmisch-Partenkirchen",
+"routed": "3/3",
+"km": 23.9,
+"exp": 21.0,
+"ratio": 1.14,
+"hi": 2942,
+"e": 2962,
+"ele": 2962,
+"gain": 2482,
+"loss": 257,
+"gaps": [
+0.0,
+0.01,
+0.01,
+0.02,
+0.02,
+0.0
+],
+"foot": 23.2,
+"road": 0.7,
+"gap": 0,
+"size": 436216
+},
+{
+"n": "Benediktenwand",
+"slug": "benediktenwand",
+"fail": [],
+"start": {
+"sc": 0.993,
+"sim": 1,
+"k": "place",
+"ll": [
+47.70605,
+11.41008
+],
+"label": "Benediktbeuern",
+"off": 6.65,
+"ele": null
+},
+"stops": [
+{
+"sc": 0.99,
+"sim": 1,
+"k": "alpine_hut",
+"ll": [
+47.65774,
+11.46245
+],
+"label": "Tutzinger Hütte",
+"off": 0.49,
+"ele": "1327"
+},
+{
+"sc": 1.049,
+"sim": 1,
+"k": "peak",
+"ll": [
+47.65317,
+11.46554
+],
+"label": "Benediktenwand",
+"off": 0.04,
+"ele": "1800"
+}
+],
+"pts": [
+[
+47.70605,
+11.41008
+],
+[
+47.65774,
+11.46245
+],
+[
+47.65317,
+11.46554
+]
+],
+"s0": "Benediktbeuern",
+"routed": "2/2",
+"km": 11.0,
+"exp": 10.5,
+"ratio": 1.05,
+"hi": 1771,
+"e": 1801,
+"ele": 1800,
+"gain": 1134,
+"loss": 0,
+"gaps": [
+0.02,
+0.01,
+0.01,
+0.0
+],
+"foot": 9.6,
+"road": 1.3,
+"gap": 0,
+"size": 234720
+},
+{
+"n": "Schachen and the King's House",
+"slug": "schachen-and-the-king-s-house",
+"fail": [],
+"start": {
+"sc": 0.99,
+"sim": 1,
+"k": "place",
+"ll": [
+47.46031,
+11.17911
+],
+"label": "Elmau",
+"off": 6.73,
+"ele": null
+},
+"stops": [
+{
+"sc": 1.049,
+"sim": 1,
+"k": "fort",
+"ll": [
+47.41976,
+11.11271
+],
+"label": "Königshaus am Schachen",
+"off": 0.03,
+"ele": "1876"
+}
+],
+"pts": [
+[
+47.4616,
+11.17804
+],
+[
+47.41976,
+11.11271
+]
+],
+"s0": "Elmau",
+"routed": "1/1",
+"km": 9.1,
+"exp": 10.0,
+"ratio": 0.91,
+"hi": 1886,
+"e": 1866,
+"ele": 1876,
+"gain": 971,
+"loss": 121,
+"gaps": [
+0.0,
+0.01
+],
+"foot": 9.1,
+"road": 0,
+"gap": 0,
+"size": 235542
+},
+{
+"n": "Schrecksee",
+"slug": "schrecksee",
+"fail": [],
+"start": {
+"sc": 0.988,
+"sim": 1,
+"k": "place",
+"ll": [
+47.47942,
+10.40728
+],
+"label": "Hinterstein",
+"off": 6.45,
+"ele": null
+},
+"stops": [
+{
+"sc": 1.005,
+"sim": 1,
+"k": "lake",
+"ll": [
+47.43757,
+10.46678
+],
+"label": "Schrecksee",
+"off": 2.23,
+"ele": "1813"
+}
+],
+"pts": [
+[
+47.47942,
+10.40728
+],
+[
+47.43757,
+10.46678
+]
+],
+"s0": "Hinterstein",
+"routed": "1/1",
+"km": 8.9,
+"exp": 9.0,
+"ratio": 0.99,
+"hi": 1814,
+"e": 1813,
+"ele": 1813,
+"gain": 998,
+"loss": 52,
+"gaps": [
+0.06,
+0.13
+],
+"foot": 5.4,
+"road": 3.3,
+"gap": 0,
+"size": 232614
+},
+{
+"n": "Loreley: Kaub to St. Goarshausen",
+"slug": "loreley-kaub-to-st-goarshausen",
+"fail": [],
+"start": {
+"sc": 1.016,
+"sim": 1,
+"k": "place",
+"ll": [
+50.08805,
+7.76209
+],
+"label": "Kaub",
+"off": 6.18,
+"ele": null
+},
+"stops": [
+{
+"sc": 1.049,
+"sim": 1,
+"k": "peak",
+"ll": [
+50.13929,
+7.72869
+],
+"label": "Lorelei",
+"off": 0.04,
+"ele": "193"
+},
+{
+"sc": 0.954,
+"sim": 1,
+"k": "place",
+"ll": [
+50.15488,
+7.7161
+],
+"label": "Sankt Goarshausen",
+"off": 0.32,
+"ele": null
+}
+],
+"on": 0.98,
+"pts": [
+[
+50.08805,
+7.76209
+],
+[
+50.13929,
+7.72869
+],
+[
+50.15198,
+7.72108
+]
+],
+"s0": "Kaub",
+"routed": "2/2",
+"km": 18.2,
+"exp": 18.0,
+"ratio": 1.01,
+"hi": 341,
+"e": 300,
+"ele": null,
+"gain": 660,
+"loss": 678,
+"gaps": [
+0.01,
+0.0,
+0.0,
+0.0
+],
+"foot": 16.4,
+"road": 1.9,
+"gap": 0,
+"size": 290288
+},
+{
+"n": "Wimbach Valley",
+"slug": "wimbach-valley",
+"fail": [
+"no match: Wimbachgrieshütte"
+],
+"near": [
+[
+[
+0.7,
+"Zirbeneck",
+"peak"
+],
+[
+1.0,
+"Wimbachgrieshütte (Naturfreundehaus)",
+"alpine_hut"
+],
+[
+1.1,
+"Griesspitze",
+"peak"
+],
+[
+1.8,
+"Schönfeld",
+"place"
+],
+[
+2.0,
+"Kirche",
+"peak"
+],
+[
+2.0,
+"Watzmann-Südspitze",
+"peak"
+]
+]
+],
+"start": {
+"sc": 1.01,
+"sim": 1,
+"k": "place",
+"ll": [
+47.60215,
+12.92462
+],
+"label": "Wimbachbrücke",
+"off": 3.93,
+"ele": null
+},
+"stops": [
+{
+"sc": 0.972,
+"sim": 1,
+"k": "alpine_hut",
+"ll": [
+47.57223,
+12.89664
+],
+"label": "Wimbachschloss",
+"off": 1.41,
+"ele": "930"
+},
+null
+]
+},
+{
+"n": "Schneibstein",
+"slug": "schneibstein",
+"start": null,
+"stops": [
+{
+"sc": 0.986,
+"sim": 1,
+"k": "alpine_hut",
+"ll": [
+47.57468,
+13.04255
+],
+"label": "Carl-von-Stahl-Haus",
+"off": 0.68,
+"ele": "1736"
+},
+{
+"sc": 1.039,
+"sim": 1,
+"k": "peak",
+"ll": [
+47.56207,
+13.05755
+],
+"label": "Schneibstein",
+"off": 0.57,
+"ele": "2275"
+}
+],
+"fail": [],
+"roadhead": 1,
+"pts": [
+[
+47.59442,
+13.02037
+],
+[
+47.57468,
+13.04255
+],
+[
+47.56207,
+13.05755
+]
+],
+"s0": "Trailhead near Mitterkaseralm",
+"routed": "2/2",
+"km": 6.9,
+"exp": 8.5,
+"ratio": 0.81,
+"hi": 2272,
+"e": 2276,
+"ele": 2275,
+"gain": 1151,
+"loss": 27,
+"gaps": [
+0.0,
+0.01,
+0.01,
+0.03
+],
+"foot": 6.8,
+"road": 0,
+"gap": 0,
+"size": 173610
+},
+{
+"n": "Brocken by the Goethe Trail",
+"slug": "brocken-by-the-goethe-trail",
+"fail": [],
+"start": {
+"sc": 0.993,
+"sim": 1,
+"k": "place",
+"ll": [
+51.80216,
+10.53695
+],
+"label": "Torfhaus",
+"off": 5.42,
+"ele": "803"
+},
+"stops": [
+{
+"sc": 1.049,
+"sim": 1,
+"k": "peak",
+"ll": [
+51.79913,
+10.61564
+],
+"label": "Brocken",
+"off": 0.03,
+"ele": "1141"
+}
+],
+"pts": [
+[
+51.79852,
+10.54039
+],
+[
+51.79913,
+10.61564
+]
+],
+"s0": "Torfhaus",
+"routed": "1/1",
+"km": 8.0,
+"exp": 8.0,
+"ratio": 1.0,
+"hi": 1137,
+"e": 1141,
+"ele": 1141,
+"gain": 323,
+"loss": 0,
+"gaps": [
+0.0,
+0.01
+],
+"foot": 6.8,
+"road": 1.2,
+"gap": 0,
+"size": 130725
+},
+{
+"n": "Rügen Chalk Cliffs",
+"slug": "rugen-chalk-cliffs",
+"fail": [],
+"start": {
+"sc": 1.018,
+"sim": 1,
+"k": "place",
+"ll": [
+54.51673,
+13.64412
+],
+"label": "Sassnitz",
+"off": 3.08,
+"ele": "30"
+},
+"stops": [
+{
+"sc": 1.045,
+"sim": 1,
+"k": "viewpoint",
+"ll": [
+54.5363,
+13.67793
+],
+"label": "Wissower Klinken",
+"off": 0.24,
+"ele": null
+},
+{
+"sc": 1.049,
+"sim": 1,
+"k": "attraction",
+"ll": [
+54.57305,
+13.66224
+],
+"label": "Königsstuhl",
+"off": 0.05,
+"ele": null
+}
+],
+"pts": [
+[
+54.51673,
+13.64412
+],
+[
+54.5363,
+13.67793
+],
+[
+54.57305,
+13.66224
+]
+],
+"s0": "Sassnitz",
+"routed": "2/2",
+"km": 9.1,
+"exp": 8.0,
+"ratio": 1.14,
+"hi": 121,
+"e": 161,
+"ele": null,
+"gain": 184,
+"loss": 133,
+"gaps": [
+0.01,
+0.0,
+0.0,
+0.03
+],
+"foot": 8.9,
+"road": 0.2,
+"gap": 0,
+"size": 94966
+},
+{
+"n": "Watzmannhaus",
+"slug": "watzmannhaus",
+"fail": [],
+"skipped": [
+"Mitterkaseralm"
+],
+"start": {
+"sc": 1.009,
+"sim": 1,
+"k": "place",
+"ll": [
+47.60215,
+12.92462
+],
+"label": "Wimbachbrücke",
+"off": 3.51,
+"ele": null
+},
+"stops": [
+{
+"sc": 0.997,
+"sim": 1,
+"k": "alpine_hut",
+"ll": [
+47.57125,
+12.93392
+],
+"label": "Watzmannhaus",
+"off": 0.15,
+"ele": "1930"
+}
+],
+"pts": [
+[
+47.60215,
+12.92462
+],
+[
+47.57125,
+12.93392
+]
+],
+"s0": "Wimbachbrücke",
+"routed": "1/1",
+"km": 6.9,
+"exp": 7.0,
+"ratio": 0.99,
+"hi": 1888,
+"e": 1930,
+"ele": 1930,
+"gain": 1251,
+"loss": 0,
+"gaps": [
+0.01,
+0.01
+],
+"foot": 6.9,
+"road": 0,
+"gap": 0,
+"size": 124195
+},
+{
+"n": "Rotwand",
+"slug": "rotwand",
+"fail": [],
+"start": {
+"sc": 1.004,
+"sim": 1,
+"k": "place",
+"ll": [
+47.6612,
+11.88742
+],
+"label": "Spitzingsee",
+"off": 3.95,
+"ele": "1091"
+},
+"stops": [
+{
+"sc": 0.998,
+"sim": 1,
+"k": "alpine_hut",
+"ll": [
+47.64613,
+11.93514
+],
+"label": "Rotwandhaus",
+"off": 0.1,
+"ele": "1737"
+},
+{
+"sc": 1.049,
+"sim": 1,
+"k": "peak",
+"ll": [
+47.65021,
+11.93442
+],
+"label": "Rotwand",
+"off": 0.05,
+"ele": "1884"
+}
+],
+"pts": [
+[
+47.6612,
+11.88742
+],
+[
+47.64613,
+11.93514
+],
+[
+47.65021,
+11.93442
+]
+],
+"s0": "Spitzingsee",
+"routed": "2/2",
+"km": 7.3,
+"exp": 7.0,
+"ratio": 1.04,
+"hi": 1828,
+"e": 1884,
+"ele": 1884,
+"gain": 725,
+"loss": 0,
+"gaps": [
+0.01,
+0.01,
+0.01,
+0.0
+],
+"foot": 7.0,
+"road": 0.2,
+"gap": 0,
+"size": 160382
+},
+{
+"n": "Wendelstein",
+"slug": "wendelstein",
+"fail": [],
+"skipped": [
+"Wendelsteinhaus"
+],
+"start": {
+"sc": 1.014,
+"sim": 1,
+"k": "station",
+"ll": [
+47.6757,
+12.011
+],
+"label": "Bayrischzell",
+"off": 3.09,
+"ele": null
+},
+"stops": [
+{
+"sc": 1.049,
+"sim": 1,
+"k": "peak",
+"ll": [
+47.70348,
+12.01205
+],
+"label": "Wendelstein",
+"off": 0.05,
+"ele": "1838"
+}
+],
+"pts": [
+[
+47.6757,
+12.011
+],
+[
+47.70348,
+12.01205
+]
+],
+"s0": "Bayrischzell",
+"routed": "1/1",
+"km": 5.9,
+"exp": 7.0,
+"ratio": 0.84,
+"hi": 1799,
+"e": 1838,
+"ele": 1838,
+"gain": 1003,
+"loss": 14,
+"gaps": [
+0.02,
+0.0
+],
+"foot": 5.7,
+"road": 0.2,
+"gap": 0,
+"size": 159011
+},
+{
+"n": "Kampenwand",
+"slug": "kampenwand",
+"fail": [],
+"skipped": [
+"Steinlingalm"
+],
+"start": {
+"sc": 1.013,
+"sim": 1,
+"k": "place",
+"ll": [
+47.76541,
+12.32336
+],
+"label": "Hohenaschau",
+"off": 3.23,
+"ele": null
+},
+"stops": [
+{
+"sc": 1.045,
+"sim": 1,
+"k": "peak",
+"ll": [
+47.75547,
+12.36401
+],
+"label": "Kampenwand-Hauptgipfel",
+"off": 0.23,
+"ele": "1668"
+}
+],
+"pts": [
+[
+47.76541,
+12.32336
+],
+[
+47.75547,
+12.36401
+]
+],
+"s0": "Hohenaschau",
+"routed": "1/1",
+"km": 5.2,
+"exp": 7.0,
+"ratio": 0.74,
+"hi": 1587,
+"e": 1669,
+"ele": 1668,
+"gain": 960,
+"loss": 26,
+"gaps": [
+0.02,
+0.03
+],
+"foot": 4.6,
+"road": 0.6,
+"gap": 0,
+"size": 163044
+},
+{
+"n": "Dragon Gorge and Wartburg",
+"slug": "dragon-gorge-and-wartburg",
+"fail": [],
+"start": {
+"sc": 1.024,
+"sim": 1,
+"k": "place",
+"ll": [
+50.97471,
+10.31936
+],
+"label": "Eisenach",
+"off": 3.77,
+"ele": "215"
+},
+"stops": [
+{
+"sc": 0.949,
+"sim": 1,
+"k": "trail",
+"ll": [
+50.94103,
+10.31299
+],
+"label": "Drachenschlucht",
+"off": 0.57,
+"ele": null
+},
+{
+"sc": 0.949,
+"sim": 1,
+"k": "trail",
+"ll": [
+50.93215,
+10.31793
+],
+"label": "Hohe Sonne",
+"off": 0.56,
+"ele": null
+},
+{
+"sc": 1.05,
+"sim": 1,
+"k": "fort",
+"ll": [
+50.9659,
+10.30631
+],
+"label": "Wartburg",
+"off": 0.02,
+"ele": null
+}
+],
+"pts": [
+[
+50.97471,
+10.31936
+],
+[
+50.94103,
+10.31299
+],
+[
+50.93215,
+10.31793
+],
+[
+50.9659,
+10.30631
+],
+[
+50.97471,
+10.31936
+]
+],
+"s0": "Eisenach",
+"routed": "4/4",
+"km": 12.8,
+"exp": 14.0,
+"ratio": 0.91,
+"hi": 439,
+"e": 430,
+"ele": null,
+"gain": 382,
+"loss": 373,
+"gaps": [
+0.03,
+0.0,
+0.0,
+0.0,
+0.0,
+0.02,
+0.02,
+0.03
+],
+"foot": 11.5,
+"road": 1.2,
+"gap": 0,
+"size": 248115
+},
+{
+"n": "Großer Arber",
+"slug": "groer-arber",
+"fail": [],
+"start": {
+"sc": 1.021,
+"sim": 1,
+"k": "station",
+"ll": [
+49.07044,
+13.10082
+],
+"label": "Bodenmais",
+"off": 2.48,
+"ele": null
+},
+"stops": [
+{
+"sc": 1.03,
+"sim": 1,
+"k": "fall",
+"ll": [
+49.08873,
+13.12019
+],
+"label": "Rißlochfälle",
+"off": 1.02,
+"ele": "939"
+},
+{
+"sc": 1.049,
+"sim": 1,
+"k": "peak",
+"ll": [
+49.11247,
+13.13619
+],
+"label": "Großer Arber",
+"off": 0.05,
+"ele": "1456"
+}
+],
+"pts": [
+[
+49.07044,
+13.10082
+],
+[
+49.08873,
+13.12019
+],
+[
+49.11247,
+13.13619
+]
+],
+"s0": "Bodenmais",
+"routed": "2/2",
+"km": 7.0,
+"exp": 7.0,
+"ratio": 1.0,
+"hi": 1439,
+"e": 1456,
+"ele": 1456,
+"gain": 764,
+"loss": 0,
+"gaps": [
+0.01,
+0.01,
+0.01,
+0.0
+],
+"foot": 5.6,
+"road": 1.4,
+"gap": 0,
+"size": 205335
+},
+{
+"n": "Herzogstand to Heimgarten",
+"slug": "herzogstand-to-heimgarten",
+"fail": [],
+"start": {
+"sc": 0.979,
+"sim": 1,
+"k": "place",
+"ll": [
+47.59041,
+11.31154
+],
+"label": "Walchensee",
+"off": 2.57,
+"ele": "813"
+},
+"stops": [
+{
+"sc": 1.045,
+"sim": 1,
+"k": "peak",
+"ll": [
+47.61346,
+11.30849
+],
+"label": "Herzogstand",
+"off": 0.27,
+"ele": "1731"
+},
+{
+"sc": 1.04,
+"sim": 1,
+"k": "peak",
+"ll": [
+47.61258,
+11.28066
+],
+"label": "Heimgarten",
+"off": 0.51,
+"ele": "1791"
+}
+],
+"pts": [
+[
+47.59041,
+11.31154
+],
+[
+47.61346,
+11.30849
+],
+[
+47.61258,
+11.28066
+]
+],
+"s0": "Walchensee",
+"routed": "2/2",
+"km": 7.6,
+"exp": 6.5,
+"ratio": 1.17,
+"hi": 1747,
+"e": 1791,
+"ele": 1791,
+"gain": 1191,
+"loss": 267,
+"gaps": [
+0.03,
+0.0,
+0.0,
+0.01
+],
+"foot": 7.2,
+"road": 0.4,
+"gap": 0,
+"size": 145430
+},
+{
+"n": "Feldberg Loop",
+"slug": "feldberg-loop",
+"fail": [],
+"start": {
+"sc": 0.909,
+"sim": 0.89,
+"k": "place",
+"ll": [
+47.89126,
+8.05401
+],
+"label": "Am Feldberg",
+"off": 4.15,
+"ele": null
+},
+"stops": [
+{
+"sc": 1.049,
+"sim": 1,
+"k": "peak",
+"ll": [
+47.87399,
+8.00467
+],
+"label": "Feldberg",
+"off": 0.05,
+"ele": "1494"
+},
+{
+"sc": 0.948,
+"sim": 1,
+"k": "place",
+"ll": [
+47.87963,
+8.00798
+],
+"label": "Zastler Hütte",
+"off": 0.6,
+"ele": null
+},
+{
+"sc": 0.946,
+"sim": 1,
+"k": "place",
+"ll": [
+47.88665,
+8.02747
+],
+"label": "Rinken",
+"off": 0.72,
+"ele": null
+},
+{
+"sc": 1.047,
+"sim": 1,
+"k": "lake",
+"ll": [
+47.87063,
+8.03234
+],
+"label": "Feldsee",
+"off": 0.16,
+"ele": null
+}
+],
+"pts": [
+[
+47.89126,
+8.05401
+],
+[
+47.87399,
+8.00467
+],
+[
+47.87963,
+8.00798
+],
+[
+47.88665,
+8.02747
+],
+[
+47.87063,
+8.03234
+],
+[
+47.89126,
+8.05401
+]
+],
+"s0": "Am Feldberg",
+"routed": "5/5",
+"km": 18.6,
+"exp": 13.0,
+"ratio": 1.43,
+"hi": 1484,
+"e": 1493,
+"ele": null,
+"gain": 471,
+"loss": 473,
+"gaps": [
+0.08,
+0.0,
+0.0,
+0.02,
+0.02,
+0.03,
+0.03,
+0.16,
+0.16,
+0.08
+],
+"foot": 16.8,
+"road": 1.3,
+"gap": 0,
+"size": 296445
+},
+{
+"n": "Wutach Gorge",
+"slug": "wutach-gorge",
+"fail": [],
+"start": {
+"sc": 1.028,
+"sim": 1,
+"k": "place",
+"ll": [
+47.84265,
+8.32064
+],
+"label": "Schattenmühle",
+"off": 3.05,
+"ele": null
+},
+"stops": [
+{
+"sc": 0.956,
+"sim": 0.93,
+"k": "historic",
+"ll": [
+47.83981,
+8.36129
+],
+"label": "Kapelle Bad Boll",
+"off": 1.22,
+"ele": null
+},
+{
+"sc": 0.916,
+"sim": 1,
+"k": "place",
+"ll": [
+47.84831,
+8.44933
+],
+"label": "Wutachmühle",
+"off": 2.22,
+"ele": null
+}
+],
+"pts": [
+[
+47.84265,
+8.32064
+],
+[
+47.83981,
+8.36129
+],
+[
+47.84831,
+8.44933
+]
+],
+"s0": "Schattenmühle",
+"routed": "2/2",
+"km": 12.9,
+"exp": 13.0,
+"ratio": 0.99,
+"hi": 686,
+"e": 0,
+"ele": null,
+"gain": 121,
+"loss": 223,
+"gaps": [
+0.01,
+0.0,
+0.0,
+0.01
+],
+"foot": 12.9,
+"road": 0.0,
+"gap": 0,
+"size": 189918
+},
+{
+"n": "Lüneburg Heath: Wilseder Berg",
+"slug": "luneburg-heath-wilseder-berg",
+"fail": [],
+"start": {
+"sc": 1.003,
+"sim": 1,
+"k": "place",
+"ll": [
+53.19703,
+9.9765
+],
+"label": "Undeloh",
+"off": 3.84,
+"ele": null
+},
+"stops": [
+{
+"sc": 0.954,
+"sim": 1,
+"k": "place",
+"ll": [
+53.16389,
+9.96031
+],
+"label": "Wilsede",
+"off": 0.32,
+"ele": null
+},
+{
+"sc": 1.049,
+"sim": 1,
+"k": "peak",
+"ll": [
+53.16762,
+9.93979
+],
+"label": "Wilseder Berg",
+"off": 0.04,
+"ele": "169.2"
+}
+],
+"pts": [
+[
+53.19273,
+9.97731
+],
+[
+53.16389,
+9.96031
+],
+[
+53.16762,
+9.93979
+]
+],
+"s0": "Undeloh",
+"routed": "2/2",
+"km": 5.5,
+"exp": 6.5,
+"ratio": 0.85,
+"hi": 165,
+"e": 169,
+"ele": 169,
+"gain": 77,
+"loss": 0,
+"gaps": [
+0.0,
+0.01,
+0.01,
+0.01
+],
+"foot": 4.7,
+"road": 0.8,
+"gap": 0,
+"size": 81245
+},
+{
+"n": "Höllental",
+"slug": "hollental",
+"fail": [],
+"start": {
+"sc": 1.026,
+"sim": 1,
+"k": "place",
+"ll": [
+47.46525,
+11.04561
+],
+"label": "Hammersbach",
+"off": 1.88,
+"ele": "758"
+},
+"stops": [
+{
+"sc": 0.98,
+"sim": 1,
+"k": "alpine_hut",
+"ll": [
+47.44839,
+11.04449
+],
+"label": "Höllentaleingangshütte",
+"off": 1.02,
+"ele": "1045"
+},
+{
+"sc": 0.998,
+"sim": 1,
+"k": "alpine_hut",
+"ll": [
+47.43798,
+11.02513
+],
+"label": "Höllentalangerhütte",
+"off": 0.11,
+"ele": "1387"
+}
+],
+"pts": [
+[
+47.46525,
+11.04561
+],
+[
+47.44839,
+11.04449
+],
+[
+47.43798,
+11.02513
+]
+],
+"s0": "Hammersbach",
+"routed": "2/2",
+"km": 5.1,
+"exp": 6.0,
+"ratio": 0.85,
+"hi": 1402,
+"e": 1387,
+"ele": 1387,
+"gain": 624,
+"loss": 0,
+"gaps": [
+0.02,
+0.01,
+0.01,
+0.02
+],
+"foot": 5.0,
+"road": 0.0,
+"gap": 0,
+"size": 155581
+},
+{
+"n": "Neuschwanstein and Tegelberg",
+"slug": "neuschwanstein-and-tegelberg",
+"fail": [],
+"start": {
+"sc": 1.04,
+"sim": 1,
+"k": "place",
+"ll": [
+47.55519,
+10.73948
+],
+"label": "Hohenschwangau",
+"off": 0.75,
+"ele": null
+},
+"stops": [
+{
+"sc": 0.956,
+"sim": 1,
+"k": "trail",
+"ll": [
+47.55496,
+10.74941
+],
+"label": "Marienbrücke",
+"off": 0.18,
+"ele": null
+},
+{
+"sc": 1.044,
+"sim": 1,
+"k": "viewpoint",
+"ll": [
+47.55975,
+10.77963
+],
+"label": "Tegelberg",
+"off": 0.32,
+"ele": null
+}
+],
+"pts": [
+[
+47.55519,
+10.73948
+],
+[
+47.55496,
+10.74941
+],
+[
+47.55975,
+10.77963
+]
+],
+"s0": "Hohenschwangau",
+"routed": "2/2",
+"km": 4.9,
+"exp": 6.0,
+"ratio": 0.82,
+"hi": 1699,
+"e": 1720,
+"ele": null,
+"gain": 871,
+"loss": 0,
+"gaps": [
+0.01,
+0.0,
+0.0,
+0.02
+],
+"foot": 4.8,
+"road": 0.1,
+"gap": 0,
+"size": 146227
+},
+{
+"n": "Karlsruher Grat",
+"slug": "karlsruher-grat",
+"fail": [],
+"start": {
+"sc": 1.028,
+"sim": 1,
+"k": "place",
+"ll": [
+48.56584,
+8.15214
+],
+"label": "Ottenhöfen",
+"off": 1.71,
+"ele": null
+},
+"stops": [
+{
+"sc": 1.037,
+"sim": 1,
+"k": "fall",
+"ll": [
+48.55808,
+8.17221
+],
+"label": "Edelfrauengrab-Wasserfälle",
+"off": 0.63,
+"ele": null
+},
+{
+"sc": 1.047,
+"sim": 1,
+"k": "cliff",
+"ll": [
+48.56196,
+8.1832
+],
+"label": "Karlsruher Grat",
+"off": 0.13,
+"ele": null
+}
+],
+"pts": [
+[
+48.56584,
+8.15214
+],
+[
+48.55808,
+8.17221
+],
+[
+48.56196,
+8.1832
+]
+],
+"s0": "Ottenhöfen",
+"routed": "2/2",
+"km": 4.4,
+"exp": 6.0,
+"ratio": 0.73,
+"hi": 693,
+"e": 750,
+"ele": null,
+"gain": 374,
+"loss": 0,
+"gaps": [
+0.04,
+0.01,
+0.01,
+0.02
+],
+"foot": 3.9,
+"road": 0.4,
+"gap": 0,
+"size": 166618
+},
+{
+"n": "Partnach Gorge and Eckbauer",
+"slug": "partnach-gorge-and-eckbauer",
+"fail": [],
+"start": {
+"sc": 0.954,
+"sim": 1,
+"k": "trail",
+"ll": [
+47.46475,
+11.12223
+],
+"label": "Partnachklamm",
+"off": 0.43,
+"ele": null
+},
+"stops": [
+{
+"sc": 0.959,
+"sim": 1,
+"k": "trail",
+"ll": [
+47.46812,
+11.11949
+],
+"label": "Partnachklamm",
+"off": 0.04,
+"ele": null
+},
+{
+"sc": 1.038,
+"sim": 1,
+"k": "peak",
+"ll": [
+47.46647,
+11.13398
+],
+"label": "Eckbauer",
+"off": 0.58,
+"ele": "1237"
+}
+],
+"pts": [
+[
+47.46475,
+11.12223
+],
+[
+47.46812,
+11.11949
+],
+[
+47.46647,
+11.13398
+]
+],
+"s0": "Partnachklamm",
+"routed": "2/2",
+"km": 3.6,
+"exp": 5.5,
+"ratio": 0.65,
+"hi": 1228,
+"e": 1237,
+"ele": 1237,
+"gain": 373,
+"loss": 25,
+"gaps": [
+0.0,
+0.0,
+0.0,
+0.01
+],
+"foot": 3.6,
+"road": 0,
+"gap": 0,
+"size": 103582
+},
+{
+"n": "Saar Loop: Cloef",
+"slug": "saar-loop-cloef",
+"fail": [
+"distance 0.8 vs 5.5 expected"
+],
+"start": {
+"sc": 1.042,
+"sim": 1,
+"k": "place",
+"ll": [
+49.50576,
+6.53062
+],
+"label": "Orscholz",
+"off": 0.57,
+"ele": null
+},
+"stops": [
+{
+"sc": 0.926,
+"sim": 1,
+"k": "trail",
+"ll": [
+49.50448,
+6.53833
+],
+"label": "Baumwipfelpfad Saarschleife",
+"off": 0.72,
+"ele": null
+}
+],
+"pts": [
+[
+49.50576,
+6.53062
+],
+[
+49.50448,
+6.53833
+]
+],
+"s0": "Orscholz",
+"routed": "1/1",
+"km": 0.8,
+"exp": 5.5,
+"ratio": 0.15,
+"hi": 399,
+"e": 350,
+"ele": null,
+"gain": 0,
+"loss": 0,
+"gaps": [
+0.01,
+0.0
+],
+"foot": 0.7,
+"road": 0.0,
+"gap": 0,
+"size": 82675,
+"second": {
+"n": "Saar Loop: Cloef",
+"slug": "saar-loop-cloef",
+"start": {
+"sc": 1.042,
+"sim": 1,
+"k": "place",
+"ll": [
+49.50576,
+6.53062
+],
+"label": "Orscholz",
+"off": 0.57,
+"ele": null
+},
+"stops": [
+{
+"sc": 0.926,
+"sim": 1,
+"k": "trail",
+"ll": [
+49.50448,
+6.53833
+],
+"label": "Baumwipfelpfad Saarschleife",
+"off": 0.72,
+"ele": null
+}
+],
+"fail": [
+"distance 0.4 vs 5.5 expected"
+],
+"roadhead": 1,
+"pts": [
+[
+49.5042,
+6.53345
+],
+[
+49.50448,
+6.53833
+]
+],
+"s0": "Orscholz",
+"routed": "1/1",
+"km": 0.4,
+"exp": 5.5,
+"ratio": 0.07,
+"hi": 399,
+"e": 350,
+"ele": null,
+"gain": 0,
+"loss": 0,
+"gaps": [
+0.0,
+0.0
+],
+"foot": 0.4,
+"road": 0,
+"gap": 0,
+"size": 78826
+}
+},
+{
+"n": "High Fens: Botrange",
+"slug": "high-fens-botrange",
+"fail": [],
+"start": {
+"sc": 0.961,
+"sim": 1,
+"k": "peak",
+"ll": [
+50.51879,
+6.06244
+],
+"label": "Baraque Michel",
+"off": 2.84,
+"ele": "674"
+},
+"stops": [
+{
+"sc": 1.05,
+"sim": 1,
+"k": "viewpoint",
+"ll": [
+50.50203,
+6.09283
+],
+"label": "Signal de Botrange",
+"off": 0.01,
+"ele": "694"
+}
+],
+"pts": [
+[
+50.51879,
+6.06244
+],
+[
+50.50203,
+6.09283
+]
+],
+"s0": "Baraque Michel",
+"routed": "1/1",
+"km": 4.3,
+"exp": 5.5,
+"ratio": 0.78,
+"hi": 694,
+"e": 694,
+"ele": 694,
+"gain": 12,
+"loss": 0,
+"gaps": [
+0.03,
+0.03
+],
+"foot": 4.0,
+"road": 0.2,
+"gap": 0,
+"size": 99154
+},
+{
+"n": "Blaueis Hut",
+"slug": "blaueis-hut",
+"fail": [],
+"skipped": [
+"Schärtenalm"
+],
+"start": {
+"sc": 0.963,
+"sim": 1,
+"k": "lake",
+"ll": [
+47.60774,
+12.85494
+],
+"label": "Hintersee",
+"off": 2.56,
+"ele": "789"
+},
+"stops": [
+{
+"sc": 0.995,
+"sim": 1,
+"k": "alpine_hut",
+"ll": [
+47.58689,
+12.8695
+],
+"label": "Blaueishütte",
+"off": 0.24,
+"ele": "1680"
+}
+],
+"pts": [
+[
+47.60774,
+12.85494
+],
+[
+47.58689,
+12.8695
+]
+],
+"s0": "Hintersee",
+"routed": "1/1",
+"km": 4.8,
+"exp": 5.0,
+"ratio": 0.96,
+"hi": 1650,
+"e": 1680,
+"ele": 1680,
+"gain": 854,
+"loss": 0,
+"gaps": [
+0.11,
+0.01
+],
+"foot": 4.6,
+"road": 0.1,
+"gap": 0,
+"size": 124080
+},
+{
+"n": "Säuling",
+"slug": "sauling",
+"fail": [],
+"skipped": [
+"Säulinghaus"
+],
+"start": {
+"sc": 1.013,
+"sim": 1,
+"k": "place",
+"ll": [
+47.55519,
+10.73948
+],
+"label": "Hohenschwangau",
+"off": 2.54,
+"ele": null
+},
+"stops": [
+{
+"sc": 1.05,
+"sim": 1,
+"k": "peak",
+"ll": [
+47.53499,
+10.75528
+],
+"label": "Säuling",
+"off": 0.02,
+"ele": "2048"
+}
+],
+"pts": [
+[
+47.55519,
+10.73948
+],
+[
+47.53499,
+10.75528
+]
+],
+"s0": "Hohenschwangau",
+"routed": "1/1",
+"km": 5.9,
+"exp": 5.0,
+"ratio": 1.18,
+"hi": 2034,
+"e": 2047,
+"ele": 2048,
+"gain": 1226,
+"loss": 26,
+"gaps": [
+0.01,
+0.0
+],
+"foot": 5.8,
+"road": 0.1,
+"gap": 0,
+"size": 146742
+},
+{
+"n": "Hoher Ifen",
+"slug": "hoher-ifen",
+"start": null,
+"stops": [
+{
+"sc": 1.05,
+"sim": 1,
+"k": "peak",
+"ll": [
+47.35479,
+10.09995
+],
+"label": "Hoher Ifen",
+"off": 0.02,
+"ele": "2230"
+}
+],
+"skipped": [
+"Ifenhütte"
+],
+"fail": [],
+"roadhead": 1,
+"pts": [
+[
+47.34263,
+10.13706
+],
+[
+47.35479,
+10.09995
+]
+],
+"s0": "Trailhead near Oberwäldele",
+"routed": "1/1",
+"km": 4.6,
+"exp": 5.0,
+"ratio": 0.92,
+"hi": 2217,
+"e": 2230,
+"ele": 2230,
+"gain": 940,
+"loss": 0,
+"gaps": [
+0.0,
+0.01
+],
+"foot": 4.6,
+"road": 0,
+"gap": 0,
+"size": 165282
+},
+{
+"n": "Grünten",
+"slug": "grunten",
+"fail": [],
+"start": {
+"sc": 1.015,
+"sim": 1,
+"k": "place",
+"ll": [
+47.53867,
+10.28625
+],
+"label": "Burgberg",
+"off": 2.43,
+"ele": null
+},
+"stops": [
+{
+"sc": 0.986,
+"sim": 1,
+"k": "alpine_hut",
+"ll": [
+47.55117,
+10.3128
+],
+"label": "Grüntenhaus",
+"off": 0.69,
+"ele": "1535"
+},
+{
+"sc": 1.041,
+"sim": 1,
+"k": "peak",
+"ll": [
+47.55495,
+10.32003
+],
+"label": "Übelhorn",
+"off": 0.43,
+"ele": "1738"
+}
+],
+"pts": [
+[
+47.53925,
+10.29246
+],
+[
+47.55117,
+10.3128
+],
+[
+47.55495,
+10.32003
+]
+],
+"s0": "Burgberg",
+"routed": "2/2",
+"km": 3.9,
+"exp": 5.0,
+"ratio": 0.78,
+"hi": 1689,
+"e": 1738,
+"ele": 1738,
+"gain": 855,
+"loss": 0,
+"gaps": [
+0.0,
+0.01,
+0.01,
+0.0
+],
+"foot": 3.9,
+"road": 0,
+"gap": 0,
+"size": 135988
+},
+{
+"n": "Schrammsteine",
+"slug": "schrammsteine",
+"fail": [],
+"start": {
+"sc": 1.03,
+"sim": 1,
+"k": "place",
+"ll": [
+50.92052,
+14.17456
+],
+"label": "Ostrau",
+"off": 2.27,
+"ele": null
+},
+"stops": [
+{
+"sc": 1.048,
+"sim": 1,
+"k": "viewpoint",
+"ll": [
+50.91245,
+14.20433
+],
+"label": "Schrammsteinaussicht",
+"off": 0.08,
+"ele": "417"
+},
+{
+"sc": 0.956,
+"sim": 1,
+"k": "place",
+"ll": [
+50.89171,
+14.23116
+],
+"label": "Schmilka",
+"off": 0.21,
+"ele": "117"
+}
+],
+"pts": [
+[
+50.92052,
+14.17456
+],
+[
+50.91245,
+14.20433
+],
+[
+50.89171,
+14.23116
+]
+],
+"s0": "Ostrau",
+"routed": "2/2",
+"km": 7.0,
+"exp": 10.0,
+"ratio": 0.7,
+"hi": 380,
+"e": 417,
+"ele": 117,
+"gain": 212,
+"loss": 321,
+"gaps": [
+0.03,
+0.0,
+0.0,
+0.01
+],
+"foot": 6.5,
+"road": 0.4,
+"gap": 0.0,
+"size": 282758
+},
+{
+"n": "Bode Gorge",
+"slug": "bode-gorge",
+"fail": [],
+"start": {
+"sc": 1.027,
+"sim": 1,
+"k": "place",
+"ll": [
+51.75276,
+11.03772
+],
+"label": "Thale",
+"off": 2.57,
+"ele": "156"
+},
+"stops": [
+{
+"sc": 0.949,
+"sim": 1,
+"k": "place",
+"ll": [
+51.73343,
+11.01739
+],
+"label": "Königsruhe",
+"off": 0.55,
+"ele": null
+},
+{
+"sc": 0.949,
+"sim": 1,
+"k": "place",
+"ll": [
+51.71626,
+10.97157
+],
+"label": "Treseburg",
+"off": 0.53,
+"ele": null
+}
+],
+"pts": [
+[
+51.75276,
+11.03772
+],
+[
+51.73343,
+11.01739
+],
+[
+51.71475,
+10.97624
+]
+],
+"s0": "Thale",
+"routed": "2/2",
+"km": 9.9,
+"exp": 10.0,
+"ratio": 0.99,
+"hi": 492,
+"e": 0,
+"ele": null,
+"gain": 325,
+"loss": 186,
+"gaps": [
+0.0,
+0.01,
+0.01,
+0.0
+],
+"foot": 8.8,
+"road": 1.1,
+"gap": 0,
+"size": 252053
+},
+{
+"n": "Burg Eltz from Moselkern",
+"slug": "burg-eltz-from-moselkern",
+"fail": [],
+"start": {
+"sc": 1.011,
+"sim": 1,
+"k": "station",
+"ll": [
+50.19557,
+7.37138
+],
+"label": "Moselkern",
+"off": 2.69,
+"ele": null
+},
+"stops": [
+{
+"sc": 1.049,
+"sim": 1,
+"k": "fort",
+"ll": [
+50.20505,
+7.33655
+],
+"label": "Eltz Castle",
+"off": 0.03,
+"ele": null
+}
+],
+"pts": [
+[
+50.19557,
+7.37138
+],
+[
+50.20505,
+7.33655
+]
+],
+"s0": "Moselkern",
+"routed": "1/1",
+"km": 5.2,
+"exp": 5.0,
+"ratio": 1.04,
+"hi": 204,
+"e": 250,
+"ele": null,
+"gain": 174,
+"loss": 127,
+"gaps": [
+0.02,
+0.02
+],
+"foot": 4.6,
+"road": 0.5,
+"gap": 0.1,
+"size": 102912
+},
+{
+"n": "Bad Urach Falls",
+"slug": "bad-urach-falls",
+"fail": [
+"no match: Ruine Hohenurach"
+],
+"near": [
+[
+[
+0.3,
+"Upfinger Turm",
+"historic"
+],
+[
+0.3,
+"Burg Hohenurach",
+"fort"
+],
+[
+0.3,
+"Burg Hohenurach",
+"fort"
+],
+[
+0.3,
+"Schlossberg",
+"peak"
+],
+[
+0.3,
+"Felsenhöhle Hohenurach",
+"cave"
+],
+[
+0.4,
+"Spaltenhöhle Hohenurach",
+"cave"
+]
+]
+],
+"start": {
+"sc": 1.014,
+"sim": 1,
+"k": "station",
+"ll": [
+48.49132,
+9.39641
+],
+"label": "Bad Urach",
+"off": 2.33,
+"ele": "463"
+},
+"stops": [
+{
+"sc": 1.043,
+"sim": 1,
+"k": "fall",
+"ll": [
+48.48222,
+9.36798
+],
+"label": "Uracher Wasserfall",
+"off": 0.34,
+"ele": null
+},
+null
+]
+},
+{
+"n": "Jochberg",
+"slug": "jochberg",
+"fail": [],
+"start": {
+"sc": 1.015,
+"sim": 1,
+"k": "place",
+"ll": [
+47.61794,
+11.34618
+],
+"label": "Urfeld",
+"off": 2.12,
+"ele": null
+},
+"stops": [
+{
+"sc": 1.045,
+"sim": 1,
+"k": "peak",
+"ll": [
+47.62594,
+11.37186
+],
+"label": "Jochberg",
+"off": 0.26,
+"ele": "1565"
+}
+],
+"pts": [
+[
+47.61794,
+11.34618
+],
+[
+47.62594,
+11.37186
+]
+],
+"s0": "Urfeld",
+"routed": "1/1",
+"km": 3.2,
+"exp": 4.0,
+"ratio": 0.8,
+"hi": 1542,
+"e": 1565,
+"ele": 1565,
+"gain": 725,
+"loss": 0,
+"gaps": [
+0.01,
+0.01
+],
+"foot": 2.8,
+"road": 0.4,
+"gap": 0,
+"size": 102305
+},
+{
+"n": "Geierlay Suspension Bridge",
+"slug": "geierlay-suspension-bridge",
+"fail": [],
+"start": {
+"sc": 1.026,
+"sim": 1,
+"k": "place",
+"ll": [
+50.10286,
+7.34434
+],
+"label": "Mörsdorf",
+"off": 1.44,
+"ele": null
+},
+"stops": [
+{
+"sc": 1.043,
+"sim": 1,
+"k": "attraction",
+"ll": [
+50.09006,
+7.34124
+],
+"label": "Geierlay Bridge",
+"off": 0.35,
+"ele": null
+},
+{
+"sc": 0.919,
+"sim": 1,
+"k": "place",
+"ll": [
+50.07843,
+7.33729
+],
+"label": "Sosberg",
+"off": 2.07,
+"ele": null
+}
+],
+"pts": [
+[
+50.10013,
+7.34343
+],
+[
+50.09006,
+7.34124
+],
+[
+50.07843,
+7.33729
+]
+],
+"s0": "Mörsdorf",
+"routed": "2/2",
+"km": 3.9,
+"exp": 4.0,
+"ratio": 0.97,
+"hi": 363,
+"e": 420,
+"ele": null,
+"gain": 126,
+"loss": 86,
+"gaps": [
+0.0,
+0.02,
+0.02,
+0.0
+],
+"foot": 3.9,
+"road": 0.0,
+"gap": 0,
+"size": 90884
+},
+{
+"n": "Lusen",
+"slug": "lusen",
+"fail": [],
+"start": {
+"sc": 0.995,
+"sim": 1,
+"k": "place",
+"ll": [
+48.92681,
+13.46615
+],
+"label": "Waldhäuser",
+"off": 3.27,
+"ele": null
+},
+"stops": [
+{
+"sc": 1.049,
+"sim": 1,
+"k": "peak",
+"ll": [
+48.9392,
+13.50678
+],
+"label": "Lusen",
+"off": 0.03,
+"ele": "1373"
+}
+],
+"pts": [
+[
+48.92489,
+13.46958
+],
+[
+48.9392,
+13.50678
+]
+],
+"s0": "Waldhäuser",
+"routed": "1/1",
+"km": 4.2,
+"exp": 4.0,
+"ratio": 1.05,
+"hi": 1349,
+"e": 1373,
+"ele": 1373,
+"gain": 354,
+"loss": 25,
+"gaps": [
+0.0,
+0.0
+],
+"foot": 4.2,
+"road": 0,
+"gap": 0,
+"size": 125513
+},
+{
+"n": "Echternach to Berdorf",
+"slug": "echternach-to-berdorf",
+"fail": [],
+"start": {
+"sc": 1.034,
+"sim": 1,
+"k": "place",
+"ll": [
+49.8121,
+6.42149
+],
+"label": "Echternach",
+"off": 1.52,
+"ele": null
+},
+"stops": [
+{
+"sc": 0.913,
+"sim": 0.96,
+"k": "place",
+"ll": [
+49.81624,
+6.40131
+],
+"label": "Gorges du Loup",
+"off": 0.37,
+"ele": null
+},
+{
+"sc": 0.955,
+"sim": 1,
+"k": "place",
+"ll": [
+49.82233,
+6.35096
+],
+"label": "Berdorf",
+"off": 0.27,
+"ele": null
+}
+],
+"pts": [
+[
+49.8121,
+6.42149
+],
+[
+49.81624,
+6.40131
+],
+[
+49.81995,
+6.35021
+]
+],
+"s0": "Echternach",
+"routed": "2/2",
+"km": 6.6,
+"exp": 8.0,
+"ratio": 0.82,
+"hi": 361,
+"e": 370,
+"ele": null,
+"gain": 233,
+"loss": 40,
+"gaps": [
+0.03,
+0.01,
+0.01,
+0.0
+],
+"foot": 5.7,
+"road": 0.8,
+"gap": 0,
+"size": 210005
+},
+{
+"n": "Röthbach Falls and Obersee",
+"slug": "rothbach-falls-and-obersee",
+"fail": [
+"no start: Salet"
+],
+"start": null,
+"stops": [
+{
+"sc": 0.851,
+"sim": 0.9,
+"k": "trail",
+"ll": [
+47.51249,
+12.98869
+],
+"label": "Fischunkelalmweg",
+"off": 0.3,
+"ele": null
+},
+{
+"sc": 1.024,
+"sim": 1,
+"k": "fall",
+"ll": [
+47.50194,
+13.01219
+],
+"label": "Röthbachfall",
+"off": 1.3,
+"ele": null
+}
+],
+"second": {
+"n": "Röthbach Falls and Obersee",
+"slug": "rothbach-falls-and-obersee",
+"start": null,
+"stops": [
+{
+"sc": 0.851,
+"sim": 0.9,
+"k": "trail",
+"ll": [
+47.51249,
+12.98869
+],
+"label": "Fischunkelalmweg",
+"off": 0.3,
+"ele": null
+},
+{
+"sc": 1.024,
+"sim": 1,
+"k": "fall",
+"ll": [
+47.50194,
+13.01219
+],
+"label": "Röthbachfall",
+"off": 1.3,
+"ele": null
+}
+],
+"fail": [
+"no roadhead"
+]
+}
+},
+{
+"n": "Bastei Bridge",
+"slug": "bastei-bridge",
+"fail": [],
+"start": {
+"sc": 1.039,
+"sim": 1,
+"k": "station",
+"ll": [
+50.95673,
+14.07557
+],
+"label": "Kurort Rathen",
+"off": 0.59,
+"ele": null
+},
+"stops": [
+{
+"sc": 1.05,
+"sim": 1,
+"k": "viewpoint",
+"ll": [
+50.96181,
+14.07307
+],
+"label": "Basteibrücke",
+"off": 0.02,
+"ele": null
+},
+{
+"sc": 1.034,
+"sim": 1,
+"k": "fall",
+"ll": [
+50.97222,
+14.07382
+],
+"label": "Amselfall",
+"off": 0.82,
+"ele": null
+}
+],
+"pts": [
+[
+50.95673,
+14.07557
+],
+[
+50.96181,
+14.07307
+],
+[
+50.97222,
+14.07382
+]
+],
+"s0": "Kurort Rathen",
+"routed": "2/2",
+"km": 3.8,
+"exp": 3.5,
+"ratio": 1.09,
+"hi": 319,
+"e": 305,
+"ele": null,
+"gain": 209,
+"loss": 119,
+"gaps": [
+0.02,
+0.0,
+0.0,
+0.01
+],
+"foot": 3.5,
+"road": 0.3,
+"gap": 0.1,
+"size": 181028
+},
+{
+"n": "Belchen",
+"slug": "belchen",
+"fail": [],
+"start": {
+"sc": 0.942,
+"sim": 1,
+"k": "place",
+"ll": [
+47.79304,
+7.88221
+],
+"label": "Schönenberg",
+"off": 4.92,
+"ele": null
+},
+"stops": [
+{
+"sc": 1.049,
+"sim": 1,
+"k": "peak",
+"ll": [
+47.82249,
+7.833
+],
+"label": "Belchen",
+"off": 0.06,
+"ele": "1414"
+}
+],
+"pts": [
+[
+47.79545,
+7.87793
+],
+[
+47.82249,
+7.833
+]
+],
+"s0": "Schönenberg",
+"routed": "1/1",
+"km": 5.8,
+"exp": 3.5,
+"ratio": 1.66,
+"hi": 1397,
+"e": 1414,
+"ele": 1414,
+"gain": 703,
+"loss": 0,
+"gaps": [
+0.0,
+0.0
+],
+"foot": 5.8,
+"road": 0.0,
+"gap": 0,
+"size": 161712
+},
+{
+"n": "Kuhstall Arch",
+"slug": "kuhstall-arch",
+"fail": [],
+"start": {
+"sc": 1.03,
+"sim": 1,
+"k": "place",
+"ll": [
+50.92899,
+14.24335
+],
+"label": "Lichtenhainer Wasserfall",
+"off": 1.03,
+"ele": null
+},
+"stops": [
+{
+"sc": 1.043,
+"sim": 1,
+"k": "attraction",
+"ll": [
+50.92567,
+14.25704
+],
+"label": "Kuhstall",
+"off": 0.33,
+"ele": null
+}
+],
+"pts": [
+[
+50.92899,
+14.24335
+],
+[
+50.92567,
+14.25704
+]
+],
+"s0": "Lichtenhainer Wasserfall",
+"routed": "1/1",
+"km": 1.3,
+"exp": 3.0,
+"ratio": 0.43,
+"hi": 317,
+"e": 337,
+"ele": null,
+"gain": 106,
+"loss": 0,
+"gaps": [
+0.01,
+0.0
+],
+"foot": 1.3,
+"road": 0.0,
+"gap": 0,
+"size": 130767
+},
+{
+"n": "Ninglinspo",
+"slug": "ninglinspo",
+"fail": [],
+"start": {
+"sc": 1.007,
+"sim": 1,
+"k": "place",
+"ll": [
+50.46666,
+5.73214
+],
+"label": "Nonceveux",
+"off": 2.19,
+"ele": null
+},
+"stops": [
+{
+"sc": 1.03,
+"sim": 1,
+"k": "lake",
+"ll": [
+50.46093,
+5.76177
+],
+"label": "Bain de Diane",
+"off": 1.0,
+"ele": null
+}
+],
+"pts": [
+[
+50.47032,
+5.73661
+],
+[
+50.46093,
+5.76177
+]
+],
+"s0": "Trailhead near Lêd Riveû",
+"routed": "1/1",
+"km": 3.0,
+"exp": 3.0,
+"ratio": 1.0,
+"hi": 343,
+"e": 330,
+"ele": null,
+"gain": 165,
+"loss": 0,
+"gaps": [
+0.0,
+0.01
+],
+"foot": 2.8,
+"road": 0.2,
+"gap": 0,
+"size": 135207
+},
+{
+"n": "Lilienstein",
+"slug": "lilienstein",
+"fail": [],
+"start": {
+"sc": 1.028,
+"sim": 1,
+"k": "place",
+"ll": [
+50.92678,
+14.07118
+],
+"label": "Ebenheit",
+"off": 1.12,
+"ele": null
+},
+"stops": [
+{
+"sc": 1.034,
+"sim": 1,
+"k": "peak",
+"ll": [
+50.93017,
+14.08616
+],
+"label": "Lilienstein",
+"off": 0.82,
+"ele": "409"
+}
+],
+"pts": [
+[
+50.92568,
+14.07492
+],
+[
+50.93017,
+14.08616
+]
+],
+"s0": "Ebenheit",
+"routed": "1/1",
+"km": 1.3,
+"exp": 2.5,
+"ratio": 0.52,
+"hi": 388,
+"e": 415,
+"ele": 409,
+"gain": 131,
+"loss": 0,
+"gaps": [
+0.0,
+0.0
+],
+"foot": 1.3,
+"road": 0,
+"gap": 0,
+"size": 151400
+}
+]
