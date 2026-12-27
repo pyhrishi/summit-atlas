@@ -1,5 +1,6 @@
 [
 {
+"gap": null,
 "photo": "Kedarnath_Temple_in_Rainy_season.jpg",
 "st": "Uttarakhand",
 "n": "Kedarnath Yatra Trail",
@@ -36,6 +37,7 @@
 "key": "uk1"
 },
 {
+"gap": null,
 "photo": "Vasudhara_Falls.JPG",
 "st": "Uttarakhand",
 "n": "Vasudhara Falls",
@@ -71,6 +73,7 @@
 "key": "uk22"
 },
 {
+"gap": null,
 "photo": "",
 "st": "",
 "n": "Kuari Pass",
@@ -108,6 +111,7 @@
 "key": null
 },
 {
+"gap": null,
 "photo": "",
 "st": "",
 "n": "Pangarchulla Peak",
@@ -145,6 +149,7 @@
 "key": null
 },
 {
+"gap": null,
 "photo": "Rudranath_temple.jpg",
 "st": "Uttarakhand",
 "n": "Rudranath",
@@ -180,6 +185,7 @@
 "key": "uk34"
 },
 {
+"gap": null,
 "photo": "Madhyamaheshwar_Temple,_Uttarakhand.JPG",
 "st": "Uttarakhand",
 "n": "Madhyamaheshwar",
@@ -217,6 +223,7 @@
 "key": "uk32"
 },
 {
+"gap": null,
 "photo": "",
 "st": "",
 "n": "Kartik Swami",
@@ -241,8 +248,8 @@
 }
 ],
 "days": 1,
-"km": 6.0,
-"e": 3050,
+"km": 5.0,
+"e": 0,
 "dif": 1,
 "m": "Oct–Jun",
 "shape": "o",
@@ -254,6 +261,7 @@
 "key": null
 },
 {
+"gap": null,
 "photo": "",
 "st": "Uttarakhand",
 "n": "Kunjapuri to Rishikesh",
@@ -301,6 +309,7 @@
 "key": "uk46"
 },
 {
+"gap": null,
 "photo": "George_Everest_-_Maull_&_Polyblank.jpg",
 "st": "Uttarakhand",
 "n": "George Everest Peak",
@@ -339,6 +348,7 @@
 "key": "uk56"
 },
 {
+"gap": null,
 "photo": "",
 "st": "Uttarakhand",
 "n": "Benog Tibba",
@@ -375,6 +385,7 @@
 "key": "uk195"
 },
 {
+"gap": null,
 "photo": "",
 "st": "",
 "n": "Bhadraj Temple",
@@ -411,6 +422,7 @@
 "key": null
 },
 {
+"gap": null,
 "photo": "",
 "st": "",
 "n": "Rajpur to Mussoorie Old Bridle Path",
@@ -455,6 +467,7 @@
 "key": null
 },
 {
+"gap": null,
 "photo": "Surkanda_devi.jpg",
 "st": "Uttarakhand",
 "n": "Surkanda Devi",
@@ -490,6 +503,7 @@
 "key": "uk59"
 },
 {
+"gap": null,
 "photo": "Tiger_Fall.jpg",
 "st": "Uttarakhand",
 "n": "Tiger Falls",
@@ -525,6 +539,7 @@
 "key": "uk61"
 },
 {
+"gap": null,
 "photo": "",
 "st": "",
 "n": "Moila Top and Budher Caves",
@@ -563,6 +578,7 @@
 "key": null
 },
 {
+"gap": null,
 "photo": "",
 "st": "",
 "n": "Deoban",
@@ -598,6 +614,7 @@
 "key": null
 },
 {
+"gap": null,
 "photo": "2018031520-300x300.gif",
 "st": "Uttarakhand",
 "n": "Khatling Glacier",
@@ -643,6 +660,7 @@
 "key": "uk126"
 },
 {
+"gap": null,
 "photo": "",
 "st": "",
 "n": "Brahmatal",
@@ -680,9 +698,10 @@
 "key": null
 },
 {
+"gap": null,
 "photo": "",
 "st": "Uttarakhand",
-"n": "Sunderdhunga Glacier Trek",
+"n": "Sunderdhunga Valley",
 "start": {
 "names": [
 "Kharkiya",
@@ -691,15 +710,6 @@
 ]
 },
 "stops": [
-{
-"names": [
-"Khati"
-],
-"ll": [
-30.12,
-79.93
-]
-},
 {
 "names": [
 "Jatoli"
@@ -711,8 +721,6 @@
 },
 {
 "names": [
-"Sunderdhunga",
-"Sundardhunga",
 "Kathalia",
 "Sunderdhunga Valley"
 ],
@@ -723,9 +731,9 @@
 ]
 }
 ],
-"days": 7,
-"km": 60.0,
-"e": 3900,
+"days": 5,
+"km": 36.0,
+"e": 0,
 "dif": 4,
 "m": "May–Jun, Sep–Oct",
 "shape": "o",
@@ -733,10 +741,11 @@
 "g": "Himalaya",
 "t": 3,
 "w": "",
-"d": "The wild side valley west of Pindari, up a rough river trail to camps under Maiktoli.",
+"d": "The wild side valley west of Pindari, up a rough river trail to the Kathalia meadows under Maiktoli.",
 "key": "uk138"
 },
 {
+"gap": null,
 "photo": "",
 "st": "Uttarakhand",
 "n": "Bali Pass",
@@ -801,6 +810,7 @@
 "key": "uk157"
 },
 {
+"gap": null,
 "photo": "",
 "st": "Uttarakhand",
 "n": "Ruinsara Tal",
@@ -845,6 +855,7 @@
 "key": "uk158"
 },
 {
+"gap": null,
 "photo": "",
 "st": "",
 "n": "Vasuki Tal",
@@ -879,6 +890,7 @@
 "key": null
 },
 {
+"gap": null,
 "photo": "Gorson_Bugyal.jpg",
 "st": "Uttarakhand",
 "n": "Gorson Bugyal",
@@ -913,6 +925,7 @@
 "key": "uk174"
 },
 {
+"gap": null,
 "photo": "",
 "st": "",
 "n": "Bagini Glacier",
@@ -970,6 +983,7 @@
 "key": null
 },
 {
+"gap": null,
 "photo": "",
 "st": "",
 "n": "Nanda Devi East Base Camp",
@@ -1024,6 +1038,7 @@
 "key": null
 },
 {
+"gap": null,
 "photo": "",
 "st": "",
 "n": "Panchachuli Base Camp",
@@ -1062,6 +1077,7 @@
 "key": null
 },
 {
+"gap": null,
 "photo": "",
 "st": "",
 "n": "Ralam Glacier",
@@ -1106,6 +1122,7 @@
 "key": null
 },
 {
+"gap": null,
 "photo": "",
 "st": "",
 "n": "Namik Glacier",
@@ -1153,6 +1170,7 @@
 "key": null
 },
 {
+"gap": null,
 "photo": "",
 "st": "Uttarakhand",
 "n": "Naina Peak",
@@ -1189,6 +1207,7 @@
 "key": "uk181"
 },
 {
+"gap": null,
 "photo": "",
 "st": "",
 "n": "Tiffin Top",
@@ -1225,6 +1244,7 @@
 "key": null
 },
 {
+"gap": null,
 "photo": "Binsar_Oak_Forests.JPG",
 "st": "Uttarakhand",
 "n": "Binsar Zero Point",
@@ -1264,6 +1284,7 @@
 "key": "uk87"
 },
 {
+"gap": null,
 "photo": "",
 "st": "",
 "n": "Lamkhaga Pass",
@@ -1318,6 +1339,7 @@
 "key": null
 },
 {
+"gap": null,
 "photo": "Yamunotri_temple_and_ashram.jpg",
 "st": "Uttarakhand",
 "n": "Yamunotri",
@@ -1354,6 +1376,7 @@
 "key": "uk4"
 },
 {
+"gap": null,
 "photo": "",
 "st": "",
 "n": "Bisurital",
@@ -1390,6 +1413,7 @@
 "key": null
 },
 {
+"gap": null,
 "photo": "",
 "st": "",
 "n": "Bhavishya Badri",
@@ -1426,6 +1450,7 @@
 "key": null
 },
 {
+"gap": null,
 "photo": "",
 "st": "",
 "n": "Nandanvan and Vasuki Tal",
@@ -1480,6 +1505,7 @@
 "key": null
 },
 {
+"gap": null,
 "photo": "",
 "st": "",
 "n": "Rudugaira Valley",
@@ -1515,6 +1541,7 @@
 "key": null
 },
 {
+"gap": null,
 "photo": "",
 "st": "",
 "n": "Purnagiri Temple",
@@ -1551,6 +1578,7 @@
 "key": null
 },
 {
+"gap": null,
 "photo": "",
 "st": "",
 "n": "Neelkanth Mahadev Trek",
@@ -1588,6 +1616,7 @@
 "key": null
 },
 {
+"gap": null,
 "photo": "",
 "st": "",
 "n": "Thal Kedar",
@@ -1624,6 +1653,7 @@
 "key": null
 },
 {
+"gap": null,
 "photo": "Kheerganga_is_a_pious_hot_water_spring_Himachal_India.jpg",
 "st": "Himachal Pradesh",
 "n": "Kheerganga",
@@ -1660,6 +1690,7 @@
 "key": "hp52"
 },
 {
+"gap": null,
 "photo": "Kheerganga_is_a_pious_hot_water_spring_Himachal_India.jpg",
 "st": "Himachal Pradesh",
 "n": "Mantalai Lake",
@@ -1716,6 +1747,7 @@
 "key": "hp52"
 },
 {
+"gap": null,
 "photo": "",
 "st": "Himachal Pradesh",
 "n": "Beas Kund",
@@ -1751,6 +1783,7 @@
 "key": "hp47"
 },
 {
+"gap": null,
 "photo": "Kareri_Lake.JPG",
 "st": "Himachal Pradesh",
 "n": "Kareri Lake",
@@ -1786,6 +1819,7 @@
 "key": "hp76"
 },
 {
+"gap": null,
 "photo": "",
 "st": "Himachal Pradesh",
 "n": "Serolsar Lake",
@@ -1821,6 +1855,7 @@
 "key": "hp58"
 },
 {
+"gap": null,
 "photo": "",
 "st": "Himachal Pradesh",
 "n": "Raghupur Fort",
@@ -1856,6 +1891,7 @@
 "key": "hp170"
 },
 {
+"gap": null,
 "photo": "",
 "st": "",
 "n": "Bashleo Pass",
@@ -1892,6 +1928,7 @@
 "key": null
 },
 {
+"gap": null,
 "photo": "Bijli_Mahadev_Temple.jpg",
 "st": "Himachal Pradesh",
 "n": "Bijli Mahadev",
@@ -1926,6 +1963,7 @@
 "key": "hp33"
 },
 {
+"gap": null,
 "photo": "",
 "st": "",
 "n": "Rasol Village",
@@ -1950,8 +1988,8 @@
 }
 ],
 "days": 1,
-"km": 14.0,
-"e": 2900,
+"km": 8.0,
+"e": 0,
 "dif": 2,
 "m": "Apr–Nov",
 "shape": "o",
@@ -1963,6 +2001,7 @@
 "key": null
 },
 {
+"gap": null,
 "photo": "",
 "st": "",
 "n": "Kamrunag Lake",
@@ -2001,6 +2040,7 @@
 "key": null
 },
 {
+"gap": null,
 "photo": "Shikari_Devi_Temple.jpg",
 "st": "Himachal Pradesh",
 "n": "Shikari Devi",
@@ -2036,6 +2076,7 @@
 "key": "hp66"
 },
 {
+"gap": null,
 "photo": "",
 "st": "Himachal Pradesh",
 "n": "Patalsu Peak",
@@ -2071,6 +2112,7 @@
 "key": "hp222"
 },
 {
+"gap": null,
 "photo": "",
 "st": "",
 "n": "Lama Dugh",
@@ -2109,6 +2151,7 @@
 "key": null
 },
 {
+"gap": null,
 "photo": "",
 "st": "Himachal Pradesh",
 "n": "Jogini Falls",
@@ -2143,6 +2186,7 @@
 "key": "hp243"
 },
 {
+"gap": null,
 "photo": "",
 "st": "Himachal Pradesh",
 "n": "Friendship Peak",
@@ -2189,6 +2233,7 @@
 "key": "hp210"
 },
 {
+"gap": null,
 "photo": "",
 "st": "",
 "n": "Buran Ghati",
@@ -2251,6 +2296,7 @@
 "key": null
 },
 {
+"gap": null,
 "photo": "",
 "st": "",
 "n": "Chandranahan Lake",
@@ -2297,6 +2343,7 @@
 "key": null
 },
 {
+"gap": null,
 "photo": "Thamsar_Pass.jpg",
 "st": "Himachal Pradesh",
 "n": "Thamsar Pass",
@@ -2342,6 +2389,7 @@
 "key": "hp218"
 },
 {
+"gap": null,
 "photo": "Thamsar_Pass.jpg",
 "st": "Himachal Pradesh",
 "n": "Bara Bhangal",
@@ -2399,6 +2447,7 @@
 "key": "hp218"
 },
 {
+"gap": null,
 "photo": "",
 "st": "Himachal Pradesh",
 "n": "Rajgundha",
@@ -2433,6 +2482,7 @@
 "key": "hp219"
 },
 {
+"gap": null,
 "photo": "",
 "st": "",
 "n": "Kugti Pass",
@@ -2477,6 +2527,7 @@
 "key": null
 },
 {
+"gap": null,
 "photo": "",
 "st": "",
 "n": "Jalsu Pass",
@@ -2523,6 +2574,7 @@
 "key": null
 },
 {
+"gap": null,
 "photo": "",
 "st": "",
 "n": "Kinner Kailash Parikrama",
@@ -2576,6 +2628,7 @@
 "key": null
 },
 {
+"gap": null,
 "photo": "",
 "st": "",
 "n": "Kinner Kailash Shivling",
@@ -2613,6 +2666,7 @@
 "key": null
 },
 {
+"gap": null,
 "photo": "Shali_Mata_Temple.jpg",
 "st": "Himachal Pradesh",
 "n": "Shali Tibba",
@@ -2648,6 +2702,7 @@
 "key": "hp146"
 },
 {
+"gap": null,
 "photo": "Hatu_Peak_India1.jpg",
 "st": "Himachal Pradesh",
 "n": "Hatu Peak",
@@ -2683,6 +2738,7 @@
 "key": "hp13"
 },
 {
+"gap": null,
 "photo": "",
 "st": "",
 "n": "Parang La",
@@ -2736,6 +2792,7 @@
 "key": null
 },
 {
+"gap": null,
 "photo": "Kanamo_Peaks_South_Kibber_Spiti_Jun18_D72_7523.jpg",
 "st": "Himachal Pradesh",
 "n": "Kanamo Peak",
@@ -2770,6 +2827,7 @@
 "key": "hp230"
 },
 {
+"gap": null,
 "photo": "Dhankar_lake.jpg",
 "st": "Himachal Pradesh",
 "n": "Dhankar Lake",
@@ -2805,6 +2863,7 @@
 "key": "hp231"
 },
 {
+"gap": null,
 "photo": "",
 "st": "",
 "n": "Spiti Left Bank Villages",
@@ -2865,6 +2924,7 @@
 "key": null
 },
 {
+"gap": null,
 "photo": "",
 "st": "",
 "n": "Langza–Hikkim–Komic Walk",
@@ -2907,6 +2967,7 @@
 "key": null
 },
 {
+"gap": null,
 "photo": "",
 "st": "",
 "n": "Baralacha La to Chandratal",
@@ -2954,6 +3015,7 @@
 "key": null
 },
 {
+"gap": null,
 "photo": "",
 "st": "",
 "n": "Mulling in the Bhaba Valley",
@@ -2988,6 +3050,7 @@
 "key": null
 },
 {
+"gap": null,
 "photo": "",
 "st": "",
 "n": "Moon Peak",
@@ -3040,6 +3103,7 @@
 "key": null
 },
 {
+"gap": null,
 "photo": "",
 "st": "",
 "n": "Laka Got Snowline",
@@ -3086,6 +3150,7 @@
 "key": null
 },
 {
+"gap": null,
 "photo": "",
 "st": "",
 "n": "Guna Devi",
@@ -3124,6 +3189,7 @@
 "key": null
 },
 {
+"gap": null,
 "photo": "",
 "st": "Himachal Pradesh",
 "n": "Thatharana",
@@ -3160,6 +3226,7 @@
 "key": "hp246"
 },
 {
+"gap": null,
 "photo": "",
 "st": "",
 "n": "Dainkund Peak",
@@ -3201,6 +3268,7 @@
 "key": null
 },
 {
+"gap": null,
 "photo": "",
 "st": "",
 "n": "Khajjiar to Kalatop",
@@ -3236,6 +3304,7 @@
 "key": null
 },
 {
+"gap": null,
 "photo": "",
 "st": "",
 "n": "Karol Tibba",
@@ -3272,6 +3341,7 @@
 "key": null
 },
 {
+"gap": null,
 "photo": "",
 "st": "",
 "n": "Tara Devi Temple",
@@ -3307,6 +3377,7 @@
 "key": null
 },
 {
+"gap": null,
 "photo": "",
 "st": "",
 "n": "Parwanoo to Kasauli",
@@ -3318,9 +3389,9 @@
 "stops": [
 {
 "names": [
-"Kasauli",
+"Kasauli Peak",
 "Monkey Point",
-"Gilbert Trail"
+"Kasauli"
 ],
 "ll": [
 30.9,
@@ -3330,7 +3401,7 @@
 ],
 "days": 1,
 "km": 12.0,
-"e": 1850,
+"e": 0,
 "dif": 2,
 "m": "Sep–May",
 "shape": "t",
@@ -3342,6 +3413,7 @@
 "key": null
 },
 {
+"gap": null,
 "photo": "",
 "st": "",
 "n": "Chitkul to Rani Kanda",
@@ -3376,6 +3448,7 @@
 "key": null
 },
 {
+"gap": null,
 "photo": "",
 "st": "",
 "n": "Chehni Kothi",
@@ -3412,6 +3485,7 @@
 "key": null
 },
 {
+"gap": null,
 "photo": "",
 "st": "",
 "n": "Deo Tibba Base Camp",
@@ -3457,6 +3531,7 @@
 "key": null
 },
 {
+"gap": null,
 "photo": "",
 "st": "",
 "n": "Miyar Valley",
@@ -3494,6 +3569,7 @@
 "key": null
 },
 {
+"gap": null,
 "photo": "",
 "st": "",
 "n": "Neelkanth Mahadev Lake (Lahaul)",
@@ -3531,6 +3607,7 @@
 "key": null
 },
 {
+"gap": null,
 "photo": "",
 "st": "",
 "n": "Dashaur Lake",
@@ -3568,6 +3645,7 @@
 "key": null
 },
 {
+"gap": null,
 "photo": "",
 "st": "Jammu And Kashmir",
 "n": "Alpather Lake",
@@ -3604,6 +3682,7 @@
 "key": "jk23"
 },
 {
+"gap": null,
 "photo": "",
 "st": "",
 "n": "Kolahoi Glacier",
@@ -3647,6 +3726,7 @@
 "key": null
 },
 {
+"gap": null,
 "photo": "Gangabal_Lake.jpg",
 "st": "Jammu And Kashmir",
 "n": "Gangabal Lake",
@@ -3682,6 +3762,7 @@
 "key": "jk30"
 },
 {
+"gap": null,
 "photo": "Thajiwas_Glacier.jpg",
 "st": "Jammu And Kashmir",
 "n": "Thajiwas Glacier",
@@ -3716,6 +3797,7 @@
 "key": "jk28"
 },
 {
+"gap": null,
 "photo": "Kausar_Nag_Lake.jpg",
 "st": "Jammu And Kashmir",
 "n": "Kausar Nag",
@@ -3752,6 +3834,7 @@
 "key": "jk54"
 },
 {
+"gap": null,
 "photo": "Vaishno_Devi_Bhavan.jpg",
 "st": "Jammu And Kashmir",
 "n": "Vaishno Devi",
@@ -3786,6 +3869,7 @@
 "key": "jk60"
 },
 {
+"gap": null,
 "photo": "Tulian_Lake.jpg",
 "st": "Jammu And Kashmir",
 "n": "Tulian Lake",
@@ -3831,6 +3915,7 @@
 "key": "jk94"
 },
 {
+"gap": null,
 "photo": "",
 "st": "Jammu And Kashmir",
 "n": "Mahadev Peak",
@@ -3868,6 +3953,7 @@
 "key": "jk103"
 },
 {
+"gap": null,
 "photo": "KAILASH_KUND_BHADERWAH.jpg",
 "st": "Jammu And Kashmir",
 "n": "Kailash Kund",
@@ -3903,6 +3989,7 @@
 "key": "jk101"
 },
 {
+"gap": null,
 "photo": "Machail-Mata.jpg",
 "st": "Jammu And Kashmir",
 "n": "Machail Mata Yatra",
@@ -3941,6 +4028,7 @@
 "key": "jk112"
 },
 {
+"gap": null,
 "photo": "Shivkhori_cave.JPG",
 "st": "Jammu And Kashmir",
 "n": "Shiv Khori",
@@ -3976,6 +4064,7 @@
 "key": "jk62"
 },
 {
+"gap": null,
 "photo": "",
 "st": "",
 "n": "Tosamaidan",
@@ -3997,8 +4086,8 @@
 ]
 }
 ],
-"days": 1,
-"km": 16.0,
+"days": 2,
+"km": 32.0,
 "e": 3100,
 "dif": 2,
 "m": "May–Oct",
@@ -4011,6 +4100,7 @@
 "key": null
 },
 {
+"gap": null,
 "photo": "",
 "st": "",
 "n": "Sham Valley",
@@ -4065,42 +4155,7 @@
 "key": null
 },
 {
-"photo": "",
-"st": "Ladakh",
-"n": "Rumbak Village",
-"start": {
-"names": [
-"Zingchen",
-"Jingchan"
-]
-},
-"stops": [
-{
-"names": [
-"Rumbak Village"
-],
-"key": "la15",
-"ll": [
-34.0542,
-77.4303
-],
-"src": "wiki"
-}
-],
-"days": 1,
-"km": 11.0,
-"e": 3900,
-"dif": 1,
-"m": "Feb–Oct",
-"shape": "o",
-"r": "Ladakh & Zanskar",
-"g": "Himalaya",
-"t": 3,
-"w": "Rumbak",
-"d": "A gorge walk into Hemis National Park to a village known for homestays and snow leopards.",
-"key": "la15"
-},
-{
+"gap": null,
 "photo": "",
 "st": "",
 "n": "Stok La",
@@ -4154,6 +4209,7 @@
 "key": null
 },
 {
+"gap": null,
 "photo": "",
 "st": "",
 "n": "Lamayuru to Chilling",
@@ -4216,6 +4272,7 @@
 "key": null
 },
 {
+"gap": null,
 "photo": "",
 "st": "",
 "n": "Lamayuru to Padum",
@@ -4286,6 +4343,7 @@
 "key": null
 },
 {
+"gap": null,
 "photo": "",
 "st": "",
 "n": "Digar La",
@@ -4329,6 +4387,7 @@
 "key": null
 },
 {
+"gap": null,
 "photo": "",
 "st": "",
 "n": "Gotsang Hermitage",
@@ -4366,48 +4425,7 @@
 "key": null
 },
 {
-"photo": "",
-"st": "",
-"n": "Kanji La",
-"start": {
-"names": [
-"Kanji"
-]
-},
-"stops": [
-{
-"names": [
-"Kanji La"
-],
-"ll": [
-34.08,
-76.5
-]
-},
-{
-"names": [
-"Rangdum"
-],
-"ll": [
-34.05,
-76.35
-]
-}
-],
-"days": 4,
-"km": 48.0,
-"e": 5255,
-"dif": 4,
-"m": "Jul–Sep",
-"shape": "t",
-"r": "Ladakh & Zanskar",
-"g": "Himalaya",
-"t": 3,
-"w": "",
-"d": "A broad, windy pass between Kanji's gorge and the plains around Rangdum monastery.",
-"key": null
-},
-{
+"gap": null,
 "photo": "",
 "st": "",
 "n": "Ensa Gompa",
@@ -4431,8 +4449,8 @@
 }
 ],
 "days": 1,
-"km": 10.0,
-"e": 3500,
+"km": 2.0,
+"e": 0,
 "dif": 2,
 "m": "May–Sep",
 "shape": "o",
@@ -4440,10 +4458,11 @@
 "g": "Himalaya",
 "t": 3,
 "w": "",
-"d": "A little-visited monastery on a cliff shelf above the Nubra river.",
+"d": "A short climb to a little-visited monastery on a cliff shelf above the Nubra river.",
 "key": null
 },
 {
+"gap": null,
 "photo": "",
 "st": "Sikkim",
 "n": "Dzongri",
@@ -4497,6 +4516,7 @@
 "key": "sk44"
 },
 {
+"gap": null,
 "photo": "Rhododendrone_near_barsey_rhododendrone_sanctuary_02.jpg",
 "st": "Sikkim",
 "n": "Barsey Rhododendron Walk",
@@ -4533,6 +4553,7 @@
 "key": "sk49"
 },
 {
+"gap": null,
 "photo": "Gumpa1.jpg",
 "st": "Sikkim",
 "n": "Tendong Hill",
@@ -4568,6 +4589,7 @@
 "key": "sk55"
 },
 {
+"gap": 0.7,
 "photo": "",
 "st": "Sikkim",
 "n": "Maenam Hill",
@@ -4605,6 +4627,7 @@
 "key": "sk60"
 },
 {
+"gap": null,
 "photo": "",
 "st": "",
 "n": "Bhaley Dhunga",
@@ -4652,6 +4675,7 @@
 "key": null
 },
 {
+"gap": null,
 "photo": "",
 "st": "",
 "n": "Uttarey to Phalut",
@@ -4696,6 +4720,7 @@
 "key": null
 },
 {
+"gap": null,
 "photo": "",
 "st": "",
 "n": "Yuksom to Khecheopalri",
@@ -4730,6 +4755,7 @@
 "key": null
 },
 {
+"gap": null,
 "photo": "",
 "st": "",
 "n": "Yuksom to Tashiding",
@@ -4759,9 +4785,9 @@
 ]
 }
 ],
-"days": 1,
+"days": 2,
 "km": 18.0,
-"e": 1900,
+"e": 0,
 "dif": 2,
 "m": "Oct–May",
 "shape": "t",
@@ -4773,6 +4799,7 @@
 "key": null
 },
 {
+"gap": null,
 "photo": "",
 "st": "",
 "n": "Tholung Monastery",
@@ -4809,6 +4836,7 @@
 "key": null
 },
 {
+"gap": null,
 "photo": "Tonglutrekkershut.jpg",
 "st": "West Bengal",
 "n": "Tonglu",
@@ -4855,6 +4883,7 @@
 "key": "wb168"
 },
 {
+"gap": null,
 "photo": "",
 "st": "",
 "n": "Gorkhey to Phalut",
@@ -4910,6 +4939,7 @@
 "key": null
 },
 {
+"gap": null,
 "photo": "",
 "st": "",
 "n": "Tiger Hill",
@@ -4946,6 +4976,7 @@
 "key": null
 },
 {
+"gap": null,
 "photo": "",
 "st": "",
 "n": "Chatakpur",
@@ -4979,6 +5010,7 @@
 "key": null
 },
 {
+"gap": null,
 "photo": "",
 "st": "",
 "n": "Buxa Fort and Lepchakha",
@@ -5023,6 +5055,7 @@
 "key": null
 },
 {
+"gap": null,
 "photo": "Nagarkhana,_Raigad_Fort,_India.jpg",
 "st": "Maharashtra",
 "n": "Raigad Fort Steps",
@@ -5060,6 +5093,7 @@
 "key": "mh30"
 },
 {
+"gap": null,
 "photo": "Panoramic_view_of_the_bastions_of_Lohagad_Fort_2.jpg",
 "st": "Maharashtra",
 "n": "Lohagad Fort",
@@ -5095,6 +5129,7 @@
 "key": "mh40"
 },
 {
+"gap": null,
 "photo": "Visapurfort.jpg",
 "st": "Maharashtra",
 "n": "Visapur Fort",
@@ -5131,6 +5166,7 @@
 "key": "mh194"
 },
 {
+"gap": null,
 "photo": "Sinhagad.jpg",
 "st": "Maharashtra",
 "n": "Sinhagad Fort",
@@ -5166,6 +5202,7 @@
 "key": "mh46"
 },
 {
+"gap": null,
 "photo": "Sinhagad.jpg",
 "st": "Maharashtra",
 "n": "Katraj to Sinhagad (K2S)",
@@ -5205,6 +5242,7 @@
 "key": "mh46"
 },
 {
+"gap": null,
 "photo": "Shivneri_fort1.JPG",
 "st": "Maharashtra",
 "n": "Shivneri Fort",
@@ -5240,6 +5278,7 @@
 "key": "mh49"
 },
 {
+"gap": null,
 "photo": "Bhimashankar.jpg",
 "st": "Maharashtra",
 "n": "Bhimashankar via Ganesh Ghat",
@@ -5276,6 +5315,7 @@
 "key": "mh51"
 },
 {
+"gap": null,
 "photo": "Bhimashankar.jpg",
 "st": "Maharashtra",
 "n": "Bhorgiri to Bhimashankar",
@@ -5312,6 +5352,7 @@
 "key": "mh51"
 },
 {
+"gap": null,
 "photo": "Torna_Fort_aka_Kille_Prachangad.jpg",
 "st": "Maharashtra",
 "n": "Torna Fort",
@@ -5347,6 +5388,7 @@
 "key": "mh52"
 },
 {
+"gap": null,
 "photo": "Suvela_machi,Rajgad_fort,_Maharashtra,India_July2015.jpg",
 "st": "Maharashtra",
 "n": "Rajgad Fort",
@@ -5382,6 +5424,7 @@
 "key": "mh53"
 },
 {
+"gap": null,
 "photo": "Torna_Fort_aka_Kille_Prachangad.jpg",
 "st": "Maharashtra",
 "n": "Rajgad to Torna",
@@ -5440,6 +5483,7 @@
 "key": "mh52"
 },
 {
+"gap": null,
 "photo": "Purandar_Fort_-_AB.jpg",
 "st": "Maharashtra",
 "n": "Purandar Fort",
@@ -5475,6 +5519,7 @@
 "key": "mh58"
 },
 {
+"gap": null,
 "photo": "Vasota.jpg",
 "st": "Maharashtra",
 "n": "Vasota Fort",
@@ -5512,6 +5557,7 @@
 "key": "mh66"
 },
 {
+"gap": null,
 "photo": "Main_Gateway,_Ajinkyatara_02.jpg",
 "st": "Maharashtra",
 "n": "Ajinkyatara Fort",
@@ -5547,6 +5593,7 @@
 "key": "mh67"
 },
 {
+"gap": null,
 "photo": "",
 "st": "",
 "n": "Panhala to Pavankhind",
@@ -5591,6 +5638,7 @@
 "key": null
 },
 {
+"gap": null,
 "photo": "",
 "st": "Maharashtra",
 "n": "Hatgad Fort",
@@ -5625,6 +5673,7 @@
 "key": "mh109"
 },
 {
+"gap": null,
 "photo": "Ratangad_fort_from_ratanwadi.jpg",
 "st": "Maharashtra",
 "n": "Ratangad",
@@ -5660,6 +5709,7 @@
 "key": "mh113"
 },
 {
+"gap": null,
 "photo": "Kalbhairav_pinnacle_Scj.jpg",
 "st": "Maharashtra",
 "n": "Ratangad to Harishchandragad",
@@ -5718,6 +5768,7 @@
 "key": "mh112"
 },
 {
+"gap": null,
 "photo": "Kalbhairav_pinnacle_Scj.jpg",
 "st": "Maharashtra",
 "n": "Harishchandragad via Khireshwar",
@@ -5764,6 +5815,7 @@
 "key": "mh112"
 },
 {
+"gap": null,
 "photo": "",
 "st": "Maharashtra",
 "n": "Sandhan Valley",
@@ -5786,7 +5838,7 @@
 ],
 "days": 1,
 "km": 5.0,
-"e": 1000,
+"e": 0,
 "dif": 3,
 "m": "Nov–May",
 "shape": "o",
@@ -5798,6 +5850,7 @@
 "key": "mh117"
 },
 {
+"gap": null,
 "photo": "Towards_Mahuli_Fort.jpg",
 "st": "Maharashtra",
 "n": "Mahuli Fort",
@@ -5833,6 +5886,7 @@
 "key": "mh166"
 },
 {
+"gap": null,
 "photo": "2nd_century_BCE_Nanaghat_Sanskrit_Inscriptions_Maharashtra_India_2.jpg",
 "st": "Maharashtra",
 "n": "Naneghat",
@@ -5869,6 +5923,7 @@
 "key": "mh168"
 },
 {
+"gap": null,
 "photo": "",
 "st": "",
 "n": "Jivdhan Fort",
@@ -5903,6 +5958,7 @@
 "key": null
 },
 {
+"gap": null,
 "photo": "Kothaligad_Fort1.jpg",
 "st": "Maharashtra",
 "n": "Kothaligad (Peth Fort)",
@@ -5942,6 +5998,7 @@
 "key": "mh175"
 },
 {
+"gap": null,
 "photo": "Kalavantinicha_Durga.jpg",
 "st": "Maharashtra",
 "n": "Kalavantin Durg",
@@ -5977,6 +6034,7 @@
 "key": "mh197"
 },
 {
+"gap": null,
 "photo": "Prabal_machi.jpg",
 "st": "Maharashtra",
 "n": "Prabalgad",
@@ -6014,6 +6072,7 @@
 "key": "mh176"
 },
 {
+"gap": null,
 "photo": "Tikona_Panorama.jpg",
 "st": "Maharashtra",
 "n": "Tikona Fort",
@@ -6050,6 +6109,7 @@
 "key": "mh195"
 },
 {
+"gap": null,
 "photo": "",
 "st": "",
 "n": "Tung Fort",
@@ -6086,6 +6146,7 @@
 "key": null
 },
 {
+"gap": null,
 "photo": "Korigad_from_Lonavla.JPG",
 "st": "Maharashtra",
 "n": "Korigad",
@@ -6122,6 +6183,7 @@
 "key": "mh196"
 },
 {
+"gap": null,
 "photo": "Matheran_In_Clouds.jpg",
 "st": "Maharashtra",
 "n": "Peb Fort to Matheran",
@@ -6172,6 +6234,7 @@
 "key": "mh25"
 },
 {
+"gap": null,
 "photo": "Irshal_gad_pinnacle.jpg",
 "st": "Maharashtra",
 "n": "Irshalgad",
@@ -6210,6 +6273,7 @@
 "key": "mh200"
 },
 {
+"gap": null,
 "photo": "",
 "st": "",
 "n": "Garbett Plateau",
@@ -6247,6 +6311,7 @@
 "key": null
 },
 {
+"gap": null,
 "photo": "Kamalgad_Fort.jpg",
 "st": "Maharashtra",
 "n": "Kamalgad",
@@ -6284,6 +6349,7 @@
 "key": "mh201"
 },
 {
+"gap": null,
 "photo": "Salher_Fort.jpg",
 "st": "Maharashtra",
 "n": "Salher Fort",
@@ -6322,6 +6388,7 @@
 "key": "mh204"
 },
 {
+"gap": null,
 "photo": "Salotafort.JPG",
 "st": "Maharashtra",
 "n": "Salota Fort",
@@ -6360,6 +6427,7 @@
 "key": "mh205"
 },
 {
+"gap": null,
 "photo": "Hariharfort.jpg",
 "st": "Maharashtra",
 "n": "Harihar Fort",
@@ -6397,6 +6465,7 @@
 "key": "mh206"
 },
 {
+"gap": null,
 "photo": "",
 "st": "",
 "n": "Brahmagiri",
@@ -6436,6 +6505,7 @@
 "key": null
 },
 {
+"gap": null,
 "photo": "Anjineri_fort_Nasik.jpg",
 "st": "Maharashtra",
 "n": "Anjaneri",
@@ -6471,6 +6541,7 @@
 "key": "mh208"
 },
 {
+"gap": null,
 "photo": "Ramshej_Fort.jpg",
 "st": "Maharashtra",
 "n": "Ramsej Fort",
@@ -6507,6 +6578,7 @@
 "key": "mh209"
 },
 {
+"gap": null,
 "photo": "",
 "st": "",
 "n": "Alang–Madan–Kulang",
@@ -6553,6 +6625,7 @@
 "key": null
 },
 {
+"gap": null,
 "photo": "",
 "st": "Maharashtra",
 "n": "Ajoba Hill",
@@ -6591,6 +6664,7 @@
 "key": "mh211"
 },
 {
+"gap": null,
 "photo": "",
 "st": "",
 "n": "Andharban",
@@ -6635,6 +6709,7 @@
 "key": null
 },
 {
+"gap": null,
 "photo": "Devkund_waterfalls.jpg",
 "st": "Maharashtra",
 "n": "Devkund Waterfall",
@@ -6673,6 +6748,7 @@
 "key": "mh213"
 },
 {
+"gap": null,
 "photo": "",
 "st": "Maharashtra",
 "n": "Dhak Bahiri",
@@ -6712,6 +6788,7 @@
 "key": "mh214"
 },
 {
+"gap": null,
 "photo": "",
 "st": "Maharashtra",
 "n": "Duke's Nose",
@@ -6749,6 +6826,7 @@
 "key": "mh215"
 },
 {
+"gap": null,
 "photo": "Sudhagad_Fort.jpg",
 "st": "Maharashtra",
 "n": "Sudhagad Fort",
@@ -6787,6 +6865,7 @@
 "key": "mh216"
 },
 {
+"gap": null,
 "photo": "",
 "st": "",
 "n": "Sarasgad",
@@ -6821,6 +6900,7 @@
 "key": null
 },
 {
+"gap": null,
 "photo": "",
 "st": "Maharashtra",
 "n": "Chanderi Fort",
@@ -6858,6 +6938,7 @@
 "key": "mh217"
 },
 {
+"gap": null,
 "photo": "",
 "st": "",
 "n": "Malanggad",
@@ -6896,6 +6977,7 @@
 "key": null
 },
 {
+"gap": null,
 "photo": "Malhargad_pinnacle.jpg",
 "st": "Maharashtra",
 "n": "Malhargad",
@@ -6932,6 +7014,7 @@
 "key": "mh218"
 },
 {
+"gap": null,
 "photo": "",
 "st": "Maharashtra",
 "n": "Bhairavgad (Moroshi)",
@@ -6967,6 +7050,7 @@
 "key": "mh219"
 },
 {
+"gap": null,
 "photo": "Ghanagad.jpg",
 "st": "Maharashtra",
 "n": "Ghangad",
@@ -7002,6 +7086,7 @@
 "key": "mh220"
 },
 {
+"gap": null,
 "photo": "",
 "st": "",
 "n": "Kenjalgad",
@@ -7042,6 +7127,7 @@
 "key": null
 },
 {
+"gap": null,
 "photo": "",
 "st": "Maharashtra",
 "n": "Raireshwar",
@@ -7077,6 +7163,7 @@
 "key": "mh223"
 },
 {
+"gap": null,
 "photo": "",
 "st": "Maharashtra",
 "n": "Makrandgad",
@@ -7112,6 +7199,7 @@
 "key": "mh224"
 },
 {
+"gap": null,
 "photo": "Rohida_Fort.jpg",
 "st": "Maharashtra",
 "n": "Rohida Fort",
@@ -7149,6 +7237,7 @@
 "key": "mh225"
 },
 {
+"gap": null,
 "photo": "Hadsar_fort.jpg",
 "st": "Maharashtra",
 "n": "Hadsar Fort",
@@ -7185,6 +7274,7 @@
 "key": "mh227"
 },
 {
+"gap": null,
 "photo": "",
 "st": "Maharashtra",
 "n": "Chavand Fort",
@@ -7221,6 +7311,7 @@
 "key": "mh228"
 },
 {
+"gap": null,
 "photo": "Gorakhgad.jpg",
 "st": "Maharashtra",
 "n": "Gorakhgad",
@@ -7256,6 +7347,7 @@
 "key": "mh229"
 },
 {
+"gap": null,
 "photo": "Siddhagad.jpg",
 "st": "Maharashtra",
 "n": "Siddhagad",
@@ -7293,6 +7385,7 @@
 "key": "mh230"
 },
 {
+"gap": null,
 "photo": "",
 "st": "",
 "n": "Aundha and Patta Forts",
@@ -7342,6 +7435,7 @@
 "key": null
 },
 {
+"gap": null,
 "photo": "",
 "st": "",
 "n": "Kohoj Fort",
@@ -7377,6 +7471,7 @@
 "key": null
 },
 {
+"gap": null,
 "photo": "",
 "st": "",
 "n": "Asherigad",
@@ -7416,6 +7511,7 @@
 "key": null
 },
 {
+"gap": null,
 "photo": "",
 "st": "",
 "n": "Tandulwadi Fort",
@@ -7451,6 +7547,7 @@
 "key": null
 },
 {
+"gap": null,
 "photo": "",
 "st": "",
 "n": "Kaldurg",
@@ -7487,6 +7584,7 @@
 "key": null
 },
 {
+"gap": null,
 "photo": "",
 "st": "",
 "n": "Karnala Fort",
@@ -7523,6 +7621,7 @@
 "key": null
 },
 {
+"gap": null,
 "photo": "",
 "st": "",
 "n": "Manikgad",
@@ -7559,6 +7658,7 @@
 "key": null
 },
 {
+"gap": null,
 "photo": "",
 "st": "",
 "n": "Avchitgad",
@@ -7595,6 +7695,7 @@
 "key": null
 },
 {
+"gap": null,
 "photo": "",
 "st": "",
 "n": "Gumtara Fort",
@@ -7632,6 +7733,7 @@
 "key": null
 },
 {
+"gap": null,
 "photo": "",
 "st": "",
 "n": "Takmak Fort",
@@ -7666,6 +7768,7 @@
 "key": null
 },
 {
+"gap": null,
 "photo": "",
 "st": "",
 "n": "Rangana Fort",
@@ -7704,6 +7807,7 @@
 "key": null
 },
 {
+"gap": null,
 "photo": "",
 "st": "",
 "n": "Mangalgad (Kangori)",
@@ -7742,6 +7846,7 @@
 "key": null
 },
 {
+"gap": null,
 "photo": "",
 "st": "",
 "n": "Vairatgad",
@@ -7778,6 +7883,7 @@
 "key": null
 },
 {
+"gap": null,
 "photo": "",
 "st": "",
 "n": "Pandavgad",
@@ -7814,6 +7920,7 @@
 "key": null
 },
 {
+"gap": null,
 "photo": "",
 "st": "",
 "n": "Kalyangad (Nandgiri)",
@@ -7851,6 +7958,7 @@
 "key": null
 },
 {
+"gap": null,
 "photo": "",
 "st": "",
 "n": "Chandan–Vandan Forts",
@@ -7900,6 +8008,7 @@
 "key": null
 },
 {
+"gap": null,
 "photo": "",
 "st": "",
 "n": "Dhodap Fort",
@@ -7934,6 +8043,7 @@
 "key": null
 },
 {
+"gap": null,
 "photo": "",
 "st": "",
 "n": "Markandeya Hill",
@@ -7971,6 +8081,7 @@
 "key": null
 },
 {
+"gap": null,
 "photo": "",
 "st": "",
 "n": "Saptashrungi Foot Path",
@@ -8007,6 +8118,7 @@
 "key": null
 },
 {
+"gap": null,
 "photo": "",
 "st": "",
 "n": "Mulher and Mora Forts",
@@ -8053,6 +8165,7 @@
 "key": null
 },
 {
+"gap": null,
 "photo": "",
 "st": "",
 "n": "Mangi–Tungi",
@@ -8091,6 +8204,7 @@
 "key": null
 },
 {
+"gap": null,
 "photo": "",
 "st": "",
 "n": "Ankai–Tankai",
@@ -8127,6 +8241,7 @@
 "key": null
 },
 {
+"gap": null,
 "photo": "",
 "st": "",
 "n": "Tringalwadi Fort",
@@ -8165,6 +8280,7 @@
 "key": null
 },
 {
+"gap": null,
 "photo": "",
 "st": "",
 "n": "Kavnai Fort",
@@ -8201,6 +8317,7 @@
 "key": null
 },
 {
+"gap": null,
 "photo": "",
 "st": "",
 "n": "Bitangad",
@@ -8237,6 +8354,7 @@
 "key": null
 },
 {
+"gap": null,
 "photo": "",
 "st": "",
 "n": "Bhaskargad (Basgad)",
@@ -8272,6 +8390,7 @@
 "key": null
 },
 {
+"gap": null,
 "photo": "",
 "st": "",
 "n": "Nimgiri–Hanumantgad",
@@ -8307,6 +8426,7 @@
 "key": null
 },
 {
+"gap": null,
 "photo": "",
 "st": "",
 "n": "Kunjargad (Kombadkilla)",
@@ -8344,6 +8464,7 @@
 "key": null
 },
 {
+"gap": null,
 "photo": "",
 "st": "",
 "n": "Vetal Tekdi",
@@ -8382,6 +8503,7 @@
 "key": null
 },
 {
+"gap": null,
 "photo": "",
 "st": "",
 "n": "Gavilgad Fort",
@@ -8419,6 +8541,7 @@
 "key": null
 },
 {
+"gap": null,
 "photo": "",
 "st": "",
 "n": "Narnala Fort",
@@ -8454,6 +8577,7 @@
 "key": null
 },
 {
+"gap": 1,
 "photo": "",
 "st": "",
 "n": "Lonar Crater Descent",
@@ -8490,6 +8614,7 @@
 "key": null
 },
 {
+"gap": null,
 "photo": "",
 "st": "",
 "n": "Daulatabad Fort",
@@ -8526,6 +8651,7 @@
 "key": null
 },
 {
+"gap": null,
 "photo": "",
 "st": "",
 "n": "Jarandeshwar Hill",
@@ -8563,6 +8689,7 @@
 "key": null
 },
 {
+"gap": null,
 "photo": "",
 "st": "",
 "n": "Kanheri Caves Trail",
@@ -8599,6 +8726,7 @@
 "key": null
 },
 {
+"gap": null,
 "photo": "",
 "st": "",
 "n": "Madhe Ghat",
@@ -8635,6 +8763,7 @@
 "key": null
 },
 {
+"gap": null,
 "photo": "Doodhsagar_Fall.jpg",
 "st": "Goa",
 "n": "Dudhsagar Falls Trail",
@@ -8672,6 +8801,7 @@
 "key": "ga49"
 },
 {
+"gap": null,
 "photo": "",
 "st": "",
 "n": "Vagheri Hill",
@@ -8708,6 +8838,7 @@
 "key": null
 },
 {
+"gap": null,
 "photo": "",
 "st": "",
 "n": "Tambdi Surla Waterfall",
@@ -8745,6 +8876,7 @@
 "key": null
 },
 {
+"gap": null,
 "photo": "",
 "st": "",
 "n": "Netravati Peak",
@@ -8784,6 +8916,7 @@
 "key": null
 },
 {
+"gap": null,
 "photo": "",
 "st": "Karnataka",
 "n": "Kurinjal Peak",
@@ -8819,6 +8952,7 @@
 "key": "ka221"
 },
 {
+"gap": null,
 "photo": "",
 "st": "Karnataka",
 "n": "Bandaje Falls to Ballalarayana Durga",
@@ -8880,6 +9014,7 @@
 "key": "ka222"
 },
 {
+"gap": null,
 "photo": "",
 "st": "Karnataka",
 "n": "Ballalarayana Durga",
@@ -8918,6 +9053,7 @@
 "key": "ka222"
 },
 {
+"gap": null,
 "photo": "Ettina_Bhuja_1.jpg",
 "st": "Karnataka",
 "n": "Ettina Bhuja",
@@ -8955,45 +9091,7 @@
 "key": "ka224"
 },
 {
-"photo": "Brahmagiri.JPG",
-"st": "Karnataka",
-"n": "Brahmagiri Peak (Irupu)",
-"start": {
-"names": [
-"Irupu Falls",
-"Iruppu Falls",
-"Iruppu"
-]
-},
-"stops": [
-{
-"names": [
-"Brahmagiri",
-"Brahmagiri Peak",
-"Brahmagiri (Kodagu)"
-],
-"key": "ka225",
-"ll": [
-11.95,
-75.95
-],
-"src": "wiki"
-}
-],
-"days": 1,
-"km": 18.0,
-"e": 1608,
-"dif": 3,
-"m": "Oct–Feb",
-"shape": "o",
-"r": "Western Ghats",
-"g": "Rest of Asia",
-"t": 2,
-"w": "Brahmagiri Wildlife Sanctuary",
-"d": "From Irupu falls through sanctuary forest to the grassy Kodagu–Kerala border; permit needed.",
-"key": "ka225"
-},
-{
+"gap": null,
 "photo": "",
 "st": "Karnataka",
 "n": "Kote Betta",
@@ -9031,6 +9129,7 @@
 "key": "ka227"
 },
 {
+"gap": null,
 "photo": "Peak_pole_Narasimha_Parvatha_Kigga.jpg",
 "st": "Karnataka",
 "n": "Narasimha Parvatha",
@@ -9067,6 +9166,7 @@
 "key": "ka228"
 },
 {
+"gap": 0.7,
 "photo": "",
 "st": "",
 "n": "Gangadikal",
@@ -9102,6 +9202,7 @@
 "key": null
 },
 {
+"gap": null,
 "photo": "Kodachadri.JPG",
 "st": "Karnataka",
 "n": "Kodachadri via Hidlumane Falls",
@@ -9150,6 +9251,7 @@
 "key": "ka59"
 },
 {
+"gap": null,
 "photo": "Coorg_-_The_Scotland_of_India.jpg",
 "st": "Karnataka",
 "n": "Kumara Parvatha via Heggademane",
@@ -9189,6 +9291,7 @@
 "key": "ka200"
 },
 {
+"gap": null,
 "photo": "",
 "st": "",
 "n": "Amedikallu",
@@ -9227,6 +9330,7 @@
 "key": null
 },
 {
+"gap": null,
 "photo": "",
 "st": "",
 "n": "Kemmangundi Z Point",
@@ -9262,6 +9366,7 @@
 "key": null
 },
 {
+"gap": 0.8,
 "photo": "",
 "st": "",
 "n": "Hebbe Falls",
@@ -9297,6 +9402,7 @@
 "key": null
 },
 {
+"gap": null,
 "photo": "",
 "st": "",
 "n": "Kavaledurga",
@@ -9331,6 +9437,7 @@
 "key": null
 },
 {
+"gap": null,
 "photo": "",
 "st": "",
 "n": "Gokarna Beach Trail",
@@ -9392,6 +9499,7 @@
 "key": null
 },
 {
+"gap": null,
 "photo": "",
 "st": "Karnataka",
 "n": "Kabbaladurga",
@@ -9428,6 +9536,7 @@
 "key": "ka154"
 },
 {
+"gap": null,
 "photo": "Railway_trek.JPG",
 "st": "Karnataka",
 "n": "Makalidurga",
@@ -9465,6 +9574,7 @@
 "key": "ka157"
 },
 {
+"gap": null,
 "photo": "Shivagange_Basavanna.JPG",
 "st": "Karnataka",
 "n": "Shivagange",
@@ -9501,6 +9611,7 @@
 "key": "ka159"
 },
 {
+"gap": null,
 "photo": "",
 "st": "Karnataka",
 "n": "Ramadevara Betta",
@@ -9536,6 +9647,7 @@
 "key": "ka232"
 },
 {
+"gap": null,
 "photo": "KuntiBetta01.jpg",
 "st": "Karnataka",
 "n": "Kunti Betta",
@@ -9572,6 +9684,7 @@
 "key": "ka233"
 },
 {
+"gap": null,
 "photo": "",
 "st": "Karnataka",
 "n": "Kaiwara Betta",
@@ -9606,6 +9719,7 @@
 "key": "ka234"
 },
 {
+"gap": null,
 "photo": "Huthridurga_View.jpg",
 "st": "Karnataka",
 "n": "Huthridurga",
@@ -9643,6 +9757,7 @@
 "key": "ka235"
 },
 {
+"gap": null,
 "photo": "",
 "st": "",
 "n": "Channarayana Durga",
@@ -9680,46 +9795,7 @@
 "key": null
 },
 {
-"photo": "",
-"st": "",
-"n": "Uttari Betta",
-"start": {
-"names": [
-"Kunigal",
-"Uttari",
-"Uttaridurga"
-]
-},
-"stops": [
-{
-"names": [
-"Uttari Betta",
-"Uttaridurga",
-"Uttari Durga",
-"Uttarebetta",
-"Uttari"
-],
-"ll": [
-12.97,
-77.0
-],
-"lim": 14.0
-}
-],
-"days": 1,
-"km": 5.0,
-"e": 0,
-"dif": 1,
-"m": "Sep–Mar",
-"shape": "o",
-"r": "Peninsular India",
-"g": "Rest of Asia",
-"t": 3,
-"w": "",
-"d": "Hidden steps through the boulders to a temple on top of a quiet fort hill.",
-"key": null
-},
-{
+"gap": null,
 "photo": "",
 "st": "",
 "n": "Siddara Betta",
@@ -9758,6 +9834,7 @@
 "key": null
 },
 {
+"gap": null,
 "photo": "",
 "st": "",
 "n": "Avalabetta",
@@ -9797,6 +9874,7 @@
 "key": null
 },
 {
+"gap": null,
 "photo": "",
 "st": "",
 "n": "Nandi Hills Steps",
@@ -9836,6 +9914,7 @@
 "key": null
 },
 {
+"gap": null,
 "photo": "",
 "st": "",
 "n": "Anthargange",
@@ -9873,6 +9952,7 @@
 "key": null
 },
 {
+"gap": null,
 "photo": "",
 "st": "",
 "n": "Madhugiri Fort",
@@ -9908,6 +9988,7 @@
 "key": null
 },
 {
+"gap": null,
 "photo": "",
 "st": "",
 "n": "Bilikal Rangaswamy Betta",
@@ -9947,6 +10028,7 @@
 "key": null
 },
 {
+"gap": null,
 "photo": "",
 "st": "",
 "n": "Devarayanadurga",
@@ -9983,6 +10065,7 @@
 "key": null
 },
 {
+"gap": null,
 "photo": "",
 "st": "",
 "n": "Gudibande Fort",
@@ -10018,6 +10101,7 @@
 "key": null
 },
 {
+"gap": null,
 "photo": "",
 "st": "",
 "n": "Kaurava Kunda",
@@ -10055,6 +10139,7 @@
 "key": null
 },
 {
+"gap": null,
 "photo": "",
 "st": "",
 "n": "Channagiri",
@@ -10094,6 +10179,7 @@
 "key": null
 },
 {
+"gap": null,
 "photo": "",
 "st": "",
 "n": "Hulukudi Betta",
@@ -10132,6 +10218,7 @@
 "key": null
 },
 {
+"gap": null,
 "photo": "",
 "st": "",
 "n": "Nijagal Durga",
@@ -10168,6 +10255,7 @@
 "key": null
 },
 {
+"gap": null,
 "photo": "",
 "st": "",
 "n": "Bhairavadurga",
@@ -10202,6 +10290,7 @@
 "key": null
 },
 {
+"gap": null,
 "photo": "",
 "st": "",
 "n": "Handi Gundi Betta",
@@ -10240,6 +10329,7 @@
 "key": null
 },
 {
+"gap": null,
 "photo": "",
 "st": "",
 "n": "SRS Betta (Revana Siddeshwara)",
@@ -10280,6 +10370,7 @@
 "key": null
 },
 {
+"gap": null,
 "photo": "",
 "st": "",
 "n": "Karighatta",
@@ -10317,6 +10408,7 @@
 "key": null
 },
 {
+"gap": null,
 "photo": "",
 "st": "",
 "n": "Chamundi Hill Steps",
@@ -10356,6 +10448,7 @@
 "key": null
 },
 {
+"gap": null,
 "photo": "",
 "st": "",
 "n": "Nagamale",
@@ -10382,8 +10475,8 @@
 "lim": 13.0
 }
 ],
-"days": 2,
-"km": 28.0,
+"days": 1,
+"km": 8.0,
 "e": 0,
 "dif": 3,
 "m": "Oct–Feb",
@@ -10392,10 +10485,11 @@
 "g": "Rest of Asia",
 "t": 2,
 "w": "Male Mahadeshwara Hills",
-"d": "A pilgrim walk through forest hamlets to a serpent-hooded rock and its lingam; permit needed.",
+"d": "A pilgrim walk from Indiganatta village through forest to a serpent-hooded rock and its lingam; permit needed.",
 "key": null
 },
 {
+"gap": null,
 "photo": "",
 "st": "",
 "n": "Chitradurga Fort",
@@ -10419,8 +10513,8 @@
 }
 ],
 "days": 1,
-"km": 5.0,
-"e": 970,
+"km": 2.0,
+"e": 0,
 "dif": 1,
 "m": "Oct–Mar",
 "shape": "o",
@@ -10432,6 +10526,7 @@
 "key": null
 },
 {
+"gap": null,
 "photo": "",
 "st": "",
 "n": "Matanga Hill, Hampi",
@@ -10468,6 +10563,7 @@
 "key": null
 },
 {
+"gap": null,
 "photo": "",
 "st": "",
 "n": "Anjanadri Hill",
@@ -10493,8 +10589,8 @@
 }
 ],
 "days": 1,
-"km": 7.0,
-"e": 560,
+"km": 2.0,
+"e": 0,
 "dif": 1,
 "m": "Oct–Mar",
 "shape": "o",
@@ -10506,6 +10602,7 @@
 "key": null
 },
 {
+"gap": null,
 "photo": "",
 "st": "",
 "n": "Badami Forts and Bhutanatha",
@@ -10529,8 +10626,8 @@
 }
 ],
 "days": 1,
-"km": 4.0,
-"e": 680,
+"km": 2.0,
+"e": 0,
 "dif": 1,
 "m": "Oct–Mar",
 "shape": "o",
@@ -10542,6 +10639,7 @@
 "key": null
 },
 {
+"gap": null,
 "photo": "Velliangiri_Mountains.jpg",
 "st": "Tamil Nadu",
 "n": "Velliangiri Hills",
@@ -10585,6 +10683,7 @@
 "key": "tn183"
 },
 {
+"gap": null,
 "photo": "",
 "st": "Tamil Nadu",
 "n": "Parvathamalai",
@@ -10621,6 +10720,7 @@
 "key": "tn184"
 },
 {
+"gap": null,
 "photo": "",
 "st": "",
 "n": "Kurangani to Top Station",
@@ -10663,6 +10763,7 @@
 "key": null
 },
 {
+"gap": null,
 "photo": "",
 "st": "",
 "n": "Kolukkumalai to Kurangani",
@@ -10699,6 +10800,7 @@
 "key": null
 },
 {
+"gap": null,
 "photo": "",
 "st": "",
 "n": "Perumal Peak",
@@ -10735,6 +10837,7 @@
 "key": null
 },
 {
+"gap": null,
 "photo": "",
 "st": "",
 "n": "Dolphin's Nose, Vattakanal",
@@ -10770,6 +10873,7 @@
 "key": null
 },
 {
+"gap": null,
 "photo": "",
 "st": "",
 "n": "Vellagavi Village",
@@ -10804,6 +10908,7 @@
 "key": null
 },
 {
+"gap": null,
 "photo": "",
 "st": "",
 "n": "Sathuragiri",
@@ -10844,6 +10949,7 @@
 "key": null
 },
 {
+"gap": null,
 "photo": "01Yelagiri_Hills.jpg",
 "st": "Tamil Nadu",
 "n": "Swamimalai Peak",
@@ -10883,6 +10989,7 @@
 "key": "tn190"
 },
 {
+"gap": null,
 "photo": "Maruthuvazhmalai_Hill,_Kanyakumari_District.JPG",
 "st": "Tamil Nadu",
 "n": "Marunthuvazh Malai",
@@ -10920,6 +11027,7 @@
 "key": "tn194"
 },
 {
+"gap": null,
 "photo": "",
 "st": "",
 "n": "Arunachala Hill Path",
@@ -10953,8 +11061,8 @@
 }
 ],
 "days": 1,
-"km": 5.0,
-"e": 400,
+"km": 2.0,
+"e": 0,
 "dif": 1,
 "m": "Oct–Mar",
 "shape": "o",
@@ -10966,6 +11074,7 @@
 "key": null
 },
 {
+"gap": null,
 "photo": "",
 "st": "",
 "n": "Gingee Fort (Rajagiri)",
@@ -11003,6 +11112,7 @@
 "key": null
 },
 {
+"gap": null,
 "photo": "",
 "st": "",
 "n": "Rayakottai Fort",
@@ -11039,6 +11149,7 @@
 "key": null
 },
 {
+"gap": null,
 "photo": "",
 "st": "",
 "n": "Krishnagiri Fort",
@@ -11074,6 +11185,7 @@
 "key": null
 },
 {
+"gap": null,
 "photo": "",
 "st": "",
 "n": "Bakasura Malai (Droog Fort)",
@@ -11113,6 +11225,7 @@
 "key": null
 },
 {
+"gap": null,
 "photo": "",
 "st": "",
 "n": "Agaya Gangai Falls",
@@ -11154,6 +11267,7 @@
 "key": null
 },
 {
+"gap": null,
 "photo": "",
 "st": "",
 "n": "Kiliyur Falls",
@@ -11188,6 +11302,7 @@
 "key": null
 },
 {
+"gap": null,
 "photo": "DR0069DSC_9221.jpg",
 "st": "Kerala",
 "n": "Banasura Hill",
@@ -11226,6 +11341,7 @@
 "key": "kl165"
 },
 {
+"gap": null,
 "photo": "Brahmagiri.JPG",
 "st": "Kerala",
 "n": "Brahmagiri from Thirunelli",
@@ -11264,6 +11380,7 @@
 "key": "kl163"
 },
 {
+"gap": null,
 "photo": "Munikal_Caves.JPG",
 "st": "Kerala",
 "n": "Pakshipathalam",
@@ -11300,43 +11417,7 @@
 "key": "kl164"
 },
 {
-"photo": "Edakkal_Cave.jpg",
-"st": "Kerala",
-"n": "Edakkal Caves",
-"start": {
-"names": [
-"Ambalavayal",
-"Edakkal"
-]
-},
-"stops": [
-{
-"names": [
-"Edakkal Caves",
-"Wayanad Edakkal Caves"
-],
-"key": "kl112",
-"ll": [
-11.6247,
-76.2358
-],
-"src": "wiki"
-}
-],
-"days": 1,
-"km": 3.0,
-"e": 1200,
-"dif": 1,
-"m": "Oct–May",
-"shape": "o",
-"r": "Western Ghats",
-"g": "Rest of Asia",
-"t": 2,
-"w": "Edakkal Caves",
-"d": "A steep climb and iron stairs to rock carvings thousands of years old.",
-"key": "kl112"
-},
-{
+"gap": null,
 "photo": "",
 "st": "",
 "n": "Chokramudi Peak",
@@ -11376,6 +11457,7 @@
 "key": null
 },
 {
+"gap": null,
 "photo": "",
 "st": "Kerala",
 "n": "Vellarimala",
@@ -11412,6 +11494,7 @@
 "key": "kl168"
 },
 {
+"gap": null,
 "photo": "Kurisumala.JPG",
 "st": "Kerala",
 "n": "Kurisumala, Vagamon",
@@ -11449,6 +11532,7 @@
 "key": "kl170"
 },
 {
+"gap": null,
 "photo": "",
 "st": "",
 "n": "Paithalmala",
@@ -11487,6 +11571,7 @@
 "key": null
 },
 {
+"gap": null,
 "photo": "",
 "st": "",
 "n": "Ranipuram",
@@ -11524,6 +11609,7 @@
 "key": null
 },
 {
+"gap": null,
 "photo": "",
 "st": "",
 "n": "Illikkal Kallu",
@@ -11560,6 +11646,7 @@
 "key": null
 },
 {
+"gap": null,
 "photo": "",
 "st": "",
 "n": "Ramakkalmedu",
@@ -11596,6 +11683,7 @@
 "key": null
 },
 {
+"gap": null,
 "photo": "",
 "st": "",
 "n": "Sabarimala via Neelimala",
@@ -11633,6 +11721,7 @@
 "key": null
 },
 {
+"gap": null,
 "photo": "",
 "st": "",
 "n": "Thommankuthu Seven Falls",
@@ -11669,6 +11758,7 @@
 "key": null
 },
 {
+"gap": null,
 "photo": "",
 "st": "",
 "n": "Dhoni Waterfalls",
@@ -11704,6 +11794,7 @@
 "key": null
 },
 {
+"gap": null,
 "photo": "Tirumala_090615.jpg",
 "st": "Andhra Pradesh",
 "n": "Tirumala Alipiri Steps",
@@ -11742,6 +11833,7 @@
 "key": "ap71"
 },
 {
+"gap": null,
 "photo": "",
 "st": "",
 "n": "Ahobilam Nava Narasimha Trail",
@@ -11766,8 +11858,8 @@
 }
 ],
 "days": 1,
-"km": 9.0,
-"e": 750,
+"km": 3.0,
+"e": 0,
 "dif": 3,
 "m": "Oct–Feb",
 "shape": "o",
@@ -11779,6 +11871,7 @@
 "key": null
 },
 {
+"gap": null,
 "photo": "",
 "st": "Andhra Pradesh",
 "n": "Talakona Waterfall Trail",
@@ -11816,6 +11909,7 @@
 "key": "ap73"
 },
 {
+"gap": null,
 "photo": "Tada_Falls.jpg",
 "st": "Andhra Pradesh",
 "n": "Ubbalamadugu Falls",
@@ -11853,6 +11947,7 @@
 "key": "ap70"
 },
 {
+"gap": null,
 "photo": "",
 "st": "",
 "n": "Gandikota Canyon Rim",
@@ -11890,6 +11985,7 @@
 "key": null
 },
 {
+"gap": null,
 "photo": "",
 "st": "",
 "n": "Penukonda Fort",
@@ -11926,6 +12022,7 @@
 "key": null
 },
 {
+"gap": null,
 "photo": "",
 "st": "",
 "n": "Udayagiri Fort (Nellore)",
@@ -11961,6 +12058,7 @@
 "key": null
 },
 {
+"gap": null,
 "photo": "",
 "st": "",
 "n": "Gurramkonda Fort",
@@ -11995,42 +12093,7 @@
 "key": null
 },
 {
-"photo": "Bhongir_Fort_Royal_gate.jpg",
-"st": "Telangana",
-"n": "Bhongir Fort",
-"start": {
-"names": [
-"Bhongir",
-"Bhuvanagiri"
-]
-},
-"stops": [
-{
-"names": [
-"Bhongir Fort"
-],
-"key": "tg24",
-"ll": [
-17.5157,
-78.8927
-],
-"src": "wiki"
-}
-],
-"days": 1,
-"km": 3.0,
-"e": 500,
-"dif": 2,
-"m": "Oct–Feb",
-"shape": "o",
-"r": "Peninsular India",
-"g": "Rest of Asia",
-"t": 2,
-"w": "Bhongir Fort",
-"d": "An egg-shaped monolith near Hyderabad with a rock-climbing school on its flank.",
-"key": "tg24"
-},
-{
+"gap": null,
 "photo": "Main_entrance_in_south.JPG",
 "st": "Telangana",
 "n": "Rachakonda Fort",
@@ -12066,6 +12129,7 @@
 "key": "tg79"
 },
 {
+"gap": null,
 "photo": "",
 "st": "Telangana",
 "n": "Koilkonda Fort",
@@ -12102,6 +12166,7 @@
 "key": "tg101"
 },
 {
+"gap": null,
 "photo": "",
 "st": "",
 "n": "Medak Fort",
@@ -12136,6 +12201,7 @@
 "key": null
 },
 {
+"gap": null,
 "photo": "",
 "st": "",
 "n": "Devarakonda Fort",
@@ -12170,6 +12236,7 @@
 "key": null
 },
 {
+"gap": null,
 "photo": "Deomali.jpg",
 "st": "Odisha",
 "n": "Deomali Peak",
@@ -12208,6 +12275,7 @@
 "key": "or46"
 },
 {
+"gap": null,
 "photo": "Mahendragiri_Hills.jpg",
 "st": "Odisha",
 "n": "Mahendragiri",
@@ -12245,6 +12313,7 @@
 "key": "or37"
 },
 {
+"gap": null,
 "photo": "",
 "st": "",
 "n": "Gandhamardan: Nrusinghanath to Harishankar",
@@ -12282,6 +12351,7 @@
 "key": null
 },
 {
+"gap": null,
 "photo": "Malaygiri_Hills.jpg",
 "st": "Odisha",
 "n": "Malayagiri",
@@ -12317,6 +12387,7 @@
 "key": "or147"
 },
 {
+"gap": null,
 "photo": "",
 "st": "",
 "n": "Barunei Hill",
@@ -12356,6 +12427,7 @@
 "key": null
 },
 {
+"gap": null,
 "photo": "",
 "st": "",
 "n": "Dholkal Ganesh",
@@ -12394,6 +12466,7 @@
 "key": null
 },
 {
+"gap": null,
 "photo": "Singh_Dwar,_Chaiturgarh_Fort_Chhattisgarh.jpg",
 "st": "Chhattisgarh",
 "n": "Chaiturgarh Fort",
@@ -12431,6 +12504,7 @@
 "key": "cg49"
 },
 {
+"gap": null,
 "photo": "",
 "st": "",
 "n": "Dongargarh Bamleshwari Steps",
@@ -12467,6 +12541,7 @@
 "key": null
 },
 {
+"gap": null,
 "photo": "Views_of_Shikharji_on_way_to_Anantnatha_Tonk_3.jpg",
 "st": "Jharkhand",
 "n": "Parasnath (Shikharji)",
@@ -12504,6 +12579,7 @@
 "key": "jh9"
 },
 {
+"gap": null,
 "photo": "Trikut_Hills.jpg",
 "st": "Jharkhand",
 "n": "Trikut Hill",
@@ -12541,6 +12617,7 @@
 "key": "jh2"
 },
 {
+"gap": null,
 "photo": "Wild_Abode.jpg",
 "st": "Jharkhand",
 "n": "Dalma Hill",
@@ -12580,6 +12657,7 @@
 "key": "jh39"
 },
 {
+"gap": null,
 "photo": "",
 "st": "Jharkhand",
 "n": "Lugu Pahar",
@@ -12616,6 +12694,7 @@
 "key": "jh85"
 },
 {
+"gap": null,
 "photo": "Vulturepeak1.jpg",
 "st": "Bihar",
 "n": "Griddhakuta (Vulture Peak)",
@@ -12654,6 +12733,7 @@
 "key": "br22"
 },
 {
+"gap": null,
 "photo": "",
 "st": "Bihar",
 "n": "Vaibhar Hill",
@@ -12690,6 +12770,7 @@
 "key": "br99"
 },
 {
+"gap": null,
 "photo": "",
 "st": "Bihar",
 "n": "Brahmayoni Hill",
@@ -12724,6 +12805,7 @@
 "key": "br38"
 },
 {
+"gap": null,
 "photo": "Bankamhill.jpg",
 "st": "Bihar",
 "n": "Mandar Hill",
@@ -12761,6 +12843,7 @@
 "key": "br68"
 },
 {
+"gap": null,
 "photo": "",
 "st": "",
 "n": "Gurpa Hill",
@@ -12799,6 +12882,7 @@
 "key": null
 },
 {
+"gap": null,
 "photo": "",
 "st": "Bihar",
 "n": "Someshwar Fort",
@@ -12836,6 +12920,7 @@
 "key": "br163"
 },
 {
+"gap": null,
 "photo": "",
 "st": "",
 "n": "Barabar Caves",
@@ -12874,6 +12959,7 @@
 "key": null
 },
 {
+"gap": null,
 "photo": "",
 "st": "",
 "n": "Rohtasgarh Fort",
@@ -12911,6 +12997,7 @@
 "key": null
 },
 {
+"gap": null,
 "photo": "29RCCMAK_-_Susunia_Hill.jpg",
 "st": "West Bengal",
 "n": "Susunia Hill",
@@ -12947,6 +13034,7 @@
 "key": "wb40"
 },
 {
+"gap": null,
 "photo": "Biharinath_Pahar.jpg",
 "st": "West Bengal",
 "n": "Biharinath Hill",
@@ -12983,6 +13071,7 @@
 "key": "wb42"
 },
 {
+"gap": null,
 "photo": "Joychandipahar.jpg",
 "st": "West Bengal",
 "n": "Joychandi Pahar",
@@ -13020,6 +13109,7 @@
 "key": "wb48"
 },
 {
+"gap": null,
 "photo": "",
 "st": "West Bengal",
 "n": "Gorgaburu",
@@ -13058,6 +13148,7 @@
 "key": "wb171"
 },
 {
+"gap": null,
 "photo": "",
 "st": "Madhya Pradesh",
 "n": "Chauragarh",
@@ -13095,6 +13186,7 @@
 "key": "mp182"
 },
 {
+"gap": null,
 "photo": "Dhupgarh,_the_highest_mountain_peak_of_Madhya_Pradesh_gives_a_spectacular_view_of_the_sunset.jpg",
 "st": "Madhya Pradesh",
 "n": "Dhoopgarh",
@@ -13130,6 +13222,7 @@
 "key": "mp79"
 },
 {
+"gap": null,
 "photo": "",
 "st": "",
 "n": "Amarkantak to Kapildhara",
@@ -13167,75 +13260,7 @@
 "key": null
 },
 {
-"photo": "",
-"st": "",
-"n": "Asirgarh Fort",
-"start": {
-"names": [
-"Asirgarh"
-]
-},
-"stops": [
-{
-"names": [
-"Asirgarh Fort",
-"Asirgarh",
-"Asirgarh Qila"
-],
-"ll": [
-21.47,
-76.294
-]
-}
-],
-"days": 1,
-"km": 4.0,
-"e": 700,
-"dif": 1,
-"m": "Oct–Mar",
-"shape": "o",
-"r": "Peninsular India",
-"g": "Rest of Asia",
-"t": 3,
-"w": "Asirgarh Fort",
-"d": "The 'key to the Deccan', a stacked hill fort north of Burhanpur.",
-"key": null
-},
-{
-"photo": "",
-"st": "",
-"n": "Raisen Fort",
-"start": {
-"names": [
-"Raisen"
-]
-},
-"stops": [
-{
-"names": [
-"Raisen Fort",
-"Raisen Qila"
-],
-"ll": [
-23.33,
-77.78
-]
-}
-],
-"days": 1,
-"km": 3.0,
-"e": 600,
-"dif": 1,
-"m": "Oct–Mar",
-"shape": "o",
-"r": "Peninsular India",
-"g": "Rest of Asia",
-"t": 3,
-"w": "Raisen Fort",
-"d": "Cliff walls, palaces and a clever rain-harvesting system above Raisen town.",
-"key": null
-},
-{
+"gap": null,
 "photo": "",
 "st": "",
 "n": "Janapav Kuti",
@@ -13276,6 +13301,7 @@
 "key": null
 },
 {
+"gap": null,
 "photo": "",
 "st": "",
 "n": "Kumbhalgarh to Ranakpur",
@@ -13311,6 +13337,7 @@
 "key": null
 },
 {
+"gap": null,
 "photo": "Arbuda_Mountains.JPG",
 "st": "Rajasthan",
 "n": "Guru Shikhar",
@@ -13348,6 +13375,7 @@
 "key": "rj142"
 },
 {
+"gap": null,
 "photo": "The_Fort_Wall_of_Taragarh,_Ajmer.JPG",
 "st": "Rajasthan",
 "n": "Taragarh Fort, Ajmer",
@@ -13383,6 +13411,7 @@
 "key": "rj84"
 },
 {
+"gap": null,
 "photo": "",
 "st": "",
 "n": "Taragarh Fort, Bundi",
@@ -13417,6 +13446,7 @@
 "key": null
 },
 {
+"gap": null,
 "photo": "Nahargarh_13.jpg",
 "st": "Rajasthan",
 "n": "Nahargarh from Jaipur",
@@ -13455,6 +13485,7 @@
 "key": "rj5"
 },
 {
+"gap": null,
 "photo": "",
 "st": "",
 "n": "Jaigarh from Amber",
@@ -13490,6 +13521,7 @@
 "key": null
 },
 {
+"gap": null,
 "photo": "",
 "st": "",
 "n": "Savitri Temple, Pushkar",
@@ -13525,6 +13557,7 @@
 "key": null
 },
 {
+"gap": null,
 "photo": "",
 "st": "",
 "n": "Sajjangarh",
@@ -13562,6 +13595,7 @@
 "key": null
 },
 {
+"gap": null,
 "photo": "",
 "st": "",
 "n": "Harshnath",
@@ -13598,6 +13632,7 @@
 "key": null
 },
 {
+"gap": null,
 "photo": "Girnar_1.jpg",
 "st": "Gujarat",
 "n": "Girnar",
@@ -13635,6 +13670,7 @@
 "key": "gj20"
 },
 {
+"gap": null,
 "photo": "Jain_Temple,_Pavagadh_(cropped).jpg",
 "st": "Gujarat",
 "n": "Pavagadh Hill",
@@ -13672,6 +13708,7 @@
 "key": "gj75"
 },
 {
+"gap": null,
 "photo": "Satrunjaya_Hill_Stairway.jpg",
 "st": "Gujarat",
 "n": "Shatrunjaya",
@@ -13708,6 +13745,7 @@
 "key": "gj176"
 },
 {
+"gap": null,
 "photo": "Chotila_-_Chamunda_Devi_Temple,_Gujarat_-_India_(3417734864).jpg",
 "st": "Gujarat",
 "n": "Chotila Hill",
@@ -13744,6 +13782,7 @@
 "key": "gj177"
 },
 {
+"gap": null,
 "photo": "Taranga_Temple_2017.jpg",
 "st": "Gujarat",
 "n": "Taranga Hill",
@@ -13784,6 +13823,7 @@
 "key": "gj66"
 },
 {
+"gap": null,
 "photo": "",
 "st": "",
 "n": "Idar Fort",
@@ -13820,6 +13860,7 @@
 "key": null
 },
 {
+"gap": null,
 "photo": "",
 "st": "Haryana",
 "n": "Karoh Peak",
@@ -13859,6 +13900,7 @@
 "key": "hr106"
 },
 {
+"gap": null,
 "photo": "Dhosi_Hill.jpg",
 "st": "Haryana",
 "n": "Dhosi Hill",
@@ -13896,6 +13938,7 @@
 "key": "hr58"
 },
 {
+"gap": null,
 "photo": "Tosham,_Haryana,_India..jpg",
 "st": "Haryana",
 "n": "Tosham Hill",
@@ -13931,6 +13974,7 @@
 "key": "hr46"
 },
 {
+"gap": null,
 "photo": "",
 "st": "",
 "n": "Kalinjar Fort",
@@ -13968,6 +14012,7 @@
 "key": null
 },
 {
+"gap": null,
 "photo": "Ruined_building_complex_at_Vijay_Garh_Fort.jpg",
 "st": "Uttar Pradesh",
 "n": "Vijaygarh Fort",
@@ -14004,6 +14049,7 @@
 "key": "up42"
 },
 {
+"gap": null,
 "photo": "Living_root_bridges,_Nongriat_village,_Meghalaya.jpg",
 "st": "Meghalaya",
 "n": "Double Decker Root Bridge",
@@ -14044,6 +14090,7 @@
 "key": "ml1"
 },
 {
+"gap": null,
 "photo": "",
 "st": "Meghalaya",
 "n": "Rainbow Falls, Nongriat",
@@ -14094,41 +14141,7 @@
 "key": "ml2"
 },
 {
-"photo": "",
-"st": "",
-"n": "David Scott Trail",
-"start": {
-"names": [
-"Mawphlang"
-]
-},
-"stops": [
-{
-"names": [
-"Lad Mawphlang",
-"Ladmawphlang"
-],
-"ll": [
-25.378,
-91.765
-],
-"src": "wiki"
-}
-],
-"days": 1,
-"km": 16.0,
-"e": 1830,
-"dif": 2,
-"m": "Oct–Apr",
-"shape": "t",
-"r": "Northeast India",
-"g": "Rest of Asia",
-"t": 1,
-"w": "Mawphlang",
-"d": "A stone-paved British mule track across the Khasi hills and the Umiam gorge.",
-"key": null
-},
-{
+"gap": null,
 "photo": "",
 "st": "",
 "n": "Laitlum to Rasong",
@@ -14164,6 +14177,7 @@
 "key": null
 },
 {
+"gap": null,
 "photo": "",
 "st": "",
 "n": "Nokrek Peak",
@@ -14201,6 +14215,7 @@
 "key": null
 },
 {
+"gap": null,
 "photo": "Waterfall_Gandrak_Tura_West_Garo_Oct24_A7CR_03814.jpg",
 "st": "Meghalaya",
 "n": "Tura Peak",
@@ -14236,6 +14251,7 @@
 "key": "ml39"
 },
 {
+"gap": null,
 "photo": "",
 "st": "Meghalaya",
 "n": "Lum Sohpetbneng",
@@ -14260,7 +14276,7 @@
 }
 ],
 "days": 1,
-"km": 5.0,
+"km": 11.0,
 "e": 1343,
 "dif": 1,
 "m": "Oct–Apr",
@@ -14273,6 +14289,7 @@
 "key": "ml55"
 },
 {
+"gap": null,
 "photo": "Reiek.JPG",
 "st": "Mizoram",
 "n": "Reiek Tlang",
@@ -14308,6 +14325,7 @@
 "key": "mz6"
 },
 {
+"gap": null,
 "photo": "",
 "st": "",
 "n": "Phawngpui (Blue Mountain)",
@@ -14345,6 +14363,7 @@
 "key": null
 },
 {
+"gap": null,
 "photo": "Himalayan_Cutia_Cutia_nipalensis_photo_by_Dr._Raju_Kasambe_(1).jpg",
 "st": "Mizoram",
 "n": "Lengteng Peak",
@@ -14382,6 +14401,7 @@
 "key": "mz38"
 },
 {
+"gap": null,
 "photo": "",
 "st": "Nagaland",
 "n": "Japfu Peak",
@@ -14417,6 +14437,7 @@
 "key": "nl5"
 },
 {
+"gap": null,
 "photo": "",
 "st": "Nagaland",
 "n": "Pulie Badze",
@@ -14453,6 +14474,7 @@
 "key": "nl13"
 },
 {
+"gap": null,
 "photo": "",
 "st": "",
 "n": "Mount Tiyi",
@@ -14492,6 +14514,7 @@
 "key": null
 },
 {
+"gap": null,
 "photo": "",
 "st": "Nagaland",
 "n": "Mount Saramati",
@@ -14528,6 +14551,7 @@
 "key": "nl38"
 },
 {
+"gap": null,
 "photo": "",
 "st": "",
 "n": "Mount Iso (Tenipu)",
@@ -14565,6 +14589,7 @@
 "key": null
 },
 {
+"gap": null,
 "photo": "",
 "st": "",
 "n": "Shirui Kashong",
@@ -14604,6 +14629,7 @@
 "key": null
 },
 {
+"gap": null,
 "photo": "",
 "st": "",
 "n": "Betlingchhip",
@@ -14643,6 +14669,7 @@
 "key": null
 },
 {
+"gap": null,
 "photo": "",
 "st": "",
 "n": "Talle Valley",
@@ -14680,6 +14707,7 @@
 "key": null
 },
 {
+"gap": null,
 "photo": "",
 "st": "",
 "n": "Namdapha Forest Trail",
@@ -14724,6 +14752,7 @@
 "key": null
 },
 {
+"gap": null,
 "photo": "",
 "st": "",
 "n": "Gorichen Base Camp",
@@ -14769,6 +14798,7 @@
 "key": null
 },
 {
+"gap": null,
 "photo": "",
 "st": "Andaman And Nicobar Islands",
 "n": "Saddle Peak",
@@ -14807,6 +14837,7 @@
 "key": "an32"
 },
 {
+"gap": null,
 "photo": "",
 "st": "",
 "n": "Mount Harriet (Mount Manipur)",
@@ -14843,6 +14874,7 @@
 "key": null
 },
 {
+"gap": null,
 "photo": "",
 "st": "",
 "n": "Munda Pahar",
@@ -14878,6 +14910,5714 @@
 "t": 2,
 "w": "Chidiya Tapu",
 "d": "A short sea-cliff path to the southern tip of South Andaman.",
+"key": null
+},
+{
+"gap": null,
+"photo": "",
+"st": "",
+"n": "Grahan Village",
+"start": {
+"names": [
+"Kasol"
+]
+},
+"stops": [
+{
+"names": [
+"Grahan",
+"Grahan Village"
+],
+"ll": [
+31.98,
+77.34
+]
+}
+],
+"days": 1,
+"km": 18.0,
+"e": 2350,
+"dif": 2,
+"m": "Mar–Jun, Sep–Dec",
+"shape": "o",
+"r": "Himachal & Kashmir",
+"g": "Himalaya",
+"t": 3,
+"w": "",
+"d": "A riverside forest walk from Kasol to a wooden village of old honey-hunters, best with a homestay night.",
+"key": null
+},
+{
+"gap": null,
+"photo": "",
+"st": "",
+"n": "Kasol to Malana over Rashol Pass",
+"start": {
+"names": [
+"Chalal",
+"Kasol"
+]
+},
+"stops": [
+{
+"names": [
+"Rasol",
+"Rashol"
+],
+"ll": [
+32.03,
+77.31
+]
+},
+{
+"names": [
+"Rashol Pass",
+"Rasol Pass"
+],
+"ll": [
+32.05,
+77.28
+]
+},
+{
+"names": [
+"Malana"
+],
+"ll": [
+32.063,
+77.26
+]
+}
+],
+"days": 2,
+"km": 18.0,
+"e": 0,
+"dif": 3,
+"m": "May–Jun, Sep–Oct",
+"shape": "t",
+"r": "Himachal & Kashmir",
+"g": "Himalaya",
+"t": 2,
+"w": "Malana, Himachal Pradesh",
+"d": "Through Chalal and Rasol, then a steep forested pass down to the self-governing village of Malana.",
+"key": null
+},
+{
+"gap": null,
+"photo": "",
+"st": "",
+"n": "Kutla Meadow",
+"start": {
+"names": [
+"Tosh"
+]
+},
+"stops": [
+{
+"names": [
+"Kutla"
+],
+"ll": [
+32.03,
+77.47
+]
+}
+],
+"days": 1,
+"km": 10.0,
+"e": 0,
+"dif": 2,
+"m": "May–Jun, Sep–Nov",
+"shape": "o",
+"r": "Himachal & Kashmir",
+"g": "Himalaya",
+"t": 3,
+"w": "",
+"d": "Beyond Tosh by waterfall and pine to a wide meadow facing the peaks of the upper Parvati.",
+"key": null
+},
+{
+"gap": null,
+"photo": "",
+"st": "",
+"n": "Bhagsu Waterfall",
+"start": {
+"names": [
+"McLeod Ganj",
+"Bhagsu Nag",
+"Bhagsunag"
+]
+},
+"stops": [
+{
+"names": [
+"Bhagsu Waterfall",
+"Bhagsunag Waterfall",
+"Bhagsu Nag Waterfall"
+],
+"ll": [
+32.247,
+76.338
+]
+}
+],
+"days": 1,
+"km": 4.0,
+"e": 0,
+"dif": 1,
+"m": "All year",
+"shape": "o",
+"r": "Himachal & Kashmir",
+"g": "Himalaya",
+"t": 3,
+"w": "Bhagsunag",
+"d": "An easy hillside path from Bhagsu's old temple to the town's favourite waterfall and its cafés.",
+"key": null
+},
+{
+"gap": null,
+"photo": "",
+"st": "",
+"n": "Himani Chamunda",
+"start": {
+"names": [
+"Jia",
+"Kandi",
+"Chamunda"
+]
+},
+"stops": [
+{
+"names": [
+"Himani Chamunda",
+"Aadi Himani Chamunda",
+"Himani Chamunda Temple",
+"Adi Himani Chamunda"
+],
+"ll": [
+32.2,
+76.43
+],
+"lim": 10.0
+}
+],
+"days": 1,
+"km": 16.0,
+"e": 3185,
+"dif": 3,
+"m": "Mar–Jun, Sep–Nov",
+"shape": "o",
+"r": "Himachal & Kashmir",
+"g": "Himalaya",
+"t": 2,
+"w": "Himani Chamunda",
+"d": "A hard forest climb to the goddess's original hilltop shrine, high on the Dhauladhar.",
+"key": null
+},
+{
+"gap": null,
+"photo": "",
+"st": "",
+"n": "Baleni Pass",
+"start": {
+"names": [
+"Kareri"
+]
+},
+"stops": [
+{
+"names": [
+"Kareri Lake"
+],
+"ll": [
+32.325,
+76.275
+]
+},
+{
+"names": [
+"Baleni Pass"
+],
+"ll": [
+32.355,
+76.31
+]
+}
+],
+"days": 4,
+"km": 34.0,
+"e": 0,
+"dif": 4,
+"m": "Jun, Sep–Oct",
+"shape": "o",
+"r": "Himachal & Kashmir",
+"g": "Himalaya",
+"t": 3,
+"w": "",
+"d": "A shepherds' pass above Kareri Lake, on the way to the sacred lakes of the Chamba side.",
+"key": null
+},
+{
+"gap": null,
+"photo": "",
+"st": "",
+"n": "Churdhar via Sarain",
+"start": {
+"names": [
+"Sarain",
+"Sarahan",
+"Saraha"
+]
+},
+"stops": [
+{
+"names": [
+"Churdhar",
+"Churdhar Peak",
+"Chur Peak"
+],
+"ll": [
+30.866,
+77.48
+]
+}
+],
+"days": 1,
+"km": 12.0,
+"e": 3647,
+"dif": 2,
+"m": "Apr–Jun, Sep–Nov",
+"shape": "o",
+"r": "Himachal & Kashmir",
+"g": "Himalaya",
+"t": 2,
+"w": "Churdhar Sanctuary",
+"d": "The short northern way through deodar to the great Shiva statue on top of the outer Himalaya.",
+"key": null
+},
+{
+"gap": null,
+"photo": "",
+"st": "",
+"n": "Yulla Kanda",
+"start": {
+"names": [
+"Yulla Khas",
+"Yulla",
+"Yula"
+]
+},
+"stops": [
+{
+"names": [
+"Yulla Kanda",
+"Yula Kanda",
+"Yulla Kanda Krishna Temple",
+"Krishna Temple"
+],
+"ll": [
+31.53,
+78.2
+],
+"lim": 14.0
+}
+],
+"days": 2,
+"km": 24.0,
+"e": 0,
+"dif": 3,
+"m": "May–Jun, Sep–Oct",
+"shape": "o",
+"r": "Himachal & Kashmir",
+"g": "Himalaya",
+"t": 2,
+"w": "",
+"d": "A Kinnaur meadow and tiny lake with a Krishna temple said to be among the world's highest.",
+"key": null
+},
+{
+"gap": null,
+"photo": "",
+"st": "",
+"n": "Sangla Kanda",
+"start": {
+"names": [
+"Sangla"
+]
+},
+"stops": [
+{
+"names": [
+"Sangla Kanda",
+"Kanda Lake"
+],
+"ll": [
+31.45,
+78.24
+],
+"lim": 9.0
+}
+],
+"days": 1,
+"km": 14.0,
+"e": 0,
+"dif": 2,
+"m": "May–Oct",
+"shape": "o",
+"r": "Himachal & Kashmir",
+"g": "Himalaya",
+"t": 3,
+"w": "Sangla Valley",
+"d": "Terraced summer fields and small lakes above Sangla, with Kinner Kailash across the river.",
+"key": null
+},
+{
+"gap": null,
+"photo": "",
+"st": "",
+"n": "Kunzum La to Chandratal",
+"start": {
+"names": [
+"Kunzum La",
+"Kunzum Pass",
+"Kunzum"
+]
+},
+"stops": [
+{
+"names": [
+"Chandratal",
+"Chandra Taal",
+"Chandratal Lake"
+],
+"ll": [
+32.483,
+77.615
+]
+}
+],
+"days": 1,
+"km": 10.0,
+"e": 4600,
+"dif": 2,
+"m": "Jun–Sep",
+"shape": "t",
+"r": "Himachal & Kashmir",
+"g": "Himalaya",
+"t": 2,
+"w": "Chandra Taal",
+"d": "A high, open traverse from the prayer flags of Kunzum La to the moon lake.",
+"key": null
+},
+{
+"gap": null,
+"photo": "",
+"st": "",
+"n": "Lambhri Ridge",
+"start": {
+"names": [
+"Jalori Pass",
+"Jalori"
+]
+},
+"stops": [
+{
+"names": [
+"Lambhri",
+"Lambri",
+"Lambri Top",
+"Lambhri Hills",
+"Lambri Heights"
+],
+"ll": [
+31.54,
+77.45
+],
+"lim": 10.0
+}
+],
+"days": 2,
+"km": 24.0,
+"e": 0,
+"dif": 2,
+"m": "May–Jun, Sep–Nov",
+"shape": "o",
+"r": "Himachal & Kashmir",
+"g": "Himalaya",
+"t": 3,
+"w": "Jalori Pass",
+"d": "Ridge walking east of Jalori Pass past Serolsar to meadows seen by few day visitors.",
+"key": null
+},
+{
+"gap": null,
+"photo": "",
+"st": "",
+"n": "Jakhu Hill",
+"start": {
+"names": [
+"Shimla",
+"The Ridge",
+"Lakkar Bazar"
+]
+},
+"stops": [
+{
+"names": [
+"Jakhu Temple",
+"Jakhoo Temple",
+"Hanuman Temple",
+"Jakhu"
+],
+"ll": [
+31.1012,
+77.1845
+]
+}
+],
+"days": 1,
+"km": 3.0,
+"e": 2455,
+"dif": 1,
+"m": "All year",
+"shape": "o",
+"r": "Himachal & Kashmir",
+"g": "Himalaya",
+"t": 2,
+"w": "Jakhu Temple",
+"d": "A short, very steep climb from Shimla's Ridge to the giant Hanuman statue. Watch the monkeys.",
+"key": null
+},
+{
+"gap": null,
+"photo": "",
+"st": "",
+"n": "Hanumangarh from Billing",
+"start": {
+"names": [
+"Billing",
+"Bir"
+]
+},
+"stops": [
+{
+"names": [
+"Hanumangarh",
+"Hanuman Garh",
+"Hanumangarh Fort"
+],
+"ll": [
+32.08,
+76.75
+],
+"lim": 9.0
+}
+],
+"days": 1,
+"km": 14.0,
+"e": 0,
+"dif": 2,
+"m": "Mar–Jun, Sep–Dec",
+"shape": "o",
+"r": "Himachal & Kashmir",
+"g": "Himalaya",
+"t": 3,
+"w": "",
+"d": "A ridge walk from the paragliding take-off to an old hill fort above the Kangra valley.",
+"key": null
+},
+{
+"gap": null,
+"photo": "",
+"st": "",
+"n": "Dehnasar Lake",
+"start": {
+"names": [
+"Barot",
+"Rajgundha",
+"Bada Gran"
+]
+},
+"stops": [
+{
+"names": [
+"Dehnasar",
+"Dehnasar Lake",
+"Dainasar Lake",
+"Dainsar",
+"Dehna Sar"
+],
+"ll": [
+32.0,
+76.95
+],
+"lim": 16.0
+}
+],
+"days": 4,
+"km": 44.0,
+"e": 0,
+"dif": 4,
+"m": "Jun, Sep–Oct",
+"shape": "o",
+"r": "Himachal & Kashmir",
+"g": "Himalaya",
+"t": 3,
+"w": "",
+"d": "A sacred lake on the watershed between Kullu and Chhota Bhangal, seldom visited by outsiders.",
+"key": null
+},
+{
+"gap": null,
+"photo": "",
+"st": "",
+"n": "Khanpari Tibba",
+"start": {
+"names": [
+"Manali",
+"Old Manali",
+"Hadimba Temple"
+]
+},
+"stops": [
+{
+"names": [
+"Khanpari Tibba",
+"Khanpari",
+"Khanpari Top"
+],
+"ll": [
+32.2,
+77.1
+],
+"lim": 12.0
+}
+],
+"days": 3,
+"km": 26.0,
+"e": 4025,
+"dif": 3,
+"m": "May–Jun, Sep–Nov",
+"shape": "o",
+"r": "Himachal & Kashmir",
+"g": "Himalaya",
+"t": 3,
+"w": "",
+"d": "A rounded summit west of Manali reached through Lama Dugh, with the whole Pir Panjal opposite.",
+"key": null
+},
+{
+"gap": null,
+"photo": "",
+"st": "",
+"n": "Lidderwat",
+"start": {
+"names": [
+"Aru"
+]
+},
+"stops": [
+{
+"names": [
+"Lidderwat",
+"Lidderwat Base Camp"
+],
+"ll": [
+34.16,
+75.24
+]
+}
+],
+"days": 1,
+"km": 22.0,
+"e": 0,
+"dif": 2,
+"m": "May–Oct",
+"shape": "o",
+"r": "Himachal & Kashmir",
+"g": "Himalaya",
+"t": 2,
+"w": "Aru, Jammu and Kashmir",
+"d": "Riverside meadows and pine forest above Aru, the gateway to Kolahoi and Tarsar. Check access first.",
+"key": null
+},
+{
+"gap": null,
+"photo": "",
+"st": "",
+"n": "Amarnath via Baltal",
+"start": {
+"names": [
+"Baltal"
+]
+},
+"stops": [
+{
+"names": [
+"Amarnath Cave",
+"Amarnath",
+"Amarnath Temple",
+"Holy Amarnath Cave",
+"Amarnath Cave Temple"
+],
+"ll": [
+34.215,
+75.501
+]
+}
+],
+"days": 1,
+"km": 28.0,
+"e": 3888,
+"dif": 4,
+"m": "Jul–Aug",
+"shape": "o",
+"r": "Himachal & Kashmir",
+"g": "Himalaya",
+"t": 2,
+"w": "Amarnath Temple",
+"d": "The short, steep side of the yatra, up and back in a day. Open only to registered pilgrims in season.",
+"key": null
+},
+{
+"gap": null,
+"photo": "",
+"st": "",
+"n": "Yusmarg to Nilnag",
+"start": {
+"names": [
+"Yusmarg"
+]
+},
+"stops": [
+{
+"names": [
+"Nilnag",
+"Nilnag Lake",
+"Neelnag",
+"Nil Nag"
+],
+"ll": [
+33.86,
+74.69
+],
+"lim": 8.0
+}
+],
+"days": 1,
+"km": 8.0,
+"e": 0,
+"dif": 1,
+"m": "May–Oct",
+"shape": "o",
+"r": "Himachal & Kashmir",
+"g": "Himalaya",
+"t": 3,
+"w": "Yusmarg",
+"d": "A forest walk from Yusmarg's meadow to a small blue lake. Check what is open first.",
+"key": null
+},
+{
+"gap": null,
+"photo": "",
+"st": "",
+"n": "Lama Top, Harsil",
+"start": {
+"names": [
+"Harsil",
+"Harshil",
+"Mukhba"
+]
+},
+"stops": [
+{
+"names": [
+"Lama Top",
+"Lama Dhar"
+],
+"ll": [
+31.04,
+78.76
+],
+"lim": 8.0
+}
+],
+"days": 1,
+"km": 8.0,
+"e": 0,
+"dif": 2,
+"m": "Apr–Jun, Sep–Nov",
+"shape": "o",
+"r": "Garhwal & Kumaon",
+"g": "Himalaya",
+"t": 3,
+"w": "Harsil",
+"d": "A brisk climb above Harsil's apple orchards for a full view up the Bhagirathi valley.",
+"key": null
+},
+{
+"gap": null,
+"photo": "",
+"st": "",
+"n": "Sattal Lakes, Dharali",
+"start": {
+"names": [
+"Dharali"
+]
+},
+"stops": [
+{
+"names": [
+"Sattal",
+"Sat Tal",
+"Saat Tal"
+],
+"ll": [
+31.02,
+78.79
+],
+"lim": 8.0
+}
+],
+"days": 1,
+"km": 8.0,
+"e": 0,
+"dif": 2,
+"m": "Apr–Jun, Sep–Nov",
+"shape": "o",
+"r": "Garhwal & Kumaon",
+"g": "Himalaya",
+"t": 3,
+"w": "Harsil",
+"d": "Seven small lakes hidden in the forest above Dharali. Ask locally first: the 2025 flood changed the village.",
+"key": null
+},
+{
+"gap": null,
+"photo": "",
+"st": "",
+"n": "Gartang Gali",
+"start": {
+"names": [
+"Lanka",
+"Bhairon Ghati",
+"Bhaironghati"
+]
+},
+"stops": [
+{
+"names": [
+"Gartang Gali",
+"Gartang Gali Bridge",
+"Gartang Gali Wooden Bridge",
+"Gartangali"
+],
+"ll": [
+31.04,
+78.87
+],
+"lim": 9.0
+}
+],
+"days": 1,
+"km": 5.0,
+"e": 0,
+"dif": 1,
+"m": "Apr–Nov",
+"shape": "o",
+"r": "Garhwal & Kumaon",
+"g": "Himalaya",
+"t": 1,
+"w": "Gartang Gali",
+"d": "A wooden stairway bolted to a cliff on the old Tibet trade route, reopened to walkers in 2021.",
+"key": null
+},
+{
+"gap": null,
+"photo": "",
+"st": "",
+"n": "Dodital to Hanuman Chatti",
+"start": {
+"names": [
+"Sangamchatti",
+"Sangam Chatti",
+"Agoda"
+]
+},
+"stops": [
+{
+"names": [
+"Dodital",
+"Dodi Tal"
+],
+"ll": [
+30.875,
+78.52
+]
+},
+{
+"names": [
+"Darwa Pass",
+"Darwa Top",
+"Darwa"
+],
+"ll": [
+30.9,
+78.5
+]
+},
+{
+"names": [
+"Hanuman Chatti",
+"Hanumanchatti"
+],
+"ll": [
+30.93,
+78.4
+]
+}
+],
+"days": 5,
+"km": 46.0,
+"e": 4150,
+"dif": 3,
+"m": "May–Jun, Sep–Nov",
+"shape": "t",
+"r": "Garhwal & Kumaon",
+"g": "Himalaya",
+"t": 2,
+"w": "Dodital",
+"d": "Past Ganesha's lake and over Darwa Pass into the Yamuna valley, with Bandarpunch filling the sky.",
+"key": null
+},
+{
+"gap": null,
+"photo": "",
+"st": "",
+"n": "Deoria Tal to Chandrashila",
+"start": {
+"names": [
+"Sari",
+"Saari"
+]
+},
+"stops": [
+{
+"names": [
+"Deoria Tal",
+"Deoriatal"
+],
+"ll": [
+30.522,
+79.128
+]
+},
+{
+"names": [
+"Chopta"
+],
+"ll": [
+30.485,
+79.17
+]
+},
+{
+"names": [
+"Tungnath",
+"Tungnath Temple"
+],
+"ll": [
+30.489,
+79.216
+]
+},
+{
+"names": [
+"Chandrashila",
+"Chandrashila Peak"
+],
+"ll": [
+30.487,
+79.222
+]
+}
+],
+"days": 3,
+"km": 28.0,
+"e": 4000,
+"dif": 2,
+"m": "Mar–Jun, Sep–Dec",
+"shape": "t",
+"r": "Garhwal & Kumaon",
+"g": "Himalaya",
+"t": 1,
+"w": "Tungnath",
+"d": "Lake camp, oak forest and the highest Shiva temple, ending on a summit with a 360-degree Himalayan view.",
+"key": null
+},
+{
+"gap": null,
+"photo": "",
+"st": "",
+"n": "Charan Paduka",
+"start": {
+"names": [
+"Badrinath"
+]
+},
+"stops": [
+{
+"names": [
+"Charan Paduka",
+"Charanpaduka"
+],
+"ll": [
+30.74,
+79.475
+]
+}
+],
+"days": 1,
+"km": 5.0,
+"e": 0,
+"dif": 1,
+"m": "May–Oct",
+"shape": "o",
+"r": "Garhwal & Kumaon",
+"g": "Himalaya",
+"t": 3,
+"w": "Badrinath",
+"d": "Above Badrinath to a boulder said to bear Vishnu's footprints, with Neelkanth peak ahead.",
+"key": null
+},
+{
+"gap": null,
+"photo": "",
+"st": "",
+"n": "Neelkanth Base Camp",
+"start": {
+"names": [
+"Badrinath"
+]
+},
+"stops": [
+{
+"names": [
+"Neelkanth Base Camp",
+"Neelkanth Basecamp",
+"Neelkantha Base Camp",
+"Nilkantha Base Camp"
+],
+"ll": [
+30.735,
+79.44
+]
+}
+],
+"days": 1,
+"km": 14.0,
+"e": 0,
+"dif": 3,
+"m": "May–Jun, Sep–Oct",
+"shape": "o",
+"r": "Garhwal & Kumaon",
+"g": "Himalaya",
+"t": 2,
+"w": "Neelkanth (mountain)",
+"d": "A stony valley walk from Badrinath to the foot of the 'Queen of Garhwal'.",
+"key": null
+},
+{
+"gap": null,
+"photo": "",
+"st": "",
+"n": "Dhakuri Pass",
+"start": {
+"names": [
+"Loharkhet",
+"Karmi",
+"Karmi Gaon"
+]
+},
+"stops": [
+{
+"names": [
+"Dhakuri",
+"Dhakuri Top",
+"Dhakuri Pass",
+"Dhakuri Khal"
+],
+"ll": [
+30.07,
+79.92
+]
+}
+],
+"days": 2,
+"km": 18.0,
+"e": 2900,
+"dif": 2,
+"m": "Mar–Jun, Sep–Dec",
+"shape": "o",
+"r": "Garhwal & Kumaon",
+"g": "Himalaya",
+"t": 3,
+"w": "Pindari Glacier",
+"d": "The first pass on the Pindari trail, a fine weekend on its own for the sudden wall of snow peaks.",
+"key": null
+},
+{
+"gap": null,
+"photo": "",
+"st": "",
+"n": "Pandukholi",
+"start": {
+"names": [
+"Kukuchina",
+"Dunagiri"
+]
+},
+"stops": [
+{
+"names": [
+"Pandukholi",
+"Pandavkholi",
+"Pandukholi Ashram",
+"Pandav Kholi"
+],
+"ll": [
+29.845,
+79.48
+],
+"lim": 9.0
+}
+],
+"days": 1,
+"km": 7.0,
+"e": 2650,
+"dif": 1,
+"m": "Sep–Jun",
+"shape": "o",
+"r": "Garhwal & Kumaon",
+"g": "Himalaya",
+"t": 3,
+"w": "",
+"d": "A forest climb near Dwarahat to an ashram meadow where the Pandavas are said to have hidden.",
+"key": null
+},
+{
+"gap": null,
+"photo": "",
+"st": "",
+"n": "Vriddha Jageshwar",
+"start": {
+"names": [
+"Jageshwar"
+]
+},
+"stops": [
+{
+"names": [
+"Vriddha Jageshwar",
+"Vridh Jageshwar",
+"Briddh Jageshwar",
+"Vridha Jageshwar"
+],
+"ll": [
+29.65,
+79.84
+],
+"lim": 9.0
+}
+],
+"days": 1,
+"km": 7.0,
+"e": 0,
+"dif": 1,
+"m": "Sep–Jun",
+"shape": "o",
+"r": "Garhwal & Kumaon",
+"g": "Himalaya",
+"t": 3,
+"w": "Jageshwar",
+"d": "Up through deodars from Jageshwar's stone temples to an older shrine with a Himalayan view.",
+"key": null
+},
+{
+"gap": null,
+"photo": "",
+"st": "",
+"n": "Syahi Devi",
+"start": {
+"names": [
+"Sheetlakhet",
+"Shitlakhet"
+]
+},
+"stops": [
+{
+"names": [
+"Syahi Devi",
+"Syahi Devi Temple",
+"Shyahi Devi"
+],
+"ll": [
+29.6,
+79.55
+],
+"lim": 9.0
+}
+],
+"days": 1,
+"km": 6.0,
+"e": 0,
+"dif": 1,
+"m": "Sep–Jun",
+"shape": "o",
+"r": "Garhwal & Kumaon",
+"g": "Himalaya",
+"t": 3,
+"w": "",
+"d": "From sleepy Sheetlakhet through protected oak forest to a hill temple above Almora's ridges.",
+"key": null
+},
+{
+"gap": null,
+"photo": "",
+"st": "",
+"n": "Snow View, Nainital",
+"start": {
+"names": [
+"Mallital",
+"Nainital"
+]
+},
+"stops": [
+{
+"names": [
+"Snow View Point",
+"Snow View",
+"Snowview"
+],
+"ll": [
+29.4,
+79.46
+]
+}
+],
+"days": 1,
+"km": 4.0,
+"e": 2270,
+"dif": 1,
+"m": "All year",
+"shape": "o",
+"r": "Garhwal & Kumaon",
+"g": "Himalaya",
+"t": 3,
+"w": "Nainital",
+"d": "Skip the ropeway and walk up through the bazaar and forest to Nainital's balcony on Nanda Devi.",
+"key": null
+},
+{
+"gap": null,
+"photo": "",
+"st": "",
+"n": "Banasur Fort",
+"start": {
+"names": [
+"Karnkarayat",
+"Karn Karayat"
+]
+},
+"stops": [
+{
+"names": [
+"Banasur ka Kila",
+"Banasur Fort",
+"Banasur Ka Qila",
+"Banasur"
+],
+"ll": [
+29.34,
+80.07
+],
+"lim": 9.0
+}
+],
+"days": 1,
+"km": 4.0,
+"e": 1859,
+"dif": 1,
+"m": "Sep–Jun",
+"shape": "o",
+"r": "Garhwal & Kumaon",
+"g": "Himalaya",
+"t": 3,
+"w": "",
+"d": "A short climb near Lohaghat to a medieval hill fort with a long horizon of snow.",
+"key": null
+},
+{
+"gap": null,
+"photo": "",
+"st": "",
+"n": "Dhwaj Temple",
+"start": {
+"names": [
+"Totanaula",
+"Toti",
+"Satgarh"
+]
+},
+"stops": [
+{
+"names": [
+"Dhwaj",
+"Dhwaj Temple",
+"Dhwaj Mandir"
+],
+"ll": [
+29.67,
+80.27
+],
+"lim": 12.0
+}
+],
+"days": 1,
+"km": 8.0,
+"e": 2100,
+"dif": 2,
+"m": "Sep–Jun",
+"shape": "o",
+"r": "Garhwal & Kumaon",
+"g": "Himalaya",
+"t": 3,
+"w": "",
+"d": "A forest path to a hilltop shrine near Pithoragarh looking straight at the Panchachuli range.",
+"key": null
+},
+{
+"gap": null,
+"photo": "",
+"st": "",
+"n": "Thamri Kund",
+"start": {
+"names": [
+"Munsiyari",
+"Balati"
+]
+},
+"stops": [
+{
+"names": [
+"Thamri Kund",
+"Thamri"
+],
+"ll": [
+30.05,
+80.22
+],
+"lim": 9.0
+}
+],
+"days": 1,
+"km": 6.0,
+"e": 0,
+"dif": 1,
+"m": "Mar–Jun, Sep–Dec",
+"shape": "o",
+"r": "Garhwal & Kumaon",
+"g": "Himalaya",
+"t": 3,
+"w": "",
+"d": "A small pool in alder and oak forest near Munsiyari, good for birds and musk-deer signs.",
+"key": null
+},
+{
+"gap": null,
+"photo": "",
+"st": "",
+"n": "Patna Waterfall",
+"start": {
+"names": [
+"Laxman Jhula",
+"Patna",
+"Garud Chatti"
+]
+},
+"stops": [
+{
+"names": [
+"Patna Waterfall",
+"Patna Water Fall"
+],
+"ll": [
+30.1,
+78.35
+],
+"lim": 8.0
+}
+],
+"days": 1,
+"km": 4.0,
+"e": 0,
+"dif": 1,
+"m": "Sep–Apr",
+"shape": "o",
+"r": "Garhwal & Kumaon",
+"g": "Himalaya",
+"t": 3,
+"w": "Rishikesh",
+"d": "A quiet limestone fall and cave in the hills across the Ganga from Rishikesh.",
+"key": null
+},
+{
+"gap": null,
+"photo": "",
+"st": "",
+"n": "Chandi Devi",
+"start": {
+"names": [
+"Haridwar",
+"Chandi Ghat",
+"Chandighat"
+]
+},
+"stops": [
+{
+"names": [
+"Chandi Devi Temple",
+"Chandi Devi",
+"Maa Chandi Devi Temple"
+],
+"ll": [
+29.935,
+78.18
+]
+}
+],
+"days": 1,
+"km": 6.0,
+"e": 0,
+"dif": 1,
+"m": "Oct–Apr",
+"shape": "o",
+"r": "Garhwal & Kumaon",
+"g": "Himalaya",
+"t": 2,
+"w": "Chandi Devi Temple, Haridwar",
+"d": "The old walking path up Neel Parvat to a Shakti temple above the Ganga at Haridwar.",
+"key": null
+},
+{
+"gap": null,
+"photo": "",
+"st": "",
+"n": "Ganda La",
+"start": {
+"names": [
+"Zingchen",
+"Zinchen",
+"Jingchan"
+]
+},
+"stops": [
+{
+"names": [
+"Rumbak"
+],
+"ll": [
+34.06,
+77.42
+]
+},
+{
+"names": [
+"Ganda La"
+],
+"ll": [
+34.04,
+77.36
+]
+},
+{
+"names": [
+"Skiu"
+],
+"ll": [
+33.98,
+77.29
+]
+}
+],
+"days": 3,
+"km": 36.0,
+"e": 4980,
+"dif": 3,
+"m": "Jun–Sep",
+"shape": "t",
+"r": "Ladakh & Zanskar",
+"g": "Himalaya",
+"t": 2,
+"w": "Hemis National Park",
+"d": "From Zingchen's gorge past the Yurutse farmhouse and over a high pass to the Markha river at Skiu.",
+"key": null
+},
+{
+"gap": null,
+"photo": "",
+"st": "",
+"n": "Kongmaru La and Nimaling",
+"start": {
+"names": [
+"Shang Sumdo",
+"Chogdo",
+"Chokdo"
+]
+},
+"stops": [
+{
+"names": [
+"Kongmaru La",
+"Gongmaru La"
+],
+"ll": [
+33.8,
+77.62
+]
+},
+{
+"names": [
+"Nimaling"
+],
+"ll": [
+33.79,
+77.58
+]
+}
+],
+"days": 3,
+"km": 34.0,
+"e": 5260,
+"dif": 4,
+"m": "Jul–Sep",
+"shape": "o",
+"r": "Ladakh & Zanskar",
+"g": "Himalaya",
+"t": 2,
+"w": "Hemis National Park",
+"d": "Through a painted gorge to the highest pass of the Markha trek and a yak meadow under Kang Yatse.",
+"key": null
+},
+{
+"gap": null,
+"photo": "",
+"st": "",
+"n": "Dzukou via Jakhama",
+"start": {
+"names": [
+"Jakhama"
+]
+},
+"stops": [
+{
+"names": [
+"Dzukou Valley Viewpoint",
+"Dzukou Rest House",
+"Dzukou Guest House",
+"Dzukou Valley"
+],
+"ll": [
+25.56,
+94.07
+]
+}
+],
+"days": 2,
+"km": 18.0,
+"e": 2737,
+"dif": 3,
+"m": "Jun–Sep, Oct–Mar",
+"shape": "o",
+"r": "Northeast India",
+"g": "Rest of Asia",
+"t": 2,
+"w": "Dzukou Valley",
+"d": "The shorter, much steeper way into Dzukou, up a stone stairway through dripping forest.",
+"key": null
+},
+{
+"gap": null,
+"photo": "",
+"st": "",
+"n": "Damsang Fort",
+"start": {
+"names": [
+"Pedong",
+"Sillery Gaon",
+"Silerygaon",
+"Algarah"
+]
+},
+"stops": [
+{
+"names": [
+"Damsang Fort",
+"Damsang",
+"Damsang Gadi"
+],
+"ll": [
+27.13,
+88.6
+],
+"lim": 10.0
+}
+],
+"days": 1,
+"km": 7.0,
+"e": 0,
+"dif": 1,
+"m": "Oct–May",
+"shape": "o",
+"r": "Kangchenjunga & Sikkim",
+"g": "Himalaya",
+"t": 3,
+"w": "",
+"d": "A forest walk near Kalimpong to the mossy ruins of a seventeenth-century Lepcha fort.",
+"key": null
+},
+{
+"gap": null,
+"photo": "",
+"st": "",
+"n": "Tiffin Dara, Rishyap",
+"start": {
+"names": [
+"Rishyap",
+"Rishop"
+]
+},
+"stops": [
+{
+"names": [
+"Tiffin Dara",
+"Tiffindara",
+"Tiffin Dara View Point"
+],
+"ll": [
+27.11,
+88.65
+],
+"lim": 8.0
+}
+],
+"days": 1,
+"km": 4.0,
+"e": 0,
+"dif": 1,
+"m": "Oct–May",
+"shape": "o",
+"r": "Kangchenjunga & Sikkim",
+"g": "Himalaya",
+"t": 3,
+"w": "Rishyap",
+"d": "A forest trail above Rishyap to a platform where Kangchenjunga catches the first sun.",
+"key": null
+},
+{
+"gap": null,
+"photo": "",
+"st": "",
+"n": "Rajmachi from Karjat",
+"start": {
+"names": [
+"Kondivade",
+"Karjat",
+"Kondiwade"
+]
+},
+"stops": [
+{
+"names": [
+"Kondana Caves",
+"Kondane Caves",
+"Kondhane Caves"
+],
+"ll": [
+18.84,
+73.38
+]
+},
+{
+"names": [
+"Rajmachi",
+"Shrivardhan Fort",
+"Udhewadi"
+],
+"ll": [
+18.83,
+73.4
+]
+}
+],
+"days": 1,
+"km": 16.0,
+"e": 830,
+"dif": 3,
+"m": "Jun–Feb",
+"shape": "o",
+"r": "Western Ghats",
+"g": "Rest of Asia",
+"t": 2,
+"w": "Rajmachi",
+"d": "The steep Konkan side of Rajmachi, climbing past the rock-cut halls of the Kondana caves.",
+"key": null
+},
+{
+"gap": null,
+"photo": "",
+"st": "",
+"n": "Kondana Caves",
+"start": {
+"names": [
+"Kondivade",
+"Kondiwade"
+]
+},
+"stops": [
+{
+"names": [
+"Kondana Caves",
+"Kondane Caves",
+"Kondhane Caves"
+],
+"ll": [
+18.84,
+73.38
+]
+}
+],
+"days": 1,
+"km": 4.0,
+"e": 0,
+"dif": 1,
+"m": "Jun–Feb",
+"shape": "o",
+"r": "Western Ghats",
+"g": "Rest of Asia",
+"t": 3,
+"w": "Kondana Caves",
+"d": "A jungle walk to sixteen Buddhist caves from around the first century BC, veiled by a monsoon fall.",
+"key": null
+},
+{
+"gap": null,
+"photo": "",
+"st": "",
+"n": "Bhivgad",
+"start": {
+"names": [
+"Vadap",
+"Wadap",
+"Gaurkamat"
+]
+},
+"stops": [
+{
+"names": [
+"Bhivgad",
+"Bhimgad",
+"Bhivgad Fort"
+],
+"ll": [
+18.93,
+73.36
+],
+"lim": 9.0
+}
+],
+"days": 1,
+"km": 4.0,
+"e": 0,
+"dif": 1,
+"m": "Jun–Feb",
+"shape": "o",
+"r": "Western Ghats",
+"g": "Rest of Asia",
+"t": 3,
+"w": "",
+"d": "A small fort above the Vadap waterfall near Karjat, ideal for a first monsoon outing.",
+"key": null
+},
+{
+"gap": null,
+"photo": "",
+"st": "",
+"n": "Ghosalgad",
+"start": {
+"names": [
+"Ghosale",
+"Ghosala"
+]
+},
+"stops": [
+{
+"names": [
+"Ghosalgad",
+"Ghosalgad Fort",
+"Veergad"
+],
+"ll": [
+18.37,
+73.02
+],
+"lim": 12.0
+}
+],
+"days": 1,
+"km": 3.0,
+"e": 0,
+"dif": 2,
+"m": "Jun–Feb",
+"shape": "o",
+"r": "Western Ghats",
+"g": "Rest of Asia",
+"t": 3,
+"w": "Ghosalgad",
+"d": "A dome-shaped fort near Roha, one of the earliest to join Shivaji's cause.",
+"key": null
+},
+{
+"gap": null,
+"photo": "",
+"st": "",
+"n": "Talagad",
+"start": {
+"names": [
+"Tala"
+]
+},
+"stops": [
+{
+"names": [
+"Talagad",
+"Talagad Fort",
+"Tala Fort"
+],
+"ll": [
+18.29,
+73.12
+],
+"lim": 10.0
+}
+],
+"days": 1,
+"km": 3.0,
+"e": 0,
+"dif": 1,
+"m": "Jun–Feb",
+"shape": "o",
+"r": "Western Ghats",
+"g": "Rest of Asia",
+"t": 3,
+"w": "",
+"d": "A long, slim fort above Tala town, with a line of water tanks and views to the Rajpuri creek.",
+"key": null
+},
+{
+"gap": null,
+"photo": "",
+"st": "",
+"n": "Sagargad",
+"start": {
+"names": [
+"Khandale",
+"Siddheshwar"
+]
+},
+"stops": [
+{
+"names": [
+"Sagargad",
+"Sagargad Fort"
+],
+"ll": [
+18.64,
+72.97
+],
+"lim": 9.0
+}
+],
+"days": 1,
+"km": 9.0,
+"e": 0,
+"dif": 2,
+"m": "Jun–Feb",
+"shape": "o",
+"r": "Western Ghats",
+"g": "Rest of Asia",
+"t": 2,
+"w": "Sagargad",
+"d": "Waterfalls, a hillside ashram and a free-standing pinnacle on the closest real fort trek to Alibag.",
+"key": null
+},
+{
+"gap": null,
+"photo": "",
+"st": "",
+"n": "Kankeshwar",
+"start": {
+"names": [
+"Mapgaon"
+]
+},
+"stops": [
+{
+"names": [
+"Kankeshwar",
+"Kankeshwar Temple",
+"Kanakeshwar Temple",
+"Kanakeshwar"
+],
+"ll": [
+18.73,
+72.9
+],
+"lim": 8.0
+}
+],
+"days": 1,
+"km": 5.0,
+"e": 0,
+"dif": 1,
+"m": "Jun–Mar",
+"shape": "o",
+"r": "Western Ghats",
+"g": "Rest of Asia",
+"t": 2,
+"w": "",
+"d": "Around 700 old stone steps near Alibag to a cool, forested Shiva temple and its tank.",
+"key": null
+},
+{
+"gap": null,
+"photo": "",
+"st": "",
+"n": "Surgad",
+"start": {
+"names": [
+"Khamb",
+"Ghera Surgad"
+]
+},
+"stops": [
+{
+"names": [
+"Surgad",
+"Surgad Fort"
+],
+"ll": [
+18.42,
+73.2
+],
+"lim": 10.0
+}
+],
+"days": 1,
+"km": 7.0,
+"e": 0,
+"dif": 2,
+"m": "Jun–Feb",
+"shape": "o",
+"r": "Western Ghats",
+"g": "Rest of Asia",
+"t": 3,
+"w": "",
+"d": "A Shivaji-era fort above the Kundalika valley with cannon and a stone telling who built it.",
+"key": null
+},
+{
+"gap": null,
+"photo": "",
+"st": "",
+"n": "Mrugagad",
+"start": {
+"names": [
+"Bheliv",
+"Bhelive",
+"Jambhulpada"
+]
+},
+"stops": [
+{
+"names": [
+"Mrugagad",
+"Mrugagad Fort",
+"Mragad",
+"Bhelivcha Killa"
+],
+"ll": [
+18.66,
+73.33
+],
+"lim": 10.0
+}
+],
+"days": 1,
+"km": 5.0,
+"e": 0,
+"dif": 3,
+"m": "Jun–Feb",
+"shape": "o",
+"r": "Western Ghats",
+"g": "Rest of Asia",
+"t": 3,
+"w": "",
+"d": "A stair cut inside a narrow cleft leads up this small, sharp fort south of Khopoli.",
+"key": null
+},
+{
+"gap": null,
+"photo": "",
+"st": "",
+"n": "Sankshi Fort",
+"start": {
+"names": [
+"Nidhavali",
+"Balavali",
+"Gagode"
+]
+},
+"stops": [
+{
+"names": [
+"Sankshi Fort",
+"Sankshi",
+"Sankashi Fort",
+"Sankshicha Killa"
+],
+"ll": [
+18.8,
+73.07
+],
+"lim": 12.0
+}
+],
+"days": 1,
+"km": 5.0,
+"e": 0,
+"dif": 2,
+"m": "Jun–Feb",
+"shape": "o",
+"r": "Western Ghats",
+"g": "Rest of Asia",
+"t": 3,
+"w": "",
+"d": "Dozens of rock-cut tanks and a little climbing on a low, handsome fort near Pen.",
+"key": null
+},
+{
+"gap": null,
+"photo": "",
+"st": "",
+"n": "Dhakoba",
+"start": {
+"names": [
+"Amboli",
+"Ingaloon",
+"Ambivali"
+]
+},
+"stops": [
+{
+"names": [
+"Dhakoba",
+"Dhakoba Peak",
+"Dhakoba Temple"
+],
+"ll": [
+19.21,
+73.65
+],
+"lim": 10.0
+}
+],
+"days": 1,
+"km": 11.0,
+"e": 1264,
+"dif": 3,
+"m": "Jun–Feb",
+"shape": "o",
+"r": "Western Ghats",
+"g": "Rest of Asia",
+"t": 3,
+"w": "",
+"d": "Forest and rock to one of the highest edges between Naneghat and Bhimashankar.",
+"key": null
+},
+{
+"gap": null,
+"photo": "",
+"st": "",
+"n": "Ghanchakkar",
+"start": {
+"names": [
+"Mutkhel",
+"Shirpunje",
+"Kumshet"
+]
+},
+"stops": [
+{
+"names": [
+"Ghanchakkar",
+"Ghanchakkar Peak"
+],
+"ll": [
+19.47,
+73.8
+],
+"lim": 12.0
+}
+],
+"days": 1,
+"km": 14.0,
+"e": 1532,
+"dif": 3,
+"m": "Jun–Feb",
+"shape": "o",
+"r": "Western Ghats",
+"g": "Rest of Asia",
+"t": 3,
+"w": "",
+"d": "A broad plateau among Maharashtra's very highest summits, near Harishchandragad and nearly always empty.",
+"key": null
+},
+{
+"gap": null,
+"photo": "",
+"st": "",
+"n": "Pabargad",
+"start": {
+"names": [
+"Guhire",
+"Randha"
+]
+},
+"stops": [
+{
+"names": [
+"Pabargad",
+"Pabar Fort",
+"Pabargad Fort"
+],
+"ll": [
+19.53,
+73.8
+],
+"lim": 9.0
+}
+],
+"days": 1,
+"km": 7.0,
+"e": 0,
+"dif": 3,
+"m": "Jun–Feb",
+"shape": "o",
+"r": "Western Ghats",
+"g": "Rest of Asia",
+"t": 3,
+"w": "",
+"d": "A steep fort above the Randha falls road with Bhandardara's lake spread out behind.",
+"key": null
+},
+{
+"gap": null,
+"photo": "",
+"st": "",
+"n": "Bhairavgad (Shirpunje)",
+"start": {
+"names": [
+"Shirpunje"
+]
+},
+"stops": [
+{
+"names": [
+"Bhairavgad",
+"Bhairavgad Fort",
+"Bhairoba",
+"Bhairavgad Shirpunje"
+],
+"ll": [
+19.46,
+73.83
+],
+"lim": 8.0
+}
+],
+"days": 1,
+"km": 6.0,
+"e": 0,
+"dif": 2,
+"m": "Jun–Feb",
+"shape": "o",
+"r": "Western Ghats",
+"g": "Rest of Asia",
+"t": 3,
+"w": "",
+"d": "Good rock steps to a cave shrine of Bhairoba, a quiet neighbour of Harishchandragad.",
+"key": null
+},
+{
+"gap": null,
+"photo": "",
+"st": "",
+"n": "Kaladgad",
+"start": {
+"names": [
+"Pachnai",
+"Petechiwadi"
+]
+},
+"stops": [
+{
+"names": [
+"Kaladgad",
+"Kaladgad Fort",
+"Kalad Gad"
+],
+"ll": [
+19.42,
+73.77
+],
+"lim": 8.0
+}
+],
+"days": 1,
+"km": 4.0,
+"e": 0,
+"dif": 3,
+"m": "Oct–Feb",
+"shape": "o",
+"r": "Western Ghats",
+"g": "Rest of Asia",
+"t": 3,
+"w": "",
+"d": "A small, exposed fort near Pachnai that looks straight at Harishchandragad's great walls.",
+"key": null
+},
+{
+"gap": null,
+"photo": "",
+"st": "",
+"n": "Patta Fort (Vishramgad)",
+"start": {
+"names": [
+"Pattewadi",
+"Patta Wadi",
+"Tirde",
+"Kokanwadi"
+]
+},
+"stops": [
+{
+"names": [
+"Vishramgad Fort",
+"Patta Fort",
+"Vishramgad",
+"Patta"
+],
+"ll": [
+19.7,
+73.87
+],
+"lim": 8.0
+}
+],
+"days": 1,
+"km": 5.0,
+"e": 1392,
+"dif": 1,
+"m": "Jun–Feb",
+"shape": "o",
+"r": "Western Ghats",
+"g": "Rest of Asia",
+"t": 2,
+"w": "Patta fort",
+"d": "A huge breezy tableland near Igatpuri where Shivaji is said to have rested after the raid on Jalna.",
+"key": null
+},
+{
+"gap": null,
+"photo": "",
+"st": "",
+"n": "Utwad",
+"start": {
+"names": [
+"Toke Harsh",
+"Tak Harsh",
+"Kojoli"
+]
+},
+"stops": [
+{
+"names": [
+"Utwad",
+"Utvad",
+"Utwad Dongar",
+"Uttawad"
+],
+"ll": [
+19.93,
+73.42
+],
+"lim": 12.0
+}
+],
+"days": 1,
+"km": 8.0,
+"e": 0,
+"dif": 3,
+"m": "Jun–Feb",
+"shape": "o",
+"r": "Western Ghats",
+"g": "Rest of Asia",
+"t": 3,
+"w": "",
+"d": "A Trimbak-range summit known for the wild lilies that open on it in the first weeks of rain.",
+"key": null
+},
+{
+"gap": null,
+"photo": "",
+"st": "",
+"n": "Achala Fort",
+"start": {
+"names": [
+"Pimpri Achala",
+"Pimpri Anchala",
+"Dagad Pimpri"
+]
+},
+"stops": [
+{
+"names": [
+"Achala",
+"Achala Fort",
+"Achalgad",
+"Achla Fort"
+],
+"ll": [
+20.43,
+73.82
+],
+"lim": 12.0
+}
+],
+"days": 1,
+"km": 6.0,
+"e": 0,
+"dif": 2,
+"m": "Jun–Feb",
+"shape": "o",
+"r": "Western Ghats",
+"g": "Rest of Asia",
+"t": 3,
+"w": "",
+"d": "The western end of the Satmala range, with tanks on top and forts marching off to the east.",
+"key": null
+},
+{
+"gap": null,
+"photo": "",
+"st": "",
+"n": "Ahivant Fort",
+"start": {
+"names": [
+"Daregaon",
+"Ahivantwadi",
+"Darewadi"
+]
+},
+"stops": [
+{
+"names": [
+"Ahivant",
+"Ahivantgad",
+"Ahivant Fort"
+],
+"ll": [
+20.42,
+73.86
+],
+"lim": 12.0
+}
+],
+"days": 1,
+"km": 7.0,
+"e": 0,
+"dif": 2,
+"m": "Jun–Feb",
+"shape": "o",
+"r": "Western Ghats",
+"g": "Rest of Asia",
+"t": 3,
+"w": "Ahivant Fort",
+"d": "A wide old fort near Saptashrungi with a hidden pond and a much-loved goddess shrine below.",
+"key": null
+},
+{
+"gap": null,
+"photo": "",
+"st": "",
+"n": "Ravlya and Javlya",
+"start": {
+"names": [
+"Mulanbari",
+"Babapur"
+]
+},
+"stops": [
+{
+"names": [
+"Ravlya",
+"Ravalya",
+"Ravlya Fort",
+"Rawlya"
+],
+"ll": [
+20.38,
+73.96
+],
+"lim": 10.0
+},
+{
+"names": [
+"Javlya",
+"Jawlya",
+"Javlya Fort"
+],
+"ll": [
+20.38,
+73.975
+],
+"lim": 10.0
+}
+],
+"days": 1,
+"km": 10.0,
+"e": 0,
+"dif": 3,
+"m": "Jun–Feb",
+"shape": "o",
+"r": "Western Ghats",
+"g": "Rest of Asia",
+"t": 3,
+"w": "",
+"d": "Twin forts sharing one plateau next to Markandeya, with rock steps and an old Persian inscription.",
+"key": null
+},
+{
+"gap": null,
+"photo": "",
+"st": "",
+"n": "Rajdher Fort",
+"start": {
+"names": [
+"Rajdherwadi"
+]
+},
+"stops": [
+{
+"names": [
+"Rajdher",
+"Rajdher Fort",
+"Rajdeher"
+],
+"ll": [
+20.42,
+74.2
+],
+"lim": 12.0
+}
+],
+"days": 1,
+"km": 4.0,
+"e": 0,
+"dif": 3,
+"m": "Jun–Feb",
+"shape": "o",
+"r": "Western Ghats",
+"g": "Rest of Asia",
+"t": 3,
+"w": "",
+"d": "A ladder and a rock-cut gate guard this fort above Chandwad, with a cave big enough to live in.",
+"key": null
+},
+{
+"gap": null,
+"photo": "",
+"st": "",
+"n": "Indrai Fort",
+"start": {
+"names": [
+"Rajdherwadi",
+"Vadbare"
+]
+},
+"stops": [
+{
+"names": [
+"Indrai",
+"Indrai Fort"
+],
+"ll": [
+20.4,
+74.23
+],
+"lim": 12.0
+}
+],
+"days": 1,
+"km": 7.0,
+"e": 0,
+"dif": 2,
+"m": "Jun–Feb",
+"shape": "o",
+"r": "Western Ghats",
+"g": "Rest of Asia",
+"t": 3,
+"w": "Indrai",
+"d": "A deep trench stair with a Persian inscription, then a long row of caves on the northern cliff.",
+"key": null
+},
+{
+"gap": null,
+"photo": "",
+"st": "",
+"n": "Kanchana Fort",
+"start": {
+"names": [
+"Khelad",
+"Kheldari",
+"Bopane"
+]
+},
+"stops": [
+{
+"names": [
+"Kanchana",
+"Kanchana Fort",
+"Kanchan Manchan"
+],
+"ll": [
+20.39,
+74.12
+],
+"lim": 12.0
+}
+],
+"days": 1,
+"km": 5.0,
+"e": 0,
+"dif": 3,
+"m": "Jun–Feb",
+"shape": "o",
+"r": "Western Ghats",
+"g": "Rest of Asia",
+"t": 3,
+"w": "Kanchana",
+"d": "A paired hill above the pass where Shivaji fought off a Mughal force in 1670.",
+"key": null
+},
+{
+"gap": null,
+"photo": "",
+"st": "",
+"n": "Chaulher Fort",
+"start": {
+"names": [
+"Wadi Chaulher",
+"Tilwan"
+]
+},
+"stops": [
+{
+"names": [
+"Chaulher",
+"Chaulher Fort",
+"Chaulergad",
+"Chauler Fort"
+],
+"ll": [
+20.6,
+74.05
+],
+"lim": 14.0
+}
+],
+"days": 1,
+"km": 5.0,
+"e": 0,
+"dif": 2,
+"m": "Jun–Feb",
+"shape": "o",
+"r": "Western Ghats",
+"g": "Rest of Asia",
+"t": 3,
+"w": "",
+"d": "Four finely built gates, one after another, on a lonely Baglan fort south of Satana.",
+"key": null
+},
+{
+"gap": null,
+"photo": "",
+"st": "",
+"n": "Pisol Fort",
+"start": {
+"names": [
+"Pisol",
+"Wadi Pisol"
+]
+},
+"stops": [
+{
+"names": [
+"Pisol Fort",
+"Pisol",
+"Pisolgad"
+],
+"ll": [
+20.8,
+74.2
+],
+"lim": 12.0
+}
+],
+"days": 1,
+"km": 4.0,
+"e": 0,
+"dif": 2,
+"m": "Jun–Feb",
+"shape": "o",
+"r": "Western Ghats",
+"g": "Rest of Asia",
+"t": 3,
+"w": "",
+"d": "A long Baglan fort entered through a natural split in the ridge, with old walls and tanks.",
+"key": null
+},
+{
+"gap": null,
+"photo": "",
+"st": "",
+"n": "Hargad",
+"start": {
+"names": [
+"Mulher"
+]
+},
+"stops": [
+{
+"names": [
+"Hargad",
+"Hargad Fort"
+],
+"ll": [
+20.77,
+74.04
+],
+"lim": 8.0
+}
+],
+"days": 1,
+"km": 8.0,
+"e": 0,
+"dif": 3,
+"m": "Jun–Feb",
+"shape": "o",
+"r": "Western Ghats",
+"g": "Rest of Asia",
+"t": 3,
+"w": "Mulher",
+"d": "The wild third fort of the Mulher group, with wide views over Baglan and very few visitors.",
+"key": null
+},
+{
+"gap": null,
+"photo": "",
+"st": "",
+"n": "Galna Fort",
+"start": {
+"names": [
+"Galna"
+]
+},
+"stops": [
+{
+"names": [
+"Galna Fort",
+"Galna",
+"Galana Fort",
+"Galangad"
+],
+"ll": [
+20.76,
+74.53
+],
+"lim": 12.0
+}
+],
+"days": 1,
+"km": 3.0,
+"e": 0,
+"dif": 1,
+"m": "Jun–Feb",
+"shape": "o",
+"r": "Western Ghats",
+"g": "Rest of Asia",
+"t": 2,
+"w": "Galna",
+"d": "Crenellated walls, a mosque and carved Persian lines on one of Khandesh's best-kept forts.",
+"key": null
+},
+{
+"gap": null,
+"photo": "",
+"st": "",
+"n": "Laling Fort",
+"start": {
+"names": [
+"Laling"
+]
+},
+"stops": [
+{
+"names": [
+"Laling Fort",
+"Laling",
+"Laling Killa"
+],
+"ll": [
+20.83,
+74.74
+],
+"lim": 9.0
+}
+],
+"days": 1,
+"km": 3.0,
+"e": 0,
+"dif": 1,
+"m": "Jun–Mar",
+"shape": "o",
+"r": "Western Ghats",
+"g": "Rest of Asia",
+"t": 3,
+"w": "Laling",
+"d": "An early seat of the Faruqi sultans, a short climb above the Mumbai–Agra highway near Dhule.",
+"key": null
+},
+{
+"gap": null,
+"photo": "",
+"st": "",
+"n": "Antur Fort",
+"start": {
+"names": [
+"Nagapur",
+"Kolapur",
+"Gopewadi"
+]
+},
+"stops": [
+{
+"names": [
+"Antur Fort",
+"Antur",
+"Anturgad"
+],
+"ll": [
+20.43,
+75.27
+],
+"lim": 14.0
+}
+],
+"days": 1,
+"km": 4.0,
+"e": 0,
+"dif": 1,
+"m": "Jun–Feb",
+"shape": "o",
+"r": "Peninsular India",
+"g": "Rest of Asia",
+"t": 3,
+"w": "",
+"d": "Tall Nizam Shahi gateways and quiet lakes on a forested spur near Kannad.",
+"key": null
+},
+{
+"gap": null,
+"photo": "",
+"st": "",
+"n": "Sutonda Fort",
+"start": {
+"names": [
+"Banoti",
+"Naygaon"
+]
+},
+"stops": [
+{
+"names": [
+"Sutonda",
+"Sutonda Fort",
+"Naygaon Fort",
+"Sutonda Fort Naygaon"
+],
+"ll": [
+20.54,
+75.33
+],
+"lim": 14.0
+}
+],
+"days": 1,
+"km": 7.0,
+"e": 0,
+"dif": 2,
+"m": "Jun–Feb",
+"shape": "o",
+"r": "Peninsular India",
+"g": "Rest of Asia",
+"t": 3,
+"w": "",
+"d": "A gate hidden in a trench hacked through solid rock, with caves and dozens of tanks inside.",
+"key": null
+},
+{
+"gap": null,
+"photo": "",
+"st": "",
+"n": "Vetalwadi Fort",
+"start": {
+"names": [
+"Vetalwadi",
+"Haldaghat",
+"Halda"
+]
+},
+"stops": [
+{
+"names": [
+"Vetalwadi Fort",
+"Vetalwadi",
+"Vetalwadi Killa"
+],
+"ll": [
+20.55,
+75.6
+],
+"lim": 14.0
+}
+],
+"days": 1,
+"km": 3.0,
+"e": 0,
+"dif": 1,
+"m": "Jun–Feb",
+"shape": "o",
+"r": "Peninsular India",
+"g": "Rest of Asia",
+"t": 3,
+"w": "",
+"d": "Striking ramparts and an arched prayer hall on a green hill not far from the Ajanta caves.",
+"key": null
+},
+{
+"gap": null,
+"photo": "",
+"st": "",
+"n": "Dategad",
+"start": {
+"names": [
+"Tolewadi",
+"Patan"
+]
+},
+"stops": [
+{
+"names": [
+"Dategad",
+"Dategad Fort",
+"Sundargad"
+],
+"ll": [
+17.39,
+73.88
+],
+"lim": 10.0
+}
+],
+"days": 1,
+"km": 4.0,
+"e": 0,
+"dif": 1,
+"m": "Jun–Feb",
+"shape": "o",
+"r": "Western Ghats",
+"g": "Rest of Asia",
+"t": 3,
+"w": "Dategad",
+"d": "A small fort near Patan with a sword-shaped stepwell sunk deep into the rock.",
+"key": null
+},
+{
+"gap": null,
+"photo": "",
+"st": "",
+"n": "Jangli Jaigad",
+"start": {
+"names": [
+"Navja",
+"Nawja"
+]
+},
+"stops": [
+{
+"names": [
+"Jangli Jaigad",
+"Jungli Jaigad",
+"Jaigad"
+],
+"ll": [
+17.46,
+73.67
+],
+"lim": 10.0
+}
+],
+"days": 1,
+"km": 10.0,
+"e": 0,
+"dif": 3,
+"m": "Oct–Mar",
+"shape": "o",
+"r": "Western Ghats",
+"g": "Rest of Asia",
+"t": 3,
+"w": "",
+"d": "A true jungle fort on the edge of the Koyna sanctuary; go with a forest guide.",
+"key": null
+},
+{
+"gap": null,
+"photo": "",
+"st": "",
+"n": "Vasantgad",
+"start": {
+"names": [
+"Talbid"
+]
+},
+"stops": [
+{
+"names": [
+"Vasantgad",
+"Vasantgad Fort"
+],
+"ll": [
+17.36,
+74.09
+],
+"lim": 10.0
+}
+],
+"days": 1,
+"km": 4.0,
+"e": 0,
+"dif": 1,
+"m": "Jun–Feb",
+"shape": "o",
+"r": "Western Ghats",
+"g": "Rest of Asia",
+"t": 3,
+"w": "Vasantgad",
+"d": "An easy fort near Karad with the temple of Chandrasen and two tree-lined lakes.",
+"key": null
+},
+{
+"gap": null,
+"photo": "",
+"st": "",
+"n": "Vardhangad",
+"start": {
+"names": [
+"Vardhangad"
+]
+},
+"stops": [
+{
+"names": [
+"Vardhangad Fort",
+"Vardhangad"
+],
+"ll": [
+17.65,
+74.25
+],
+"lim": 10.0
+}
+],
+"days": 1,
+"km": 3.0,
+"e": 0,
+"dif": 1,
+"m": "Jun–Feb",
+"shape": "o",
+"r": "Western Ghats",
+"g": "Rest of Asia",
+"t": 3,
+"w": "Vardhangad Fort",
+"d": "A neat ring of walls Shivaji raised to guard the road between Satara and Pandharpur.",
+"key": null
+},
+{
+"gap": null,
+"photo": "",
+"st": "",
+"n": "Santoshgad",
+"start": {
+"names": [
+"Tathawade",
+"Tathavade"
+]
+},
+"stops": [
+{
+"names": [
+"Santoshgad",
+"Santoshgad Fort",
+"Tathavada Fort"
+],
+"ll": [
+17.94,
+74.32
+],
+"lim": 12.0
+}
+],
+"days": 1,
+"km": 3.0,
+"e": 0,
+"dif": 1,
+"m": "Jun–Feb",
+"shape": "o",
+"r": "Western Ghats",
+"g": "Rest of Asia",
+"t": 3,
+"w": "Santoshgad",
+"d": "A three-tiered fort above a village near Phaltan, with a deep stepwell on top.",
+"key": null
+},
+{
+"gap": null,
+"photo": "",
+"st": "",
+"n": "Vajrai Waterfall",
+"start": {
+"names": [
+"Bhambavli",
+"Bhambavali"
+]
+},
+"stops": [
+{
+"names": [
+"Vajrai Waterfall",
+"Bhambavli Vajrai Waterfall",
+"Vajrai Falls"
+],
+"ll": [
+17.7,
+73.78
+],
+"lim": 9.0
+}
+],
+"days": 1,
+"km": 3.0,
+"e": 0,
+"dif": 1,
+"m": "Jul–Oct",
+"shape": "o",
+"r": "Western Ghats",
+"g": "Rest of Asia",
+"t": 2,
+"w": "Vajrai Falls",
+"d": "A short monsoon walk near the Kaas plateau to a three-step fall counted among India's tallest.",
+"key": null
+},
+{
+"gap": null,
+"photo": "",
+"st": "",
+"n": "Manohar–Mansantoshgad",
+"start": {
+"names": [
+"Shivapur",
+"Shirshinge"
+]
+},
+"stops": [
+{
+"names": [
+"Manohargad",
+"Manohar Gad",
+"Manohar Fort",
+"Mansantoshgad"
+],
+"ll": [
+16.02,
+73.95
+],
+"lim": 12.0
+}
+],
+"days": 1,
+"km": 6.0,
+"e": 0,
+"dif": 2,
+"m": "Oct–Mar",
+"shape": "o",
+"r": "Western Ghats",
+"g": "Rest of Asia",
+"t": 3,
+"w": "",
+"d": "Twin forts in Sindhudurg's forest where Shivaji stayed after his escape from Agra.",
+"key": null
+},
+{
+"gap": null,
+"photo": "",
+"st": "",
+"n": "Kalanandigad",
+"start": {
+"names": [
+"Kaliwade",
+"Kalivade"
+]
+},
+"stops": [
+{
+"names": [
+"Kalanandigad",
+"Kalanandigad Fort",
+"Kalanidhigad",
+"Kalanidhi Gad"
+],
+"ll": [
+15.85,
+74.2
+],
+"lim": 14.0
+}
+],
+"days": 1,
+"km": 6.0,
+"e": 0,
+"dif": 2,
+"m": "Oct–Mar",
+"shape": "o",
+"r": "Western Ghats",
+"g": "Rest of Asia",
+"t": 3,
+"w": "Kalanidhigad",
+"d": "A well-kept fort in the green borderland where Maharashtra, Karnataka and Goa meet.",
+"key": null
+},
+{
+"gap": null,
+"photo": "",
+"st": "",
+"n": "Sindola Fort",
+"start": {
+"names": [
+"Khubi",
+"Khubi Phata",
+"Madh",
+"Karanjale"
+]
+},
+"stops": [
+{
+"names": [
+"Sindola",
+"Sindola Fort"
+],
+"ll": [
+19.31,
+73.79
+],
+"lim": 9.0
+}
+],
+"days": 1,
+"km": 5.0,
+"e": 0,
+"dif": 2,
+"m": "Jun–Feb",
+"shape": "o",
+"r": "Western Ghats",
+"g": "Rest of Asia",
+"t": 3,
+"w": "",
+"d": "The lookout over the head of Malshej Ghat, facing Harishchandragad across the lake.",
+"key": null
+},
+{
+"gap": null,
+"photo": "",
+"st": "",
+"n": "Narayangad",
+"start": {
+"names": [
+"Khodad",
+"Mukaiwadi",
+"Gadachi Wadi"
+]
+},
+"stops": [
+{
+"names": [
+"Narayangad",
+"Narayangad Fort"
+],
+"ll": [
+19.09,
+74.0
+],
+"lim": 12.0
+}
+],
+"days": 1,
+"km": 3.0,
+"e": 0,
+"dif": 1,
+"m": "Jun–Feb",
+"shape": "o",
+"r": "Western Ghats",
+"g": "Rest of Asia",
+"t": 3,
+"w": "",
+"d": "A low fort near Narayangaon with rock-cut tanks, close to the giant radio telescope dishes.",
+"key": null
+},
+{
+"gap": null,
+"photo": "",
+"st": "",
+"n": "Kailasgad",
+"start": {
+"names": [
+"Vadusate",
+"Wadusate",
+"Bhamburde"
+]
+},
+"stops": [
+{
+"names": [
+"Kailasgad",
+"Kailasgad Fort",
+"Ghodmanjar"
+],
+"ll": [
+18.53,
+73.42
+],
+"lim": 10.0
+}
+],
+"days": 1,
+"km": 3.0,
+"e": 0,
+"dif": 1,
+"m": "Jun–Feb",
+"shape": "o",
+"r": "Western Ghats",
+"g": "Rest of Asia",
+"t": 3,
+"w": "",
+"d": "A quick climb off the Lonavala–Tamhini road to a small fort over the backwaters of Mulshi.",
+"key": null
+},
+{
+"gap": null,
+"photo": "",
+"st": "",
+"n": "Gambhirgad",
+"start": {
+"names": [
+"Vyahali",
+"Patilpada",
+"Vyahalipada"
+]
+},
+"stops": [
+{
+"names": [
+"Gambhirgad",
+"Gambhirgad Fort"
+],
+"ll": [
+20.03,
+73.05
+],
+"lim": 14.0
+}
+],
+"days": 1,
+"km": 7.0,
+"e": 0,
+"dif": 2,
+"m": "Jun–Feb",
+"shape": "o",
+"r": "Western Ghats",
+"g": "Rest of Asia",
+"t": 3,
+"w": "",
+"d": "A forested tribal-country fort east of Dahanu with cliffs, caves and a goddess shrine.",
+"key": null
+},
+{
+"gap": null,
+"photo": "",
+"st": "",
+"n": "Segwah Fort",
+"start": {
+"names": [
+"Karanjvira",
+"Karanjvihira"
+]
+},
+"stops": [
+{
+"names": [
+"Segwah",
+"Segwa Fort",
+"Segwah Fort",
+"Segwagad"
+],
+"ll": [
+20.03,
+72.9
+],
+"lim": 12.0
+}
+],
+"days": 1,
+"km": 4.0,
+"e": 0,
+"dif": 2,
+"m": "Jun–Feb",
+"shape": "o",
+"r": "Western Ghats",
+"g": "Rest of Asia",
+"t": 3,
+"w": "",
+"d": "A steep little hill beside the Ahmedabad highway with a rock pillar and a full circle of views.",
+"key": null
+},
+{
+"gap": null,
+"photo": "",
+"st": "",
+"n": "Kudlu Theertha Falls",
+"start": {
+"names": [
+"Hebri",
+"Someshwara",
+"Nadpal"
+]
+},
+"stops": [
+{
+"names": [
+"Kudlu Theertha",
+"Kudlu Theertha Falls",
+"Koodlu Theertha",
+"Koodlu Teertha Falls"
+],
+"ll": [
+13.41,
+75.11
+],
+"lim": 10.0
+}
+],
+"days": 1,
+"km": 7.0,
+"e": 0,
+"dif": 2,
+"m": "Oct–Jan",
+"shape": "o",
+"r": "Western Ghats",
+"g": "Rest of Asia",
+"t": 2,
+"w": "Koodlu Theertha Falls",
+"d": "A ferny forest path to a fall that drops into a deep, cold pool below Agumbe.",
+"key": null
+},
+{
+"gap": null,
+"photo": "",
+"st": "",
+"n": "Onake Abbi Falls",
+"start": {
+"names": [
+"Agumbe",
+"Mallandur"
+]
+},
+"stops": [
+{
+"names": [
+"Onake Abbi Falls",
+"Onake Abbi"
+],
+"ll": [
+13.47,
+75.12
+],
+"lim": 9.0
+}
+],
+"days": 1,
+"km": 10.0,
+"e": 0,
+"dif": 2,
+"m": "Nov–Mar",
+"shape": "o",
+"r": "Western Ghats",
+"g": "Rest of Asia",
+"t": 3,
+"w": "Onake Abbi Falls",
+"d": "Rainforest to the brink of a narrow plunge named after a rice pestle. Leeches in the rains.",
+"key": null
+},
+{
+"gap": null,
+"photo": "",
+"st": "",
+"n": "Rani Jhari Edge Point",
+"start": {
+"names": [
+"Durgadahalli",
+"Sunkasale",
+"Kottigehara"
+]
+},
+"stops": [
+{
+"names": [
+"Rani Jhari",
+"Rani Jhari Edge Point",
+"Rani Jhari View Point",
+"Ranijhari"
+],
+"ll": [
+13.14,
+75.43
+],
+"lim": 10.0
+}
+],
+"days": 1,
+"km": 6.0,
+"e": 0,
+"dif": 1,
+"m": "Sep–Mar",
+"shape": "o",
+"r": "Western Ghats",
+"g": "Rest of Asia",
+"t": 2,
+"w": "",
+"d": "A cliff edge on the Ghats where cloud pours past your feet and the coast shows through the gaps.",
+"key": null
+},
+{
+"gap": null,
+"photo": "",
+"st": "",
+"n": "Deviramma Betta",
+"start": {
+"names": [
+"Mallenahalli",
+"Bindiga"
+]
+},
+"stops": [
+{
+"names": [
+"Deviramma Betta",
+"Bindiga Deviramma Betta",
+"Deviramma Temple",
+"Devirammana Betta",
+"Deviramma Hill"
+],
+"ll": [
+13.42,
+75.75
+],
+"lim": 10.0
+}
+],
+"days": 1,
+"km": 6.0,
+"e": 0,
+"dif": 3,
+"m": "Oct–Nov",
+"shape": "o",
+"r": "Western Ghats",
+"g": "Rest of Asia",
+"t": 3,
+"w": "",
+"d": "A steep cone near Chikkamagaluru climbed barefoot by thousands at Deepavali, its main opening each year.",
+"key": null
+},
+{
+"gap": null,
+"photo": "",
+"st": "Karnataka",
+"n": "Nishani Motte",
+"start": {
+"names": [
+"Bhagamandala",
+"Talakaveri",
+"Talacauvery"
+]
+},
+"stops": [
+{
+"names": [
+"Nishani Motte"
+],
+"key": "ka226",
+"ll": [
+12.38,
+75.58
+]
+}
+],
+"days": 1,
+"km": 12.0,
+"e": 1270,
+"dif": 2,
+"m": "Oct–Feb",
+"shape": "o",
+"r": "Western Ghats",
+"g": "Rest of Asia",
+"t": 3,
+"w": "",
+"d": "Rolling grass above the source of the Kaveri, on the Kodagu–Kerala line; permit needed.",
+"key": "ka226"
+},
+{
+"gap": null,
+"photo": "",
+"st": "",
+"n": "Kopatty Hill",
+"start": {
+"names": [
+"Bhagamandala",
+"Cherangala"
+]
+},
+"stops": [
+{
+"names": [
+"Kopatty",
+"Kopatty Hill",
+"Kopatty Hills",
+"Kopatti Betta"
+],
+"ll": [
+12.4,
+75.52
+],
+"lim": 10.0
+}
+],
+"days": 1,
+"km": 9.0,
+"e": 0,
+"dif": 2,
+"m": "Oct–Mar",
+"shape": "o",
+"r": "Western Ghats",
+"g": "Rest of Asia",
+"t": 3,
+"w": "",
+"d": "Shola pockets and soft green domes above Bhagamandala, one of Kodagu's gentlest hill walks.",
+"key": null
+},
+{
+"gap": null,
+"photo": "",
+"st": "",
+"n": "Mandalpatti",
+"start": {
+"names": [
+"Makkandur",
+"Galibeedu",
+"Abbi Falls"
+]
+},
+"stops": [
+{
+"names": [
+"Mandalpatti",
+"Mandalpatti View Point",
+"Mandalpatti Viewpoint",
+"Mugilpete"
+],
+"ll": [
+12.56,
+75.7
+],
+"lim": 10.0
+}
+],
+"days": 1,
+"km": 10.0,
+"e": 0,
+"dif": 1,
+"m": "Oct–Mar",
+"shape": "o",
+"r": "Western Ghats",
+"g": "Rest of Asia",
+"t": 2,
+"w": "",
+"d": "Kodagu's cloud market, usually done by jeep and far better on foot at sunrise.",
+"key": null
+},
+{
+"gap": null,
+"photo": "",
+"st": "",
+"n": "Tilmati Beach",
+"start": {
+"names": [
+"Majali"
+]
+},
+"stops": [
+{
+"names": [
+"Tilmati Beach",
+"Tilmati",
+"Teelmati Beach"
+],
+"ll": [
+14.905,
+74.085
+],
+"lim": 6.0
+}
+],
+"days": 1,
+"km": 3.0,
+"e": 0,
+"dif": 1,
+"m": "Oct–Mar",
+"shape": "o",
+"r": "Western Ghats",
+"g": "Rest of Asia",
+"t": 3,
+"w": "Majali",
+"d": "Over a sea headland near Karwar to a beach of black, sesame-like sand.",
+"key": null
+},
+{
+"gap": null,
+"photo": "",
+"st": "",
+"n": "Pavagada Fort",
+"start": {
+"names": [
+"Pavagada"
+]
+},
+"stops": [
+{
+"names": [
+"Pavagada Fort",
+"Pavagada Hill",
+"Pavagada Betta"
+],
+"ll": [
+14.1,
+77.275
+]
+}
+],
+"days": 1,
+"km": 3.0,
+"e": 0,
+"dif": 2,
+"m": "Sep–Mar",
+"shape": "o",
+"r": "Peninsular India",
+"g": "Rest of Asia",
+"t": 3,
+"w": "Pavagada",
+"d": "A smooth granite dome crowned with a Palegar fort in the dry north of Tumakuru.",
+"key": null
+},
+{
+"gap": null,
+"photo": "",
+"st": "",
+"n": "Midigeshi Fort",
+"start": {
+"names": [
+"Midigeshi",
+"Medigeshi"
+]
+},
+"stops": [
+{
+"names": [
+"Midigeshi Fort",
+"Medigeshi Fort",
+"Midigeshi Betta",
+"Medigeshi",
+"Midagesi Fort"
+],
+"ll": [
+13.84,
+77.2
+],
+"lim": 10.0
+}
+],
+"days": 1,
+"km": 4.0,
+"e": 0,
+"dif": 3,
+"m": "Sep–Mar",
+"shape": "o",
+"r": "Peninsular India",
+"g": "Rest of Asia",
+"t": 3,
+"w": "",
+"d": "A bare-rock scramble near Madhugiri to a fort of nested walls with hardly a visitor.",
+"key": null
+},
+{
+"gap": null,
+"photo": "",
+"st": "",
+"n": "Avani Betta",
+"start": {
+"names": [
+"Avani"
+]
+},
+"stops": [
+{
+"names": [
+"Avani Betta",
+"Sita Temple",
+"Avani Hill",
+"Seetha Temple",
+"Sitamma Betta"
+],
+"ll": [
+13.137,
+78.33
+],
+"lim": 6.0
+}
+],
+"days": 1,
+"km": 3.0,
+"e": 0,
+"dif": 1,
+"m": "Sep–Mar",
+"shape": "o",
+"r": "Peninsular India",
+"g": "Rest of Asia",
+"t": 3,
+"w": "Avani, Kolar",
+"d": "Boulders and small shrines on a hill the Ramayana remembers as Valmiki's ashram.",
+"key": null
+},
+{
+"gap": null,
+"photo": "",
+"st": "",
+"n": "Mulbagal Hill Fort",
+"start": {
+"names": [
+"Mulbagal"
+]
+},
+"stops": [
+{
+"names": [
+"Mulbagal Fort",
+"Mulbagal Hill Fort",
+"Mulbagal Betta",
+"Anjaneya Betta"
+],
+"ll": [
+13.17,
+78.39
+],
+"lim": 7.0
+}
+],
+"days": 1,
+"km": 3.0,
+"e": 0,
+"dif": 2,
+"m": "Sep–Mar",
+"shape": "o",
+"r": "Peninsular India",
+"g": "Rest of Asia",
+"t": 3,
+"w": "Mulbagal",
+"d": "Two giant balanced boulders cap this fort at the eastern door of the old Vijayanagara kingdom.",
+"key": null
+},
+{
+"gap": null,
+"photo": "",
+"st": "",
+"n": "Ambaji Durga",
+"start": {
+"names": [
+"Chintamani",
+"Kendanahalli"
+]
+},
+"stops": [
+{
+"names": [
+"Ambaji Durga",
+"Ambajidurga",
+"Ambaji Durga Betta",
+"Ambajidurga Fort"
+],
+"ll": [
+13.4,
+78.03
+],
+"lim": 12.0
+}
+],
+"days": 1,
+"km": 5.0,
+"e": 0,
+"dif": 2,
+"m": "Sep–Mar",
+"shape": "o",
+"r": "Peninsular India",
+"g": "Rest of Asia",
+"t": 3,
+"w": "",
+"d": "A fort hill near Chintamani, half of a pair of rock strongholds that watched the Mysore border.",
+"key": null
+},
+{
+"gap": null,
+"photo": "",
+"st": "",
+"n": "Ballari Fort",
+"start": {
+"names": [
+"Ballari",
+"Bellary"
+]
+},
+"stops": [
+{
+"names": [
+"Bellary Fort",
+"Ballari Fort",
+"Bellary Upper Fort",
+"Ballari Gudda"
+],
+"ll": [
+15.146,
+76.917
+]
+}
+],
+"days": 1,
+"km": 3.0,
+"e": 0,
+"dif": 2,
+"m": "Oct–Feb",
+"shape": "o",
+"r": "Peninsular India",
+"g": "Rest of Asia",
+"t": 2,
+"w": "Bellary Fort",
+"d": "Up Ballari Gudda to a two-part fort said to have been redesigned for Hyder Ali by a French engineer.",
+"key": null
+},
+{
+"gap": null,
+"photo": "",
+"st": "",
+"n": "Koppal Fort",
+"start": {
+"names": [
+"Koppal"
+]
+},
+"stops": [
+{
+"names": [
+"Koppal Fort",
+"Koppala Fort"
+],
+"ll": [
+15.34,
+76.155
+],
+"lim": 7.0
+}
+],
+"days": 1,
+"km": 3.0,
+"e": 0,
+"dif": 2,
+"m": "Oct–Feb",
+"shape": "o",
+"r": "Peninsular India",
+"g": "Rest of Asia",
+"t": 3,
+"w": "Koppal",
+"d": "A rocky citadel rebuilt with French help for Tipu Sultan, near Ashokan rock edicts.",
+"key": null
+},
+{
+"gap": null,
+"photo": "",
+"st": "",
+"n": "Uchangidurga",
+"start": {
+"names": [
+"Uchangidurga",
+"Uchchangidurga"
+]
+},
+"stops": [
+{
+"names": [
+"Uchangidurga Fort",
+"Uchangi Durga",
+"Uchangidurga",
+"Uchangamma Temple",
+"Uchchangidurga"
+],
+"ll": [
+14.57,
+76.05
+],
+"lim": 10.0
+}
+],
+"days": 1,
+"km": 3.0,
+"e": 0,
+"dif": 1,
+"m": "Oct–Feb",
+"shape": "o",
+"r": "Peninsular India",
+"g": "Rest of Asia",
+"t": 3,
+"w": "",
+"d": "A many-gated Kadamba-era hill fort and goddess temple between Davanagere and Harapanahalli.",
+"key": null
+},
+{
+"gap": null,
+"photo": "",
+"st": "",
+"n": "Rangaswamy Peak",
+"start": {
+"names": [
+"Aracode",
+"Sholur Mattam",
+"Kil Kotagiri",
+"Karikaiyur"
+]
+},
+"stops": [
+{
+"names": [
+"Rangaswamy Peak",
+"Rangaswami Peak",
+"Rangaswamy Malai"
+],
+"ll": [
+11.46,
+77.01
+],
+"lim": 14.0
+}
+],
+"days": 1,
+"km": 7.0,
+"e": 1785,
+"dif": 3,
+"m": "Oct–Mar",
+"shape": "o",
+"r": "Western Ghats",
+"g": "Rest of Asia",
+"t": 3,
+"w": "Rangaswamy Peak and Pillar",
+"d": "The sacred cone of the Irula and other hill peoples on the dry eastern edge of the Nilgiris.",
+"key": null
+},
+{
+"gap": null,
+"photo": "",
+"st": "",
+"n": "Kanjamalai",
+"start": {
+"names": [
+"Siddharkovil",
+"Siddhar Kovil",
+"Ilampillai"
+]
+},
+"stops": [
+{
+"names": [
+"Kanjamalai",
+"Kanja Malai",
+"Kanjamalai Hills"
+],
+"ll": [
+11.62,
+78.06
+],
+"lim": 8.0
+}
+],
+"days": 1,
+"km": 8.0,
+"e": 0,
+"dif": 2,
+"m": "Sep–Mar",
+"shape": "o",
+"r": "Peninsular India",
+"g": "Rest of Asia",
+"t": 3,
+"w": "",
+"d": "An iron-rich hill of siddhar legends near Salem, with a Murugan temple on top.",
+"key": null
+},
+{
+"gap": null,
+"photo": "",
+"st": "",
+"n": "Sankagiri Fort",
+"start": {
+"names": [
+"Sankagiri",
+"Sankari"
+]
+},
+"stops": [
+{
+"names": [
+"Sankagiri Fort",
+"Sankari Fort",
+"Sankari Durg"
+],
+"ll": [
+11.475,
+77.87
+],
+"lim": 7.0
+}
+],
+"days": 1,
+"km": 5.0,
+"e": 0,
+"dif": 2,
+"m": "Sep–Mar",
+"shape": "o",
+"r": "Peninsular India",
+"g": "Rest of Asia",
+"t": 2,
+"w": "Sankagiri",
+"d": "Ten walls on one hill, tied to Tipu Sultan and the last stand of Dheeran Chinnamalai.",
+"key": null
+},
+{
+"gap": null,
+"photo": "",
+"st": "",
+"n": "Dindigul Fort",
+"start": {
+"names": [
+"Dindigul"
+]
+},
+"stops": [
+{
+"names": [
+"Dindigul Fort",
+"Dindigul Rock Fort",
+"Dindigul Malai Kottai"
+],
+"ll": [
+10.36,
+77.963
+]
+}
+],
+"days": 1,
+"km": 2.0,
+"e": 0,
+"dif": 1,
+"m": "Sep–Mar",
+"shape": "o",
+"r": "Peninsular India",
+"g": "Rest of Asia",
+"t": 2,
+"w": "Dindigul Fort",
+"d": "A pillow-shaped rock with a Nayak and Mysore fort across the whole of its top.",
+"key": null
+},
+{
+"gap": null,
+"photo": "",
+"st": "",
+"n": "Tiruchengode Hill Temple",
+"start": {
+"names": [
+"Tiruchengode"
+]
+},
+"stops": [
+{
+"names": [
+"Arthanareeswarar Temple",
+"Ardhanareeswarar Temple",
+"Arthanareeswarar Kovil",
+"Arulmigu Arthanareeswarar Temple"
+],
+"ll": [
+11.378,
+77.885
+]
+}
+],
+"days": 1,
+"km": 3.0,
+"e": 0,
+"dif": 1,
+"m": "All year",
+"shape": "o",
+"r": "Peninsular India",
+"g": "Rest of Asia",
+"t": 3,
+"w": "Tiruchengode",
+"d": "Some 1,200 steps to a temple where Shiva is worshipped as half man, half woman.",
+"key": null
+},
+{
+"gap": null,
+"photo": "",
+"st": "",
+"n": "Sholinghur Narasimha Hill",
+"start": {
+"names": [
+"Sholinghur"
+]
+},
+"stops": [
+{
+"names": [
+"Yoga Narasimha Swamy Temple",
+"Yoga Narasimhar Temple",
+"Sri Yoga Narasimha Swamy Temple",
+"Yoga Narasimha Temple"
+],
+"ll": [
+13.095,
+79.42
+],
+"lim": 8.0
+}
+],
+"days": 1,
+"km": 3.0,
+"e": 0,
+"dif": 2,
+"m": "Oct–Mar",
+"shape": "o",
+"r": "Peninsular India",
+"g": "Rest of Asia",
+"t": 2,
+"w": "Yoga Narasimhar temple, Sholinghur",
+"d": "Just over 1,300 steep steps to one of the 108 holy Vishnu temples.",
+"key": null
+},
+{
+"gap": null,
+"photo": "",
+"st": "",
+"n": "Shenbaga Falls, Courtallam",
+"start": {
+"names": [
+"Courtallam",
+"Kutralam",
+"Kuttalam"
+]
+},
+"stops": [
+{
+"names": [
+"Shenbagadevi Falls",
+"Shenbaga Devi Falls",
+"Shenbaga Falls",
+"Shenbagadevi Amman Temple"
+],
+"ll": [
+8.925,
+77.26
+]
+}
+],
+"days": 1,
+"km": 4.0,
+"e": 0,
+"dif": 2,
+"m": "Jun–Sep",
+"shape": "o",
+"r": "Western Ghats",
+"g": "Rest of Asia",
+"t": 3,
+"w": "Coutrallam",
+"d": "Up the Chittar gorge from Courtallam's main falls to a forest temple and a deep pool.",
+"key": null
+},
+{
+"gap": null,
+"photo": "",
+"st": "",
+"n": "Thirumalai Nambi Trail",
+"start": {
+"names": [
+"Thirukkurungudi",
+"Thirukurungudi"
+]
+},
+"stops": [
+{
+"names": [
+"Thirumalai Nambi Temple",
+"Thirumalai Nambi",
+"Malai Nambi Temple",
+"Thirumalai Nambi Koil"
+],
+"ll": [
+8.42,
+77.53
+],
+"lim": 8.0
+}
+],
+"days": 1,
+"km": 14.0,
+"e": 0,
+"dif": 2,
+"m": "Oct–Mar",
+"shape": "o",
+"r": "Western Ghats",
+"g": "Rest of Asia",
+"t": 3,
+"w": "Thirukkurungudi",
+"d": "A forest-stream path into the Mahendragiri hills to a small hill temple of Vishnu.",
+"key": null
+},
+{
+"gap": null,
+"photo": "",
+"st": "",
+"n": "Samanar Hills",
+"start": {
+"names": [
+"Keelakuyilkudi",
+"Keela Kuyil Kudi"
+]
+},
+"stops": [
+{
+"names": [
+"Samanar Hills",
+"Samanar Malai",
+"Samanar Hill",
+"Settipodavu"
+],
+"ll": [
+9.922,
+78.045
+]
+}
+],
+"days": 1,
+"km": 3.0,
+"e": 0,
+"dif": 1,
+"m": "Oct–Mar",
+"shape": "o",
+"r": "Peninsular India",
+"g": "Rest of Asia",
+"t": 2,
+"w": "Samanar Hills",
+"d": "Bare rock outside Madurai with Jain carvings over a thousand years old and a lotus pond below.",
+"key": null
+},
+{
+"gap": null,
+"photo": "",
+"st": "",
+"n": "Chitharal Jain Monuments",
+"start": {
+"names": [
+"Chitharal",
+"Chitharal Jain Monuments"
+]
+},
+"stops": [
+{
+"names": [
+"Chitharal Jain Monuments",
+"Chitharal Malai Kovil",
+"Chitharal Rock Jain Temple",
+"Malaikovil"
+],
+"ll": [
+8.333,
+77.239
+]
+}
+],
+"days": 1,
+"km": 2.0,
+"e": 0,
+"dif": 1,
+"m": "Oct–Mar",
+"shape": "o",
+"r": "Peninsular India",
+"g": "Rest of Asia",
+"t": 3,
+"w": "Chitharal Jain Monuments and Bhagavati Temple",
+"d": "A stone path through cashew trees to a ninth-century Jain rock temple near Kanyakumari.",
+"key": null
+},
+{
+"gap": null,
+"photo": "",
+"st": "",
+"n": "Sabarimala via Pulmedu",
+"start": {
+"names": [
+"Sathram",
+"Vandiperiyar"
+]
+},
+"stops": [
+{
+"names": [
+"Pulmedu",
+"Uppupara"
+],
+"ll": [
+9.5,
+77.12
+],
+"lim": 8.0
+},
+{
+"names": [
+"Sabarimala",
+"Sannidhanam"
+],
+"ll": [
+9.4345,
+77.0814
+]
+}
+],
+"days": 1,
+"km": 13.0,
+"e": 1200,
+"dif": 3,
+"m": "Nov–Jan",
+"shape": "t",
+"r": "Western Ghats",
+"g": "Rest of Asia",
+"t": 2,
+"w": "Sabarimala Temple",
+"d": "The high grassland way to the shrine through the Periyar reserve, open only in the pilgrim season.",
+"key": null
+},
+{
+"gap": null,
+"photo": "",
+"st": "",
+"n": "Sabarimala by the Karimala Path",
+"start": {
+"names": [
+"Erumeli",
+"Mukkuzhi",
+"Azhutha"
+]
+},
+"stops": [
+{
+"names": [
+"Karimala",
+"Karimala Top"
+],
+"ll": [
+9.44,
+77.03
+],
+"lim": 8.0
+},
+{
+"names": [
+"Pamba",
+"Pampa"
+],
+"ll": [
+9.415,
+77.07
+]
+}
+],
+"days": 2,
+"km": 32.0,
+"e": 750,
+"dif": 4,
+"m": "Nov–Jan",
+"shape": "t",
+"r": "Western Ghats",
+"g": "Rest of Asia",
+"t": 2,
+"w": "Sabarimala Temple",
+"d": "The traditional forest pilgrimage over Azhutha and Karimala hills to the Pamba river.",
+"key": null
+},
+{
+"gap": null,
+"photo": "",
+"st": "",
+"n": "Kottathalachimala",
+"start": {
+"names": [
+"Cherupuzha",
+"Chattivayal",
+"Udayagiri"
+]
+},
+"stops": [
+{
+"names": [
+"Kottathalachi Mala",
+"Kottathalachimala",
+"Kottathalachi Mount",
+"Kottathalachi"
+],
+"ll": [
+12.28,
+75.43
+],
+"lim": 12.0
+}
+],
+"days": 1,
+"km": 5.0,
+"e": 0,
+"dif": 2,
+"m": "Sep–Apr",
+"shape": "o",
+"r": "Western Ghats",
+"g": "Rest of Asia",
+"t": 3,
+"w": "",
+"d": "A rocky summit in Kannur's hills with a Lent pilgrimage and a wide view to the sea.",
+"key": null
+},
+{
+"gap": null,
+"photo": "",
+"st": "",
+"n": "Posadi Gumpe",
+"start": {
+"names": [
+"Bayar",
+"Dharmathadka",
+"Puthige"
+]
+},
+"stops": [
+{
+"names": [
+"Posadi Gumpe",
+"Posadigumpe",
+"Posadi Gumpe Hill"
+],
+"ll": [
+12.68,
+75.03
+],
+"lim": 12.0
+}
+],
+"days": 1,
+"km": 3.0,
+"e": 0,
+"dif": 1,
+"m": "Sep–Apr",
+"shape": "o",
+"r": "Western Ghats",
+"g": "Rest of Asia",
+"t": 3,
+"w": "",
+"d": "A grassy hill near Kasaragod with open views over the coconut coast to the Arabian Sea.",
+"key": null
+},
+{
+"gap": null,
+"photo": "",
+"st": "",
+"n": "Neelimala Viewpoint",
+"start": {
+"names": [
+"Vaduvanchal",
+"Vaduvanchaal"
+]
+},
+"stops": [
+{
+"names": [
+"Neelimala View Point",
+"Neelimala Viewpoint",
+"Neelimala"
+],
+"ll": [
+11.52,
+76.24
+],
+"lim": 9.0
+}
+],
+"days": 1,
+"km": 4.0,
+"e": 0,
+"dif": 1,
+"m": "Sep–Apr",
+"shape": "o",
+"r": "Western Ghats",
+"g": "Rest of Asia",
+"t": 3,
+"w": "",
+"d": "A path through coffee and ginger near Vaduvanchal to a balcony over the Meenmutty falls.",
+"key": null
+},
+{
+"gap": null,
+"photo": "",
+"st": "",
+"n": "Chandragiri Fort",
+"start": {
+"names": [
+"Chandragiri"
+]
+},
+"stops": [
+{
+"names": [
+"Chandragiri Fort",
+"Chandragiri Upper Fort",
+"Chandragiri Hill Fort"
+],
+"ll": [
+13.583,
+79.31
+]
+}
+],
+"days": 1,
+"km": 4.0,
+"e": 0,
+"dif": 2,
+"m": "Oct–Feb",
+"shape": "o",
+"r": "Peninsular India",
+"g": "Rest of Asia",
+"t": 2,
+"w": "Chandragiri Fort",
+"d": "Above the last Vijayanagara palace near Tirupati to a hilltop fort most visitors never climb.",
+"key": null
+},
+{
+"gap": null,
+"photo": "",
+"st": "",
+"n": "Mangalagiri Hill",
+"start": {
+"names": [
+"Mangalagiri"
+]
+},
+"stops": [
+{
+"names": [
+"Panakala Narasimha Swamy Temple",
+"Panakala Lakshmi Narasimha Swamy Temple",
+"Panakala Narasimha Temple",
+"Mangalagiri Hill"
+],
+"ll": [
+16.437,
+80.563
+]
+}
+],
+"days": 1,
+"km": 3.0,
+"e": 0,
+"dif": 1,
+"m": "Oct–Feb",
+"shape": "o",
+"r": "Peninsular India",
+"g": "Rest of Asia",
+"t": 3,
+"w": "Lakshmi Narasimha Temple, Mangalagiri",
+"d": "Around 600 steps up an elephant-shaped hill to a deity offered jaggery water.",
+"key": null
+},
+{
+"gap": null,
+"photo": "",
+"st": "",
+"n": "Gooty Fort",
+"start": {
+"names": [
+"Gooty"
+]
+},
+"stops": [
+{
+"names": [
+"Gooty Fort",
+"Gutti Fort",
+"Ravadurg"
+],
+"ll": [
+15.115,
+77.65
+],
+"lim": 6.0
+}
+],
+"days": 1,
+"km": 4.0,
+"e": 0,
+"dif": 2,
+"m": "Oct–Feb",
+"shape": "o",
+"r": "Peninsular India",
+"g": "Rest of Asia",
+"t": 2,
+"w": "Gooty Fort",
+"d": "A shell-shaped hill fort with fifteen gates, once held by the Maratha general Murari Rao.",
+"key": null
+},
+{
+"gap": null,
+"photo": "",
+"st": "",
+"n": "Adoni Fort",
+"start": {
+"names": [
+"Adoni"
+]
+},
+"stops": [
+{
+"names": [
+"Adoni Fort",
+"Adoni Hill Fort",
+"Ranamandala Konda"
+],
+"ll": [
+15.635,
+77.265
+],
+"lim": 7.0
+}
+],
+"days": 1,
+"km": 5.0,
+"e": 0,
+"dif": 2,
+"m": "Oct–Feb",
+"shape": "o",
+"r": "Peninsular India",
+"g": "Rest of Asia",
+"t": 3,
+"w": "Adoni",
+"d": "Boulder hills ringed by miles of wall above a cotton town that three empires fought over.",
+"key": null
+},
+{
+"gap": null,
+"photo": "",
+"st": "",
+"n": "Rayadurgam Fort",
+"start": {
+"names": [
+"Rayadurgam",
+"Rayadurg"
+]
+},
+"stops": [
+{
+"names": [
+"Rayadurg Fort",
+"Rayadurgam Fort",
+"Rayadurgam Hill Fort"
+],
+"ll": [
+14.695,
+76.86
+],
+"lim": 7.0
+}
+],
+"days": 1,
+"km": 4.0,
+"e": 0,
+"dif": 2,
+"m": "Oct–Feb",
+"shape": "o",
+"r": "Peninsular India",
+"g": "Rest of Asia",
+"t": 3,
+"w": "Rayadurg",
+"d": "Temples and siddha caves on the rocky lower slopes of an old Vijayanagara stronghold.",
+"key": null
+},
+{
+"gap": null,
+"photo": "",
+"st": "",
+"n": "Vanjangi Hills",
+"start": {
+"names": [
+"Vanjangi",
+"Paderu"
+]
+},
+"stops": [
+{
+"names": [
+"Vanjangi Hills",
+"Vanjangi",
+"Vanjangi Meghala Konda",
+"Vanjangi View Point",
+"Vanjangi Hill"
+],
+"ll": [
+18.03,
+82.68
+],
+"lim": 10.0
+}
+],
+"days": 1,
+"km": 5.0,
+"e": 0,
+"dif": 1,
+"m": "Oct–Feb",
+"shape": "o",
+"r": "Peninsular India",
+"g": "Rest of Asia",
+"t": 1,
+"w": "Vanjangi",
+"d": "A pre-dawn walk near Paderu to stand above a white sea of cloud in the Eastern Ghats.",
+"key": null
+},
+{
+"gap": null,
+"photo": "",
+"st": "",
+"n": "Simhachalam Hill Path",
+"start": {
+"names": [
+"Madhavadhara"
+]
+},
+"stops": [
+{
+"names": [
+"Simhachalam Temple",
+"Simhachalam",
+"Varaha Lakshmi Narasimha Temple",
+"Sri Varaha Lakshmi Narasimha Swamy Temple"
+],
+"ll": [
+17.766,
+83.25
+]
+}
+],
+"days": 1,
+"km": 6.0,
+"e": 0,
+"dif": 2,
+"m": "Oct–Feb",
+"shape": "o",
+"r": "Peninsular India",
+"g": "Rest of Asia",
+"t": 3,
+"w": "Varaha Lakshmi Narasimha temple, Simhachalam",
+"d": "Visakhapatnam's back way over the ridge to the great Narasimha temple, past springs and champak trees.",
+"key": null
+},
+{
+"gap": null,
+"photo": "",
+"st": "",
+"n": "Ramagiri Fort",
+"start": {
+"names": [
+"Begumpet",
+"Ramagiri"
+]
+},
+"stops": [
+{
+"names": [
+"Ramagiri Fort",
+"Ramagiri Khilla",
+"Ramgiri Fort"
+],
+"ll": [
+18.59,
+79.53
+],
+"lim": 12.0
+}
+],
+"days": 1,
+"km": 8.0,
+"e": 0,
+"dif": 2,
+"m": "Oct–Feb",
+"shape": "o",
+"r": "Peninsular India",
+"g": "Rest of Asia",
+"t": 2,
+"w": "Ramagiri Fort",
+"d": "A big, forested fort near Peddapalli known for its waterfalls and hundreds of medicinal herbs.",
+"key": null
+},
+{
+"gap": null,
+"photo": "",
+"st": "",
+"n": "Elgandal Fort",
+"start": {
+"names": [
+"Elgandal"
+]
+},
+"stops": [
+{
+"names": [
+"Elgandal Fort",
+"Elgandal",
+"Elagandala Fort"
+],
+"ll": [
+18.43,
+79.04
+],
+"lim": 7.0
+}
+],
+"days": 1,
+"km": 2.0,
+"e": 0,
+"dif": 1,
+"m": "Oct–Feb",
+"shape": "o",
+"r": "Peninsular India",
+"g": "Rest of Asia",
+"t": 3,
+"w": "Elgandal Fort",
+"d": "Five dynasties built on this hill beside the Manair river outside Karimnagar.",
+"key": null
+},
+{
+"gap": null,
+"photo": "",
+"st": "",
+"n": "Koulas Fort",
+"start": {
+"names": [
+"Koulas"
+]
+},
+"stops": [
+{
+"names": [
+"Koulas Fort",
+"Kaulas Fort",
+"Kowlas Fort"
+],
+"ll": [
+18.33,
+77.7
+],
+"lim": 10.0
+}
+],
+"days": 1,
+"km": 3.0,
+"e": 0,
+"dif": 1,
+"m": "Oct–Feb",
+"shape": "o",
+"r": "Peninsular India",
+"g": "Rest of Asia",
+"t": 3,
+"w": "Kaulas Fort",
+"d": "A quiet moated hill fort near Bodhan with Kakatiya, Bahmani and Rajput layers.",
+"key": null
+},
+{
+"gap": null,
+"photo": "",
+"st": "",
+"n": "Kauleshwari Hill",
+"start": {
+"names": [
+"Hunterganj",
+"Hatwaria"
+]
+},
+"stops": [
+{
+"names": [
+"Kauleshwari Hill",
+"Kauleshwari Devi Temple",
+"Maa Kauleshwari Temple",
+"Kolhua Pahar",
+"Kauleshwari"
+],
+"ll": [
+24.35,
+84.88
+],
+"lim": 12.0
+}
+],
+"days": 1,
+"km": 6.0,
+"e": 0,
+"dif": 2,
+"m": "Oct–Mar",
+"shape": "o",
+"r": "Peninsular India",
+"g": "Rest of Asia",
+"t": 2,
+"w": "Kauleshwari Hill",
+"d": "A lake and shrines on one hilltop sacred to Hindus, Jains and Buddhists alike.",
+"key": null
+},
+{
+"gap": null,
+"photo": "",
+"st": "",
+"n": "Dungeshwari Caves (Pragbodhi)",
+"start": {
+"names": [
+"Dungeshwari"
+]
+},
+"stops": [
+{
+"names": [
+"Dungeshwari Cave Temple",
+"Dungeshwari Cave Temples",
+"Mahakala Caves",
+"Pragbodhi",
+"Dungeshwari Caves"
+],
+"ll": [
+24.735,
+85.055
+],
+"lim": 8.0
+}
+],
+"days": 1,
+"km": 2.0,
+"e": 0,
+"dif": 1,
+"m": "Oct–Mar",
+"shape": "o",
+"r": "Peninsular India",
+"g": "Rest of Asia",
+"t": 2,
+"w": "Pragbodhi",
+"d": "Where the Buddha is believed to have fasted before Bodh Gaya, in a cliff cave above the Phalgu.",
+"key": null
+},
+{
+"gap": null,
+"photo": "Shanti_Stupa_at_Rajgir_(cropped).jpg",
+"st": "Bihar",
+"n": "Ratnagiri Hill (Shanti Stupa)",
+"start": {
+"names": [
+"Rajgir"
+]
+},
+"stops": [
+{
+"names": [
+"Vishwa Shanti Stupa",
+"Shanti Stupa",
+"Ratnagiri",
+"Vishwa Shanti Stupa Rajgir",
+"Ratnagiri (Rajgir)"
+],
+"key": "br162",
+"ll": [
+25.03,
+85.42
+],
+"src": "wiki"
+}
+],
+"days": 1,
+"km": 4.0,
+"e": 0,
+"dif": 1,
+"m": "Oct–Mar",
+"shape": "o",
+"r": "Peninsular India",
+"g": "Rest of Asia",
+"t": 2,
+"w": "Rajgir",
+"d": "Walk up under the famous chairlift to the white peace pagoda above Vulture Peak.",
+"key": "br162"
+},
+{
+"gap": null,
+"photo": "",
+"st": "",
+"n": "Vipulgiri",
+"start": {
+"names": [
+"Rajgir",
+"Makhdum Kund"
+]
+},
+"stops": [
+{
+"names": [
+"Vipulagiri",
+"Vipulachal",
+"Vipulgiri",
+"Vipula Hill",
+"Vipulachal Parvat"
+],
+"ll": [
+25.02,
+85.43
+]
+}
+],
+"days": 1,
+"km": 3.0,
+"e": 0,
+"dif": 1,
+"m": "Oct–Mar",
+"shape": "o",
+"r": "Peninsular India",
+"g": "Rest of Asia",
+"t": 3,
+"w": "Rajgir",
+"d": "Steps to the hill where Mahavira is said to have preached his first sermon.",
+"key": null
+},
+{
+"gap": null,
+"photo": "",
+"st": "",
+"n": "Gwalior Fort",
+"start": {
+"names": [
+"Gwalior",
+"Urwahi Gate",
+"Kila Gate"
+]
+},
+"stops": [
+{
+"names": [
+"Gwalior Fort",
+"Man Singh Palace",
+"Man Mandir Palace"
+],
+"ll": [
+26.23,
+78.169
+]
+}
+],
+"days": 1,
+"km": 3.0,
+"e": 0,
+"dif": 1,
+"m": "Oct–Mar",
+"shape": "o",
+"r": "Peninsular India",
+"g": "Rest of Asia",
+"t": 1,
+"w": "Gwalior Fort",
+"d": "Up past giant rock-cut Jain statues or the old elephant ramp to the blue-tiled palace.",
+"key": null
+},
+{
+"gap": null,
+"photo": "",
+"st": "",
+"n": "Narwar Fort",
+"start": {
+"names": [
+"Narwar"
+]
+},
+"stops": [
+{
+"names": [
+"Narwar Fort",
+"Narwar Qila"
+],
+"ll": [
+25.65,
+77.9
+],
+"lim": 7.0
+}
+],
+"days": 1,
+"km": 3.0,
+"e": 0,
+"dif": 1,
+"m": "Oct–Mar",
+"shape": "o",
+"r": "Peninsular India",
+"g": "Rest of Asia",
+"t": 3,
+"w": "Narwar Fort",
+"d": "A huge, half-forgotten fort above the Sind river, linked to the tale of Nala and Damayanti.",
+"key": null
+},
+{
+"gap": null,
+"photo": "",
+"st": "",
+"n": "Chanderi Fort (Madhya Pradesh)",
+"start": {
+"names": [
+"Chanderi"
+]
+},
+"stops": [
+{
+"names": [
+"Chanderi Fort",
+"Kirti Durg",
+"Khooni Darwaza"
+],
+"ll": [
+24.71,
+78.135
+]
+}
+],
+"days": 1,
+"km": 3.0,
+"e": 0,
+"dif": 1,
+"m": "Oct–Mar",
+"shape": "o",
+"r": "Peninsular India",
+"g": "Rest of Asia",
+"t": 2,
+"w": "Chanderi",
+"d": "Through the 'bloody gate' to ramparts above a weaving town full of sultanate ruins.",
+"key": null
+},
+{
+"gap": null,
+"photo": "",
+"st": "",
+"n": "Ajaygarh Fort",
+"start": {
+"names": [
+"Ajaigarh",
+"Ajaygarh"
+]
+},
+"stops": [
+{
+"names": [
+"Ajaigarh Fort",
+"Ajaygarh Fort",
+"Ajaygarh Qila"
+],
+"ll": [
+24.9,
+80.265
+],
+"lim": 6.0
+}
+],
+"days": 1,
+"km": 4.0,
+"e": 0,
+"dif": 2,
+"m": "Oct–Mar",
+"shape": "o",
+"r": "Peninsular India",
+"g": "Rest of Asia",
+"t": 2,
+"w": "Ajaygarh Fort",
+"d": "About 500 rough steps to Chandela temples left to teak forest above the Ken.",
+"key": null
+},
+{
+"gap": null,
+"photo": "",
+"st": "",
+"n": "Omkareshwar Parikrama",
+"start": {
+"names": [
+"Omkareshwar"
+]
+},
+"stops": [
+{
+"names": [
+"Gauri Somnath Temple",
+"Gauri Somnath",
+"Gaurisomnath Temple"
+],
+"ll": [
+22.25,
+76.15
+]
+},
+{
+"names": [
+"Siddhanath Temple",
+"Siddhnath Temple",
+"Siddhanath Barahdwari"
+],
+"ll": [
+22.248,
+76.158
+]
+}
+],
+"days": 1,
+"km": 8.0,
+"e": 0,
+"dif": 1,
+"m": "Oct–Mar",
+"shape": "l",
+"r": "Peninsular India",
+"g": "Rest of Asia",
+"t": 2,
+"w": "Omkareshwar Temple",
+"d": "Round the holy island in the Narmada, past ruined temples and the meeting of two rivers.",
+"key": null
+},
+{
+"gap": null,
+"photo": "",
+"st": "",
+"n": "Jalore Fort",
+"start": {
+"names": [
+"Jalore"
+]
+},
+"stops": [
+{
+"names": [
+"Jalore Fort",
+"Sonargarh Fort",
+"Jalor Fort"
+],
+"ll": [
+25.34,
+72.61
+],
+"lim": 6.0
+}
+],
+"days": 1,
+"km": 5.0,
+"e": 0,
+"dif": 2,
+"m": "Oct–Mar",
+"shape": "o",
+"r": "Peninsular India",
+"g": "Rest of Asia",
+"t": 2,
+"w": "Jalore Fort",
+"d": "A stiff paved climb through four gates to a fort whose sieges became Rajasthani legend.",
+"key": null
+},
+{
+"gap": null,
+"photo": "",
+"st": "",
+"n": "Galtaji Sun Temple Walk",
+"start": {
+"names": [
+"Galta Gate",
+"Jaipur"
+]
+},
+"stops": [
+{
+"names": [
+"Sun Temple",
+"Surya Mandir",
+"Galta Ji Sun Temple"
+],
+"ll": [
+26.915,
+75.855
+]
+},
+{
+"names": [
+"Galtaji",
+"Galta Ji",
+"Galtaji Temple",
+"Galta Kund"
+],
+"ll": [
+26.9165,
+75.86
+]
+}
+],
+"days": 1,
+"km": 4.0,
+"e": 0,
+"dif": 1,
+"m": "Oct–Mar",
+"shape": "o",
+"r": "Peninsular India",
+"g": "Rest of Asia",
+"t": 2,
+"w": "Galtaji",
+"d": "From Jaipur's eastern gate over the ridge to temple tanks in a monkey-filled gorge.",
+"key": null
+},
+{
+"gap": null,
+"photo": "",
+"st": "",
+"n": "Parshuram Mahadev",
+"start": {
+"names": [
+"Sadri",
+"Kumbhalgarh",
+"Fariya"
+]
+},
+"stops": [
+{
+"names": [
+"Parshuram Mahadev Temple",
+"Parshuram Mahadev",
+"Parashuram Mahadev Temple"
+],
+"ll": [
+25.2,
+73.5
+],
+"lim": 10.0
+}
+],
+"days": 1,
+"km": 4.0,
+"e": 0,
+"dif": 1,
+"m": "Sep–Mar",
+"shape": "o",
+"r": "Peninsular India",
+"g": "Rest of Asia",
+"t": 3,
+"w": "Parshuram Mahadev Temple",
+"d": "A stepped forest path to a cave temple said to have been cut by Parashurama's axe.",
+"key": null
+},
+{
+"gap": null,
+"photo": "",
+"st": "",
+"n": "Datar Hill",
+"start": {
+"names": [
+"Junagadh"
+]
+},
+"stops": [
+{
+"names": [
+"Datar Hill",
+"Upla Datar",
+"Jamiyal Shah Datar",
+"Datar Hills",
+"Uparkot Datar"
+],
+"ll": [
+21.49,
+70.51
+],
+"lim": 7.0
+}
+],
+"days": 1,
+"km": 7.0,
+"e": 0,
+"dif": 2,
+"m": "Oct–Mar",
+"shape": "o",
+"r": "Peninsular India",
+"g": "Rest of Asia",
+"t": 2,
+"w": "",
+"d": "Some 2,500 steps to a hilltop shrine honoured by Hindus and Muslims, facing Girnar.",
+"key": null
+},
+{
+"gap": null,
+"photo": "",
+"st": "",
+"n": "Girnar Lili Parikrama",
+"start": {
+"names": [
+"Bhavnath",
+"Junagadh"
+]
+},
+"stops": [
+{
+"names": [
+"Jina Baba ni Madhi",
+"Zina Bava ni Madhi",
+"Jhinabava ni Madhi",
+"Jinabava Madhi"
+],
+"ll": [
+21.55,
+70.5
+],
+"lim": 8.0
+},
+{
+"names": [
+"Malvela"
+],
+"ll": [
+21.57,
+70.57
+],
+"lim": 8.0
+},
+{
+"names": [
+"Bordevi",
+"Bor Devi",
+"Bordevi Temple"
+],
+"ll": [
+21.49,
+70.56
+],
+"lim": 8.0
+}
+],
+"days": 3,
+"km": 36.0,
+"e": 0,
+"dif": 2,
+"m": "Nov",
+"shape": "l",
+"r": "Peninsular India",
+"g": "Rest of Asia",
+"t": 2,
+"w": "Girnar",
+"d": "The forest circuit round Girnar, open for a few days after Kartik Ekadashi each year.",
+"key": null
+},
+{
+"gap": null,
+"photo": "",
+"st": "",
+"n": "Gabbar Hill",
+"start": {
+"names": [
+"Ambaji"
+]
+},
+"stops": [
+{
+"names": [
+"Gabbar",
+"Gabbar Hill",
+"Gabbar Temple",
+"Gabbar Parvat"
+],
+"ll": [
+24.335,
+72.875
+],
+"lim": 8.0
+}
+],
+"days": 1,
+"km": 3.0,
+"e": 0,
+"dif": 1,
+"m": "Sep–Mar",
+"shape": "o",
+"r": "Peninsular India",
+"g": "Rest of Asia",
+"t": 2,
+"w": "Ambaji Temple",
+"d": "999 steps to the ever-burning lamp at the hilltop seat of the goddess Amba.",
+"key": null
+},
+{
+"gap": null,
+"photo": "",
+"st": "",
+"n": "Parnera Fort",
+"start": {
+"names": [
+"Parnera"
+]
+},
+"stops": [
+{
+"names": [
+"Parnera Fort",
+"Parnera Hill",
+"Parnera Dungar",
+"Parnera"
+],
+"ll": [
+20.555,
+72.95
+],
+"lim": 6.0
+}
+],
+"days": 1,
+"km": 3.0,
+"e": 0,
+"dif": 1,
+"m": "Sep–Mar",
+"shape": "o",
+"r": "Peninsular India",
+"g": "Rest of Asia",
+"t": 3,
+"w": "Parnera",
+"d": "Two stairways to temples and a dargah inside a Maratha fort near Valsad.",
+"key": null
+},
+{
+"gap": null,
+"photo": "",
+"st": "",
+"n": "Butterfly Beach",
+"start": {
+"names": [
+"Agonda",
+"Palolem"
+]
+},
+"stops": [
+{
+"names": [
+"Butterfly Beach"
+],
+"ll": [
+15.02,
+73.995
+],
+"lim": 5.0
+}
+],
+"days": 1,
+"km": 6.0,
+"e": 0,
+"dif": 1,
+"m": "Oct–Mar",
+"shape": "o",
+"r": "Western Ghats",
+"g": "Rest of Asia",
+"t": 3,
+"w": "",
+"d": "A forest path in south Goa to a half-moon cove that most people only see from a boat.",
+"key": null
+},
+{
+"gap": null,
+"photo": "",
+"st": "",
+"n": "Savari Waterfall",
+"start": {
+"names": [
+"Verlem",
+"Netravali"
+]
+},
+"stops": [
+{
+"names": [
+"Savari Waterfall",
+"Savari Falls",
+"Sawri Waterfall",
+"Savri Waterfall"
+],
+"ll": [
+15.07,
+74.26
+],
+"lim": 9.0
+}
+],
+"days": 1,
+"km": 5.0,
+"e": 0,
+"dif": 1,
+"m": "Jul–Jan",
+"shape": "o",
+"r": "Western Ghats",
+"g": "Rest of Asia",
+"t": 3,
+"w": "Netravali Wildlife Sanctuary",
+"d": "A leafy walk in the Netravali sanctuary to a fall you can swim under.",
+"key": null
+},
+{
+"gap": null,
+"photo": "",
+"st": "",
+"n": "Elephant Beach",
+"start": {
+"names": [
+"Radhanagar",
+"Govind Nagar",
+"Vijay Nagar"
+]
+},
+"stops": [
+{
+"names": [
+"Elephant Beach"
+],
+"ll": [
+12.008,
+92.945
+],
+"lim": 6.0
+}
+],
+"days": 1,
+"km": 4.0,
+"e": 0,
+"dif": 1,
+"m": "Nov–Apr",
+"shape": "o",
+"r": "Andaman Islands",
+"g": "Rest of Asia",
+"t": 2,
+"w": "Havelock Island",
+"d": "Through forest and mangrove on Swaraj Dweep to a reef beach, muddy after rain.",
+"key": null
+},
+{
+"gap": null,
+"photo": "",
+"st": "",
+"n": "Amboli Kavlesad",
+"start": {
+"names": [
+"Amboli",
+"Chaukul"
+]
+},
+"stops": [
+{
+"names": [
+"Kavlesaad Point",
+"Kavlesad Point",
+"Kawale Saad Point",
+"Kavale Sad"
+],
+"ll": [
+15.99,
+74.0
+],
+"lim": 10.0
+}
+],
+"days": 1,
+"km": 8.0,
+"e": 0,
+"dif": 1,
+"m": "Jun–Feb",
+"shape": "o",
+"r": "Western Ghats",
+"g": "Rest of Asia",
+"t": 3,
+"w": "Amboli, Sindhudurg",
+"d": "A plateau walk to the cliffs where the monsoon wind blows waterfalls back upward.",
 "key": null
 },
 {

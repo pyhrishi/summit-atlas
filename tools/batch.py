@@ -366,7 +366,8 @@ def solve(t, r, h, pts, one_way, roadhead=False):
     F, (x, y) = r['fail'], st['routed'].split('/')
     if x != y:
         F.append('not joined up on the map')
-    if max(gaps or [9]) > .6:
+    lim = t.get('gap') or (1.5 if (r['stops'] or [{}])[-1].get('k') == 'lake' else .6)  # a big lake's centre is far from its shore
+    if max(gaps or [9]) > lim:
         F.append(f'trail stops {max(gaps or [9])} km short')
     if gap > max(.3, .1 * st['km']):
         F.append(f'{gap} km of gaps')
