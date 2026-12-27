@@ -1,0 +1,5819 @@
+[
+{
+"n": "Lighthouse Way",
+"slug": "lighthouse-way",
+"fail": [],
+"start": {
+"sc": 1.024,
+"sim": 1,
+"k": "place",
+"ll": [
+43.32263,
+-8.81067
+],
+"label": "Malpica",
+"off": 11.47,
+"ele": "7"
+},
+"stops": [
+{
+"sc": 0.959,
+"sim": 1,
+"k": "place",
+"ll": [
+43.24282,
+-8.90051
+],
+"label": "Ponteceso",
+"off": 0.05,
+"ele": null
+},
+{
+"sc": 0.955,
+"sim": 1,
+"k": "place",
+"ll": [
+43.22191,
+-9.00594
+],
+"label": "Laxe",
+"off": 0.23,
+"ele": "13"
+},
+{
+"sc": 0.946,
+"sim": 1,
+"k": "place",
+"ll": [
+43.18398,
+-9.1074
+],
+"label": "Arou",
+"off": 0.7,
+"ele": null
+},
+{
+"sc": 0.958,
+"sim": 1,
+"k": "place",
+"ll": [
+43.13106,
+-9.18256
+],
+"label": "Camariñas",
+"off": 0.12,
+"ele": "14"
+},
+{
+"sc": 0.955,
+"sim": 1,
+"k": "place",
+"ll": [
+43.10685,
+-9.21848
+],
+"label": "Muxía",
+"off": 0.24,
+"ele": "9"
+},
+{
+"sc": 0.942,
+"sim": 1,
+"k": "place",
+"ll": [
+42.99818,
+-9.24397
+],
+"label": "Lires",
+"off": 0.92,
+"ele": null
+},
+{
+"sc": 0.956,
+"sim": 1,
+"k": "place",
+"ll": [
+42.90648,
+-9.26379
+],
+"label": "Fisterra",
+"off": 0.18,
+"ele": "12"
+}
+],
+"on": 0.96,
+"pts": [
+[
+43.32263,
+-8.81067
+],
+[
+43.24282,
+-8.90051
+],
+[
+43.22191,
+-9.00594
+],
+[
+43.18398,
+-9.1074
+],
+[
+43.13106,
+-9.18256
+],
+[
+43.10685,
+-9.21848
+],
+[
+42.99818,
+-9.24397
+],
+[
+42.90366,
+-9.26706
+]
+],
+"s0": "Malpica",
+"routed": "7/7",
+"km": 175.1,
+"exp": 200.0,
+"ratio": 0.88,
+"hi": 261,
+"e": 0,
+"ele": 12,
+"gain": 2657,
+"loss": 2631,
+"gaps": [
+0.0,
+0.01,
+0.01,
+0.0,
+0.0,
+0.0,
+0.0,
+0.02,
+0.02,
+0.01,
+0.01,
+0.03,
+0.03,
+0.0
+],
+"foot": 136.9,
+"road": 35.9,
+"gap": 2.2,
+"size": 680739
+},
+{
+"n": "Camí de Cavalls",
+"slug": "cami-de-cavalls",
+"fail": [],
+"start": {
+"sc": 1.046,
+"sim": 1,
+"k": "place",
+"ll": [
+39.88949,
+4.26621
+],
+"label": "Maó",
+"off": 6.78,
+"ele": "9"
+},
+"stops": [
+{
+"sc": 0.955,
+"sim": 1,
+"k": "place",
+"ll": [
+39.95039,
+4.26964
+],
+"label": "es Grau",
+"off": 0.23,
+"ele": "7"
+},
+{
+"sc": 0.953,
+"sim": 1,
+"k": "place",
+"ll": [
+40.05476,
+4.12972
+],
+"label": "Fornells",
+"off": 0.34,
+"ele": "4"
+},
+{
+"sc": 1.033,
+"sim": 1,
+"k": "fort",
+"ll": [
+40.0576,
+3.88243
+],
+"label": "Coastal Settlement El Coll De Cala Morell",
+"off": 0.87,
+"ele": null
+},
+{
+"sc": 0.952,
+"sim": 1,
+"k": "place",
+"ll": [
+40.00044,
+3.83524
+],
+"label": "Ciutadella de Menorca",
+"off": 0.41,
+"ele": "13"
+},
+{
+"sc": 0.997,
+"sim": 1,
+"k": "beach",
+"ll": [
+39.93817,
+3.95947
+],
+"label": "Cala Galdana",
+"off": 0.13,
+"ele": null
+},
+{
+"sc": 0.984,
+"sim": 1,
+"k": "beach",
+"ll": [
+39.9,
+4.07082
+],
+"label": "Son Bou",
+"off": 0.78,
+"ele": null
+},
+{
+"sc": 0.936,
+"sim": 1,
+"k": "place",
+"ll": [
+39.82503,
+4.22479
+],
+"label": "Binissafúller",
+"off": 1.18,
+"ele": "6"
+}
+],
+"on": 0.91,
+"pts": [
+[
+39.88949,
+4.26621
+],
+[
+39.95039,
+4.26964
+],
+[
+40.05476,
+4.12972
+],
+[
+40.0576,
+3.88243
+],
+[
+40.00044,
+3.83524
+],
+[
+39.93817,
+3.95947
+],
+[
+39.9,
+4.07082
+],
+[
+39.82503,
+4.22479
+],
+[
+39.88949,
+4.26621
+]
+],
+"s0": "Maó",
+"routed": "8/8",
+"km": 190.2,
+"exp": 185.0,
+"ratio": 1.03,
+"hi": 130,
+"e": 0,
+"ele": 6,
+"gain": 1517,
+"loss": 1508,
+"gaps": [
+0.02,
+0.01,
+0.01,
+0.02,
+0.02,
+0.0,
+0.0,
+0.02,
+0.02,
+0.05,
+0.05,
+0.06,
+0.06,
+0.03,
+0.03,
+0.02
+],
+"foot": 130.7,
+"road": 58.4,
+"gap": 0.7,
+"size": 568671
+},
+{
+"n": "Dry Stone Route, Mallorca",
+"slug": "dry-stone-route-mallorca",
+"fail": [],
+"start": {
+"sc": 1.038,
+"sim": 1,
+"k": "place",
+"ll": [
+39.54555,
+2.39116
+],
+"label": "Port d'Andratx",
+"off": 14.26,
+"ele": "5"
+},
+"stops": [
+{
+"sc": 0.958,
+"sim": 1,
+"k": "place",
+"ll": [
+39.65351,
+2.48103
+],
+"label": "Estellencs",
+"off": 0.1,
+"ele": "141"
+},
+{
+"sc": 0.957,
+"sim": 1,
+"k": "place",
+"ll": [
+39.66924,
+2.57756
+],
+"label": "Esporles",
+"off": 0.13,
+"ele": "187"
+},
+{
+"sc": 1.028,
+"sim": 0.98,
+"k": "saddle",
+"ll": [
+39.71163,
+2.62252
+],
+"label": "Valdemossa",
+"off": 0.08,
+"ele": "412"
+},
+{
+"sc": 0.959,
+"sim": 1,
+"k": "place",
+"ll": [
+39.74774,
+2.64834
+],
+"label": "Deià",
+"off": 0.04,
+"ele": "165"
+},
+{
+"sc": 0.953,
+"sim": 1,
+"k": "place",
+"ll": [
+39.79776,
+2.69642
+],
+"label": "Port de Sóller",
+"off": 0.33,
+"ele": "3"
+},
+{
+"sc": 0.897,
+"sim": 0.95,
+"k": "alpine_hut",
+"ll": [
+39.76873,
+2.81917
+],
+"label": "Tossals Verds",
+"off": 2.54,
+"ele": "525"
+},
+{
+"sc": 0.959,
+"sim": 1,
+"k": "place",
+"ll": [
+39.82241,
+2.88441
+],
+"label": "Lluc",
+"off": 0.06,
+"ele": "475"
+},
+{
+"sc": 0.955,
+"sim": 1,
+"k": "place",
+"ll": [
+39.87921,
+3.01571
+],
+"label": "Pollença",
+"off": 0.25,
+"ele": null
+}
+],
+"on": 0.94,
+"pts": [
+[
+39.54555,
+2.39116
+],
+[
+39.65351,
+2.48103
+],
+[
+39.66924,
+2.57756
+],
+[
+39.71163,
+2.62252
+],
+[
+39.74774,
+2.64834
+],
+[
+39.79776,
+2.69642
+],
+[
+39.76873,
+2.81917
+],
+[
+39.82241,
+2.88441
+],
+[
+39.87813,
+3.00276
+]
+],
+"s0": "Port d'Andratx",
+"routed": "8/8",
+"km": 136.7,
+"exp": 135.0,
+"ratio": 1.01,
+"hi": 1224,
+"e": 1200,
+"ele": null,
+"gain": 5254,
+"loss": 5190,
+"gaps": [
+0.01,
+0.01,
+0.01,
+0.03,
+0.03,
+0.0,
+0.0,
+0.02,
+0.02,
+0.04,
+0.04,
+0.01,
+0.01,
+0.01,
+0.01,
+0.0
+],
+"foot": 106.1,
+"road": 28.5,
+"gap": 1.9,
+"size": 741709
+},
+{
+"n": "Camino de Santiago from Sarria",
+"slug": "camino-de-santiago-from-sarria",
+"fail": [],
+"start": {
+"sc": 1.034,
+"sim": 1,
+"k": "station",
+"ll": [
+42.78418,
+-7.419
+],
+"label": "Sarria",
+"off": 16.26,
+"ele": null
+},
+"stops": [
+{
+"sc": 0.957,
+"sim": 1,
+"k": "place",
+"ll": [
+42.80816,
+-7.61561
+],
+"label": "Portomarín",
+"off": 0.13,
+"ele": "389"
+},
+{
+"sc": 0.978,
+"sim": 0.93,
+"k": "historic",
+"ll": [
+42.87247,
+-7.86787
+],
+"label": "Igrexa de San Tirso de Palas de Rei",
+"off": 0.11,
+"ele": null
+},
+{
+"sc": 0.959,
+"sim": 1,
+"k": "place",
+"ll": [
+42.92658,
+-8.16345
+],
+"label": "Arzúa",
+"off": 0.06,
+"ele": "386"
+},
+{
+"sc": 0.979,
+"sim": 0.93,
+"k": "historic",
+"ll": [
+42.88043,
+-8.54477
+],
+"label": "Panteón Real da Catedral de Santiago de Compostela",
+"off": 0.05,
+"ele": null
+}
+],
+"on": 0.88,
+"pts": [
+[
+42.77838,
+-7.42343
+],
+[
+42.80816,
+-7.61561
+],
+[
+42.87247,
+-7.86787
+],
+[
+42.92658,
+-8.16345
+],
+[
+42.88043,
+-8.54477
+]
+],
+"s0": "Trailhead near Sarria",
+"routed": "4/4",
+"km": 116.4,
+"exp": 112.0,
+"ratio": 1.04,
+"hi": 727,
+"e": 720,
+"ele": null,
+"gain": 1626,
+"loss": 1797,
+"gaps": [
+0.0,
+0.02,
+0.02,
+0.02,
+0.02,
+0.02,
+0.02,
+0.04
+],
+"foot": 70.5,
+"road": 42.2,
+"gap": 3.6,
+"size": 647346
+},
+{
+"n": "Fishermen's Trail",
+"slug": "fishermen-s-trail",
+"fail": [],
+"start": {
+"sc": 1.03,
+"sim": 1,
+"k": "place",
+"ll": [
+37.85173,
+-8.79184
+],
+"label": "Porto Covo",
+"off": 14.09,
+"ele": null
+},
+"stops": [
+{
+"sc": 0.959,
+"sim": 1,
+"k": "place",
+"ll": [
+37.72528,
+-8.78229
+],
+"label": "Vila Nova de Milfontes",
+"off": 0.04,
+"ele": null
+},
+{
+"sc": 0.955,
+"sim": 1,
+"k": "place",
+"ll": [
+37.6529,
+-8.79277
+],
+"label": "Almograve",
+"off": 0.24,
+"ele": null
+},
+{
+"sc": 0.957,
+"sim": 1,
+"k": "place",
+"ll": [
+37.52565,
+-8.78481
+],
+"label": "Zambujeira do Mar",
+"off": 0.13,
+"ele": null
+},
+{
+"sc": 0.959,
+"sim": 1,
+"k": "place",
+"ll": [
+37.43323,
+-8.7702
+],
+"label": "Odeceixe",
+"off": 0.03,
+"ele": null
+}
+],
+"on": 0.97,
+"pts": [
+[
+37.84992,
+-8.79135
+],
+[
+37.72528,
+-8.78229
+],
+[
+37.6529,
+-8.79277
+],
+[
+37.52565,
+-8.78481
+],
+[
+37.44054,
+-8.79527
+]
+],
+"s0": "Porto Covo",
+"routed": "4/4",
+"km": 68.4,
+"exp": 77.0,
+"ratio": 0.89,
+"hi": 79,
+"e": 0,
+"ele": null,
+"gain": 439,
+"loss": 439,
+"gaps": [
+0.0,
+0.07,
+0.07,
+0.01,
+0.01,
+0.03,
+0.03,
+0.0
+],
+"foot": 52.8,
+"road": 15.3,
+"gap": 0,
+"size": 242425
+},
+{
+"n": "Camino over the Pyrenees",
+"slug": "camino-over-the-pyrenees",
+"fail": [
+"no start: Saint-Jean-Pied-de-Port"
+],
+"skipped": [
+"Orisson"
+],
+"start": null,
+"stops": [
+{
+"sc": 1.034,
+"sim": 1,
+"k": "saddle",
+"ll": [
+43.02619,
+-1.29545
+],
+"label": "Lepoeder",
+"off": 0.78,
+"ele": "1429"
+},
+{
+"sc": 0.965,
+"sim": 0.96,
+"k": "saddle",
+"ll": [
+43.01972,
+-1.324
+],
+"label": "Roncesvalles Pass",
+"off": 1.26,
+"ele": "1057"
+}
+],
+"second": {
+"n": "Camino over the Pyrenees",
+"slug": "camino-over-the-pyrenees",
+"start": null,
+"stops": [
+{
+"sc": 1.034,
+"sim": 1,
+"k": "saddle",
+"ll": [
+43.02619,
+-1.29545
+],
+"label": "Lepoeder",
+"off": 0.78,
+"ele": "1429"
+},
+{
+"sc": 0.965,
+"sim": 0.96,
+"k": "saddle",
+"ll": [
+43.01972,
+-1.324
+],
+"label": "Roncesvalles Pass",
+"off": 1.26,
+"ele": "1057"
+}
+],
+"skipped": [
+"Orisson"
+],
+"fail": [
+"road goes to the top"
+],
+"roadhead": 1
+}
+},
+{
+"n": "Mulhacén",
+"slug": "mulhacen",
+"fail": [],
+"start": {
+"sc": 1.01,
+"sim": 1,
+"k": "place",
+"ll": [
+36.96913,
+-3.33391
+],
+"label": "Hoya del Portillo",
+"off": 5.31,
+"ele": null
+},
+"stops": [
+{
+"sc": 1.015,
+"sim": 1,
+"k": "viewpoint",
+"ll": [
+37.00924,
+-3.30141
+],
+"label": "Mirador de Trevélez",
+"off": 1.77,
+"ele": "2675"
+},
+{
+"sc": 0.972,
+"sim": 0.94,
+"k": "peak",
+"ll": [
+37.04425,
+-3.31208
+],
+"label": "Mulhacén II",
+"off": 0.98,
+"ele": "3362"
+}
+],
+"pts": [
+[
+36.96913,
+-3.33391
+],
+[
+37.00924,
+-3.30141
+],
+[
+37.04425,
+-3.31208
+]
+],
+"s0": "Hoya del Portillo",
+"routed": "2/2",
+"km": 10.4,
+"exp": 12.5,
+"ratio": 0.83,
+"hi": 3352,
+"e": 3479,
+"ele": 3362,
+"gain": 1217,
+"loss": 24,
+"gaps": [
+0.01,
+0.01,
+0.01,
+0.01
+],
+"foot": 10.4,
+"road": 0,
+"gap": 0,
+"size": 227172
+},
+{
+"n": "Río Borosa",
+"slug": "rio-borosa",
+"fail": [],
+"start": {
+"sc": 0.954,
+"sim": 1,
+"k": "attraction",
+"ll": [
+38.01532,
+-2.86385
+],
+"label": "Piscifactoría",
+"off": 3.42,
+"ele": null
+},
+"stops": [
+{
+"sc": 0.945,
+"sim": 1,
+"k": "trail",
+"ll": [
+37.99413,
+-2.83555
+],
+"label": "Cerrada de Elías",
+"off": 0.76,
+"ele": null
+},
+{
+"sc": 1.003,
+"sim": 1,
+"k": "lake",
+"ll": [
+37.95376,
+-2.81927
+],
+"label": "Laguna de Valdeazores",
+"off": 2.34,
+"ele": null
+}
+],
+"pts": [
+[
+38.01532,
+-2.86385
+],
+[
+37.99413,
+-2.83555
+],
+[
+37.95376,
+-2.81927
+]
+],
+"s0": "Piscifactoría",
+"routed": "2/2",
+"km": 12.3,
+"exp": 12.0,
+"ratio": 1.03,
+"hi": 1296,
+"e": 1300,
+"ele": null,
+"gain": 706,
+"loss": 81,
+"gaps": [
+0.03,
+0.0,
+0.0,
+0.03
+],
+"foot": 12.1,
+"road": 0.1,
+"gap": 0,
+"size": 221924
+},
+{
+"n": "Cares Gorge",
+"slug": "cares-gorge",
+"fail": [],
+"start": {
+"sc": 0.986,
+"sim": 1,
+"k": "station",
+"ll": [
+43.2577,
+-4.83032
+],
+"label": "Poncebos",
+"off": 7.82,
+"ele": null
+},
+"stops": [
+{
+"sc": 1.046,
+"sim": 1,
+"k": "fort",
+"ll": [
+43.21326,
+-4.90511
+],
+"label": "Gregorio Pérez Demaria, el Cainejo",
+"off": 0.19,
+"ele": null
+}
+],
+"pts": [
+[
+43.2577,
+-4.83032
+],
+[
+43.21326,
+-4.90511
+]
+],
+"s0": "Poncebos",
+"routed": "1/1",
+"km": 11.5,
+"exp": 11.0,
+"ratio": 1.05,
+"hi": 609,
+"e": 500,
+"ele": null,
+"gain": 1361,
+"loss": 1105,
+"gaps": [
+0.0,
+0.01
+],
+"foot": 10.7,
+"road": 0.8,
+"gap": 0,
+"size": 273163
+},
+{
+"n": "Urriellu Hut, Naranjo de Bulnes",
+"slug": "urriellu-hut-naranjo-de-bulnes",
+"fail": [],
+"start": {
+"sc": 1.023,
+"sim": 1,
+"k": "place",
+"ll": [
+43.23308,
+-4.74922
+],
+"label": "Sotres",
+"off": 3.06,
+"ele": "1023"
+},
+"stops": [
+{
+"sc": 0.964,
+"sim": 0.94,
+"k": "saddle",
+"ll": [
+43.23262,
+-4.78693
+],
+"label": "Collado de Pandébano",
+"off": 1.15,
+"ele": "1219"
+},
+{
+"sc": 0.955,
+"sim": 1,
+"k": "alpine_hut",
+"ll": [
+43.20275,
+-4.82129
+],
+"label": "Refugio de Urriellu",
+"off": 0.27,
+"ele": "1953"
+}
+],
+"pts": [
+[
+43.23164,
+-4.74888
+],
+[
+43.23262,
+-4.78693
+],
+[
+43.20275,
+-4.82129
+]
+],
+"s0": "Sotres",
+"routed": "2/2",
+"km": 9.9,
+"exp": 10.0,
+"ratio": 0.99,
+"hi": 1979,
+"e": 1960,
+"ele": 1953,
+"gain": 1125,
+"loss": 185,
+"gaps": [
+0.0,
+0.02,
+0.02,
+0.01
+],
+"foot": 9.9,
+"road": 0,
+"gap": 0,
+"size": 255333
+},
+{
+"n": "Siete Lagunas from Trevélez",
+"slug": "siete-lagunas-from-trevelez",
+"fail": [],
+"start": {
+"sc": 1.0,
+"sim": 1,
+"k": "place",
+"ll": [
+37.0024,
+-3.2666
+],
+"label": "Trevélez",
+"off": 5.64,
+"ele": "1530"
+},
+"stops": [
+{
+"sc": 1.041,
+"sim": 1,
+"k": "lake",
+"ll": [
+37.04807,
+-3.29432
+],
+"label": "Laguna Hondera",
+"off": 0.44,
+"ele": null
+}
+],
+"pts": [
+[
+37.0024,
+-3.2666
+],
+[
+37.04807,
+-3.29432
+]
+],
+"s0": "Trevélez",
+"routed": "1/1",
+"km": 8.5,
+"exp": 10.0,
+"ratio": 0.85,
+"hi": 2917,
+"e": 2890,
+"ele": null,
+"gain": 1362,
+"loss": 0,
+"gaps": [
+0.0,
+0.07
+],
+"foot": 8.3,
+"road": 0.1,
+"gap": 0,
+"size": 212407
+},
+{
+"n": "Vereda de la Estrella",
+"slug": "vereda-de-la-estrella",
+"fail": [
+"no match: Cueva Secreta"
+],
+"near": [
+[
+[
+0.3,
+"Majada del Palo",
+"place"
+],
+[
+0.4,
+"Loma de las Casillas",
+"place"
+],
+[
+0.5,
+"Lastrones Negros",
+"place"
+],
+[
+0.5,
+"Haza del Aparato",
+"place"
+],
+[
+0.5,
+"Junta de los Ríos",
+"place"
+],
+[
+0.7,
+"Minas de la Justicia",
+"place"
+]
+]
+]
+},
+{
+"n": "Minas dos Carris",
+"slug": "minas-dos-carris",
+"fail": [],
+"start": {
+"sc": 0.915,
+"sim": 0.93,
+"k": "place",
+"ll": [
+41.81,
+-8.13183
+],
+"label": "A Portela do Home",
+"off": 7.13,
+"ele": null
+},
+"stops": [
+{
+"sc": 0.97,
+"sim": 0.93,
+"k": "lake",
+"ll": [
+41.81494,
+-8.04608
+],
+"label": "Lagoa dos Carris",
+"off": 0.5,
+"ele": null
+}
+],
+"pts": [
+[
+41.81,
+-8.13183
+],
+[
+41.81494,
+-8.04608
+]
+],
+"s0": "A Portela do Home",
+"routed": "1/1",
+"km": 10.6,
+"exp": 10.0,
+"ratio": 1.06,
+"hi": 1450,
+"e": 1508,
+"ele": null,
+"gain": 710,
+"loss": 25,
+"gaps": [
+0.01,
+0.07
+],
+"foot": 10.2,
+"road": 0.3,
+"gap": 0,
+"size": 220569
+},
+{
+"n": "Aizkorri",
+"slug": "aizkorri",
+"fail": [
+"no match: Aizkorri"
+],
+"near": [
+[
+[
+0.3,
+"Aitxuri",
+"peak"
+],
+[
+0.3,
+"Artxabal",
+"place"
+],
+[
+0.3,
+"Kanaltxiki",
+"place"
+],
+[
+0.4,
+"Kanalaundi",
+"place"
+],
+[
+0.4,
+"Aizkorriko gurutzea",
+"peak"
+],
+[
+0.5,
+"Illarrabeltxeko gaina",
+"peak"
+]
+]
+]
+},
+{
+"n": "Cuerda Larga",
+"slug": "cuerda-larga",
+"fail": [],
+"start": {
+"sc": 1.017,
+"sim": 1,
+"k": "place",
+"ll": [
+40.78888,
+-4.0036
+],
+"label": "Puerto de Navacerrada",
+"off": 6.07,
+"ele": "1812"
+},
+"stops": [
+{
+"sc": 1.03,
+"sim": 1,
+"k": "peak",
+"ll": [
+40.79948,
+-3.93288
+],
+"label": "Cabeza de Hierro Mayor",
+"off": 1.02,
+"ele": "2383"
+},
+{
+"sc": 1.029,
+"sim": 1,
+"k": "peak",
+"ll": [
+40.80582,
+-3.88295
+],
+"label": "Asomate de Hoyos",
+"off": 1.06,
+"ele": "2242"
+},
+{
+"sc": 1.047,
+"sim": 1,
+"k": "saddle",
+"ll": [
+40.82822,
+-3.83188
+],
+"label": "Puerto de la Morcuera",
+"off": 0.14,
+"ele": "1773"
+}
+],
+"pts": [
+[
+40.78888,
+-4.0036
+],
+[
+40.79948,
+-3.93288
+],
+[
+40.80582,
+-3.88295
+],
+[
+40.82822,
+-3.83188
+]
+],
+"s0": "Puerto de Navacerrada",
+"routed": "3/3",
+"km": 17.4,
+"exp": 18.0,
+"ratio": 0.97,
+"hi": 2367,
+"e": 2381,
+"ele": 1773,
+"gain": 788,
+"loss": 866,
+"gaps": [
+0.0,
+0.01,
+0.01,
+0.03,
+0.03,
+0.0
+],
+"foot": 17.1,
+"road": 0.2,
+"gap": 0,
+"size": 275113
+},
+{
+"n": "Teide via Montaña Blanca",
+"slug": "teide-via-montana-blanca",
+"fail": [],
+"skipped": [
+"Refugio de Altavista"
+],
+"start": {
+"sc": 0.973,
+"sim": 1,
+"k": "peak",
+"ll": [
+28.26896,
+-16.61404
+],
+"label": "Montaña Blanca",
+"off": 2.8,
+"ele": "2748"
+},
+"stops": [
+{
+"sc": 1.048,
+"sim": 1,
+"k": "volcano",
+"ll": [
+28.27269,
+-16.64227
+],
+"label": "Teide",
+"off": 0.08,
+"ele": "3715"
+}
+],
+"pts": [
+[
+28.26896,
+-16.61404
+],
+[
+28.27269,
+-16.64227
+]
+],
+"s0": "Montaña Blanca",
+"routed": "1/1",
+"km": 5.2,
+"exp": 9.0,
+"ratio": 0.58,
+"hi": 3675,
+"e": 3715,
+"ele": 3715,
+"gain": 950,
+"loss": 24,
+"gaps": [
+0.04,
+0.0
+],
+"foot": 5.2,
+"road": 0,
+"gap": 0,
+"size": 65340
+},
+{
+"n": "Route of the Volcanoes, La Palma",
+"slug": "route-of-the-volcanoes-la-palma",
+"fail": [],
+"start": {
+"sc": 1.003,
+"sim": 1,
+"k": "place",
+"ll": [
+28.61364,
+-17.83615
+],
+"label": "El Pilar",
+"off": 4.98,
+"ele": null
+},
+"stops": [
+{
+"sc": 1.027,
+"sim": 1,
+"k": "volcano",
+"ll": [
+28.56892,
+-17.83923
+],
+"label": "Deseada",
+"off": 0.17,
+"ele": "1933"
+},
+{
+"sc": 0.956,
+"sim": 1,
+"k": "place",
+"ll": [
+28.49248,
+-17.84414
+],
+"label": "Los Canarios",
+"off": 0.19,
+"ele": "702"
+}
+],
+"pts": [
+[
+28.61364,
+-17.83615
+],
+[
+28.56892,
+-17.83923
+],
+[
+28.49461,
+-17.84482
+]
+],
+"s0": "El Pilar",
+"routed": "2/2",
+"km": 16.9,
+"exp": 18.0,
+"ratio": 0.94,
+"hi": 1911,
+"e": 1945,
+"ele": 702,
+"gain": 537,
+"loss": 1276,
+"gaps": [
+0.01,
+0.0,
+0.0,
+0.0
+],
+"foot": 16.4,
+"road": 0.4,
+"gap": 0,
+"size": 168930
+},
+{
+"n": "Zêzere Glacial Valley",
+"slug": "zezere-glacial-valley",
+"fail": [],
+"start": {
+"sc": 1.001,
+"sim": 1,
+"k": "place",
+"ll": [
+40.40056,
+-7.54087
+],
+"label": "Manteigas",
+"off": 8.97,
+"ele": null
+},
+"stops": [
+{
+"sc": 1.045,
+"sim": 1,
+"k": "attraction",
+"ll": [
+40.32881,
+-7.58934
+],
+"label": "Covão d'Ametade",
+"off": 0.24,
+"ele": null
+},
+{
+"sc": 1.05,
+"sim": 1,
+"k": "peak",
+"ll": [
+40.32188,
+-7.61293
+],
+"label": "Estrela",
+"off": 0.01,
+"ele": "1993"
+}
+],
+"pts": [
+[
+40.3983,
+-7.54321
+],
+[
+40.32881,
+-7.58934
+],
+[
+40.32788,
+-7.60664
+]
+],
+"s0": "Manteigas",
+"routed": "2/2",
+"km": 15.5,
+"exp": 18.0,
+"ratio": 0.86,
+"hi": 1937,
+"e": 1993,
+"ele": 1993,
+"gain": 1408,
+"loss": 270,
+"gaps": [
+0.0,
+0.01,
+0.01,
+0.0
+],
+"foot": 13.6,
+"road": 1.9,
+"gap": 0,
+"size": 242984
+},
+{
+"n": "Sintra to Cabo da Roca",
+"slug": "sintra-to-cabo-da-roca",
+"fail": [],
+"start": {
+"sc": 1.011,
+"sim": 1,
+"k": "place",
+"ll": [
+38.79846,
+-9.3881
+],
+"label": "Sintra",
+"off": 7.12,
+"ele": null
+},
+"stops": [
+{
+"sc": 1.027,
+"sim": 1,
+"k": "peak",
+"ll": [
+38.76853,
+-9.46069
+],
+"label": "Peninha",
+"off": 0.17,
+"ele": "487"
+},
+{
+"sc": 1.049,
+"sim": 1,
+"k": "viewpoint",
+"ll": [
+38.78051,
+-9.49902
+],
+"label": "Cape Roca",
+"off": 0.05,
+"ele": null
+}
+],
+"pts": [
+[
+38.79846,
+-9.3881
+],
+[
+38.76853,
+-9.46069
+],
+[
+38.78051,
+-9.49902
+]
+],
+"s0": "Sintra",
+"routed": "2/2",
+"km": 15.2,
+"exp": 18.0,
+"ratio": 0.84,
+"hi": 469,
+"e": 490,
+"ele": null,
+"gain": 636,
+"loss": 750,
+"gaps": [
+0.01,
+0.01,
+0.01,
+0.01
+],
+"foot": 12.6,
+"road": 2.5,
+"gap": 0.0,
+"size": 394731
+},
+{
+"n": "La Maroma",
+"slug": "la-maroma",
+"fail": [],
+"start": {
+"sc": 1.003,
+"sim": 1,
+"k": "place",
+"ll": [
+36.87317,
+-4.08213
+],
+"label": "Canillas de Aceituno",
+"off": 4.63,
+"ele": "648"
+},
+"stops": [
+{
+"sc": 1.009,
+"sim": 0.96,
+"k": "peak",
+"ll": [
+36.90279,
+-4.04548
+],
+"label": "Maroma",
+"off": 0.05,
+"ele": "2069"
+}
+],
+"pts": [
+[
+36.87317,
+-4.08213
+],
+[
+36.90279,
+-4.04548
+]
+],
+"s0": "Canillas de Aceituno",
+"routed": "1/1",
+"km": 8.9,
+"exp": 8.5,
+"ratio": 1.05,
+"hi": 2055,
+"e": 2069,
+"ele": 2069,
+"gain": 1404,
+"loss": 13,
+"gaps": [
+0.0,
+0.01
+],
+"foot": 8.7,
+"road": 0.3,
+"gap": 0,
+"size": 172828
+},
+{
+"n": "Covadonga Lakes to Vega de Ario",
+"slug": "covadonga-lakes-to-vega-de-ario",
+"fail": [],
+"start": {
+"sc": 0.943,
+"sim": 1,
+"k": "lake",
+"ll": [
+43.26746,
+-4.98105
+],
+"label": "Lago de la Ercina",
+"off": 5.43,
+"ele": null
+},
+"stops": [
+{
+"sc": 0.959,
+"sim": 1,
+"k": "alpine_hut",
+"ll": [
+43.24295,
+-4.92311
+],
+"label": "Refugio Vega de Ario",
+"off": 1.06,
+"ele": "1624"
+}
+],
+"pts": [
+[
+43.26746,
+-4.98105
+],
+[
+43.24295,
+-4.92311
+]
+],
+"s0": "Lago de la Ercina",
+"routed": "1/1",
+"km": 6.6,
+"exp": 8.0,
+"ratio": 0.82,
+"hi": 1674,
+"e": 1630,
+"ele": 1624,
+"gain": 622,
+"loss": 93,
+"gaps": [
+0.11,
+0.01
+],
+"foot": 6.5,
+"road": 0,
+"gap": 0,
+"size": 174612
+},
+{
+"n": "Laguna Grande de Gredos",
+"slug": "laguna-grande-de-gredos",
+"fail": [],
+"start": {
+"sc": 0.956,
+"sim": 0.96,
+"k": "place",
+"ll": [
+40.27513,
+-5.23238
+],
+"label": "La Plataforma de Gredos",
+"off": 4.86,
+"ele": null
+},
+"stops": [
+{
+"sc": 0.994,
+"sim": 1,
+"k": "alpine_hut",
+"ll": [
+40.25064,
+-5.27985
+],
+"label": "Refugio Laguna Grande",
+"off": 0.28,
+"ele": "1950"
+}
+],
+"pts": [
+[
+40.27513,
+-5.23238
+],
+[
+40.25064,
+-5.27985
+]
+],
+"s0": "La Plataforma de Gredos",
+"routed": "1/1",
+"km": 6.5,
+"exp": 7.5,
+"ratio": 0.87,
+"hi": 2176,
+"e": 2180,
+"ele": 1950,
+"gain": 388,
+"loss": 221,
+"gaps": [
+0.01,
+0.01
+],
+"foot": 6.4,
+"road": 0.0,
+"gap": 0,
+"size": 159629
+},
+{
+"n": "Pico de la Zarza",
+"slug": "pico-de-la-zarza",
+"fail": [],
+"start": {
+"sc": 0.987,
+"sim": 1,
+"k": "place",
+"ll": [
+28.05018,
+-14.35223
+],
+"label": "Morro Jable",
+"off": 5.75,
+"ele": "10"
+},
+"stops": [
+{
+"sc": 1.047,
+"sim": 1,
+"k": "peak",
+"ll": [
+28.10184,
+-14.35554
+],
+"label": "Pico de la Zarza",
+"off": 0.14,
+"ele": "812"
+}
+],
+"pts": [
+[
+28.05018,
+-14.35223
+],
+[
+28.10184,
+-14.35554
+]
+],
+"s0": "Morro Jable",
+"routed": "1/1",
+"km": 10.2,
+"exp": 7.5,
+"ratio": 1.36,
+"hi": 776,
+"e": 807,
+"ele": 812,
+"gain": 773,
+"loss": 13,
+"gaps": [
+0.01,
+0.0
+],
+"foot": 8.3,
+"road": 1.5,
+"gap": 0.4,
+"size": 133144
+},
+{
+"n": "Ruta del Alba",
+"slug": "ruta-del-alba",
+"fail": [],
+"start": {
+"sc": 0.987,
+"sim": 1,
+"k": "place",
+"ll": [
+43.202,
+-5.46739
+],
+"label": "Soto de Agues",
+"off": 5.48,
+"ele": "430"
+},
+"stops": [
+{
+"sc": 0.827,
+"sim": 0.96,
+"k": "place",
+"ll": [
+43.15482,
+-5.48672
+],
+"label": "La Cruz de los Ríos",
+"off": 4.64,
+"ele": null
+}
+],
+"pts": [
+[
+43.202,
+-5.46739
+],
+[
+43.15482,
+-5.48672
+]
+],
+"s0": "Soto de Agues",
+"routed": "1/1",
+"km": 7.2,
+"exp": 7.0,
+"ratio": 1.03,
+"hi": 850,
+"e": 0,
+"ele": null,
+"gain": 447,
+"loss": 64,
+"gaps": [
+0.01,
+0.01
+],
+"foot": 6.8,
+"road": 0.3,
+"gap": 0,
+"size": 155103
+},
+{
+"n": "Gorbeia",
+"slug": "gorbeia",
+"fail": [],
+"start": {
+"sc": 0.991,
+"sim": 1,
+"k": "place",
+"ll": [
+43.07884,
+-2.79178
+],
+"label": "Pagomakurre",
+"off": 5.06,
+"ele": null
+},
+"stops": [
+{
+"sc": 1.045,
+"sim": 1,
+"k": "peak",
+"ll": [
+43.03394,
+-2.78137
+],
+"label": "Gorbeia",
+"off": 0.23,
+"ele": "1482"
+}
+],
+"pts": [
+[
+43.07884,
+-2.79178
+],
+[
+43.03394,
+-2.78137
+]
+],
+"s0": "Pagomakurre",
+"routed": "1/1",
+"km": 6.2,
+"exp": 7.0,
+"ratio": 0.89,
+"hi": 1468,
+"e": 1482,
+"ele": 1482,
+"gain": 602,
+"loss": 13,
+"gaps": [
+0.0,
+0.0
+],
+"foot": 6.0,
+"road": 0.1,
+"gap": 0,
+"size": 137881
+},
+{
+"n": "Flysch Coast: Zumaia to Deba",
+"slug": "flysch-coast-zumaia-to-deba",
+"fail": [],
+"start": {
+"sc": 1.033,
+"sim": 1,
+"k": "place",
+"ll": [
+43.29665,
+-2.25712
+],
+"label": "Zumaia",
+"off": 2.52,
+"ele": "4"
+},
+"stops": [
+{
+"sc": 1.003,
+"sim": 0.96,
+"k": "viewpoint",
+"ll": [
+43.29221,
+-2.28765
+],
+"label": "Mirador Elorriaga",
+"off": 0.36,
+"ele": null
+},
+{
+"sc": 0.956,
+"sim": 1,
+"k": "place",
+"ll": [
+43.29414,
+-2.35393
+],
+"label": "Deba",
+"off": 0.22,
+"ele": "4"
+}
+],
+"pts": [
+[
+43.29665,
+-2.25712
+],
+[
+43.29221,
+-2.28765
+],
+[
+43.29414,
+-2.35393
+]
+],
+"s0": "Zumaia",
+"routed": "2/2",
+"km": 12.6,
+"exp": 14.0,
+"ratio": 0.9,
+"hi": 203,
+"e": 300,
+"ele": 4,
+"gain": 467,
+"loss": 445,
+"gaps": [
+0.01,
+0.0,
+0.0,
+0.07
+],
+"foot": 11.4,
+"road": 1.1,
+"gap": 0,
+"size": 227982
+},
+{
+"n": "Fragas do Eume",
+"slug": "fragas-do-eume",
+"fail": [
+"no start: Monasterio de Caaveiro"
+],
+"start": null,
+"stops": [
+{
+"sc": 1.047,
+"sim": 1,
+"k": "historic",
+"ll": [
+43.4176,
+-8.06816
+],
+"label": "Mosteiro de San Xoán de Caaveiro",
+"off": 0.16,
+"ele": null
+}
+],
+"second": {
+"n": "Fragas do Eume",
+"slug": "fragas-do-eume",
+"start": null,
+"stops": [
+{
+"sc": 1.047,
+"sim": 1,
+"k": "historic",
+"ll": [
+43.4176,
+-8.06816
+],
+"label": "Mosteiro de San Xoán de Caaveiro",
+"off": 0.16,
+"ele": null
+}
+],
+"fail": [
+"distance 0.5 vs 7.0 expected"
+],
+"roadhead": 1,
+"pts": [
+[
+43.41456,
+-8.06471
+],
+[
+43.4176,
+-8.06816
+]
+],
+"s0": "Trailhead near Cinco Penas",
+"routed": "1/1",
+"km": 0.5,
+"exp": 7.0,
+"ratio": 0.07,
+"hi": 84,
+"e": 0,
+"ele": null,
+"gain": 24,
+"loss": 0,
+"gaps": [
+0.0,
+0.04
+],
+"foot": 0.5,
+"road": 0,
+"gap": 0,
+"size": 69965
+}
+},
+{
+"n": "Barranc de l'Infern",
+"slug": "barranc-de-l-infern",
+"fail": [
+"height 524 vs 700"
+],
+"start": {
+"sc": 1.034,
+"sim": 1,
+"k": "place",
+"ll": [
+38.77741,
+-0.10939
+],
+"label": "Fleix",
+"off": 2.29,
+"ele": "438"
+},
+"stops": [
+{
+"sc": 0.897,
+"sim": 1,
+"k": "place",
+"ll": [
+38.79167,
+-0.12842
+],
+"label": "la Juvea d'Enmig",
+"off": 2.16,
+"ele": null
+}
+],
+"on": 0.98,
+"pts": [
+[
+38.77741,
+-0.10939
+],
+[
+38.79167,
+-0.12842
+],
+[
+38.77741,
+-0.10939
+]
+],
+"s0": "Fleix",
+"routed": "2/2",
+"km": 9.4,
+"exp": 14.0,
+"ratio": 0.67,
+"hi": 524,
+"e": 700,
+"ele": null,
+"gain": 549,
+"loss": 546,
+"gaps": [
+0.01,
+0.04,
+0.04,
+0.01
+],
+"foot": 7.8,
+"road": 1.5,
+"gap": 0,
+"size": 171492
+},
+{
+"n": "Caldera de Taburiente",
+"slug": "caldera-de-taburiente",
+"fail": [
+"no match: La Viña"
+],
+"skipped": [
+"Playa de Taburiente"
+],
+"near": [
+[
+[
+0.3,
+"Morro de la Fuente",
+"peak"
+],
+[
+0.4,
+"Fuente Lomo del Agua",
+"spring"
+],
+[
+0.9,
+"Mirador de la Cancelita",
+"historic"
+],
+[
+0.9,
+"Mirador de la Cancelita",
+"viewpoint"
+],
+[
+0.9,
+"Pedro A Ferrer Martin 17.7.93",
+"historic"
+],
+[
+0.9,
+"los Camachos",
+"place"
+]
+]
+],
+"start": {
+"sc": 0.918,
+"sim": 0.93,
+"k": "viewpoint",
+"ll": [
+28.71157,
+-17.90062
+],
+"label": "Mirador Los Brecitos",
+"off": 1.71,
+"ele": null
+},
+"stops": [
+{
+"sc": 0.943,
+"sim": 1,
+"k": "place",
+"ll": [
+28.70693,
+-17.88389
+],
+"label": "Dos Aguas",
+"off": 0.86,
+"ele": null
+},
+null
+]
+},
+{
+"n": "Puertos de Áliva",
+"slug": "puertos-de-aliva",
+"fail": [],
+"skipped": [
+"Refugio de Áliva"
+],
+"start": {
+"sc": 0.907,
+"sim": 0.93,
+"k": "viewpoint",
+"ll": [
+43.15352,
+-4.80574
+],
+"label": "Mirador de El Cable",
+"off": 3.24,
+"ele": null
+},
+"stops": [
+{
+"sc": 0.957,
+"sim": 1,
+"k": "place",
+"ll": [
+43.12776,
+-4.78695
+],
+"label": "Espinama",
+"off": 0.16,
+"ele": "875"
+}
+],
+"pts": [
+[
+43.15352,
+-4.80574
+],
+[
+43.12776,
+-4.78695
+]
+],
+"s0": "Mirador de El Cable",
+"routed": "1/1",
+"km": 6.5,
+"exp": 13.0,
+"ratio": 0.5,
+"hi": 1788,
+"e": 1850,
+"ele": 875,
+"gain": 214,
+"loss": 1079,
+"gaps": [
+0.0,
+0.01
+],
+"foot": 6.2,
+"road": 0.3,
+"gap": 0,
+"size": 214394
+},
+{
+"n": "Peña Ubiña",
+"slug": "pena-ubina",
+"fail": [],
+"start": {
+"sc": 1.03,
+"sim": 1,
+"k": "place",
+"ll": [
+43.02752,
+-5.91904
+],
+"label": "Tuíza Riba",
+"off": 1.65,
+"ele": null
+},
+"stops": [
+{
+"sc": 0.987,
+"sim": 1,
+"k": "alpine_hut",
+"ll": [
+43.02509,
+-5.93906
+],
+"label": "Refugio del Meicín",
+"off": 0.64,
+"ele": "1560"
+},
+{
+"sc": 1.048,
+"sim": 1,
+"k": "peak",
+"ll": [
+43.01833,
+-5.95673
+],
+"label": "Peña Ubiña",
+"off": 0.08,
+"ele": "2417"
+}
+],
+"pts": [
+[
+43.02752,
+-5.91904
+],
+[
+43.02509,
+-5.93906
+],
+[
+43.01833,
+-5.95673
+]
+],
+"s0": "Tuíza Riba",
+"routed": "2/2",
+"km": 4.5,
+"exp": 6.5,
+"ratio": 0.69,
+"hi": 2374,
+"e": 2411,
+"ele": 2417,
+"gain": 1139,
+"loss": 0,
+"gaps": [
+0.01,
+0.03,
+0.03,
+0.0
+],
+"foot": 4.3,
+"road": 0.1,
+"gap": 0,
+"size": 153314
+},
+{
+"n": "Laguna Negra and Urbión",
+"slug": "laguna-negra-and-urbion",
+"fail": [],
+"start": {
+"sc": 0.943,
+"sim": 0.93,
+"k": "place",
+"ll": [
+41.99595,
+-2.84794
+],
+"label": "Portillo de la Laguna Negra",
+"off": 3.06,
+"ele": null
+},
+"stops": [
+{
+"sc": 1.027,
+"sim": 1,
+"k": "peak",
+"ll": [
+42.01144,
+-2.87848
+],
+"label": "Urbión",
+"off": 0.17,
+"ele": "2228"
+}
+],
+"pts": [
+[
+41.99595,
+-2.84794
+],
+[
+42.01144,
+-2.87848
+]
+],
+"s0": "Portillo de la Laguna Negra",
+"routed": "1/1",
+"km": 3.4,
+"exp": 6.5,
+"ratio": 0.52,
+"hi": 2187,
+"e": 2228,
+"ele": 2228,
+"gain": 353,
+"loss": 0,
+"gaps": [
+0.01,
+0.01
+],
+"foot": 3.4,
+"road": 0,
+"gap": 0,
+"size": 101348
+},
+{
+"n": "Montgó",
+"slug": "montgo",
+"fail": [
+"height 242 vs 753"
+],
+"start": {
+"sc": 0.99,
+"sim": 1,
+"k": "place",
+"ll": [
+38.78938,
+0.16342
+],
+"label": "Xàbia / Jávea",
+"off": 4.91,
+"ele": "46"
+},
+"stops": [
+{
+"sc": 0.922,
+"sim": 1,
+"k": "place",
+"ll": [
+38.82057,
+0.12335
+],
+"label": "Montgó",
+"off": 1.89,
+"ele": "73"
+}
+],
+"pts": [
+[
+38.79311,
+0.15984
+],
+[
+38.82057,
+0.12335
+]
+],
+"s0": "Trailhead near el Calvari",
+"routed": "1/1",
+"km": 6.1,
+"exp": 6.5,
+"ratio": 0.94,
+"hi": 242,
+"e": 753,
+"ele": 73,
+"gain": 183,
+"loss": 192,
+"gaps": [
+0.0,
+0.02
+],
+"foot": 3.3,
+"road": 2.8,
+"gap": 0,
+"size": 153252,
+"second": {
+"n": "Montgó",
+"slug": "montgo",
+"start": {
+"sc": 0.99,
+"sim": 1,
+"k": "place",
+"ll": [
+38.78938,
+0.16342
+],
+"label": "Xàbia / Jávea",
+"off": 4.91,
+"ele": "46"
+},
+"stops": [
+{
+"sc": 0.922,
+"sim": 1,
+"k": "place",
+"ll": [
+38.82057,
+0.12335
+],
+"label": "Montgó",
+"off": 1.89,
+"ele": "73"
+}
+],
+"fail": [
+"road goes to the top"
+],
+"roadhead": 1
+}
+},
+{
+"n": "Archduke's Path",
+"slug": "archduke-s-path",
+"fail": [
+"no match: Es Refugi"
+],
+"near": [
+[
+[
+0.1,
+"sa Talaia Vella",
+"peak"
+],
+[
+0.2,
+"pas de sa Paella",
+"saddle"
+],
+[
+0.3,
+"Mirador de ses Puntes",
+"viewpoint"
+],
+[
+0.3,
+"pas dels Ermitans",
+"saddle"
+],
+[
+0.4,
+"Refugi de s'Arxiduc",
+"peak"
+],
+[
+0.5,
+"mirador des Garriguer",
+"viewpoint"
+]
+]
+],
+"start": {
+"sc": 1.033,
+"sim": 1,
+"k": "place",
+"ll": [
+39.71085,
+2.62303
+],
+"label": "Valldemossa",
+"off": 2.37,
+"ele": "411"
+},
+"stops": [
+{
+"sc": 1.013,
+"sim": 1,
+"k": "peak",
+"ll": [
+39.72996,
+2.63521
+],
+"label": "Es Caragolí",
+"off": 0.87,
+"ele": "944"
+},
+null
+]
+},
+{
+"n": "Paisaje Lunar",
+"slug": "paisaje-lunar",
+"fail": [
+"no start: Vilaflor"
+],
+"start": null,
+"stops": [
+{
+"sc": 0.959,
+"sim": 1,
+"k": "stone",
+"ll": [
+28.19103,
+-16.60391
+],
+"label": "Paisaje Lunar",
+"off": 2.07,
+"ele": null
+}
+],
+"second": {
+"n": "Paisaje Lunar",
+"slug": "paisaje-lunar",
+"start": null,
+"stops": [
+{
+"sc": 0.959,
+"sim": 1,
+"k": "stone",
+"ll": [
+28.19103,
+-16.60391
+],
+"label": "Paisaje Lunar",
+"off": 2.07,
+"ele": null
+}
+],
+"fail": [
+"distance 1.9 vs 6.5 expected"
+],
+"roadhead": 1,
+"pts": [
+[
+28.18232,
+-16.59449
+],
+[
+28.19103,
+-16.60391
+]
+],
+"s0": "Trailhead near Madre del agua",
+"routed": "1/1",
+"km": 1.9,
+"exp": 6.5,
+"ratio": 0.29,
+"hi": 1876,
+"e": 2000,
+"ele": null,
+"gain": 238,
+"loss": 0,
+"gaps": [
+0.0,
+0.02
+],
+"foot": 1.9,
+"road": 0,
+"gap": 0.0,
+"size": 97647
+}
+},
+{
+"n": "Levada do Caldeirão Verde",
+"slug": "levada-do-caldeirao-verde",
+"fail": [],
+"start": {
+"sc": 1.015,
+"sim": 1,
+"k": "place",
+"ll": [
+32.7836,
+-16.90604
+],
+"label": "Queimadas",
+"off": 2.89,
+"ele": null
+},
+"stops": [
+{
+"sc": 1.028,
+"sim": 1,
+"k": "cliff",
+"ll": [
+32.7749,
+-16.93513
+],
+"label": "Caldeirão Verde",
+"off": 1.12,
+"ele": null
+}
+],
+"pts": [
+[
+32.7836,
+-16.90604
+],
+[
+32.7749,
+-16.93513
+]
+],
+"s0": "Queimadas",
+"routed": "1/1",
+"km": 6.1,
+"exp": 6.5,
+"ratio": 0.94,
+"hi": 1111,
+"e": 980,
+"ele": null,
+"gain": 723,
+"loss": 499,
+"gaps": [
+0.0,
+0.03
+],
+"foot": 6.0,
+"road": 0,
+"gap": 0,
+"size": 126260
+},
+{
+"n": "Flores West Coast",
+"slug": "flores-west-coast",
+"fail": [],
+"start": {
+"sc": 0.992,
+"sim": 1,
+"k": "place",
+"ll": [
+39.51338,
+-31.20936
+],
+"label": "Ponta Delgada",
+"off": 8.02,
+"ele": null
+},
+"stops": [
+{
+"sc": 0.978,
+"sim": 0.93,
+"k": "temple",
+"ll": [
+39.45436,
+-31.26298
+],
+"label": "Império de Baixo da Fajã Grande",
+"off": 0.11,
+"ele": null
+}
+],
+"pts": [
+[
+39.50405,
+-31.23221
+],
+[
+39.45792,
+-31.26092
+]
+],
+"s0": "Trailhead near Ponta Delgada",
+"routed": "1/1",
+"km": 7.6,
+"exp": 13.0,
+"ratio": 0.58,
+"hi": 417,
+"e": 350,
+"ele": null,
+"gain": 324,
+"loss": 561,
+"gaps": [
+0.0,
+0.0
+],
+"foot": 6.4,
+"road": 1.2,
+"gap": 0,
+"size": 87325
+},
+{
+"n": "Lago del Valle, Somiedo",
+"slug": "lago-del-valle-somiedo",
+"fail": [],
+"start": {
+"sc": 0.971,
+"sim": 1,
+"k": "place",
+"ll": [
+43.07309,
+-6.20105
+],
+"label": "El Vaḷḷe",
+"off": 6.15,
+"ele": "1230"
+},
+"stops": [
+{
+"sc": 1.011,
+"sim": 1,
+"k": "lake",
+"ll": [
+43.04165,
+-6.13882
+],
+"label": "Lago del Valle",
+"off": 1.96,
+"ele": null
+}
+],
+"pts": [
+[
+43.07024,
+-6.19865
+],
+[
+43.04165,
+-6.13882
+]
+],
+"s0": "El Vaḷḷe",
+"routed": "1/1",
+"km": 6.6,
+"exp": 6.0,
+"ratio": 1.1,
+"hi": 1573,
+"e": 1570,
+"ele": null,
+"gain": 326,
+"loss": 0,
+"gaps": [
+0.0,
+0.14
+],
+"foot": 6.4,
+"road": 0,
+"gap": 0,
+"size": 156037
+},
+{
+"n": "Anboto",
+"slug": "anboto",
+"fail": [],
+"start": {
+"sc": 0.997,
+"sim": 1,
+"k": "place",
+"ll": [
+43.09977,
+-2.64424
+],
+"label": "Urkiola",
+"off": 4.11,
+"ele": null
+},
+"stops": [
+{
+"sc": 1.045,
+"sim": 1,
+"k": "peak",
+"ll": [
+43.08793,
+-2.59624
+],
+"label": "Anboto",
+"off": 0.24,
+"ele": "1330"
+}
+],
+"pts": [
+[
+43.09977,
+-2.64424
+],
+[
+43.08793,
+-2.59624
+]
+],
+"s0": "Urkiola",
+"routed": "1/1",
+"km": 4.6,
+"exp": 6.0,
+"ratio": 0.77,
+"hi": 1282,
+"e": 1331,
+"ele": 1330,
+"gain": 636,
+"loss": 101,
+"gaps": [
+0.0,
+0.0
+],
+"foot": 4.6,
+"road": 0.1,
+"gap": 0,
+"size": 135911
+},
+{
+"n": "El Yelmo, La Pedriza",
+"slug": "el-yelmo-la-pedriza",
+"fail": [],
+"start": {
+"sc": 1.024,
+"sim": 1,
+"k": "place",
+"ll": [
+40.7523,
+-3.89738
+],
+"label": "Canto Cochino",
+"off": 3.38,
+"ele": null
+},
+"stops": [
+{
+"sc": 1.03,
+"sim": 1,
+"k": "saddle",
+"ll": [
+40.76856,
+-3.86344
+],
+"label": "Collado de la Dehesilla",
+"off": 0.99,
+"ele": "1454"
+},
+{
+"sc": 0.839,
+"sim": 0.93,
+"k": "place",
+"ll": [
+40.73394,
+-3.86317
+],
+"label": "Urbanización El Yelmo",
+"off": 2.57,
+"ele": null
+}
+],
+"pts": [
+[
+40.7523,
+-3.89738
+],
+[
+40.76856,
+-3.86344
+],
+[
+40.73394,
+-3.86317
+],
+[
+40.7523,
+-3.89738
+]
+],
+"s0": "Canto Cochino",
+"routed": "3/3",
+"km": 14.7,
+"exp": 12.0,
+"ratio": 1.22,
+"hi": 1597,
+"e": 1700,
+"ele": null,
+"gain": 741,
+"loss": 746,
+"gaps": [
+0.04,
+0.0,
+0.0,
+0.01,
+0.01,
+0.04
+],
+"foot": 13.5,
+"road": 1.1,
+"gap": 0,
+"size": 254724
+},
+{
+"n": "Pinsapar Forest",
+"slug": "pinsapar-forest",
+"fail": [],
+"start": {
+"sc": 1.003,
+"sim": 1,
+"k": "place",
+"ll": [
+36.75839,
+-5.36607
+],
+"label": "Grazalema",
+"off": 6.16,
+"ele": "848"
+},
+"stops": [
+{
+"sc": 0.995,
+"sim": 1,
+"k": "saddle",
+"ll": [
+36.77889,
+-5.43038
+],
+"label": "Puerto del Pinar",
+"off": 2.74,
+"ele": "992"
+},
+{
+"sc": 0.952,
+"sim": 1,
+"k": "place",
+"ll": [
+36.76346,
+-5.46537
+],
+"label": "Benamahoma",
+"off": 0.41,
+"ele": "426"
+}
+],
+"pts": [
+[
+36.75935,
+-5.3699
+],
+[
+36.77889,
+-5.43038
+],
+[
+36.76346,
+-5.46537
+]
+],
+"s0": "Grazalema",
+"routed": "2/2",
+"km": 13.5,
+"exp": 12.0,
+"ratio": 1.12,
+"hi": 1297,
+"e": 1300,
+"ele": 426,
+"gain": 503,
+"loss": 892,
+"gaps": [
+0.0,
+0.02,
+0.02,
+0.0
+],
+"foot": 12.0,
+"road": 1.5,
+"gap": 0,
+"size": 233309
+},
+{
+"n": "San José to Mónsul Beach",
+"slug": "san-jose-to-monsul-beach",
+"fail": [],
+"start": {
+"sc": 1.02,
+"sim": 1,
+"k": "place",
+"ll": [
+36.7619,
+-2.11009
+],
+"label": "San José",
+"off": 2.34,
+"ele": "35"
+},
+"stops": [
+{
+"sc": 0.995,
+"sim": 1,
+"k": "beach",
+"ll": [
+36.74287,
+-2.12126
+],
+"label": "Playa de los Genoveses",
+"off": 0.26,
+"ele": null
+},
+{
+"sc": 0.996,
+"sim": 1,
+"k": "beach",
+"ll": [
+36.73057,
+-2.14603
+],
+"label": "Playa de Mónsul",
+"off": 0.18,
+"ele": null
+}
+],
+"pts": [
+[
+36.7619,
+-2.11009
+],
+[
+36.74287,
+-2.12126
+],
+[
+36.73057,
+-2.14603
+]
+],
+"s0": "San José",
+"routed": "2/2",
+"km": 6.3,
+"exp": 6.0,
+"ratio": 1.05,
+"hi": 48,
+"e": 0,
+"ele": null,
+"gain": 52,
+"loss": 50,
+"gaps": [
+0.04,
+0.08,
+0.08,
+0.0
+],
+"foot": 5.2,
+"road": 0.8,
+"gap": 0,
+"size": 90539
+},
+{
+"n": "Biniaraix Gorge",
+"slug": "biniaraix-gorge",
+"fail": [],
+"start": {
+"sc": 1.018,
+"sim": 1,
+"k": "place",
+"ll": [
+39.77122,
+2.73514
+],
+"label": "Biniaraix",
+"off": 2.46,
+"ele": "96"
+},
+"stops": [
+{
+"sc": 1.03,
+"sim": 1,
+"k": "saddle",
+"ll": [
+39.76614,
+2.76312
+],
+"label": "coll de Lofra",
+"off": 1.0,
+"ele": null
+}
+],
+"pts": [
+[
+39.77122,
+2.73514
+],
+[
+39.76614,
+2.76312
+]
+],
+"s0": "Biniaraix",
+"routed": "1/1",
+"km": 4.9,
+"exp": 6.0,
+"ratio": 0.82,
+"hi": 948,
+"e": 880,
+"ele": null,
+"gain": 844,
+"loss": 52,
+"gaps": [
+0.01,
+0.0
+],
+"foot": 4.8,
+"road": 0.1,
+"gap": 0,
+"size": 147353
+},
+{
+"n": "Marcos and Cordero Springs",
+"slug": "marcos-and-cordero-springs",
+"fail": [
+"no start: Casa del Monte"
+],
+"start": null,
+"stops": [
+{
+"sc": 0.979,
+"sim": 0.93,
+"k": "fall",
+"ll": [
+28.7898,
+-17.80361
+],
+"label": "Cascada de los Tilos",
+"off": 0.06,
+"ele": null
+}
+],
+"second": {
+"n": "Marcos and Cordero Springs",
+"slug": "marcos-and-cordero-springs",
+"start": null,
+"stops": [
+{
+"sc": 0.979,
+"sim": 0.93,
+"k": "fall",
+"ll": [
+28.7898,
+-17.80361
+],
+"label": "Cascada de los Tilos",
+"off": 0.06,
+"ele": null
+}
+],
+"fail": [
+"road goes to the top"
+],
+"roadhead": 1
+}
+},
+{
+"n": "Pico do Arieiro to Pico Ruivo",
+"slug": "pico-do-arieiro-to-pico-ruivo",
+"fail": [],
+"start": {
+"sc": 0.94,
+"sim": 1,
+"k": "viewpoint",
+"ll": [
+32.73573,
+-16.92871
+],
+"label": "Pico do Arieiro",
+"off": 3.07,
+"ele": null
+},
+"stops": [
+{
+"sc": 1.046,
+"sim": 1,
+"k": "camp_site",
+"ll": [
+32.76032,
+-16.94353
+],
+"label": "Pico Ruivo",
+"off": 0.21,
+"ele": null
+}
+],
+"pts": [
+[
+32.73573,
+-16.92871
+],
+[
+32.76032,
+-16.94353
+]
+],
+"s0": "Pico do Arieiro",
+"routed": "1/1",
+"km": 5.1,
+"exp": 6.0,
+"ratio": 0.85,
+"hi": 1795,
+"e": 1862,
+"ele": null,
+"gain": 476,
+"loss": 480,
+"gaps": [
+0.0,
+0.0
+],
+"foot": 5.1,
+"road": 0,
+"gap": 0,
+"size": 143731
+},
+{
+"n": "Seven Hanging Valleys",
+"slug": "seven-hanging-valleys",
+"fail": [],
+"start": {
+"sc": 0.988,
+"sim": 1,
+"k": "beach",
+"ll": [
+37.08964,
+-8.41415
+],
+"label": "Praia da Marinha",
+"off": 0.89,
+"ele": null
+},
+"stops": [
+{
+"sc": 1.006,
+"sim": 0.96,
+"k": "attraction",
+"ll": [
+37.0872,
+-8.42372
+],
+"label": "Benagil Cave",
+"off": 0.22,
+"ele": null
+},
+{
+"sc": 0.951,
+"sim": 0.95,
+"k": "beach",
+"ll": [
+37.09137,
+-8.45552
+],
+"label": "Praia de Vale Centianes",
+"off": 0.16,
+"ele": null
+}
+],
+"pts": [
+[
+37.08964,
+-8.41415
+],
+[
+37.0872,
+-8.42372
+],
+[
+37.09137,
+-8.45552
+]
+],
+"s0": "Praia da Marinha",
+"routed": "2/2",
+"km": 5.7,
+"exp": 6.0,
+"ratio": 0.95,
+"hi": 39,
+"e": 60,
+"ele": null,
+"gain": 64,
+"loss": 63,
+"gaps": [
+0.04,
+0.01,
+0.01,
+0.01
+],
+"foot": 5.5,
+"road": 0.1,
+"gap": 0,
+"size": 86425
+},
+{
+"n": "Peñalara",
+"slug": "penalara",
+"fail": [],
+"start": {
+"sc": 0.959,
+"sim": 1,
+"k": "saddle",
+"ll": [
+40.82327,
+-3.96243
+],
+"label": "Puerto de Cotos",
+"off": 3.02,
+"ele": "1830"
+},
+"stops": [
+{
+"sc": 1.05,
+"sim": 1,
+"k": "peak",
+"ll": [
+40.85004,
+-3.95607
+],
+"label": "Peñalara",
+"off": 0.01,
+"ele": "2428"
+}
+],
+"pts": [
+[
+40.82327,
+-3.96243
+],
+[
+40.85004,
+-3.95607
+]
+],
+"s0": "Puerto de Cotos",
+"routed": "1/1",
+"km": 4.1,
+"exp": 5.5,
+"ratio": 0.75,
+"hi": 2405,
+"e": 2428,
+"ele": 2428,
+"gain": 577,
+"loss": 12,
+"gaps": [
+0.0,
+0.0
+],
+"foot": 3.9,
+"road": 0.2,
+"gap": 0,
+"size": 115623
+},
+{
+"n": "Puig Campana",
+"slug": "puig-campana",
+"fail": [],
+"start": {
+"sc": 1.0,
+"sim": 1,
+"k": "place",
+"ll": [
+38.56792,
+-0.21223
+],
+"label": "Finestrat",
+"off": 3.66,
+"ele": "254"
+},
+"stops": [
+{
+"sc": 0.945,
+"sim": 0.92,
+"k": "peak",
+"ll": [
+38.59722,
+-0.19307
+],
+"label": "el Puigcampana",
+"off": 1.07,
+"ele": "1408"
+}
+],
+"pts": [
+[
+38.57401,
+-0.21023
+],
+[
+38.59722,
+-0.19307
+]
+],
+"s0": "Trailhead near el Pla de Vida",
+"routed": "1/1",
+"km": 3.9,
+"exp": 5.5,
+"ratio": 0.71,
+"hi": 1380,
+"e": 1406,
+"ele": 1408,
+"gain": 1054,
+"loss": 12,
+"gaps": [
+0.0,
+0.01
+],
+"foot": 3.5,
+"road": 0.4,
+"gap": 0,
+"size": 109174
+},
+{
+"n": "Cala Galdana to Cala en Turqueta",
+"slug": "cala-galdana-to-cala-en-turqueta",
+"fail": [],
+"start": {
+"sc": 1.02,
+"sim": 1,
+"k": "place",
+"ll": [
+39.93888,
+3.96244
+],
+"label": "Cala Galdana",
+"off": 2.17,
+"ele": "41"
+},
+"stops": [
+{
+"sc": 0.996,
+"sim": 1,
+"k": "beach",
+"ll": [
+39.93861,
+3.937
+],
+"label": "Cala Macarella",
+"off": 0.18,
+"ele": null
+},
+{
+"sc": 0.999,
+"sim": 1,
+"k": "beach",
+"ll": [
+39.93233,
+3.91528
+],
+"label": "Cala en Turqueta",
+"off": 0.04,
+"ele": null
+}
+],
+"pts": [
+[
+39.93888,
+3.96244
+],
+[
+39.93861,
+3.937
+],
+[
+39.93233,
+3.91528
+]
+],
+"s0": "Cala Galdana",
+"routed": "2/2",
+"km": 5.1,
+"exp": 5.5,
+"ratio": 0.93,
+"hi": 54,
+"e": 0,
+"ele": null,
+"gain": 67,
+"loss": 77,
+"gaps": [
+0.04,
+0.01,
+0.01,
+0.01
+],
+"foot": 4.8,
+"road": 0.2,
+"gap": 0,
+"size": 61311
+},
+{
+"n": "Cruz del Carmen to Punta del Hidalgo",
+"slug": "cruz-del-carmen-to-punta-del-hidalgo",
+"fail": [],
+"start": {
+"sc": 1.02,
+"sim": 1,
+"k": "place",
+"ll": [
+28.53101,
+-16.27989
+],
+"label": "Cruz del Carmen",
+"off": 3.61,
+"ele": null
+},
+"stops": [
+{
+"sc": 0.955,
+"sim": 1,
+"k": "place",
+"ll": [
+28.56194,
+-16.29115
+],
+"label": "Chinamada",
+"off": 0.24,
+"ele": null
+},
+{
+"sc": 0.975,
+"sim": 0.93,
+"k": "camp_site",
+"ll": [
+28.57102,
+-16.33146
+],
+"label": "Camping Punta del Hidalgo",
+"off": 0.26,
+"ele": null
+}
+],
+"pts": [
+[
+28.53101,
+-16.27989
+],
+[
+28.56194,
+-16.29115
+],
+[
+28.57073,
+-16.31828
+]
+],
+"s0": "Cruz del Carmen",
+"routed": "2/2",
+"km": 10.2,
+"exp": 11.0,
+"ratio": 0.93,
+"hi": 958,
+"e": 920,
+"ele": null,
+"gain": 184,
+"loss": 1074,
+"gaps": [
+0.01,
+0.01,
+0.01,
+0.0
+],
+"foot": 9.6,
+"road": 0.6,
+"gap": 0,
+"size": 206288
+},
+{
+"n": "Güi Güi Beach",
+"slug": "gui-gui-beach",
+"start": null,
+"stops": [
+{
+"sc": 0.971,
+"sim": 0.98,
+"k": "beach",
+"ll": [
+27.94461,
+-15.8279
+],
+"label": "Playa de Güi-Güí",
+"off": 0.43,
+"ele": null
+}
+],
+"fail": [],
+"roadhead": 1,
+"pts": [
+[
+27.92249,
+-15.8084
+],
+[
+27.94461,
+-15.8279
+]
+],
+"s0": "Trailhead near Las Rosas",
+"routed": "1/1",
+"km": 4.9,
+"exp": 5.5,
+"ratio": 0.89,
+"hi": 552,
+"e": 560,
+"ele": null,
+"gain": 360,
+"loss": 516,
+"gaps": [
+0.0,
+0.34
+],
+"foot": 4.5,
+"road": 0,
+"gap": 0,
+"size": 81902
+},
+{
+"n": "Garajonay: Contadero to El Cedro",
+"slug": "garajonay-contadero-to-el-cedro",
+"fail": [],
+"start": {
+"sc": 0.975,
+"sim": 1,
+"k": "place",
+"ll": [
+28.10838,
+-17.24187
+],
+"label": "Pajarito",
+"off": 4.22,
+"ele": null
+},
+"stops": [
+{
+"sc": 0.956,
+"sim": 0.93,
+"k": "fall",
+"ll": [
+28.13749,
+-17.21427
+],
+"label": "El Chorro de El Cedro",
+"off": 1.2,
+"ele": null
+},
+{
+"sc": 0.922,
+"sim": 1,
+"k": "place",
+"ll": [
+28.14992,
+-17.19895
+],
+"label": "Hermigua",
+"off": 1.89,
+"ele": "286"
+}
+],
+"pts": [
+[
+28.10838,
+-17.24187
+],
+[
+28.13749,
+-17.21427
+],
+[
+28.14992,
+-17.19895
+]
+],
+"s0": "Pajarito",
+"routed": "2/2",
+"km": 10.2,
+"exp": 11.0,
+"ratio": 0.93,
+"hi": 1362,
+"e": 1350,
+"ele": 286,
+"gain": 25,
+"loss": 1088,
+"gaps": [
+0.0,
+0.01,
+0.01,
+0.02
+],
+"foot": 9.0,
+"road": 1.2,
+"gap": 0,
+"size": 249385
+},
+{
+"n": "Levada do Furado",
+"slug": "levada-do-furado",
+"fail": [],
+"start": {
+"sc": 1.002,
+"sim": 1,
+"k": "place",
+"ll": [
+32.73962,
+-16.88694
+],
+"label": "Ribeiro Frio",
+"off": 5.8,
+"ele": null
+},
+"stops": [
+{
+"sc": 1.049,
+"sim": 1,
+"k": "viewpoint",
+"ll": [
+32.74733,
+-16.82566
+],
+"label": "Portela",
+"off": 0.07,
+"ele": null
+}
+],
+"pts": [
+[
+32.73962,
+-16.88694
+],
+[
+32.74733,
+-16.82566
+]
+],
+"s0": "Ribeiro Frio",
+"routed": "1/1",
+"km": 12.1,
+"exp": 11.0,
+"ratio": 1.1,
+"hi": 911,
+"e": 870,
+"ele": null,
+"gain": 489,
+"loss": 748,
+"gaps": [
+0.02,
+0.0
+],
+"foot": 11.9,
+"road": 0.2,
+"gap": 0,
+"size": 218914
+},
+{
+"n": "Levada do Rei",
+"slug": "levada-do-rei",
+"fail": [
+"no match: Ribeiro Bonito"
+],
+"near": [
+[
+[
+1.2,
+"Soladinha",
+"place"
+],
+[
+1.2,
+"Chão das Faias",
+"place"
+],
+[
+1.2,
+"Cabeço do Vale da Lapa",
+"place"
+],
+[
+1.2,
+"Boca da Relvinha",
+"place"
+],
+[
+1.3,
+"Chaminé",
+"place"
+],
+[
+1.5,
+"Poças",
+"place"
+]
+]
+]
+},
+{
+"n": "Sete Cidades Rim",
+"slug": "sete-cidades-rim",
+"fail": [
+"distance 3.6 vs 11.0 expected"
+],
+"start": {
+"sc": 0.963,
+"sim": 1,
+"k": "viewpoint",
+"ll": [
+37.83935,
+-25.79487
+],
+"label": "Vista do Rei Viewpoint",
+"off": 2.11,
+"ele": null
+},
+"stops": [
+{
+"sc": 1.03,
+"sim": 1,
+"k": "volcano",
+"ll": [
+37.85704,
+-25.78624
+],
+"label": "Caldeira das Sete Cidades",
+"off": 1.01,
+"ele": "261"
+}
+],
+"pts": [
+[
+37.83935,
+-25.79487
+],
+[
+37.85704,
+-25.78624
+]
+],
+"s0": "Vista do Rei Viewpoint",
+"routed": "1/1",
+"km": 3.6,
+"exp": 11.0,
+"ratio": 0.33,
+"hi": 549,
+"e": 580,
+"ele": 261,
+"gain": 13,
+"loss": 298,
+"gaps": [
+0.0,
+0.2
+],
+"foot": 3.1,
+"road": 0.3,
+"gap": 0,
+"size": 82857
+},
+{
+"n": "Lagoa do Fogo",
+"slug": "lagoa-do-fogo",
+"fail": [],
+"start": {
+"sc": 0.96,
+"sim": 1,
+"k": "place",
+"ll": [
+37.72054,
+-25.45601
+],
+"label": "Água de Alto",
+"off": 5.12,
+"ele": null
+},
+"stops": [
+{
+"sc": 1.047,
+"sim": 1,
+"k": "lake",
+"ll": [
+37.76303,
+-25.4785
+],
+"label": "Lagoa do Fogo",
+"off": 0.17,
+"ele": null
+}
+],
+"pts": [
+[
+37.72644,
+-25.46026
+],
+[
+37.76303,
+-25.4785
+]
+],
+"s0": "Trailhead near Água de Alto",
+"routed": "1/1",
+"km": 6.6,
+"exp": 5.5,
+"ratio": 1.2,
+"hi": 670,
+"e": 590,
+"ele": null,
+"gain": 542,
+"loss": 118,
+"gaps": [
+0.0,
+0.32
+],
+"foot": 5.9,
+"road": 0.4,
+"gap": 0,
+"size": 90150
+},
+{
+"n": "Txindoki",
+"slug": "txindoki",
+"fail": [
+"no match: Txindoki"
+],
+"near": [
+[
+[
+0.5,
+"Larrunarri Marizuloa",
+"cave"
+],
+[
+0.5,
+"Auntzizegi",
+"peak"
+],
+[
+0.5,
+"Larrunarri (Txindoki)",
+"peak"
+],
+[
+0.7,
+"Beltzulegi",
+"place"
+],
+[
+0.7,
+"Mallaki",
+"place"
+],
+[
+0.8,
+"Etitzegi",
+"peak"
+]
+]
+]
+},
+{
+"n": "Masca Gorge",
+"slug": "masca-gorge",
+"fail": [],
+"start": {
+"sc": 1.009,
+"sim": 1,
+"k": "place",
+"ll": [
+28.30526,
+-16.8405
+],
+"label": "Masca",
+"off": 2.85,
+"ele": "609"
+},
+"stops": [
+{
+"sc": 1.0,
+"sim": 1,
+"k": "beach",
+"ll": [
+28.28784,
+-16.86187
+],
+"label": "Playa de Masca",
+"off": 0.02,
+"ele": null
+}
+],
+"pts": [
+[
+28.30526,
+-16.8405
+],
+[
+28.28784,
+-16.86187
+]
+],
+"s0": "Masca",
+"routed": "1/1",
+"km": 4.8,
+"exp": 5.0,
+"ratio": 0.96,
+"hi": 608,
+"e": 600,
+"ele": null,
+"gain": 156,
+"loss": 753,
+"gaps": [
+0.0,
+0.14
+],
+"foot": 4.6,
+"road": 0.0,
+"gap": 0,
+"size": 108253
+},
+{
+"n": "Caldera Blanca",
+"slug": "caldera-blanca",
+"fail": [],
+"start": {
+"sc": 0.989,
+"sim": 1,
+"k": "place",
+"ll": [
+29.04295,
+-13.68979
+],
+"label": "Mancha Blanca",
+"off": 4.19,
+"ele": "270"
+},
+"stops": [
+{
+"sc": 1.026,
+"sim": 1,
+"k": "peak",
+"ll": [
+29.03441,
+-13.73175
+],
+"label": "Caldera Blanca",
+"off": 1.22,
+"ele": "459.54"
+}
+],
+"pts": [
+[
+29.04341,
+-13.69424
+],
+[
+29.03441,
+-13.73175
+]
+],
+"s0": "Mancha Blanca",
+"routed": "1/1",
+"km": 5.1,
+"exp": 5.0,
+"ratio": 1.02,
+"hi": 449,
+"e": 458,
+"ele": 460,
+"gain": 223,
+"loss": 26,
+"gaps": [
+0.0,
+0.0
+],
+"foot": 5.1,
+"road": 0,
+"gap": 0,
+"size": 66203
+},
+{
+"n": "Levada das 25 Fontes",
+"slug": "levada-das-25-fontes",
+"fail": [],
+"start": {
+"sc": 1.036,
+"sim": 1,
+"k": "place",
+"ll": [
+32.76153,
+-17.13443
+],
+"label": "Rabaçal",
+"off": 0.94,
+"ele": null
+},
+"stops": [
+{
+"sc": 1.028,
+"sim": 1,
+"k": "viewpoint",
+"ll": [
+32.76057,
+-17.12442
+],
+"label": "Risco",
+"off": 0.08,
+"ele": null
+},
+{
+"sc": 1.015,
+"sim": 1,
+"k": "fall",
+"ll": [
+32.76564,
+-17.12513
+],
+"label": "25 Fontes",
+"off": 0.74,
+"ele": null
+}
+],
+"pts": [
+[
+32.76153,
+-17.13443
+],
+[
+32.76057,
+-17.12442
+],
+[
+32.76564,
+-17.12513
+]
+],
+"s0": "Rabaçal",
+"routed": "2/2",
+"km": 3.2,
+"exp": 5.0,
+"ratio": 0.64,
+"hi": 1084,
+"e": 1100,
+"ele": null,
+"gain": 82,
+"loss": 116,
+"gaps": [
+0.01,
+0.0,
+0.0,
+0.04
+],
+"foot": 3.2,
+"road": 0,
+"gap": 0,
+"size": 101237
+},
+{
+"n": "Fajã da Caldeira de Santo Cristo",
+"slug": "faja-da-caldeira-de-santo-cristo",
+"fail": [],
+"start": {
+"sc": 1.023,
+"sim": 1,
+"k": "place",
+"ll": [
+38.59782,
+-27.92679
+],
+"label": "Serra do Topo",
+"off": 2.99,
+"ele": null
+},
+"stops": [
+{
+"sc": 0.958,
+"sim": 1,
+"k": "place",
+"ll": [
+38.62471,
+-27.9287
+],
+"label": "Fajã da Caldeira de Santo Cristo",
+"off": 0.12,
+"ele": null
+},
+{
+"sc": 0.956,
+"sim": 1,
+"k": "place",
+"ll": [
+38.64107,
+-27.96662
+],
+"label": "Fajã dos Cubres",
+"off": 0.18,
+"ele": null
+}
+],
+"pts": [
+[
+38.59782,
+-27.92679
+],
+[
+38.62471,
+-27.9287
+],
+[
+38.63742,
+-27.96191
+]
+],
+"s0": "Serra do Topo",
+"routed": "2/2",
+"km": 8.2,
+"exp": 10.0,
+"ratio": 0.82,
+"hi": 683,
+"e": 700,
+"ele": null,
+"gain": 124,
+"loss": 768,
+"gaps": [
+0.04,
+0.04,
+0.04,
+0.0
+],
+"foot": 8.1,
+"road": 0,
+"gap": 0,
+"size": 68904
+},
+{
+"n": "Covão dos Conchos",
+"slug": "covao-dos-conchos",
+"fail": [],
+"start": {
+"sc": 0.963,
+"sim": 0.93,
+"k": "place",
+"ll": [
+40.35814,
+-7.62174
+],
+"label": "Lajes da Lagoa Comprida",
+"off": 1.17,
+"ele": null
+},
+"stops": [
+{
+"sc": 1.048,
+"sim": 1,
+"k": "lake",
+"ll": [
+40.36405,
+-7.61032
+],
+"label": "Albufeira dos Conchos",
+"off": 0.12,
+"ele": null
+}
+],
+"pts": [
+[
+40.35814,
+-7.62174
+],
+[
+40.36405,
+-7.61032
+]
+],
+"s0": "Lajes da Lagoa Comprida",
+"routed": "1/1",
+"km": 3.2,
+"exp": 5.0,
+"ratio": 0.64,
+"hi": 1704,
+"e": 1620,
+"ele": null,
+"gain": 75,
+"loss": 93,
+"gaps": [
+0.4,
+0.05
+],
+"foot": 2.7,
+"road": 0,
+"gap": 0,
+"size": 72329
+},
+{
+"n": "Siete Picos",
+"slug": "siete-picos",
+"fail": [],
+"start": {
+"sc": 1.005,
+"sim": 1,
+"k": "station",
+"ll": [
+40.78438,
+-4.00474
+],
+"label": "Puerto de Navacerrada",
+"off": 2.87,
+"ele": null
+},
+"stops": [
+{
+"sc": 1.042,
+"sim": 1,
+"k": "attraction",
+"ll": [
+40.78336,
+-4.03885
+],
+"label": "Siete Picos",
+"off": 0.42,
+"ele": null
+}
+],
+"pts": [
+[
+40.78438,
+-4.00474
+],
+[
+40.78336,
+-4.03885
+]
+],
+"s0": "Puerto de Navacerrada",
+"routed": "1/1",
+"km": 4.1,
+"exp": 4.5,
+"ratio": 0.91,
+"hi": 2114,
+"e": 2138,
+"ele": null,
+"gain": 333,
+"loss": 54,
+"gaps": [
+0.02,
+0.09
+],
+"foot": 4.0,
+"road": 0.0,
+"gap": 0,
+"size": 123976
+},
+{
+"n": "Penyagolosa",
+"slug": "penyagolosa",
+"fail": [],
+"start": {
+"sc": 0.931,
+"sim": 0.93,
+"k": "place",
+"ll": [
+40.25104,
+-0.3546
+],
+"label": "Ermitori de Sant Joan de Penyagolosa",
+"off": 3.17,
+"ele": "1274"
+},
+"stops": [
+{
+"sc": 1.041,
+"sim": 1,
+"k": "peak",
+"ll": [
+40.22276,
+-0.34974
+],
+"label": "Penyagolosa",
+"off": 0.45,
+"ele": "1815"
+}
+],
+"pts": [
+[
+40.25104,
+-0.3546
+],
+[
+40.22276,
+-0.34974
+]
+],
+"s0": "Ermitori de Sant Joan de Penyagolosa",
+"routed": "1/1",
+"km": 4.1,
+"exp": 4.5,
+"ratio": 0.91,
+"hi": 1754,
+"e": 1813,
+"ele": 1815,
+"gain": 470,
+"loss": 0,
+"gaps": [
+0.01,
+0.0
+],
+"foot": 4.0,
+"road": 0.0,
+"gap": 0,
+"size": 136352
+},
+{
+"n": "Mount Pico",
+"slug": "mount-pico",
+"fail": [],
+"start": {
+"sc": 0.963,
+"sim": 1,
+"k": "alpine_hut",
+"ll": [
+38.47054,
+-28.4266
+],
+"label": "Casa da Montanha",
+"off": 2.39,
+"ele": null
+},
+"stops": [
+{
+"sc": 1.048,
+"sim": 1,
+"k": "volcano",
+"ll": [
+38.46872,
+-28.39928
+],
+"label": "Mount Pico",
+"off": 0.08,
+"ele": "2351"
+}
+],
+"pts": [
+[
+38.47054,
+-28.4266
+],
+[
+38.46872,
+-28.39928
+]
+],
+"s0": "Casa da Montanha",
+"routed": "1/1",
+"km": 3.6,
+"exp": 4.5,
+"ratio": 0.8,
+"hi": 2286,
+"e": 2351,
+"ele": 2351,
+"gain": 1044,
+"loss": 0,
+"gaps": [
+0.01,
+0.0
+],
+"foot": 3.6,
+"road": 0,
+"gap": 0,
+"size": 58362
+},
+{
+"n": "Paiva Walkways",
+"slug": "paiva-walkways",
+"fail": [
+"no start: Areinho"
+],
+"start": null,
+"stops": [
+{
+"sc": 0.94,
+"sim": 1,
+"k": "place",
+"ll": [
+40.98827,
+-8.22229
+],
+"label": "Espiunca",
+"off": 1.01,
+"ele": null
+}
+],
+"second": {
+"n": "Paiva Walkways",
+"slug": "paiva-walkways",
+"start": null,
+"stops": [
+{
+"sc": 0.94,
+"sim": 1,
+"k": "place",
+"ll": [
+40.98827,
+-8.22229
+],
+"label": "Espiunca",
+"off": 1.01,
+"ele": null
+}
+],
+"fail": [
+"distance 0.4 vs 9.0 expected"
+],
+"roadhead": 1,
+"pts": [
+[
+40.9897,
+-8.21975
+],
+[
+40.98827,
+-8.22229
+]
+],
+"s0": "Trailhead near Espiunca",
+"routed": "1/1",
+"km": 0.4,
+"exp": 9.0,
+"ratio": 0.04,
+"hi": 222,
+"e": 0,
+"ele": null,
+"gain": 52,
+"loss": 0,
+"gaps": [
+0.0,
+0.01
+],
+"foot": 0.4,
+"road": 0,
+"gap": 0,
+"size": 76955
+}
+},
+{
+"n": "Talasnal and the Schist Villages",
+"slug": "talasnal-and-the-schist-villages",
+"fail": [],
+"start": {
+"sc": 1.007,
+"sim": 1,
+"k": "place",
+"ll": [
+40.11105,
+-8.24607
+],
+"label": "Lousã",
+"off": 2.75,
+"ele": null
+},
+"stops": [
+{
+"sc": 0.956,
+"sim": 1,
+"k": "place",
+"ll": [
+40.09173,
+-8.22593
+],
+"label": "Talasnal",
+"off": 0.21,
+"ele": null
+}
+],
+"pts": [
+[
+40.11105,
+-8.24607
+],
+[
+40.09173,
+-8.22593
+]
+],
+"s0": "Lousã",
+"routed": "1/1",
+"km": 4.1,
+"exp": 4.5,
+"ratio": 0.91,
+"hi": 498,
+"e": 560,
+"ele": null,
+"gain": 366,
+"loss": 54,
+"gaps": [
+0.0,
+0.0
+],
+"foot": 3.1,
+"road": 0.9,
+"gap": 0.0,
+"size": 126463
+},
+{
+"n": "Bulnes",
+"slug": "bulnes",
+"fail": [
+"no match: Bulnes"
+],
+"near": [
+[
+[
+0.1,
+"Capilla de Nuestra Señora de las Nieves",
+"temple"
+],
+[
+0.1,
+"Iglesia de San Martín",
+"temple"
+],
+[
+0.2,
+"Fuente de la Villa",
+"spring"
+],
+[
+0.2,
+"Molín de los Callos",
+"place"
+],
+[
+0.2,
+"Bulnes de Abajo",
+"place"
+],
+[
+0.3,
+"Bulnes",
+"station"
+]
+]
+]
+},
+{
+"n": "Saliencia Lakes",
+"slug": "saliencia-lakes",
+"fail": [],
+"start": {
+"sc": 0.981,
+"sim": 1,
+"k": "saddle",
+"ll": [
+43.05686,
+-6.08972
+],
+"label": "Alto de la Farrapona",
+"off": 1.15,
+"ele": "1708"
+},
+"stops": [
+{
+"sc": 1.039,
+"sim": 1,
+"k": "lake",
+"ll": [
+43.05378,
+-6.10319
+],
+"label": "Lago de La Cueva",
+"off": 0.57,
+"ele": null
+},
+{
+"sc": 0.954,
+"sim": 0.93,
+"k": "lake",
+"ll": [
+43.04677,
+-6.1046
+],
+"label": "Lago Calabazosa o Negro",
+"off": 1.3,
+"ele": null
+}
+],
+"pts": [
+[
+43.05686,
+-6.08972
+],
+[
+43.05378,
+-6.10319
+],
+[
+43.04677,
+-6.1046
+]
+],
+"s0": "Alto de la Farrapona",
+"routed": "2/2",
+"km": 3.9,
+"exp": 4.0,
+"ratio": 0.97,
+"hi": 1719,
+"e": 1700,
+"ele": null,
+"gain": 142,
+"loss": 202,
+"gaps": [
+0.0,
+0.13,
+0.13,
+0.15
+],
+"foot": 3.3,
+"road": 0.1,
+"gap": 0,
+"size": 99561
+},
+{
+"n": "Cíes Islands: Monte Faro",
+"slug": "cies-islands-monte-faro",
+"fail": [
+"no match: Faro de Cíes"
+],
+"near": [
+[
+[
+0.1,
+"Miradoiro do Farol de Sías",
+"viewpoint"
+],
+[
+0.1,
+"Pico Canabal",
+"peak"
+],
+[
+0.1,
+"Alto de Montefaro",
+"peak"
+],
+[
+0.1,
+"Punta do Príncipe",
+"cliff"
+],
+[
+0.2,
+"Punta do Canaval",
+"place"
+],
+[
+0.2,
+"A Cortella das Crabas",
+"fort"
+]
+]
+]
+},
+{
+"n": "Caminito del Rey",
+"slug": "caminito-del-rey",
+"fail": [
+"distance 15.8 vs 8.0 expected"
+],
+"start": {
+"sc": 0.964,
+"sim": 1,
+"k": "place",
+"ll": [
+36.87818,
+-4.84681
+],
+"label": "Ardales",
+"off": 8.19,
+"ele": "412"
+},
+"stops": [
+{
+"sc": 0.968,
+"sim": 0.93,
+"k": "temple",
+"ll": [
+36.91194,
+-4.76491
+],
+"label": "Ermita El Chorro",
+"off": 0.62,
+"ele": null
+}
+],
+"pts": [
+[
+36.87944,
+-4.84347
+],
+[
+36.91194,
+-4.76491
+]
+],
+"s0": "Ardales",
+"routed": "1/1",
+"km": 15.8,
+"exp": 8.0,
+"ratio": 1.98,
+"hi": 582,
+"e": 0,
+"ele": null,
+"gain": 554,
+"loss": 733,
+"gaps": [
+0.0,
+0.01
+],
+"foot": 12.3,
+"road": 3.5,
+"gap": 0,
+"size": 199282
+},
+{
+"n": "Poqueira Villages, Alpujarras",
+"slug": "poqueira-villages-alpujarras",
+"fail": [],
+"start": {
+"sc": 1.032,
+"sim": 1,
+"k": "place",
+"ll": [
+36.93996,
+-3.36155
+],
+"label": "Pampaneira",
+"off": 1.07,
+"ele": "1069"
+},
+"stops": [
+{
+"sc": 0.957,
+"sim": 1,
+"k": "place",
+"ll": [
+36.94885,
+-3.357
+],
+"label": "Bubión",
+"off": 0.13,
+"ele": "1319"
+},
+{
+"sc": 0.959,
+"sim": 1,
+"k": "place",
+"ll": [
+36.96136,
+-3.35856
+],
+"label": "Capileira",
+"off": 0.06,
+"ele": "1412"
+}
+],
+"pts": [
+[
+36.93996,
+-3.36155
+],
+[
+36.94885,
+-3.357
+],
+[
+36.96136,
+-3.35856
+]
+],
+"s0": "Pampaneira",
+"routed": "2/2",
+"km": 3.3,
+"exp": 4.0,
+"ratio": 0.82,
+"hi": 1449,
+"e": 1430,
+"ele": 1412,
+"gain": 396,
+"loss": 0,
+"gaps": [
+0.0,
+0.01,
+0.01,
+0.01
+],
+"foot": 2.6,
+"road": 0.5,
+"gap": 0.2,
+"size": 125876
+},
+{
+"n": "Los Cahorros",
+"slug": "los-cahorros",
+"fail": [],
+"start": {
+"sc": 1.022,
+"sim": 1,
+"k": "place",
+"ll": [
+37.13243,
+-3.53953
+],
+"label": "Monachil",
+"off": 1.65,
+"ele": "806"
+},
+"stops": [
+{
+"sc": 0.938,
+"sim": 0.93,
+"k": "viewpoint",
+"ll": [
+37.12748,
+-3.52194
+],
+"label": "Mirador de los Cahorros",
+"off": 1.09,
+"ele": null
+}
+],
+"pts": [
+[
+37.13035,
+-3.53586
+],
+[
+37.12748,
+-3.52194
+]
+],
+"s0": "Monachil",
+"routed": "1/1",
+"km": 1.5,
+"exp": 4.0,
+"ratio": 0.38,
+"hi": 903,
+"e": 0,
+"ele": null,
+"gain": 66,
+"loss": 0,
+"gaps": [
+0.0,
+0.0
+],
+"foot": 1.5,
+"road": 0,
+"gap": 0,
+"size": 115498
+},
+{
+"n": "Anaga Lighthouse Loop",
+"slug": "anaga-lighthouse-loop",
+"fail": [
+"no match: Faro de Anaga"
+],
+"near": [
+[
+[
+0.3,
+"Casas Blancas",
+"place"
+],
+[
+0.4,
+"Capilla de Nuestra Señora de Candelaria",
+"temple"
+],
+[
+0.4,
+"La Quebrada",
+"place"
+],
+[
+0.5,
+"Roque Bermejo",
+"viewpoint"
+],
+[
+0.5,
+"Playa Casas Blancas",
+"beach"
+],
+[
+0.5,
+"Roque Bermejo",
+"place"
+]
+]
+]
+},
+{
+"n": "Urederra Springs",
+"slug": "urederra-springs",
+"fail": [
+"no match: Nacedero del Urederra"
+],
+"near": [
+[
+[
+0.2,
+"Tikutiarana",
+"place"
+],
+[
+0.2,
+"Las Arenas",
+"attraction"
+],
+[
+0.4,
+"Cueva de Gorostikoleze",
+"cave"
+],
+[
+0.5,
+"La Pared del Capellán",
+"place"
+],
+[
+0.6,
+"Cueva Tuneles",
+"cave"
+],
+[
+0.6,
+"Sima Puerto Viejo Baquedano",
+"cave"
+]
+]
+]
+},
+{
+"n": "Las Médulas",
+"slug": "las-medulas",
+"fail": [],
+"start": {
+"sc": 1.025,
+"sim": 1,
+"k": "place",
+"ll": [
+42.45967,
+-6.76837
+],
+"label": "Las Médulas",
+"off": 1.41,
+"ele": "736"
+},
+"stops": [
+{
+"sc": 1.02,
+"sim": 1,
+"k": "viewpoint",
+"ll": [
+42.45696,
+-6.75154
+],
+"label": "Mirador de Orellán",
+"off": 1.51,
+"ele": null
+}
+],
+"pts": [
+[
+42.45558,
+-6.76609
+],
+[
+42.45696,
+-6.75154
+]
+],
+"s0": "Las Médulas",
+"routed": "1/1",
+"km": 2.0,
+"exp": 3.5,
+"ratio": 0.57,
+"hi": 947,
+"e": 950,
+"ele": null,
+"gain": 195,
+"loss": 27,
+"gaps": [
+0.0,
+0.0
+],
+"foot": 1.9,
+"road": 0.1,
+"gap": 0,
+"size": 78194
+},
+{
+"n": "Talaia d'Alcúdia",
+"slug": "talaia-d-alcudia",
+"fail": [],
+"start": {
+"sc": 0.984,
+"sim": 1,
+"k": "temple",
+"ll": [
+39.87373,
+3.17104
+],
+"label": "Ermita de la Victòria",
+"off": 0.88,
+"ele": null
+},
+"stops": [
+{
+"sc": 1.029,
+"sim": 1,
+"k": "peak",
+"ll": [
+39.86607,
+3.17364
+],
+"label": "Talaia d'Alcúdia",
+"off": 1.06,
+"ele": "446"
+}
+],
+"pts": [
+[
+39.87373,
+3.17104
+],
+[
+39.86607,
+3.17364
+]
+],
+"s0": "Ermita de la Victòria",
+"routed": "1/1",
+"km": 2.3,
+"exp": 3.5,
+"ratio": 0.66,
+"hi": 406,
+"e": 445,
+"ele": 446,
+"gain": 259,
+"loss": 0,
+"gaps": [
+0.01,
+0.0
+],
+"foot": 2.2,
+"road": 0.1,
+"gap": 0,
+"size": 39789
+},
+{
+"n": "Barranco del Infierno",
+"slug": "barranco-del-infierno",
+"fail": [],
+"start": {
+"sc": 1.0,
+"sim": 1,
+"k": "place",
+"ll": [
+28.12194,
+-16.72419
+],
+"label": "Adeje",
+"off": 2.75,
+"ele": "287"
+},
+"stops": [
+{
+"sc": 0.992,
+"sim": 0.96,
+"k": "fall",
+"ll": [
+28.13677,
+-16.7017
+],
+"label": "Waterfall Barranco del Infierno",
+"off": 0.92,
+"ele": null
+}
+],
+"pts": [
+[
+28.12194,
+-16.72419
+],
+[
+28.13677,
+-16.7017
+]
+],
+"s0": "Adeje",
+"routed": "1/1",
+"km": 3.9,
+"exp": 3.5,
+"ratio": 1.11,
+"hi": 846,
+"e": 0,
+"ele": null,
+"gain": 580,
+"loss": 40,
+"gaps": [
+0.02,
+0.05
+],
+"foot": 3.2,
+"road": 0.6,
+"gap": 0.0,
+"size": 146030
+},
+{
+"n": "Camino de Jinama",
+"slug": "camino-de-jinama",
+"fail": [],
+"start": {
+"sc": 0.994,
+"sim": 1,
+"k": "place",
+"ll": [
+27.75348,
+-18.01072
+],
+"label": "Frontera",
+"off": 3.12,
+"ele": "267"
+},
+"stops": [
+{
+"sc": 0.952,
+"sim": 1,
+"k": "place",
+"ll": [
+27.76286,
+-17.98083
+],
+"label": "Mirador de Jinama",
+"off": 0.41,
+"ele": null
+}
+],
+"pts": [
+[
+27.75348,
+-18.01072
+],
+[
+27.76286,
+-17.98083
+]
+],
+"s0": "Frontera",
+"routed": "1/1",
+"km": 5.3,
+"exp": 3.5,
+"ratio": 1.51,
+"hi": 1232,
+"e": 1230,
+"ele": null,
+"gain": 1045,
+"loss": 82,
+"gaps": [
+0.03,
+0.0
+],
+"foot": 3.6,
+"road": 1.7,
+"gap": 0,
+"size": 109112
+},
+{
+"n": "Ponta de São Lourenço",
+"slug": "ponta-de-sao-lourenco",
+"fail": [],
+"start": {
+"sc": 0.906,
+"sim": 0.93,
+"k": "beach",
+"ll": [
+32.74739,
+-16.69636
+],
+"label": "Praia da Baía D'Abra",
+"off": 1.34,
+"ele": null
+},
+"stops": [
+{
+"sc": 1.037,
+"sim": 1,
+"k": "attraction",
+"ll": [
+32.74218,
+-16.68345
+],
+"label": "Casa do Sardinha",
+"off": 0.66,
+"ele": null
+}
+],
+"pts": [
+[
+32.74739,
+-16.69636
+],
+[
+32.74218,
+-16.68345
+]
+],
+"s0": "Praia da Baía D'Abra",
+"routed": "1/1",
+"km": 2.5,
+"exp": 3.5,
+"ratio": 0.71,
+"hi": 88,
+"e": 150,
+"ele": null,
+"gain": 185,
+"loss": 148,
+"gaps": [
+0.02,
+0.01
+],
+"foot": 2.4,
+"road": 0,
+"gap": 0,
+"size": 24101
+},
+{
+"n": "El Torreón, Grazalema",
+"slug": "el-torreon-grazalema",
+"start": {
+"sc": 0.975,
+"sim": 1,
+"k": "place",
+"ll": [
+36.76346,
+-5.46537
+],
+"label": "Benamahoma",
+"off": 3.83,
+"ele": "426"
+},
+"stops": [
+{
+"sc": 1.034,
+"sim": 1,
+"k": "peak",
+"ll": [
+36.76567,
+-5.42251
+],
+"label": "El Torreón",
+"off": 0.82,
+"ele": "1648"
+}
+],
+"fail": [],
+"roadhead": 1,
+"pts": [
+[
+36.75502,
+-5.43574
+],
+[
+36.76567,
+-5.42251
+]
+],
+"s0": "Trailhead near Campo de las Encinas",
+"routed": "1/1",
+"km": 2.9,
+"exp": 3.0,
+"ratio": 0.97,
+"hi": 1600,
+"e": 1654,
+"ele": 1648,
+"gain": 730,
+"loss": 0,
+"gaps": [
+0.0,
+0.0
+],
+"foot": 2.9,
+"road": 0,
+"gap": 0,
+"size": 81466
+},
+{
+"n": "Penyal d'Ifac",
+"slug": "penyal-d-ifac",
+"fail": [],
+"start": {
+"sc": 0.996,
+"sim": 1,
+"k": "place",
+"ll": [
+38.64433,
+0.04601
+],
+"label": "Calp",
+"off": 2.68,
+"ele": null
+},
+"stops": [
+{
+"sc": 1.041,
+"sim": 1,
+"k": "peak",
+"ll": [
+38.63496,
+0.07446
+],
+"label": "Penyal d'Ifac",
+"off": 0.45,
+"ele": "332"
+}
+],
+"pts": [
+[
+38.64433,
+0.04601
+],
+[
+38.63496,
+0.07446
+]
+],
+"s0": "Calp",
+"routed": "1/1",
+"km": 4.7,
+"exp": 2.5,
+"ratio": 1.88,
+"hi": 226,
+"e": 332,
+"ele": 332,
+"gain": 242,
+"loss": 132,
+"gaps": [
+0.02,
+0.0
+],
+"foot": 1.8,
+"road": 2.8,
+"gap": 0,
+"size": 112063
+},
+{
+"n": "Faial Caldera",
+"slug": "faial-caldera",
+"fail": [],
+"start": {
+"sc": 0.965,
+"sim": 1,
+"k": "viewpoint",
+"ll": [
+38.58069,
+-28.70656
+],
+"label": "Miradouro da Caldeira",
+"off": 0.77,
+"ele": null
+},
+"stops": [
+{
+"sc": 1.05,
+"sim": 1,
+"k": "peak",
+"ll": [
+38.57598,
+-28.71308
+],
+"label": "Cabeço Gordo",
+"off": 0.01,
+"ele": "1043"
+}
+],
+"pts": [
+[
+38.58069,
+-28.70656
+],
+[
+38.57598,
+-28.71308
+]
+],
+"s0": "Miradouro da Caldeira",
+"routed": "1/1",
+"km": 0.9,
+"exp": 2.5,
+"ratio": 0.36,
+"hi": 1035,
+"e": 1043,
+"ele": 1043,
+"gain": 134,
+"loss": 0,
+"gaps": [
+0.0,
+0.01
+],
+"foot": 0.9,
+"road": 0.0,
+"gap": 0,
+"size": 84195
+},
+{
+"n": "Roques de García",
+"slug": "roques-de-garcia",
+"fail": [],
+"start": {
+"sc": 0.989,
+"sim": 1,
+"k": "viewpoint",
+"ll": [
+28.22304,
+-16.63126
+],
+"label": "Mirador de la Ruleta",
+"off": 0.54,
+"ele": null
+},
+"stops": [
+{
+"sc": 1.04,
+"sim": 1,
+"k": "cliff",
+"ll": [
+28.22656,
+-16.63507
+],
+"label": "Roques de García",
+"off": 0.5,
+"ele": null
+}
+],
+"pts": [
+[
+28.22304,
+-16.63126
+],
+[
+28.22656,
+-16.63507
+]
+],
+"s0": "Mirador de la Ruleta",
+"routed": "1/1",
+"km": 1.0,
+"exp": 2.0,
+"ratio": 0.5,
+"hi": 2132,
+"e": 2150,
+"ele": null,
+"gain": 18,
+"loss": 101,
+"gaps": [
+0.0,
+0.18
+],
+"foot": 0.9,
+"road": 0,
+"gap": 0,
+"size": 57332
+},
+{
+"n": "Roque Nublo",
+"slug": "roque-nublo",
+"start": null,
+"stops": [
+{
+"sc": 1.048,
+"sim": 1,
+"k": "peak",
+"ll": [
+27.97082,
+-15.6126
+],
+"label": "Clouded Rock",
+"off": 0.11,
+"ele": "1813"
+}
+],
+"fail": [],
+"roadhead": 1,
+"pts": [
+[
+27.96567,
+-15.60154
+],
+[
+27.97082,
+-15.6126
+]
+],
+"s0": "Trailhead near Finca La Huerta Grande",
+"routed": "1/1",
+"km": 1.5,
+"exp": 2.0,
+"ratio": 0.75,
+"hi": 1720,
+"e": 1813,
+"ele": 1813,
+"gain": 139,
+"loss": 13,
+"gaps": [
+0.0,
+0.02
+],
+"foot": 1.5,
+"road": 0,
+"gap": 0.0,
+"size": 108625
+}
+]
