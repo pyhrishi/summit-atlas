@@ -1,0 +1,1830 @@
+[
+{
+"n": "Stevenson Trail",
+"slug": "stevenson-trail",
+"fail": [],
+"skipped": [
+"La Bastide-Puylaurent",
+"Florac"
+],
+"start": {
+"sc": 1.04,
+"sim": 1,
+"k": "place",
+"ll": [
+44.93985,
+3.99461
+],
+"label": "Le Monastier-sur-Gazeille",
+"off": 20.78,
+"ele": null
+},
+"stops": [
+{
+"sc": 0.959,
+"sim": 1,
+"k": "place",
+"ll": [
+44.77035,
+3.8837
+],
+"label": "Pradelles",
+"off": 0.05,
+"ele": null
+},
+{
+"sc": 0.956,
+"sim": 1,
+"k": "place",
+"ll": [
+44.48666,
+3.73604
+],
+"label": "Le Bleymard",
+"off": 0.2,
+"ele": null
+},
+{
+"sc": 0.959,
+"sim": 1,
+"k": "place",
+"ll": [
+44.3631,
+3.74409
+],
+"label": "Le Pont-de-Montvert",
+"off": 0.07,
+"ele": null
+},
+{
+"sc": 0.958,
+"sim": 1,
+"k": "place",
+"ll": [
+44.21884,
+3.80928
+],
+"label": "Saint-Germain-de-Calberte",
+"off": 0.1,
+"ele": null
+},
+{
+"sc": 1.004,
+"sim": 0.96,
+"k": "temple",
+"ll": [
+44.10544,
+3.882
+],
+"label": "Temple Saint-Jean-du-Gard",
+"off": 0.32,
+"ele": null
+}
+],
+"on": 0.94,
+"pts": [
+[
+44.9363,
+3.98416
+],
+[
+44.77035,
+3.8837
+],
+[
+44.48666,
+3.73604
+],
+[
+44.3631,
+3.74409
+],
+[
+44.21884,
+3.80928
+],
+[
+44.10544,
+3.882
+]
+],
+"s0": "Trailhead near Le Monastier-sur-Gazeille",
+"routed": "5/5",
+"km": 191.8,
+"exp": 225.0,
+"ratio": 0.85,
+"hi": 1695,
+"e": 1699,
+"ele": null,
+"gain": 4831,
+"loss": 5451,
+"gaps": [
+0.0,
+0.04,
+0.04,
+0.01,
+0.01,
+0.02,
+0.02,
+0.0,
+0.0,
+0.02
+],
+"foot": 150.7,
+"road": 40.9,
+"gap": 0,
+"size": 775512
+},
+{
+"n": "Belle-Île Coast Path",
+"slug": "belle-ile-coast-path",
+"fail": [],
+"start": {
+"sc": 1.042,
+"sim": 1,
+"k": "place",
+"ll": [
+47.34706,
+-3.15487
+],
+"label": "Le Palais",
+"off": 5.69,
+"ele": null
+},
+"stops": [
+{
+"sc": 0.952,
+"sim": 1,
+"k": "place",
+"ll": [
+47.37117,
+-3.22151
+],
+"label": "Sauzon",
+"off": 0.4,
+"ele": null
+},
+{
+"sc": 0.957,
+"sim": 1,
+"k": "place",
+"ll": [
+47.38828,
+-3.25115
+],
+"label": "Pointe des Poulains",
+"off": 0.14,
+"ele": null
+},
+{
+"sc": 1.018,
+"sim": 0.98,
+"k": "fort",
+"ll": [
+47.30523,
+-3.2392
+],
+"label": "Aiguilles de Port Cotton",
+"off": 0.6,
+"ele": null
+},
+{
+"sc": 0.938,
+"sim": 1,
+"k": "place",
+"ll": [
+47.294,
+-3.0823
+],
+"label": "Locmaria",
+"off": 1.08,
+"ele": null
+}
+],
+"on": 0.98,
+"pts": [
+[
+47.34706,
+-3.15487
+],
+[
+47.37117,
+-3.22151
+],
+[
+47.38828,
+-3.25115
+],
+[
+47.30523,
+-3.2392
+],
+[
+47.294,
+-3.0823
+],
+[
+47.34706,
+-3.15487
+]
+],
+"s0": "Le Palais",
+"routed": "5/5",
+"km": 76.0,
+"exp": 82.0,
+"ratio": 0.93,
+"hi": 50,
+"e": 60,
+"ele": null,
+"gain": 703,
+"loss": 703,
+"gaps": [
+0.0,
+0.01,
+0.01,
+0.03,
+0.03,
+0.06,
+0.06,
+0.01,
+0.01,
+0.0
+],
+"foot": 70.0,
+"road": 5.5,
+"gap": 0.3,
+"size": 241414
+},
+{
+"n": "Crozon Peninsula",
+"slug": "crozon-peninsula",
+"fail": [],
+"start": {
+"sc": 1.041,
+"sim": 1,
+"k": "place",
+"ll": [
+48.27727,
+-4.5969
+],
+"label": "Camaret-sur-Mer",
+"off": 3.0,
+"ele": null
+},
+"stops": [
+{
+"sc": 1.05,
+"sim": 1,
+"k": "attraction",
+"ll": [
+48.25599,
+-4.62174
+],
+"label": "Pointe de Pen-Hir",
+"off": 0.02,
+"ele": null
+},
+{
+"sc": 0.975,
+"sim": 0.93,
+"k": "historic",
+"ll": [
+48.16956,
+-4.55168
+],
+"label": "Batterie du Cap de la Chèvre",
+"off": 0.25,
+"ele": null
+},
+{
+"sc": 0.952,
+"sim": 1,
+"k": "place",
+"ll": [
+48.22632,
+-4.50527
+],
+"label": "Morgat",
+"off": 0.42,
+"ele": null
+}
+],
+"on": 0.98,
+"pts": [
+[
+48.28173,
+-4.59937
+],
+[
+48.25599,
+-4.62174
+],
+[
+48.16956,
+-4.55168
+],
+[
+48.22632,
+-4.50527
+]
+],
+"s0": "Trailhead near Le Sillon",
+"routed": "3/3",
+"km": 37.6,
+"exp": 37.0,
+"ratio": 1.02,
+"hi": 97,
+"e": 100,
+"ele": null,
+"gain": 720,
+"loss": 718,
+"gaps": [
+0.0,
+0.01,
+0.01,
+0.02,
+0.02,
+0.01
+],
+"foot": 35.8,
+"road": 1.5,
+"gap": 0.2,
+"size": 169190
+},
+{
+"n": "Ardèche Gorges",
+"slug": "ardeche-gorges",
+"fail": [],
+"start": {
+"sc": 1.037,
+"sim": 1,
+"k": "place",
+"ll": [
+44.37806,
+4.42752
+],
+"label": "Chames",
+"off": 2.94,
+"ele": null
+},
+"stops": [
+{
+"sc": 1.041,
+"sim": 1,
+"k": "camp_site",
+"ll": [
+44.35884,
+4.45296
+],
+"label": "Bivouac de Gaud",
+"off": 0.46,
+"ele": null
+},
+{
+"sc": 0.995,
+"sim": 1,
+"k": "camp_site",
+"ll": [
+44.3419,
+4.46957
+],
+"label": "Bivouac de Gournier",
+"off": 2.76,
+"ele": null
+},
+{
+"sc": 0.954,
+"sim": 1,
+"k": "place",
+"ll": [
+44.30119,
+4.56658
+],
+"label": "Saint-Martin-d'Ardèche",
+"off": 0.29,
+"ele": null
+}
+],
+"pts": [
+[
+44.37806,
+4.42752
+],
+[
+44.35884,
+4.45296
+],
+[
+44.3419,
+4.46957
+],
+[
+44.30119,
+4.56658
+]
+],
+"s0": "Chames",
+"routed": "3/3",
+"km": 31.5,
+"exp": 24.0,
+"ratio": 1.31,
+"hi": 336,
+"e": 0,
+"ele": null,
+"gain": 697,
+"loss": 750,
+"gaps": [
+0.0,
+0.07,
+0.07,
+0.01,
+0.01,
+0.02
+],
+"foot": 25.0,
+"road": 6.3,
+"gap": 0,
+"size": 352585
+},
+{
+"n": "Mont Aigoual by the 4,000 Steps",
+"slug": "mont-aigoual-by-the-4-000-steps",
+"fail": [],
+"start": {
+"sc": 0.993,
+"sim": 1,
+"k": "place",
+"ll": [
+44.08118,
+3.64213
+],
+"label": "Valleraugue",
+"off": 6.62,
+"ele": null
+},
+"stops": [
+{
+"sc": 1.048,
+"sim": 1,
+"k": "peak",
+"ll": [
+44.12163,
+3.58136
+],
+"label": "Mont Aigoual",
+"off": 0.08,
+"ele": "1565"
+}
+],
+"pts": [
+[
+44.08118,
+3.64213
+],
+[
+44.12163,
+3.58136
+]
+],
+"s0": "Valleraugue",
+"routed": "1/1",
+"km": 8.2,
+"exp": 10.5,
+"ratio": 0.78,
+"hi": 1553,
+"e": 1565,
+"ele": 1565,
+"gain": 1181,
+"loss": 0,
+"gaps": [
+0.01,
+0.01
+],
+"foot": 8.0,
+"road": 0.1,
+"gap": 0,
+"size": 192561
+},
+{
+"n": "Cap Gris-Nez to Cap Blanc-Nez",
+"slug": "cap-gris-nez-to-cap-blanc-nez",
+"fail": [],
+"start": {
+"sc": 1.017,
+"sim": 1,
+"k": "place",
+"ll": [
+50.8697,
+1.58485
+],
+"label": "Cap Gris-Nez",
+"off": 5.75,
+"ele": null
+},
+"stops": [
+{
+"sc": 0.957,
+"sim": 1,
+"k": "place",
+"ll": [
+50.88538,
+1.6629
+],
+"label": "Wissant",
+"off": 0.15,
+"ele": null
+},
+{
+"sc": 0.988,
+"sim": 1,
+"k": "beach",
+"ll": [
+50.9294,
+1.71344
+],
+"label": "Cap Blanc Nez",
+"off": 0.58,
+"ele": null
+}
+],
+"on": 0.83,
+"pts": [
+[
+50.8697,
+1.58485
+],
+[
+50.88538,
+1.6629
+],
+[
+50.9294,
+1.71344
+]
+],
+"s0": "Cap Gris-Nez",
+"routed": "2/2",
+"km": 14.5,
+"exp": 17.0,
+"ratio": 0.85,
+"hi": 120,
+"e": 134,
+"ele": null,
+"gain": 124,
+"loss": 75,
+"gaps": [
+0.02,
+0.03,
+0.03,
+0.11
+],
+"foot": 12.3,
+"road": 0.7,
+"gap": 1.3,
+"size": 137948
+},
+{
+"n": "Grand Ballon",
+"slug": "grand-ballon",
+"fail": [],
+"start": {
+"sc": 0.993,
+"sim": 1,
+"k": "place",
+"ll": [
+47.87387,
+7.10454
+],
+"label": "Goldbach-Altenbach",
+"off": 3.03,
+"ele": null
+},
+"stops": [
+{
+"sc": 1.043,
+"sim": 1,
+"k": "peak",
+"ll": [
+47.90084,
+7.0984
+],
+"label": "Grand Ballon",
+"off": 0.35,
+"ele": "1424"
+}
+],
+"pts": [
+[
+47.87387,
+7.10454
+],
+[
+47.90084,
+7.0984
+]
+],
+"s0": "Goldbach-Altenbach",
+"routed": "1/1",
+"km": 5.7,
+"exp": 6.5,
+"ratio": 0.88,
+"hi": 1406,
+"e": 1424,
+"ele": 1424,
+"gain": 726,
+"loss": 0,
+"gaps": [
+0.03,
+0.01
+],
+"foot": 5.5,
+"road": 0.1,
+"gap": 0,
+"size": 147227
+},
+{
+"n": "Puy Mary",
+"slug": "puy-mary",
+"fail": [
+"distance 0.7 vs 6.5 expected"
+],
+"start": {
+"sc": 0.992,
+"sim": 1,
+"k": "saddle",
+"ll": [
+45.1141,
+2.67175
+],
+"label": "Pas de Peyrol",
+"off": 0.64,
+"ele": "1588"
+},
+"stops": [
+{
+"sc": 1.049,
+"sim": 1,
+"k": "volcano",
+"ll": [
+45.10931,
+2.67625
+],
+"label": "Puy Mary",
+"off": 0.04,
+"ele": "1783"
+}
+],
+"pts": [
+[
+45.1141,
+2.67175
+],
+[
+45.10931,
+2.67625
+]
+],
+"s0": "Pas de Peyrol",
+"routed": "1/1",
+"km": 0.7,
+"exp": 6.5,
+"ratio": 0.11,
+"hi": 1698,
+"e": 1783,
+"ele": 1783,
+"gain": 124,
+"loss": 12,
+"gaps": [
+0.0,
+0.01
+],
+"foot": 0.7,
+"road": 0.0,
+"gap": 0,
+"size": 77367,
+"second": {
+"n": "Puy Mary",
+"slug": "puy-mary",
+"start": {
+"sc": 0.992,
+"sim": 1,
+"k": "saddle",
+"ll": [
+45.1141,
+2.67175
+],
+"label": "Pas de Peyrol",
+"off": 0.64,
+"ele": "1588"
+},
+"stops": [
+{
+"sc": 1.049,
+"sim": 1,
+"k": "volcano",
+"ll": [
+45.10931,
+2.67625
+],
+"label": "Puy Mary",
+"off": 0.04,
+"ele": "1783"
+}
+],
+"fail": [
+"distance 0.6 vs 6.5 expected"
+],
+"roadhead": 1,
+"pts": [
+[
+45.10704,
+2.67094
+],
+[
+45.10931,
+2.67625
+]
+],
+"s0": "Trailhead near Bois Abbatial",
+"routed": "1/1",
+"km": 0.6,
+"exp": 6.5,
+"ratio": 0.09,
+"hi": 1687,
+"e": 1783,
+"ele": 1783,
+"gain": 115,
+"loss": 0,
+"gaps": [
+0.0,
+0.01
+],
+"foot": 0.6,
+"road": 0,
+"gap": 0,
+"size": 77336
+}
+},
+{
+"n": "Étretat to Yport",
+"slug": "etretat-to-yport",
+"fail": [],
+"start": {
+"sc": 1.0,
+"sim": 1,
+"k": "place",
+"ll": [
+49.70746,
+0.20319
+],
+"label": "Étretat",
+"off": 6.99,
+"ele": null
+},
+"stops": [
+{
+"sc": 0.956,
+"sim": 1,
+"k": "place",
+"ll": [
+49.73336,
+0.29183
+],
+"label": "Vaucottes",
+"off": 0.2,
+"ele": null
+},
+{
+"sc": 0.991,
+"sim": 1,
+"k": "beach",
+"ll": [
+49.73999,
+0.30849
+],
+"label": "Yport",
+"off": 0.45,
+"ele": null
+}
+],
+"on": 0.95,
+"pts": [
+[
+49.70746,
+0.20319
+],
+[
+49.73336,
+0.29183
+],
+[
+49.73999,
+0.30849
+]
+],
+"s0": "Étretat",
+"routed": "2/2",
+"km": 11.2,
+"exp": 13.0,
+"ratio": 0.86,
+"hi": 96,
+"e": 100,
+"ele": null,
+"gain": 256,
+"loss": 247,
+"gaps": [
+0.0,
+0.02,
+0.02,
+0.04
+],
+"foot": 8.0,
+"road": 2.7,
+"gap": 0.4,
+"size": 107881
+},
+{
+"n": "Ballon d'Alsace",
+"slug": "ballon-d-alsace",
+"fail": [],
+"start": {
+"sc": 0.989,
+"sim": 1,
+"k": "place",
+"ll": [
+47.80766,
+6.90422
+],
+"label": "Sewen",
+"off": 4.7,
+"ele": null
+},
+"stops": [
+{
+"sc": 1.047,
+"sim": 1,
+"k": "peak",
+"ll": [
+47.82235,
+6.84523
+],
+"label": "Ballon d'Alsace",
+"off": 0.17,
+"ele": "1248"
+}
+],
+"pts": [
+[
+47.80766,
+6.90422
+],
+[
+47.82235,
+6.84523
+]
+],
+"s0": "Sewen",
+"routed": "1/1",
+"km": 7.2,
+"exp": 6.0,
+"ratio": 1.2,
+"hi": 1241,
+"e": 1247,
+"ele": 1248,
+"gain": 745,
+"loss": 12,
+"gaps": [
+0.02,
+0.0
+],
+"foot": 7.1,
+"road": 0.1,
+"gap": 0,
+"size": 191213
+},
+{
+"n": "Héric Gorge",
+"slug": "heric-gorge",
+"fail": [],
+"start": {
+"sc": 0.989,
+"sim": 1,
+"k": "place",
+"ll": [
+43.57129,
+2.95632
+],
+"label": "Mons",
+"off": 3.14,
+"ele": null
+},
+"stops": [
+{
+"sc": 0.94,
+"sim": 1,
+"k": "place",
+"ll": [
+43.59951,
+2.95549
+],
+"label": "Heric",
+"off": 1.01,
+"ele": null
+}
+],
+"pts": [
+[
+43.57129,
+2.95632
+],
+[
+43.59951,
+2.95549
+]
+],
+"s0": "Mons",
+"routed": "1/1",
+"km": 5.2,
+"exp": 6.0,
+"ratio": 0.87,
+"hi": 653,
+"e": 560,
+"ele": null,
+"gain": 449,
+"loss": 184,
+"gaps": [
+0.02,
+0.01
+],
+"foot": 5.1,
+"road": 0.1,
+"gap": 0,
+"size": 143941
+},
+{
+"n": "Sentier des Roches",
+"slug": "sentier-des-roches",
+"fail": [],
+"start": {
+"sc": 0.981,
+"sim": 1,
+"k": "saddle",
+"ll": [
+48.06417,
+7.02266
+],
+"label": "Col de la Schlucht",
+"off": 2.29,
+"ele": "1139"
+},
+"stops": [
+{
+"sc": 0.905,
+"sim": 1,
+"k": "place",
+"ll": [
+48.04358,
+7.02153
+],
+"label": "Frankenthal",
+"off": 0.76,
+"ele": null
+},
+{
+"sc": 1.028,
+"sim": 1,
+"k": "peak",
+"ll": [
+48.03761,
+7.01629
+],
+"label": "Hohneck",
+"off": 0.09,
+"ele": "1363"
+}
+],
+"pts": [
+[
+48.06417,
+7.02266
+],
+[
+48.04358,
+7.02153
+],
+[
+48.03761,
+7.01629
+],
+[
+48.06417,
+7.02266
+]
+],
+"s0": "Col de la Schlucht",
+"routed": "3/3",
+"km": 9.3,
+"exp": 11.0,
+"ratio": 0.85,
+"hi": 1356,
+"e": 1363,
+"ele": 1363,
+"gain": 503,
+"loss": 496,
+"gaps": [
+0.0,
+0.01,
+0.01,
+0.0,
+0.0,
+0.0
+],
+"foot": 9.1,
+"road": 0.1,
+"gap": 0,
+"size": 197058
+},
+{
+"n": "Mont Sainte-Odile and the Pagan Wall",
+"slug": "mont-sainte-odile-and-the-pagan-wall",
+"fail": [],
+"start": {
+"sc": 1.015,
+"sim": 1,
+"k": "place",
+"ll": [
+48.45699,
+7.42324
+],
+"label": "Ottrott",
+"off": 2.57,
+"ele": null
+},
+"stops": [
+{
+"sc": 1.049,
+"sim": 1,
+"k": "peak",
+"ll": [
+48.43746,
+7.40449
+],
+"label": "Mont Sainte-Odile",
+"off": 0.06,
+"ele": "764"
+}
+],
+"pts": [
+[
+48.45699,
+7.42324
+],
+[
+48.43746,
+7.40449
+]
+],
+"s0": "Ottrott",
+"routed": "1/1",
+"km": 4.1,
+"exp": 5.5,
+"ratio": 0.75,
+"hi": 760,
+"e": 763,
+"ele": 764,
+"gain": 451,
+"loss": 0,
+"gaps": [
+0.01,
+0.01
+],
+"foot": 3.8,
+"road": 0.3,
+"gap": 0,
+"size": 144082
+},
+{
+"n": "Pink Granite Coast",
+"slug": "pink-granite-coast",
+"fail": [],
+"start": {
+"sc": 1.018,
+"sim": 1,
+"k": "place",
+"ll": [
+48.81473,
+-3.44319
+],
+"label": "Perros-Guirec",
+"off": 3.87,
+"ele": null
+},
+"stops": [
+{
+"sc": 0.966,
+"sim": 0.93,
+"k": "viewpoint",
+"ll": [
+48.83589,
+-3.48514
+],
+"label": "Grand site naturel de Ploumanac'h",
+"off": 0.69,
+"ele": null
+},
+{
+"sc": 0.914,
+"sim": 1,
+"k": "place",
+"ll": [
+48.81023,
+-3.50014
+],
+"label": "Trégastel",
+"off": 2.31,
+"ele": null
+}
+],
+"on": 0.66,
+"pts": [
+[
+48.81473,
+-3.44319
+],
+[
+48.83589,
+-3.48514
+],
+[
+48.81023,
+-3.50014
+]
+],
+"s0": "Perros-Guirec",
+"routed": "2/2",
+"km": 10.5,
+"exp": 11.0,
+"ratio": 0.95,
+"hi": 57,
+"e": 40,
+"ele": null,
+"gain": 62,
+"loss": 50,
+"gaps": [
+0.03,
+0.01,
+0.01,
+0.01
+],
+"foot": 6.8,
+"road": 3.5,
+"gap": 0.2,
+"size": 182940
+},
+{
+"n": "Lac Blanc and Lac Noir",
+"slug": "lac-blanc-and-lac-noir",
+"fail": [],
+"start": {
+"sc": 0.988,
+"sim": 1,
+"k": "saddle",
+"ll": [
+48.1367,
+7.08661
+],
+"label": "Col du Calvaire",
+"off": 1.21,
+"ele": "1144"
+},
+"stops": [
+{
+"sc": 1.042,
+"sim": 1,
+"k": "lake",
+"ll": [
+48.12624,
+7.09102
+],
+"label": "Lac Blanc",
+"off": 0.42,
+"ele": "1052"
+},
+{
+"sc": 1.045,
+"sim": 1,
+"k": "lake",
+"ll": [
+48.113,
+7.09625
+],
+"label": "Lac Noir",
+"off": 0.24,
+"ele": "950"
+}
+],
+"pts": [
+[
+48.1367,
+7.08661
+],
+[
+48.12624,
+7.09102
+],
+[
+48.113,
+7.09625
+],
+[
+48.1367,
+7.08661
+]
+],
+"s0": "Col du Calvaire",
+"routed": "3/3",
+"km": 10.6,
+"exp": 9.0,
+"ratio": 1.18,
+"hi": 1226,
+"e": 1300,
+"ele": 950,
+"gain": 479,
+"loss": 481,
+"gaps": [
+0.0,
+0.22,
+0.22,
+0.18,
+0.18,
+0.0
+],
+"foot": 9.4,
+"road": 0.4,
+"gap": 0,
+"size": 127006
+},
+{
+"n": "Puy de Sancy",
+"slug": "puy-de-sancy",
+"fail": [],
+"start": {
+"sc": 0.955,
+"sim": 1,
+"k": "station",
+"ll": [
+45.57125,
+2.80919
+],
+"label": "Mont-Dore",
+"off": 4.8,
+"ele": null
+},
+"stops": [
+{
+"sc": 1.049,
+"sim": 1,
+"k": "viewpoint",
+"ll": [
+45.52823,
+2.814
+],
+"label": "Puy de Sancy",
+"off": 0.03,
+"ele": null
+}
+],
+"pts": [
+[
+45.57125,
+2.80919
+],
+[
+45.52823,
+2.814
+]
+],
+"s0": "Mont-Dore",
+"routed": "1/1",
+"km": 7.0,
+"exp": 4.5,
+"ratio": 1.56,
+"hi": 1840,
+"e": 1885,
+"ele": null,
+"gain": 799,
+"loss": 28,
+"gaps": [
+0.01,
+0.0
+],
+"foot": 6.9,
+"road": 0.1,
+"gap": 0,
+"size": 163405
+},
+{
+"n": "Jonte and Méjean Ledges",
+"slug": "jonte-and-mejean-ledges",
+"fail": [
+"no match: Col de Francbouteille"
+],
+"near": [
+[
+[
+0.1,
+"Source d'Églazines",
+"spring"
+],
+[
+0.2,
+"Hameau Semi-Troglodyte d'Églazines",
+"place"
+],
+[
+0.4,
+"Moure Negre",
+"place"
+],
+[
+0.4,
+"Saisset",
+"place"
+],
+[
+0.5,
+"Rocher tabulaire d'Églazines",
+"viewpoint"
+],
+[
+0.5,
+"Rocobayrezes",
+"place"
+]
+]
+],
+"start": {
+"sc": 1.041,
+"sim": 1,
+"k": "place",
+"ll": [
+44.19103,
+3.20784
+],
+"label": "Le Rozier",
+"off": 0.59,
+"ele": null
+},
+"stops": [
+{
+"sc": 1.042,
+"sim": 1,
+"k": "peak",
+"ll": [
+44.19336,
+3.21443
+],
+"label": "Rocher de Capluc",
+"off": 0.4,
+"ele": "655"
+},
+null
+]
+},
+{
+"n": "Pointe du Raz",
+"slug": "pointe-du-raz",
+"fail": [
+"distance 3.0 vs 9.0 expected"
+],
+"skipped": [
+"Pointe du Van"
+],
+"start": {
+"sc": 1.026,
+"sim": 1,
+"k": "place",
+"ll": [
+48.04614,
+-4.70447
+],
+"label": "Baie des Trépassés",
+"off": 2.5,
+"ele": null
+},
+"stops": [
+{
+"sc": 1.048,
+"sim": 1,
+"k": "viewpoint",
+"ll": [
+48.03992,
+-4.73672
+],
+"label": "Point de vue de la Pointe du Raz",
+"off": 0.1,
+"ele": null
+}
+],
+"pts": [
+[
+48.04614,
+-4.70447
+],
+[
+48.03992,
+-4.73672
+]
+],
+"s0": "Baie des Trépassés",
+"routed": "1/1",
+"km": 3.0,
+"exp": 9.0,
+"ratio": 0.33,
+"hi": 58,
+"e": 80,
+"ele": null,
+"gain": 54,
+"loss": 26,
+"gaps": [
+0.03,
+0.01
+],
+"foot": 2.8,
+"road": 0.1,
+"gap": 0,
+"size": 52697
+},
+{
+"n": "Cap Fréhel to Fort la Latte",
+"slug": "cap-frehel-to-fort-la-latte",
+"fail": [],
+"start": {
+"sc": 0.883,
+"sim": 0.93,
+"k": "historic",
+"ll": [
+48.68412,
+-2.31875
+],
+"label": "Phare du Cap Fréhel",
+"off": 3.04,
+"ele": null
+},
+"stops": [
+{
+"sc": 1.05,
+"sim": 1,
+"k": "fort",
+"ll": [
+48.66819,
+-2.28513
+],
+"label": "Fort la Latte",
+"off": 0.02,
+"ele": null
+}
+],
+"pts": [
+[
+48.68412,
+-2.31875
+],
+[
+48.66819,
+-2.28513
+]
+],
+"s0": "Phare du Cap Fréhel",
+"routed": "1/1",
+"km": 4.6,
+"exp": 4.5,
+"ratio": 1.02,
+"hi": 67,
+"e": 70,
+"ele": null,
+"gain": 78,
+"loss": 131,
+"gaps": [
+0.0,
+0.0
+],
+"foot": 4.5,
+"road": 0.0,
+"gap": 0,
+"size": 47494
+},
+{
+"n": "Navacelles Cirque",
+"slug": "navacelles-cirque",
+"fail": [],
+"start": {
+"sc": 1.01,
+"sim": 1,
+"k": "place",
+"ll": [
+43.89421,
+3.51164
+],
+"label": "Navacelles",
+"off": 2.38,
+"ele": null
+},
+"stops": [
+{
+"sc": 0.939,
+"sim": 0.97,
+"k": "historic",
+"ll": [
+43.89973,
+3.48299
+],
+"label": "Moulin de la Foux",
+"off": 3.81,
+"ele": null
+}
+],
+"pts": [
+[
+43.89421,
+3.51164
+],
+[
+43.89973,
+3.48299
+]
+],
+"s0": "Navacelles",
+"routed": "1/1",
+"km": 4.0,
+"exp": 4.0,
+"ratio": 1.0,
+"hi": 492,
+"e": 0,
+"ele": null,
+"gain": 165,
+"loss": 106,
+"gaps": [
+0.02,
+0.01
+],
+"foot": 3.5,
+"road": 0.5,
+"gap": 0,
+"size": 82142
+},
+{
+"n": "Puys de la Vache and Lassolas",
+"slug": "puys-de-la-vache-and-lassolas",
+"fail": [],
+"start": {
+"sc": 0.972,
+"sim": 1,
+"k": "fort",
+"ll": [
+45.69466,
+2.95105
+],
+"label": "Château de Montlosier",
+"off": 1.53,
+"ele": null
+},
+"stops": [
+{
+"sc": 1.047,
+"sim": 1,
+"k": "volcano",
+"ll": [
+45.70557,
+2.96315
+],
+"label": "Puy de la Vache",
+"off": 0.16,
+"ele": "1167"
+},
+{
+"sc": 1.046,
+"sim": 1,
+"k": "volcano",
+"ll": [
+45.71103,
+2.95819
+],
+"label": "Puy de Lassolas",
+"off": 0.18,
+"ele": "1187"
+}
+],
+"pts": [
+[
+45.69466,
+2.95105
+],
+[
+45.70557,
+2.96315
+],
+[
+45.71103,
+2.95819
+]
+],
+"s0": "Château de Montlosier",
+"routed": "2/2",
+"km": 3.9,
+"exp": 3.5,
+"ratio": 1.11,
+"hi": 1165,
+"e": 1187,
+"ele": 1187,
+"gain": 229,
+"loss": 42,
+"gaps": [
+0.01,
+0.02,
+0.02,
+0.01
+],
+"foot": 3.7,
+"road": 0.1,
+"gap": 0,
+"size": 72332
+},
+{
+"n": "Plomb du Cantal",
+"slug": "plomb-du-cantal",
+"fail": [],
+"start": {
+"sc": 1.005,
+"sim": 1,
+"k": "station",
+"ll": [
+45.05072,
+2.79071
+],
+"label": "Prat de Bouc",
+"off": 2.49,
+"ele": null
+},
+"stops": [
+{
+"sc": 1.048,
+"sim": 1,
+"k": "viewpoint",
+"ll": [
+45.05903,
+2.76134
+],
+"label": "Plomb du Cantal",
+"off": 0.12,
+"ele": null
+}
+],
+"pts": [
+[
+45.05072,
+2.79071
+],
+[
+45.05903,
+2.76134
+]
+],
+"s0": "Prat de Bouc",
+"routed": "1/1",
+"km": 3.5,
+"exp": 3.5,
+"ratio": 1.0,
+"hi": 1821,
+"e": 1855,
+"ele": null,
+"gain": 425,
+"loss": 27,
+"gaps": [
+0.01,
+0.0
+],
+"foot": 3.4,
+"road": 0.1,
+"gap": 0,
+"size": 99159
+},
+{
+"n": "Pic Saint-Loup",
+"slug": "pic-saint-loup",
+"fail": [],
+"start": {
+"sc": 1.01,
+"sim": 1,
+"k": "place",
+"ll": [
+43.77,
+3.78865
+],
+"label": "Cazevieille",
+"off": 2.06,
+"ele": null
+},
+"stops": [
+{
+"sc": 1.045,
+"sim": 1,
+"k": "peak",
+"ll": [
+43.77889,
+3.81117
+],
+"label": "Pic Saint-Loup",
+"off": 0.25,
+"ele": "658"
+}
+],
+"pts": [
+[
+43.77,
+3.78865
+],
+[
+43.77889,
+3.81117
+]
+],
+"s0": "Cazevieille",
+"routed": "1/1",
+"km": 2.9,
+"exp": 3.0,
+"ratio": 0.97,
+"hi": 629,
+"e": 658,
+"ele": 658,
+"gain": 320,
+"loss": 27,
+"gaps": [
+0.02,
+0.0
+],
+"foot": 2.8,
+"road": 0.0,
+"gap": 0,
+"size": 117545
+},
+{
+"n": "Puy de Dôme by the Mule Path",
+"slug": "puy-de-dome-by-the-mule-path",
+"fail": [],
+"start": {
+"sc": 0.976,
+"sim": 1,
+"k": "saddle",
+"ll": [
+45.76388,
+2.95595
+],
+"label": "Col de Ceyssat",
+"off": 1.18,
+"ele": "1078"
+},
+"stops": [
+{
+"sc": 1.048,
+"sim": 1,
+"k": "volcano",
+"ll": [
+45.77265,
+2.96441
+],
+"label": "Puy de Dôme",
+"off": 0.08,
+"ele": "1464"
+}
+],
+"pts": [
+[
+45.76388,
+2.95595
+],
+[
+45.77265,
+2.96441
+]
+],
+"s0": "Col de Ceyssat",
+"routed": "1/1",
+"km": 2.5,
+"exp": 2.5,
+"ratio": 1.0,
+"hi": 1435,
+"e": 1465,
+"ele": 1464,
+"gain": 351,
+"loss": 0,
+"gaps": [
+0.0,
+0.0
+],
+"foot": 2.3,
+"road": 0.2,
+"gap": 0,
+"size": 62431
+}
+]
