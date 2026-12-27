@@ -1,0 +1,117 @@
+name: Trek batch by region
+# Push data/batches/<name>/go-regions.json {"at": time, "groups": [names from tools/extracts.json], "media": true}
+# to route-check a batch that spans many countries. One job per group of map extracts.
+on:
+  push:
+    paths: ['data/batches/*/go-regions.json']
+permissions:
+  contents: write
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    outputs:
+      batch: ${{ steps.p.outputs.batch }}
+      groups: ${{ steps.p.outputs.groups }}
+      media: ${{ steps.p.outputs.media }}
+    steps:
+      - uses: actions/checkout@v4
+      - id: p
+        run: |
+          python3 - <<'P' >> $GITHUB_OUTPUT
+          import json,glob
+          f=max(glob.glob('data/batches/*/go-regions.json'),key=lambda f:json.load(open(f))['at']); g=json.load(open(f))
+          print('batch='+f.split('/')[2]); print('groups='+json.dumps(g['groups'])); print('media='+str(bool(g.get('media'))).lower())
+          P
+  routes:
+    needs: plan
+    if: needs.plan.outputs.groups != '[]'
+    runs-on: ubuntu-latest
+    timeout-minutes: 240
+    strategy:
+      fail-fast: false
+      matrix:
+        group: ${{ fromJSON(needs.plan.outputs.groups) }}
+    env:
+      BATCH: ${{ needs.plan.outputs.batch }}
+      GROUP: ${{ matrix.group }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.12'}
+      - run: |
+          pip install -q osmium pillow numpy shapely
+          sudo apt-get update -q && sudo apt-get install -yq osmium-tool
+          mkdir -p /tmp/osm /tmp/work /tmp/tiles
+      - uses: actions/cache/restore@v4
+        id: osm
+        with:
+          path: /tmp/osm
+          key: osm-${{ matrix.group }}-v1
+      - name: Map extracts
+        run: |
+          cd /tmp/osm
+          if [ ! -f named.osm.pbf ]; then
+            i=0
+            for x in $(python3 -c "import json,os;print(*json.load(open(os.environ['GITHUB_WORKSPACE']+'/tools/extracts.json'))[os.environ['GROUP']])"); do
+              case $x in gf:*) u=https://download.geofabrik.de/${x#gf:}-latest.osm.pbf;; *) u=https://download.openstreetmap.fr/extracts/europe/$x-latest.osm.pbf;; esac
+              echo "$u"; curl -fsSL --retry 6 --retry-all-errors -o all.osm.pbf $u; ls -la all.osm.pbf
+              osmium tags-filter all.osm.pbf w/highway nwr/natural nwr/mountain_pass nwr/tourism nwr/historic n/place nwr/waterway nwr/amenity=shelter,drinking_water,place_of_worship nwr/barrier=checkpoint nwr/railway=station,halt nwr/aerialway=station nwr/aeroway=aerodrome,helipad r/route=hiking,foot,walking -o f$i.osm.pbf --overwrite
+              osmium tags-filter all.osm.pbf nwr/amenity=hospital,clinic,doctors nwr/healthcare=hospital,clinic nwr/aeroway=helipad,heliport,aerodrome -o m$i.osm.pbf --overwrite
+              rm all.osm.pbf; i=$((i+1))
+            done
+            for k in f m; do  # the extracts overlap at borders and differ in date: keep the newest copy of each object
+              osmium merge $k[0-9]*.osm.pbf -o $k.osh.pbf --overwrite && osmium time-filter $k.osh.pbf -o $k.osm.pbf --overwrite && rm $k[0-9]*.osm.pbf $k.osh.pbf
+            done
+            osmium renumber f.osm.pbf -o named.osm.pbf --overwrite && rm f.osm.pbf; mv m.osm.pbf med.osm.pbf
+          fi
+          cp med.osm.pbf /tmp/work/med.osm.pbf; ls -la; df -h / | tail -1
+      - uses: actions/cache/save@v4
+        if: steps.osm.outputs.cache-hit != 'true'
+        with:
+          path: /tmp/osm
+          key: osm-${{ matrix.group }}-v1
+      - uses: actions/cache/restore@v4
+        with:
+          path: |
+            /tmp/work
+            /tmp/tiles
+          key: work-${{ needs.plan.outputs.batch }}-${{ matrix.group }}-${{ github.run_id }}
+          restore-keys: work-${{ needs.plan.outputs.batch }}-${{ matrix.group }}-
+      - name: Cut out each trek
+        run: |
+          python tools/batch.py boxes $BATCH
+          ls /tmp/work/ex*.json 2>/dev/null | xargs -r -P1 -I{} osmium extract -c {} --overwrite --no-progress -s complete_ways /tmp/osm/named.osm.pbf
+          rm -f /tmp/osm/named.osm.pbf; ls -laS /tmp/work | head -8; free -g
+      - name: Route check
+        env: {TILE_CACHE: /tmp/tiles, PROCS: '3'}
+        run: python tools/batch.py run $BATCH
+      - uses: actions/cache/save@v4
+        if: always()
+        with:
+          path: |
+            /tmp/work
+            /tmp/tiles
+          key: work-${{ needs.plan.outputs.batch }}-${{ matrix.group }}-${{ github.run_id }}
+      - name: Save
+        if: always()
+        run: |
+          git config user.name "github-actions"; git config user.email "github-actions@users.noreply.github.com"
+          git add data/batches data/trails
+          git commit -qm "Route check for $BATCH: $GROUP" || echo "nothing new"
+          for i in 1 2 3 4 5 6 7 8; do git pull --rebase -q && git push -q && break; sleep $((RANDOM % 12 + 4)); done
+  media:
+    needs: plan
+    if: needs.plan.outputs.media == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 240
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.12'}
+      - run: pip install -q pillow
+      - run: |
+          python tools/batch_media.py ${{ needs.plan.outputs.batch }}
+          git config user.name "github-actions"; git config user.email "github-actions@users.noreply.github.com"
+          git add data/batches
+          git commit -qm "Text and photo candidates for ${{ needs.plan.outputs.batch }}" || echo "nothing new"
+          for i in 1 2 3 4 5 6 7 8; do git pull --rebase -q && git push -q && break; sleep $((RANDOM % 12 + 4)); done

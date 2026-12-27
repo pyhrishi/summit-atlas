@@ -10,7 +10,7 @@ Input: data/batches/<batch>/treks.json
   [{n, start:{names,ll?}, stops:[{names,ll?,src?}], days, km, e, dif, shape:'o'|'t'|'l'}]
   shape: o = out and back, t = one way, l = loop
 """
-import difflib, glob, heapq, json, math, os, re, sys, time, traceback
+import difflib, functools, glob, heapq, json, math, os, re, sys, time, traceback
 from multiprocessing import Pool
 sys.path.insert(0, os.path.dirname(__file__))
 import trails as T
@@ -20,6 +20,23 @@ WORK = os.environ.get('WORK', '/tmp/work')
 HW = {'path', 'footway', 'track', 'bridleway', 'steps', 'unclassified', 'tertiary', 'secondary', 'primary', 'trunk',
       'residential', 'service', 'living_street', 'road'}
 ONFOOT = {'path', 'footway', 'track', 'bridleway', 'steps'}
+
+
+def area(t):
+    """Cut-out for one trek as an osmium polygon: a corridor along its stops, wide enough to find the start."""
+    from shapely.geometry import LineString, Point
+    from shapely.ops import unary_union
+    lls = [s['ll'] for s in [t['start']] + t['stops'] if s.get('ll')]
+    one = t['km'] / 2 if t['shape'] == 'o' else t['km']
+    k = math.cos(math.radians(lls[0][0]))
+    xy = [(p[1] * k * 111, p[0] * 111) for p in lls]
+    r0 = max(6, min(one, 26) * .85) + 5
+    sh = [Point(xy[0]).buffer(r0 if not t['start'].get('ll') else 9, 8), Point(xy[-1]).buffer(8, 8)]
+    for a, b in zip(xy, xy[1:]):
+        d = math.hypot(a[0] - b[0], a[1] - b[1])
+        sh.append(LineString([a, b]).buffer(max(6.5, min(20, d * .35)), 8))
+    u = unary_union(sh).simplify(.4)
+    return [[[round(x / k / 111, 4), round(y / 111, 4)] for x, y in u.exterior.coords]]
 
 
 def box(t):
@@ -39,7 +56,7 @@ def load(path):
     class H(osmium.SimpleHandler):
         def __init__(self):
             super().__init__()
-            self.co, self.ways, self.feats, self.geo, self.rel = {}, [], [], {}, []
+            self.co, self.ways, self.feats, self.geo, self.rel, self.routes = {}, [], [], {}, [], {}
 
         def node(self, n):
             if len(n.tags):
@@ -50,11 +67,13 @@ def load(path):
             if len(pts) < 2:
                 return
             tg = dict(w.tags)
+            if tg.get('footway') in ('sidewalk', 'crossing'):
+                return
             if tg.get('highway') in HW:
                 for r, a, b in pts:
                     self.co[r] = (a, b)
                 self.ways.append({'type': 'way', 'id': w.id, 'nodes': [p[0] for p in pts], 'tags': tg})
-                if tg.get('name'):
+                if tg.get('name') and tg['highway'] in ONFOOT:
                     m = pts[len(pts) // 2]
                     self.feats.append({'type': 'way', 'id': w.id, 'center': {'lat': m[1], 'lon': m[2]}, 'tags': {'name': tg['name'], '_trail': '1'}})
                 return
@@ -66,6 +85,10 @@ def load(path):
 
         def relation(self, r):
             tg = dict(r.tags)
+            if tg.get('type') in ('route', 'superroute') and tg.get('route') in ('hiking', 'foot', 'walking'):
+                self.routes[r.id] = ([tg[k] for k in ('name', 'name:en', 'alt_name', 'ref', 'short_name', 'official_name') if tg.get(k)],
+                                     [m.ref for m in r.members if m.type == 'w'], [m.ref for m in r.members if m.type == 'r'])
+                return
             if tg.get('natural') in ('water', 'glacier') or tg.get('name'):
                 self.rel.append((r.id, tg, [(m.ref, m.role) for m in r.members if m.type == 'w']))
 
@@ -119,11 +142,17 @@ class Local:
 GEN = r'\b(fort|killa|qila|trek|trekking|trail|point|viewpoint|view|the|of|temple|mandir|shri|sri|shree|lake|tal|taal|sar|peak|hill|hills|mount|mt|glacier|waterfall|waterfalls|falls|fall|cave|caves|gufa|pass|la|village|top|betta|gudda|parvatha|parbat|pahar|dongar|gad|garh|durg|durga|base|camp|station|railway|bugyal)\b'
 
 
+TR = str.maketrans({'ø': 'o', 'Ø': 'O', 'ł': 'l', 'Ł': 'L', 'đ': 'd', 'Đ': 'D', 'ð': 'd', 'Ð': 'D', 'þ': 'th', 'Þ': 'Th', 'æ': 'ae', 'Æ': 'Ae', 'ß': 'ss', 'œ': 'oe', 'Œ': 'Oe', 'ı': 'i'})
+
+
+@functools.lru_cache(400000)
 def nn(s):
+    s = s.translate(TR)
     s = T.unicodedata.normalize('NFKD', s).encode('ascii', 'ignore').decode().lower()
     return re.sub(r'\s+', ' ', re.sub(r'[^a-z0-9 ]', ' ', s)).strip()
 
 
+@functools.lru_cache(400000)
 def squash(s):  # common spelling swaps in Indian place names
     s = s.replace(' ', '')
     for a, b in (('aa', 'a'), ('ee', 'i'), ('oo', 'u'), ('sh', 's'), ('th', 't'), ('dh', 'd'), ('bh', 'b'), ('gh', 'g'), ('kh', 'k'), ('ph', 'p'), ('w', 'v'), ('y', 'i'), ('z', 'j'), ('ck', 'k')):
@@ -131,16 +160,23 @@ def squash(s):  # common spelling swaps in Indian place names
     return re.sub(r'(.)\1', r'\1', s)
 
 
+def ratio(x, y):
+    if not x or not y or 2 * min(len(x), len(y)) < .84 * (len(x) + len(y)):
+        return 0
+    m = difflib.SequenceMatcher(None, x, y)
+    return m.ratio() if m.quick_ratio() >= .84 else 0
+
+
 def sim(a, b):
     if a == b:
         return 1
     x, y = squash(a), squash(b)
-    r = .98 if x == y and x else difflib.SequenceMatcher(None, x, y).ratio()
+    r = .98 if x == y and x else ratio(x, y)
     ga, gb = re.sub(GEN, ' ', a).split(), re.sub(GEN, ' ', b).split()
     if ga and gb:
         ga, gb = squash(''.join(ga)), squash(''.join(gb))
         if len(ga) > 3 and len(gb) > 3:
-            r = max(r, .96 if ga == gb else .95 * difflib.SequenceMatcher(None, ga, gb).ratio())
+            r = max(r, .96 if ga == gb else .95 * ratio(ga, gb))
     return r
 
 
@@ -150,7 +186,7 @@ def kind(tg):
     n, hi, to, wa = tg.get('natural', ''), tg.get('historic', ''), tg.get('tourism', ''), tg.get('waterway', '')
     if tg.get('place'):
         return 'place'
-    if tg.get('railway') in ('station', 'halt'):
+    if tg.get('railway') in ('station', 'halt') or tg.get('aerialway') == 'station':
         return 'station'
     if n in ('peak', 'volcano', 'saddle', 'glacier', 'water', 'cave_entrance', 'cliff', 'ridge', 'valley', 'arch', 'rock', 'stone', 'spring', 'beach'):
         return {'water': 'lake', 'cave_entrance': 'cave'}.get(n, n)
@@ -176,7 +212,7 @@ def index(h):
     out = []
     for f in h.feats:
         tg = f['tags']
-        ns = {x.strip() for k in ('name:en', 'name', 'alt_name', 'int_name', 'official_name', 'old_name', 'loc_name') if tg.get(k) for x in tg[k].split(';')}
+        ns = {x.strip() for k in ('name:en', 'name', 'alt_name', 'int_name', 'official_name', 'old_name', 'loc_name', 'short_name', 'name:de', 'name:fr', 'name:it', 'name:es', 'name:ca', 'name:gd', 'name:cy', 'name:sl', 'name:sr-Latn', 'name:no') if tg.get(k) for x in tg[k].split(';')}
         ns = {nn(x) for x in ns} - {''}
         k = kind(tg)
         if ns and k not in ('other', 'river'):
@@ -213,19 +249,28 @@ ROADW = {'primary': 2.4, 'secondary': 2.2, 'trunk': 2.6, 'tertiary': 1.9}
 class Net(T.Graph):
     """Path network that prefers footpaths and closes small mapping gaps (up to 200 m) between separate pieces."""
     gaps, legs, log = [], [], {}
+    pref, marked, only = set(), set(), False
 
     def __init__(self, ways, nodes):
-        self.co, self.adj, self.cl, self.grid = nodes, {}, {}, {}
+        self.co, self.adj, self.cl, self.grid, self.on = nodes, {}, {}, {}, set()
         for w in ways:
             hw = w['tags'].get('highway')
             foot = hw in ONFOOT
             f = 1.0 if foot else ROADW.get(hw, 1.6)
+            if Net.only:  # a named waymarked trail: stay on it, roads included
+                f = 1.0 if w.get('id') in Net.pref else f * 3.5
+            elif foot and Net.marked and w.get('id') not in Net.marked:
+                f = 1.12
+            on = w.get('id') in Net.pref
             for a, b in zip(w['nodes'], w['nodes'][1:]):
                 if a in nodes and b in nodes and a != b:
                     d = hav(nodes[a], nodes[b]) * f
                     self.adj.setdefault(a, []).append((b, d))
                     self.adj.setdefault(b, []).append((a, d))
                     self.cl[(a, b)] = self.cl[(b, a)] = 'foot' if foot else 'road'
+                    if on:
+                        self.on.add((a, b))
+                        self.on.add((b, a))
         comp, sz = {}, []
         for n in self.adj:
             if n in comp:
@@ -267,11 +312,13 @@ class Net(T.Graph):
         return i
 
     def route(self, a, b, cap):
-        ids = super().route(a, b, cap * 2)
+        ids = super().route(a, b, cap * (5 if Net.only else 2))
         Net.legs.append(ids)
         for p, q in zip(ids or [], (ids or [])[1:]):
             k = self.cl.get((p, q), 'gap')
             Net.log[k] = Net.log.get(k, 0) + hav(self.co[p], self.co[q])
+            if (p, q) in self.on:
+                Net.log['on'] = Net.log.get('on', 0) + hav(self.co[p], self.co[q])
         return ids
 
     def roadhead(self, p, maxkm):
@@ -329,6 +376,8 @@ def solve(t, r, h, pts, one_way, roadhead=False):
         if len(pts) < 2:
             return
         pts = trim(net, pts, t['shape'] == 't')
+        if t['shape'] == 'l':
+            pts[-1] = pts[0]
     if hav(pts[0], pts[1]) < .12:
         r['fail'].append('road goes to the top')
         return
@@ -336,7 +385,7 @@ def solve(t, r, h, pts, one_way, roadhead=False):
     G, T.Graph = T.Graph, Net
     T.overpass = Local(h, MED).ask
     try:
-        st = T.build({'n': t['n'], 'pts': pts, 'pad': .05 if one_way <= 9 else .07 if one_way < 20 else .09}, {})
+        st = T.build({'n': t['n'], 'pts': pts, 'pad': .05 if one_way <= 9 else .07 if one_way < 20 else .09, 'near': t.get('near')}, {})
     finally:
         T.Graph = G
     d = json.load(open(f'{T.OUT}/{sl}.json'))
@@ -344,7 +393,7 @@ def solve(t, r, h, pts, one_way, roadhead=False):
     if r.get('start') and hav(pts[0], r['start']['ll']) < .5:
         s0 = r['start']['label'] or s0
     else:
-        near = [po for po in d['pois'] if po['t'] == 'place' and hav(pts[0], (po['lat'], po['lon'])) < 2.5 and po['n'].isascii()]
+        near = [po for po in d['pois'] if po['t'] == 'place' and hav(pts[0], (po['lat'], po['lon'])) < 2.5 and max(map(ord, po['n'] or '~')) < 592]
         s0 = 'Trailhead near ' + min(near, key=lambda po: hav(pts[0], (po['lat'], po['lon'])))['n'] if near else 'Trailhead'
     labels = [s0] + [s['names'][0] for s in t['stops'] if s['names'][0] not in (r.get('skipped') or [])] + ([s0] if t['shape'] == 'l' else [])
     for wp, l in zip(d['wps'], labels):
@@ -354,6 +403,8 @@ def solve(t, r, h, pts, one_way, roadhead=False):
     lg = {k: round(v, 1) for k, v in Net.log.items()}
     foot, road, gap = lg.get('foot', 0), lg.get('road', 0), lg.get('gap', 0)
     gaps = Net.gaps
+    if t.get('rel'):
+        r['on'] = round(lg.get('on', 0) / max(.1, foot + road + gap), 2)  # share of the route on the named trail
     ele = None
     try:
         ele = round(float(re.sub(r'[^0-9.]', '', (r['stops'] or [{}])[-1].get('ele') or '')))
@@ -379,8 +430,26 @@ def solve(t, r, h, pts, one_way, roadhead=False):
         F.append(f"height {d.get('hi')} vs {t['e']}")
     if foot + road < .4 * r['km']:  # drawn as a straight line, not along a trail
         F.append('no trail on the map')
-    if road > .7 * (road + foot + gap):
+    if road > .7 * (road + foot + gap) and r.get('on', 0) < .7:
         F.append('mostly road')
+
+
+def named_route(h, names):
+    """Ways of the waymarked trail with one of these names (stages included)."""
+    out, seen = set(), set()
+
+    def add(i):
+        if i in seen or i not in h.routes:
+            return
+        seen.add(i)
+        out.update(h.routes[i][1])
+        for j in h.routes[i][2]:
+            add(j)
+    qs = [nn(x) for x in names or []]
+    for i, (ns, _, _) in h.routes.items():
+        if any(q == n or len(q) > 6 and re.search(r'\b' + re.escape(q) + r'\b', n) for q in qs for n in map(nn, ns)):
+            add(i)
+    return out
 
 
 # ---------------- one trek ----------------
@@ -393,6 +462,9 @@ def one(t):
     try:
         h = load(f'{WORK}/{sl}.osm.pbf')
         idx = index(h)
+        Net.pref, Net.marked, Net.only = named_route(h, t.get('rel')), {w for x in h.routes.values() for w in x[1]}, bool(t.get('rel'))
+        if t.get('rel') and not Net.pref:
+            Net.only, r['norel'] = False, 1
         pts, res = [], []
         for s in t['stops']:
             m = find(s, idx, s['ll'], s.get('lim', 6), False, avoid=t['start']['names'] if t['shape'] == 'o' else None)
@@ -453,30 +525,33 @@ def init():
 if __name__ == '__main__':
     cmd, b = sys.argv[1:3]
     B = f'data/batches/{b}'
-    L = json.load(open(f'{B}/treks.json'))
+    grp = os.environ.get('GROUP')  # treks of one map extract; the report then goes to report-<group>.json
+    REP = f'{B}/report-{grp}.json' if grp else f'{B}/report.json'
+    L = [t for t in json.load(open(f'{B}/treks.json')) if not grp or t.get('grp') == grp]
     only = set(json.load(open(f'{B}/only.json'))) if os.path.exists(f'{B}/only.json') else None
     if only:
         L = [t for t in L if t['n'] in only]
+    cut = lambda t: area(t) if grp else box(t)
     if cmd == 'boxes':
         os.makedirs(WORK, exist_ok=True)
         done = json.load(open(f'{WORK}/boxes.json')) if os.path.exists(f'{WORK}/boxes.json') else {}
-        L = [t for t in L if done.get(T.slug(t['n'])) != box(t) or not os.path.exists(f"{WORK}/{T.slug(t['n'])}.osm.pbf")]
-        done.update({T.slug(t['n']): box(t) for t in L})
+        L = [t for t in L if done.get(T.slug(t['n'])) != cut(t) or not os.path.exists(f"{WORK}/{T.slug(t['n'])}.osm.pbf")]
+        done.update({T.slug(t['n']): cut(t) for t in L})
         json.dump(done, open(f'{WORK}/boxes.json', 'w'))
         for f in glob.glob(f'{WORK}/ex*.json'):
             os.remove(f)
         L.sort(key=lambda t: (round(box(t)[1] / 3), box(t)[0]))
         for i in range(0, len(L), 25):
-            json.dump({'directory': WORK, 'extracts': [{'output': T.slug(t['n']) + '.osm.pbf', 'bbox': box(t)} for t in L[i:i + 25]]},
+            json.dump({'directory': WORK, 'extracts': [{'output': T.slug(t['n']) + '.osm.pbf', 'polygon' if grp else 'bbox': cut(t)} for t in L[i:i + 25]]},
                       open(f'{WORK}/ex{i // 25:02d}.json', 'w'))
         print(len(L), 'treks')
     else:
-        with Pool(4, init) as p:
+        L.sort(key=lambda t: -t['km'])  # long ones first keeps the workers busy to the end
+        with Pool(int(os.environ.get('PROCS', '4')), init, maxtasksperchild=12) as p:
             R = p.map(one, L, chunksize=1)
         old = {}
-        names = {t['n'] for t in L}
-        if only and os.path.exists(f'{B}/report.json'):
-            old = {r['n']: r for r in json.load(open(f'{B}/report.json'))}
+        if only and os.path.exists(REP):
+            old = {r['n']: r for r in json.load(open(REP))}
         old.update({r['n']: r for r in R})
         R = list(old.values())
         old_app = {t['n'] for t in L if t.get('old')}
@@ -487,5 +562,5 @@ if __name__ == '__main__':
                 for f in glob.glob(f"{T.OUT}/{r['slug']}.*"):
                     if f.rsplit('/', 1)[1].rsplit('.', 1)[0] == r['slug'] and not os.environ.get('KEEP'):
                         os.remove(f)
-        json.dump(R, open(f'{B}/report.json', 'w'), indent=0, ensure_ascii=False)
+        json.dump(R, open(REP, 'w'), indent=0, ensure_ascii=False)
         print('pass', sum(not r['fail'] for r in R), 'of', len(R))

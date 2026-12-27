@@ -1,0 +1,6703 @@
+[
+{
+"grp": "alpsw",
+"n": "Five Lakes Walk, Zermatt",
+"start": {
+"names": [
+"Blauherd"
+]
+},
+"stops": [
+{
+"names": [
+"Stellisee"
+],
+"ll": [
+46.013,
+7.802
+]
+},
+{
+"names": [
+"Grindjisee"
+],
+"ll": [
+46.008,
+7.795
+]
+},
+{
+"names": [
+"Grünsee"
+],
+"ll": [
+46.003,
+7.79
+]
+},
+{
+"names": [
+"Leisee"
+],
+"ll": [
+46.017,
+7.772
+]
+},
+{
+"names": [
+"Sunnegga"
+],
+"ll": [
+46.017,
+7.77
+]
+}
+],
+"days": 1,
+"km": 10.0,
+"e": 2570,
+"dif": 1,
+"m": "Jun–Oct",
+"shape": "t",
+"c": "Switzerland",
+"r": "Valais",
+"g": "Alps & Dolomites",
+"t": 1,
+"w": "Five Lakes Trail",
+"d": "An easy loop of lakes above Zermatt, several of them holding the Matterhorn's reflection on still mornings.",
+"st": "Switzerland",
+"near": 1.5
+},
+{
+"grp": "alpsw",
+"n": "Gornergrat to Riffelalp",
+"start": {
+"names": [
+"Gornergrat"
+]
+},
+"stops": [
+{
+"names": [
+"Riffelsee"
+],
+"ll": [
+45.983,
+7.765
+]
+},
+{
+"names": [
+"Riffelalp"
+],
+"ll": [
+46.0,
+7.755
+]
+}
+],
+"days": 1,
+"km": 7.0,
+"e": 3089,
+"dif": 1,
+"m": "Jul–Sep",
+"shape": "t",
+"c": "Switzerland",
+"r": "Valais",
+"g": "Alps & Dolomites",
+"t": 2,
+"w": "Gornergrat",
+"d": "Ride the rack railway up, then walk down past the Riffelsee with the Gorner Glacier and Matterhorn in view.",
+"st": "Switzerland",
+"near": 1.5
+},
+{
+"grp": "alpsw",
+"n": "Mettelhorn",
+"start": {
+"names": [
+"Zermatt"
+]
+},
+"stops": [
+{
+"names": [
+"Trift",
+"Hotel du Trift"
+],
+"ll": [
+46.032,
+7.728
+]
+},
+{
+"names": [
+"Mettelhorn"
+],
+"ll": [
+46.045,
+7.73
+]
+}
+],
+"days": 1,
+"km": 21.0,
+"e": 3406,
+"dif": 4,
+"m": "Jul–Sep",
+"shape": "o",
+"c": "Switzerland",
+"r": "Valais",
+"g": "Alps & Dolomites",
+"t": 2,
+"w": "Mettelhorn",
+"d": "A long climb from Zermatt to a walkers' summit that Victorian alpinists used to get fit for the Matterhorn.",
+"st": "Switzerland",
+"near": 1.5
+},
+{
+"grp": "alpsw",
+"n": "Europaweg",
+"start": {
+"names": [
+"Grächen"
+]
+},
+"stops": [
+{
+"names": [
+"Europahütte"
+],
+"ll": [
+46.1,
+7.81
+]
+},
+{
+"names": [
+"Zermatt"
+],
+"ll": [
+46.02,
+7.749
+]
+}
+],
+"days": 2,
+"km": 34.0,
+"e": 2690,
+"dif": 4,
+"m": "Jul–Sep",
+"shape": "t",
+"c": "Switzerland",
+"r": "Valais",
+"g": "Alps & Dolomites",
+"t": 1,
+"w": "Europaweg",
+"d": "High above the Mattertal between Grächen and Zermatt, exposed in places, with the Weisshorn across the valley.",
+"st": "Switzerland",
+"near": 0.9
+},
+{
+"grp": "alpsw",
+"n": "Charles Kuonen Suspension Bridge",
+"start": {
+"names": [
+"Randa"
+]
+},
+"stops": [
+{
+"names": [
+"Charles Kuonen Hängebrücke",
+"Charles Kuonen Suspension Bridge",
+"Europabrücke",
+"Europahütte"
+],
+"ll": [
+46.1,
+7.802
+]
+}
+],
+"days": 1,
+"km": 9.0,
+"e": 2260,
+"dif": 3,
+"m": "Jun–Oct",
+"shape": "o",
+"c": "Switzerland",
+"r": "Valais",
+"g": "Alps & Dolomites",
+"t": 1,
+"w": "Charles Kuonen Suspension Bridge",
+"d": "A stiff climb from Randa to a footbridge almost 500 m long that sways high over the Dorfbach.",
+"st": "Switzerland",
+"near": 1.5
+},
+{
+"grp": "alpsw",
+"n": "Höhbalmen",
+"start": {
+"names": [
+"Zermatt"
+]
+},
+"stops": [
+{
+"names": [
+"Trift",
+"Hotel du Trift"
+],
+"ll": [
+46.032,
+7.728
+]
+},
+{
+"names": [
+"Höhbalmen"
+],
+"ll": [
+46.027,
+7.707
+]
+},
+{
+"names": [
+"Zmutt"
+],
+"ll": [
+46.013,
+7.713
+]
+}
+],
+"days": 1,
+"km": 18.0,
+"e": 2740,
+"dif": 3,
+"m": "Jun–Oct",
+"shape": "l",
+"c": "Switzerland",
+"r": "Valais",
+"g": "Alps & Dolomites",
+"t": 2,
+"w": "",
+"d": "A high grass shelf facing the Matterhorn's north side, reached through the Trift gorge.",
+"st": "Switzerland",
+"near": 1.5
+},
+{
+"grp": "alpsw",
+"n": "Britannia Hut",
+"start": {
+"names": [
+"Saas-Fee",
+"Saas Fee",
+"Plattjen"
+]
+},
+"stops": [
+{
+"names": [
+"Britanniahütte",
+"Britannia Hut"
+],
+"ll": [
+46.056,
+7.94
+]
+}
+],
+"days": 1,
+"km": 14.0,
+"e": 3030,
+"dif": 3,
+"m": "Jul–Sep",
+"shape": "o",
+"c": "Switzerland",
+"r": "Valais",
+"g": "Alps & Dolomites",
+"t": 2,
+"w": "Britannia Hut",
+"d": "From Saas-Fee over moraine and rock to a mountain hut set among glaciers and four-thousanders.",
+"st": "Switzerland",
+"near": 1.5
+},
+{
+"grp": "alpsw",
+"n": "Gspon High Trail",
+"start": {
+"names": [
+"Gspon"
+]
+},
+"stops": [
+{
+"names": [
+"Kreuzboden"
+],
+"ll": [
+46.14,
+7.96
+]
+}
+],
+"days": 1,
+"km": 15.0,
+"e": 2400,
+"dif": 2,
+"m": "Jun–Oct",
+"shape": "t",
+"c": "Switzerland",
+"r": "Valais",
+"g": "Alps & Dolomites",
+"t": 2,
+"w": "",
+"d": "A balcony path along the sunny side of the Saas valley, opposite the ice of the Mischabel.",
+"st": "Switzerland",
+"near": 1.5
+},
+{
+"grp": "alpsw",
+"n": "Lötschental High Trail",
+"start": {
+"names": [
+"Fafleralp"
+]
+},
+"stops": [
+{
+"names": [
+"Lauchernalp"
+],
+"ll": [
+46.413,
+7.768
+]
+}
+],
+"days": 1,
+"km": 11.0,
+"e": 2110,
+"dif": 2,
+"m": "Jun–Oct",
+"shape": "t",
+"c": "Switzerland",
+"r": "Valais",
+"g": "Alps & Dolomites",
+"t": 2,
+"w": "Lötschental",
+"d": "Alp to alp along the sunny side of the Lötschental, with the Bietschhorn's pyramid across the valley.",
+"st": "Switzerland",
+"near": 1.5
+},
+{
+"grp": "alpsw",
+"n": "Lötschen Pass",
+"start": {
+"names": [
+"Selden",
+"Kandersteg"
+]
+},
+"stops": [
+{
+"names": [
+"Lötschenpass"
+],
+"ll": [
+46.418,
+7.717
+]
+},
+{
+"names": [
+"Lauchernalp"
+],
+"ll": [
+46.413,
+7.768
+]
+}
+],
+"days": 1,
+"km": 16.0,
+"e": 2690,
+"dif": 3,
+"m": "Jul–Sep",
+"shape": "t",
+"c": "Switzerland",
+"r": "Valais",
+"g": "Alps & Dolomites",
+"t": 2,
+"w": "Lötschen Pass",
+"d": "The oldest known route between Bern and Valais, over a small glacier and past a hut on the pass.",
+"st": "Switzerland",
+"near": 1.5
+},
+{
+"grp": "alpsw",
+"n": "Gemmi Pass",
+"start": {
+"names": [
+"Kandersteg",
+"Sunnbüel"
+]
+},
+"stops": [
+{
+"names": [
+"Daubensee"
+],
+"ll": [
+46.41,
+7.62
+]
+},
+{
+"names": [
+"Gemmipass",
+"Gemmi"
+],
+"ll": [
+46.398,
+7.615
+]
+},
+{
+"names": [
+"Leukerbad"
+],
+"ll": [
+46.38,
+7.627
+]
+}
+],
+"days": 1,
+"km": 18.0,
+"e": 2320,
+"dif": 2,
+"m": "Jun–Oct",
+"shape": "t",
+"c": "Switzerland",
+"r": "Valais",
+"g": "Alps & Dolomites",
+"t": 1,
+"w": "Gemmi Pass",
+"d": "A broad high valley with a lake, then a path blasted into a cliff down to the spa town of Leukerbad.",
+"st": "Switzerland",
+"near": 1.5
+},
+{
+"grp": "alpsw",
+"n": "Fenêtre d'Arpette",
+"start": {
+"names": [
+"Champex-Lac",
+"Champex"
+]
+},
+"stops": [
+{
+"names": [
+"Fenêtre d'Arpette"
+],
+"ll": [
+46.03,
+7.04
+]
+},
+{
+"names": [
+"Col de la Forclaz"
+],
+"ll": [
+46.058,
+7.001
+]
+}
+],
+"days": 1,
+"km": 15.0,
+"e": 2665,
+"dif": 4,
+"m": "Jul–Sep",
+"shape": "t",
+"c": "Switzerland",
+"r": "Valais",
+"g": "Alps & Dolomites",
+"t": 1,
+"w": "Fenêtre d'Arpette",
+"d": "The hardest variant of the Tour du Mont Blanc, through a rocky notch with the Trient Glacier just below.",
+"st": "Switzerland",
+"near": 1.5
+},
+{
+"grp": "alpsw",
+"n": "Trient Glacier",
+"start": {
+"names": [
+"Col de la Forclaz"
+]
+},
+"stops": [
+{
+"names": [
+"Refuge du Glacier",
+"Chalet du Glacier"
+],
+"ll": [
+46.035,
+7.01
+]
+},
+{
+"names": [
+"Glacier du Trient"
+],
+"ll": [
+46.02,
+7.02
+]
+}
+],
+"days": 1,
+"km": 9.0,
+"e": 1700,
+"dif": 1,
+"m": "Jun–Oct",
+"shape": "o",
+"c": "Switzerland",
+"r": "Valais",
+"g": "Alps & Dolomites",
+"t": 2,
+"w": "Trient Glacier",
+"d": "An almost level path beside an old irrigation channel to the ravine below the shrinking Trient Glacier.",
+"st": "Switzerland",
+"near": 1.5
+},
+{
+"grp": "alpsw",
+"n": "Tour des Dents du Midi",
+"start": {
+"names": [
+"Champéry"
+]
+},
+"stops": [
+{
+"names": [
+"Cabane de Susanfe"
+],
+"ll": [
+46.148,
+6.925
+]
+},
+{
+"names": [
+"Auberge de Salanfe",
+"Salanfe"
+],
+"ll": [
+46.143,
+6.965
+]
+},
+{
+"names": [
+"Mex"
+],
+"ll": [
+46.183,
+7.0
+]
+}
+],
+"days": 3,
+"km": 46.0,
+"e": 2494,
+"dif": 3,
+"m": "Jul–Sep",
+"shape": "l",
+"c": "Switzerland",
+"r": "Valais",
+"g": "Alps & Dolomites",
+"t": 1,
+"w": "Dents du Midi",
+"d": "A full circle of the seven-toothed ridge above Lake Geneva, by the Susanfe pass and the lake of Salanfe.",
+"st": "Switzerland",
+"near": 0.9,
+"rel": [
+"Tour des Dents du Midi"
+]
+},
+{
+"grp": "alpsw",
+"n": "Moiry Hut",
+"start": {
+"names": [
+"Lac de Châteaupré",
+"Moiry",
+"Grimentz"
+]
+},
+"stops": [
+{
+"names": [
+"Cabane de Moiry"
+],
+"ll": [
+46.097,
+7.597
+]
+}
+],
+"days": 1,
+"km": 8.0,
+"e": 2825,
+"dif": 3,
+"m": "Jul–Sep",
+"shape": "o",
+"c": "Switzerland",
+"r": "Valais",
+"g": "Alps & Dolomites",
+"t": 2,
+"w": "",
+"d": "A climb along a moraine to a hut hanging beside the icefall of the Moiry Glacier.",
+"st": "Switzerland",
+"near": 1.5
+},
+{
+"grp": "alpsw",
+"n": "Lacs de Fenêtre",
+"start": {
+"names": [
+"Ferret",
+"La Fouly"
+]
+},
+"stops": [
+{
+"names": [
+"Lacs de Fenêtre"
+],
+"ll": [
+45.88,
+7.145
+]
+}
+],
+"days": 1,
+"km": 14.0,
+"e": 2495,
+"dif": 2,
+"m": "Jul–Sep",
+"shape": "o",
+"c": "Switzerland",
+"r": "Valais",
+"g": "Alps & Dolomites",
+"t": 2,
+"w": "",
+"d": "Three lakes at the head of the Swiss Val Ferret that mirror the Grandes Jorasses.",
+"st": "Switzerland",
+"near": 1.5
+},
+{
+"grp": "alpsw",
+"n": "Sentier des Chamois",
+"start": {
+"names": [
+"Les Ruinettes",
+"Verbier"
+]
+},
+"stops": [
+{
+"names": [
+"Cabane du Mont Fort"
+],
+"ll": [
+46.083,
+7.28
+]
+},
+{
+"names": [
+"Col Termin"
+],
+"ll": [
+46.05,
+7.28
+]
+},
+{
+"names": [
+"Cabane de Louvie"
+],
+"ll": [
+46.05,
+7.32
+]
+},
+{
+"names": [
+"Fionnay"
+],
+"ll": [
+46.032,
+7.31
+]
+}
+],
+"days": 1,
+"km": 18.0,
+"e": 2650,
+"dif": 4,
+"m": "Jul–Sep",
+"shape": "t",
+"c": "Switzerland",
+"r": "Valais",
+"g": "Alps & Dolomites",
+"t": 2,
+"w": "",
+"d": "A narrow, exposed traverse above the Val de Bagnes known for chamois and ibex, facing the Grand Combin.",
+"st": "Switzerland",
+"near": 1.5
+},
+{
+"grp": "alpsw",
+"n": "Dix Hut",
+"start": {
+"names": [
+"Arolla"
+]
+},
+"stops": [
+{
+"names": [
+"Pas de Chèvres"
+],
+"ll": [
+46.01,
+7.44
+]
+},
+{
+"names": [
+"Cabane des Dix"
+],
+"ll": [
+46.012,
+7.415
+]
+}
+],
+"days": 1,
+"km": 14.0,
+"e": 2928,
+"dif": 4,
+"m": "Jul–Sep",
+"shape": "o",
+"c": "Switzerland",
+"r": "Valais",
+"g": "Alps & Dolomites",
+"t": 2,
+"w": "",
+"d": "Up ladders at the Pas de Chèvres and across a glacier's edge to a hut under Mont Blanc de Cheilon.",
+"st": "Switzerland",
+"near": 1.5
+},
+{
+"grp": "alpsw",
+"n": "Lac Bleu d'Arolla",
+"start": {
+"names": [
+"La Gouille",
+"Satarma"
+]
+},
+"stops": [
+{
+"names": [
+"Lac Bleu"
+],
+"ll": [
+46.045,
+7.475
+]
+}
+],
+"days": 1,
+"km": 3.0,
+"e": 2090,
+"dif": 1,
+"m": "Jun–Oct",
+"shape": "o",
+"c": "Switzerland",
+"r": "Valais",
+"g": "Alps & Dolomites",
+"t": 3,
+"w": "",
+"d": "A short climb through larch to a small lake of startling blue in the Val d'Arolla.",
+"st": "Switzerland",
+"near": 1.5
+},
+{
+"grp": "alpsw",
+"n": "Üssers Barrhorn",
+"start": {
+"names": [
+"Gruben"
+]
+},
+"stops": [
+{
+"names": [
+"Turtmannhütte"
+],
+"ll": [
+46.155,
+7.69
+]
+},
+{
+"names": [
+"Üssers Barrhorn",
+"Barrhorn"
+],
+"ll": [
+46.145,
+7.735
+]
+}
+],
+"days": 2,
+"km": 26.0,
+"e": 3610,
+"dif": 4,
+"m": "Jul–Sep",
+"shape": "o",
+"c": "Switzerland",
+"r": "Valais",
+"g": "Alps & Dolomites",
+"t": 1,
+"w": "Barrhorn",
+"d": "Often called the highest summit in the Alps that hikers can reach on a marked path without glacier gear.",
+"st": "Switzerland",
+"near": 1.5
+},
+{
+"grp": "alpsw",
+"n": "Geisspfad Lake, Binntal",
+"start": {
+"names": [
+"Fäld",
+"Imfeld"
+]
+},
+"stops": [
+{
+"names": [
+"Geisspfadsee"
+],
+"ll": [
+46.32,
+8.215
+]
+}
+],
+"days": 1,
+"km": 12.0,
+"e": 2430,
+"dif": 2,
+"m": "Jul–Sep",
+"shape": "o",
+"c": "Switzerland",
+"r": "Valais",
+"g": "Alps & Dolomites",
+"t": 3,
+"w": "Binntal",
+"d": "A rust-red wilderness of serpentine around a dark lake, in a valley prized by mineral hunters.",
+"st": "Switzerland",
+"near": 1.5
+},
+{
+"grp": "alpsw",
+"n": "Aletsch Forest",
+"start": {
+"names": [
+"Riederalp"
+]
+},
+"stops": [
+{
+"names": [
+"Riederfurka",
+"Villa Cassel"
+],
+"ll": [
+46.387,
+8.02
+]
+},
+{
+"names": [
+"Moosfluh"
+],
+"ll": [
+46.397,
+8.04
+]
+},
+{
+"names": [
+"Bettmeralp"
+],
+"ll": [
+46.391,
+8.063
+]
+}
+],
+"days": 1,
+"km": 11.0,
+"e": 2330,
+"dif": 2,
+"m": "Jun–Oct",
+"shape": "t",
+"c": "Switzerland",
+"r": "Valais",
+"g": "Alps & Dolomites",
+"t": 2,
+"w": "Aletsch Glacier",
+"d": "Ancient stone pines right beside the longest glacier in the Alps, with ice in view for much of the way.",
+"st": "Switzerland",
+"near": 1.5
+},
+{
+"grp": "alpsw",
+"n": "Stockalper Trail over the Simplon",
+"start": {
+"names": [
+"Brig"
+]
+},
+"stops": [
+{
+"names": [
+"Simplonpass",
+"Simplon Pass"
+],
+"ll": [
+46.25,
+8.03
+]
+},
+{
+"names": [
+"Simplon Dorf"
+],
+"ll": [
+46.196,
+8.057
+]
+},
+{
+"names": [
+"Gondo"
+],
+"ll": [
+46.196,
+8.14
+]
+}
+],
+"days": 3,
+"km": 36.0,
+"e": 2005,
+"dif": 2,
+"m": "Jun–Oct",
+"shape": "t",
+"c": "Switzerland",
+"r": "Valais",
+"g": "Alps & Dolomites",
+"t": 2,
+"w": "Simplon Pass",
+"d": "A seventeenth-century merchant's mule road from Brig over the Simplon and down the Gondo gorge.",
+"st": "Switzerland",
+"near": 0.9,
+"rel": [
+"Stockalperweg",
+"ViaStockalper"
+]
+},
+{
+"grp": "alpsw",
+"n": "Schynige Platte to First",
+"start": {
+"names": [
+"Schynige Platte"
+]
+},
+"stops": [
+{
+"names": [
+"Faulhorn"
+],
+"ll": [
+46.674,
+8.0
+]
+},
+{
+"names": [
+"Bachalpsee"
+],
+"ll": [
+46.67,
+8.022
+]
+},
+{
+"names": [
+"First"
+],
+"ll": [
+46.66,
+8.054
+]
+}
+],
+"days": 1,
+"km": 16.0,
+"e": 2681,
+"dif": 3,
+"m": "Jul–Oct",
+"shape": "t",
+"c": "Switzerland",
+"r": "Bernese Oberland",
+"g": "Alps & Dolomites",
+"t": 1,
+"w": "Schynige Platte",
+"d": "The great ridge walk of the Oberland: Eiger, Mönch and Jungfrau on one side, Lake Brienz on the other.",
+"st": "Switzerland",
+"near": 1.5
+},
+{
+"grp": "alpsw",
+"n": "Bachalpsee",
+"start": {
+"names": [
+"First"
+]
+},
+"stops": [
+{
+"names": [
+"Bachalpsee"
+],
+"ll": [
+46.67,
+8.022
+]
+}
+],
+"days": 1,
+"km": 6.0,
+"e": 2270,
+"dif": 1,
+"m": "Jun–Oct",
+"shape": "o",
+"c": "Switzerland",
+"r": "Bernese Oberland",
+"g": "Alps & Dolomites",
+"t": 1,
+"w": "Bachalpsee",
+"d": "An easy stroll from the First gondola to twin lakes that reflect the Schreckhorn.",
+"st": "Switzerland",
+"near": 1.5
+},
+{
+"grp": "alpsw",
+"n": "Männlichen to Kleine Scheidegg",
+"start": {
+"names": [
+"Männlichen"
+]
+},
+"stops": [
+{
+"names": [
+"Kleine Scheidegg"
+],
+"ll": [
+46.585,
+7.961
+]
+}
+],
+"days": 1,
+"km": 5.0,
+"e": 2230,
+"dif": 1,
+"m": "Jun–Oct",
+"shape": "t",
+"c": "Switzerland",
+"r": "Bernese Oberland",
+"g": "Alps & Dolomites",
+"t": 1,
+"w": "Männlichen",
+"d": "A gentle panorama path walking straight towards the Eiger, Mönch and Jungfrau.",
+"st": "Switzerland",
+"near": 1.5
+},
+{
+"grp": "alpsw",
+"n": "Hardergrat",
+"start": {
+"names": [
+"Harder Kulm",
+"Interlaken"
+]
+},
+"stops": [
+{
+"names": [
+"Augstmatthorn"
+],
+"ll": [
+46.74,
+7.935
+]
+},
+{
+"names": [
+"Brienzer Rothorn"
+],
+"ll": [
+46.787,
+8.047
+]
+}
+],
+"days": 1,
+"km": 25.0,
+"e": 2350,
+"dif": 5,
+"m": "Jul–Sep",
+"shape": "t",
+"c": "Switzerland",
+"r": "Bernese Oberland",
+"g": "Alps & Dolomites",
+"t": 1,
+"w": "Brienzer Rothorn",
+"d": "A knife-edge grass ridge high over Lake Brienz. Very long, very exposed and only for dry days.",
+"st": "Switzerland",
+"near": 1.5
+},
+{
+"grp": "alpsw",
+"n": "Augstmatthorn",
+"start": {
+"names": [
+"Habkern"
+]
+},
+"stops": [
+{
+"names": [
+"Augstmatthorn"
+],
+"ll": [
+46.74,
+7.935
+]
+}
+],
+"days": 1,
+"km": 12.0,
+"e": 2137,
+"dif": 3,
+"m": "Jun–Oct",
+"shape": "o",
+"c": "Switzerland",
+"r": "Bernese Oberland",
+"g": "Alps & Dolomites",
+"t": 2,
+"w": "Augstmatthorn",
+"d": "A steep grassy summit in an ibex reserve, with Lake Brienz a long way straight down.",
+"st": "Switzerland",
+"near": 1.5
+},
+{
+"grp": "alpsw",
+"n": "Mürren Northface Trail",
+"start": {
+"names": [
+"Mürren"
+]
+},
+"stops": [
+{
+"names": [
+"Allmendhubel"
+],
+"ll": [
+46.565,
+7.885
+]
+},
+{
+"names": [
+"Schiltalp"
+],
+"ll": [
+46.553,
+7.877
+]
+}
+],
+"days": 1,
+"km": 8.0,
+"e": 1975,
+"dif": 1,
+"m": "Jun–Oct",
+"shape": "l",
+"c": "Switzerland",
+"r": "Bernese Oberland",
+"g": "Alps & Dolomites",
+"t": 2,
+"w": "Mürren",
+"d": "A meadow loop above Mürren with the great north walls of the Eiger, Mönch and Jungfrau opposite.",
+"st": "Switzerland",
+"near": 1.5
+},
+{
+"grp": "alpsw",
+"n": "Oberhornsee",
+"start": {
+"names": [
+"Stechelberg"
+]
+},
+"stops": [
+{
+"names": [
+"Obersteinberg"
+],
+"ll": [
+46.512,
+7.89
+]
+},
+{
+"names": [
+"Oberhornsee"
+],
+"ll": [
+46.493,
+7.888
+]
+}
+],
+"days": 1,
+"km": 18.0,
+"e": 2065,
+"dif": 3,
+"m": "Jun–Oct",
+"shape": "o",
+"c": "Switzerland",
+"r": "Bernese Oberland",
+"g": "Alps & Dolomites",
+"t": 2,
+"w": "",
+"d": "From the end of the Lauterbrunnen valley, past waterfalls and a candle-lit inn, to a small glacial lake.",
+"st": "Switzerland",
+"near": 1.5
+},
+{
+"grp": "alpsw",
+"n": "Niesen",
+"start": {
+"names": [
+"Mülenen",
+"Wimmis"
+]
+},
+"stops": [
+{
+"names": [
+"Niesen"
+],
+"ll": [
+46.645,
+7.651
+]
+}
+],
+"days": 1,
+"km": 10.0,
+"e": 2362,
+"dif": 3,
+"m": "Jun–Oct",
+"shape": "t",
+"c": "Switzerland",
+"r": "Bernese Oberland",
+"g": "Alps & Dolomites",
+"t": 2,
+"w": "Niesen",
+"d": "Walk up the pyramid that stands over Lake Thun; the funicular can bring you down.",
+"st": "Switzerland",
+"near": 1.5
+},
+{
+"grp": "alpsw",
+"n": "Lauenen Lake",
+"start": {
+"names": [
+"Lauenen"
+]
+},
+"stops": [
+{
+"names": [
+"Lauenensee"
+],
+"ll": [
+46.395,
+7.33
+]
+}
+],
+"days": 1,
+"km": 10.0,
+"e": 1381,
+"dif": 1,
+"m": "May–Oct",
+"shape": "o",
+"c": "Switzerland",
+"r": "Bernese Oberland",
+"g": "Alps & Dolomites",
+"t": 3,
+"w": "Lauenensee",
+"d": "A nature reserve of reeds, water and waterfalls at the end of a quiet valley near Gstaad.",
+"st": "Switzerland",
+"near": 1.5
+},
+{
+"grp": "alpsw",
+"n": "Gelmer Lake",
+"start": {
+"names": [
+"Handegg"
+]
+},
+"stops": [
+{
+"names": [
+"Gelmersee"
+],
+"ll": [
+46.62,
+8.33
+]
+}
+],
+"days": 1,
+"km": 8.0,
+"e": 1850,
+"dif": 2,
+"m": "Jun–Oct",
+"shape": "o",
+"c": "Switzerland",
+"r": "Bernese Oberland",
+"g": "Alps & Dolomites",
+"t": 2,
+"w": "Gelmersee",
+"d": "Up granite slabs to a turquoise reservoir, with one of Europe's steepest funiculars running alongside.",
+"st": "Switzerland",
+"near": 1.5
+},
+{
+"grp": "alpsw",
+"n": "Trift Bridge",
+"start": {
+"names": [
+"Nessental",
+"Schwendi"
+]
+},
+"stops": [
+{
+"names": [
+"Triftbrücke",
+"Trift Bridge",
+"Trift-Hängebrücke"
+],
+"ll": [
+46.697,
+8.36
+]
+}
+],
+"days": 1,
+"km": 11.0,
+"e": 1870,
+"dif": 3,
+"m": "Jun–Oct",
+"shape": "o",
+"c": "Switzerland",
+"r": "Bernese Oberland",
+"g": "Alps & Dolomites",
+"t": 1,
+"w": "Trift Bridge",
+"d": "To a 170 m suspension bridge strung across the basin left behind by the retreating Trift Glacier.",
+"st": "Switzerland",
+"near": 1.5
+},
+{
+"grp": "alpsw",
+"n": "Meiringen to Grindelwald",
+"start": {
+"names": [
+"Meiringen"
+]
+},
+"stops": [
+{
+"names": [
+"Rosenlaui"
+],
+"ll": [
+46.677,
+8.15
+]
+},
+{
+"names": [
+"Grosse Scheidegg"
+],
+"ll": [
+46.656,
+8.102
+]
+},
+{
+"names": [
+"Grindelwald"
+],
+"ll": [
+46.624,
+8.035
+]
+}
+],
+"days": 2,
+"km": 23.0,
+"e": 1962,
+"dif": 2,
+"m": "Jun–Oct",
+"shape": "t",
+"c": "Switzerland",
+"r": "Bernese Oberland",
+"g": "Alps & Dolomites",
+"t": 2,
+"w": "Grosse Scheidegg",
+"d": "Past the Reichenbach Falls and Rosenlaui to a pass under the Wetterhorn's north wall.",
+"st": "Switzerland",
+"near": 1.5
+},
+{
+"grp": "alpsw",
+"n": "Engstligenalp",
+"start": {
+"names": [
+"Adelboden"
+]
+},
+"stops": [
+{
+"names": [
+"Engstligenfälle"
+],
+"ll": [
+46.46,
+7.565
+]
+},
+{
+"names": [
+"Engstligenalp"
+],
+"ll": [
+46.445,
+7.56
+]
+}
+],
+"days": 1,
+"km": 12.0,
+"e": 1965,
+"dif": 2,
+"m": "Jun–Oct",
+"shape": "o",
+"c": "Switzerland",
+"r": "Bernese Oberland",
+"g": "Alps & Dolomites",
+"t": 3,
+"w": "Engstligen Falls",
+"d": "Beside the tall Engstligen Falls to a wide, flat alp ringed by peaks.",
+"st": "Switzerland",
+"near": 1.5
+},
+{
+"grp": "alpsw",
+"n": "Four Lakes Trail",
+"start": {
+"names": [
+"Melchsee-Frutt"
+]
+},
+"stops": [
+{
+"names": [
+"Tannensee"
+],
+"ll": [
+46.78,
+8.3
+]
+},
+{
+"names": [
+"Engstlensee"
+],
+"ll": [
+46.775,
+8.36
+]
+},
+{
+"names": [
+"Jochpass"
+],
+"ll": [
+46.782,
+8.385
+]
+},
+{
+"names": [
+"Trübsee"
+],
+"ll": [
+46.795,
+8.39
+]
+}
+],
+"days": 1,
+"km": 15.0,
+"e": 2207,
+"dif": 2,
+"m": "Jul–Oct",
+"shape": "t",
+"c": "Switzerland",
+"r": "Central Switzerland",
+"g": "Alps & Dolomites",
+"t": 1,
+"w": "",
+"d": "Four mountain lakes and the Jochpass between Melchsee-Frutt and Engelberg, facing Titlis.",
+"st": "Switzerland",
+"near": 1.5
+},
+{
+"grp": "alpsw",
+"n": "Stoos Ridge Trail",
+"start": {
+"names": [
+"Klingenstock"
+]
+},
+"stops": [
+{
+"names": [
+"Fronalpstock"
+],
+"ll": [
+46.968,
+8.636
+]
+}
+],
+"days": 1,
+"km": 5.0,
+"e": 1935,
+"dif": 2,
+"m": "Jun–Oct",
+"shape": "t",
+"c": "Switzerland",
+"r": "Central Switzerland",
+"g": "Alps & Dolomites",
+"t": 1,
+"w": "Stoos",
+"d": "A crest path between two chairlifts with Lake Lucerne and ten smaller lakes spread out below.",
+"st": "Switzerland",
+"near": 1.5
+},
+{
+"grp": "alpsw",
+"n": "Mount Rigi from Weggis",
+"start": {
+"names": [
+"Weggis"
+]
+},
+"stops": [
+{
+"names": [
+"Rigi Kulm",
+"Rigi"
+],
+"ll": [
+47.056,
+8.485
+]
+}
+],
+"days": 1,
+"km": 9.0,
+"e": 1798,
+"dif": 3,
+"m": "May–Oct",
+"shape": "t",
+"c": "Switzerland",
+"r": "Central Switzerland",
+"g": "Alps & Dolomites",
+"t": 1,
+"w": "Rigi",
+"d": "The climb Mark Twain made famous, from the shore of Lake Lucerne to a sunrise summit.",
+"st": "Switzerland",
+"near": 1.5
+},
+{
+"grp": "alpsw",
+"n": "Pilatus from Alpnachstad",
+"start": {
+"names": [
+"Alpnachstad"
+]
+},
+"stops": [
+{
+"names": [
+"Tomlishorn",
+"Pilatus Kulm",
+"Esel"
+],
+"ll": [
+46.979,
+8.252
+]
+}
+],
+"days": 1,
+"km": 9.0,
+"e": 2128,
+"dif": 3,
+"m": "Jun–Oct",
+"shape": "t",
+"c": "Switzerland",
+"r": "Central Switzerland",
+"g": "Alps & Dolomites",
+"t": 1,
+"w": "Pilatus (mountain)",
+"d": "Up through forest and alp beside the steepest cogwheel railway in the world to Lucerne's dragon mountain.",
+"st": "Switzerland",
+"near": 1.5
+},
+{
+"grp": "alpsw",
+"n": "Surenen Pass",
+"start": {
+"names": [
+"Engelberg"
+]
+},
+"stops": [
+{
+"names": [
+"Blackenalp"
+],
+"ll": [
+46.835,
+8.5
+]
+},
+{
+"names": [
+"Surenenpass"
+],
+"ll": [
+46.83,
+8.54
+]
+},
+{
+"names": [
+"Attinghausen"
+],
+"ll": [
+46.863,
+8.63
+]
+}
+],
+"days": 1,
+"km": 28.0,
+"e": 2291,
+"dif": 3,
+"m": "Jul–Sep",
+"shape": "t",
+"c": "Switzerland",
+"r": "Central Switzerland",
+"g": "Alps & Dolomites",
+"t": 2,
+"w": "Surenen Pass",
+"d": "A long day from Engelberg's abbey past Titlis and over an old cattle pass to the valley of the Reuss.",
+"st": "Switzerland",
+"near": 0.9
+},
+{
+"grp": "alpsw",
+"n": "Swiss Path",
+"start": {
+"names": [
+"Rütli",
+"Seelisberg"
+]
+},
+"stops": [
+{
+"names": [
+"Bauen"
+],
+"ll": [
+46.935,
+8.577
+]
+},
+{
+"names": [
+"Flüelen"
+],
+"ll": [
+46.903,
+8.625
+]
+},
+{
+"names": [
+"Sisikon"
+],
+"ll": [
+46.949,
+8.621
+]
+},
+{
+"names": [
+"Brunnen"
+],
+"ll": [
+46.994,
+8.605
+]
+}
+],
+"days": 2,
+"km": 34.0,
+"e": 0,
+"dif": 2,
+"m": "Apr–Oct",
+"shape": "t",
+"c": "Switzerland",
+"r": "Central Switzerland",
+"g": "Alps & Dolomites",
+"t": 2,
+"w": "Swiss Path",
+"d": "Round the southern arm of Lake Lucerne from the meadow where, by tradition, Switzerland was founded.",
+"st": "Switzerland",
+"near": 0.9,
+"rel": [
+"Weg der Schweiz"
+]
+},
+{
+"grp": "alpsw",
+"n": "Grosser Mythen",
+"start": {
+"names": [
+"Holzegg",
+"Brunni"
+]
+},
+"stops": [
+{
+"names": [
+"Grosser Mythen"
+],
+"ll": [
+47.03,
+8.688
+]
+}
+],
+"days": 1,
+"km": 6.0,
+"e": 1898,
+"dif": 3,
+"m": "Jun–Oct",
+"shape": "o",
+"c": "Switzerland",
+"r": "Central Switzerland",
+"g": "Alps & Dolomites",
+"t": 2,
+"w": "Mythen",
+"d": "Forty-six zigzags up a rock pyramid above Schwyz, chained in the steep places.",
+"st": "Switzerland",
+"near": 1.5
+},
+{
+"grp": "alpsw",
+"n": "Segantini Hut",
+"start": {
+"names": [
+"Muottas Muragl"
+]
+},
+"stops": [
+{
+"names": [
+"Chamanna Segantini",
+"Segantinihütte"
+],
+"ll": [
+46.515,
+9.925
+]
+},
+{
+"names": [
+"Alp Languard"
+],
+"ll": [
+46.497,
+9.93
+]
+}
+],
+"days": 1,
+"km": 9.0,
+"e": 2731,
+"dif": 2,
+"m": "Jun–Oct",
+"shape": "t",
+"c": "Switzerland",
+"r": "Graubünden",
+"g": "Alps & Dolomites",
+"t": 2,
+"w": "Giovanni Segantini",
+"d": "High over the Engadine lakes to the hut where the painter Segantini worked and died.",
+"st": "Switzerland",
+"near": 1.5
+},
+{
+"grp": "alpsw",
+"n": "Boval Hut and Morteratsch Glacier",
+"start": {
+"names": [
+"Morteratsch"
+]
+},
+"stops": [
+{
+"names": [
+"Chamanna da Boval"
+],
+"ll": [
+46.41,
+9.945
+]
+}
+],
+"days": 1,
+"km": 12.0,
+"e": 2495,
+"dif": 2,
+"m": "Jun–Oct",
+"shape": "o",
+"c": "Switzerland",
+"r": "Graubünden",
+"g": "Alps & Dolomites",
+"t": 1,
+"w": "Morteratsch Glacier",
+"d": "Beside the retreating Morteratsch ice, facing Piz Bernina and Piz Palü.",
+"st": "Switzerland",
+"near": 1.5
+},
+{
+"grp": "alpsw",
+"n": "Roseg Valley",
+"start": {
+"names": [
+"Pontresina"
+]
+},
+"stops": [
+{
+"names": [
+"Hotel Roseg",
+"Roseg Gletscher",
+"Hotel Restaurant Roseg Gletscher"
+],
+"ll": [
+46.435,
+9.86
+]
+}
+],
+"days": 1,
+"km": 14.0,
+"e": 2000,
+"dif": 1,
+"m": "May–Oct",
+"shape": "o",
+"c": "Switzerland",
+"r": "Graubünden",
+"g": "Alps & Dolomites",
+"t": 2,
+"w": "Val Roseg",
+"d": "A level forest and river walk, shared with horse carriages, towards the ice of Piz Roseg.",
+"st": "Switzerland",
+"near": 1.5
+},
+{
+"grp": "alpsw",
+"n": "Piz Languard",
+"start": {
+"names": [
+"Pontresina"
+]
+},
+"stops": [
+{
+"names": [
+"Piz Languard"
+],
+"ll": [
+46.489,
+9.957
+]
+}
+],
+"days": 1,
+"km": 14.0,
+"e": 3262,
+"dif": 4,
+"m": "Jul–Sep",
+"shape": "o",
+"c": "Switzerland",
+"r": "Graubünden",
+"g": "Alps & Dolomites",
+"t": 2,
+"w": "Piz Languard",
+"d": "A marked path all the way to a 3,000 m summit, with a tiny hut just below the top.",
+"st": "Switzerland",
+"near": 1.5
+},
+{
+"grp": "alpsw",
+"n": "Val Trupchun",
+"start": {
+"names": [
+"S-chanf"
+]
+},
+"stops": [
+{
+"names": [
+"Alp Trupchun"
+],
+"ll": [
+46.6,
+10.08
+]
+}
+],
+"days": 1,
+"km": 15.0,
+"e": 2040,
+"dif": 2,
+"m": "Jun–Oct",
+"shape": "o",
+"c": "Switzerland",
+"r": "Graubünden",
+"g": "Alps & Dolomites",
+"t": 2,
+"w": "Swiss National Park",
+"d": "The Swiss National Park's best valley for red deer, loudest in the autumn rut.",
+"st": "Switzerland",
+"near": 1.5
+},
+{
+"grp": "alpsw",
+"n": "Macun Lakes",
+"start": {
+"names": [
+"Zernez"
+]
+},
+"stops": [
+{
+"names": [
+"Lais da Macun",
+"Macun"
+],
+"ll": [
+46.727,
+10.13
+]
+},
+{
+"names": [
+"Lavin"
+],
+"ll": [
+46.77,
+10.11
+]
+}
+],
+"days": 1,
+"km": 21.0,
+"e": 2945,
+"dif": 4,
+"m": "Jul–Sep",
+"shape": "t",
+"c": "Switzerland",
+"r": "Graubünden",
+"g": "Alps & Dolomites",
+"t": 2,
+"w": "Macun",
+"d": "Twenty-odd lakes in a high rocky bowl, the most recent addition to the Swiss National Park.",
+"st": "Switzerland",
+"near": 1.5
+},
+{
+"grp": "alpsw",
+"n": "Greina Plain",
+"start": {
+"names": [
+"Vrin"
+]
+},
+"stops": [
+{
+"names": [
+"Camona da Terri",
+"Terrihütte"
+],
+"ll": [
+46.606,
+9.02
+]
+},
+{
+"names": [
+"Capanna Motterascio"
+],
+"ll": [
+46.595,
+8.98
+]
+},
+{
+"names": [
+"Campo Blenio"
+],
+"ll": [
+46.56,
+8.94
+]
+}
+],
+"days": 2,
+"km": 30.0,
+"e": 2355,
+"dif": 3,
+"m": "Jul–Sep",
+"shape": "t",
+"c": "Switzerland",
+"r": "Graubünden",
+"g": "Alps & Dolomites",
+"t": 1,
+"w": "Greina",
+"d": "A wide, tundra-like plateau saved from a dam in the 1980s, crossed between Graubünden and Ticino.",
+"st": "Switzerland",
+"near": 0.9
+},
+{
+"grp": "alpsw",
+"n": "Lai da Tuma, Source of the Rhine",
+"start": {
+"names": [
+"Oberalppass"
+]
+},
+"stops": [
+{
+"names": [
+"Lai da Tuma",
+"Tomasee"
+],
+"ll": [
+46.632,
+8.672
+]
+}
+],
+"days": 1,
+"km": 8.0,
+"e": 2345,
+"dif": 2,
+"m": "Jul–Oct",
+"shape": "o",
+"c": "Switzerland",
+"r": "Graubünden",
+"g": "Alps & Dolomites",
+"t": 1,
+"w": "Lake Toma",
+"d": "From the Oberalp Pass to the small lake counted as the source of the Rhine.",
+"st": "Switzerland",
+"near": 1.5
+},
+{
+"grp": "alpsw",
+"n": "Rhine Gorge",
+"start": {
+"names": [
+"Ilanz"
+]
+},
+"stops": [
+{
+"names": [
+"Valendas"
+],
+"ll": [
+46.79,
+9.28
+]
+},
+{
+"names": [
+"Versam-Safien",
+"Versam"
+],
+"ll": [
+46.813,
+9.335
+]
+}
+],
+"days": 1,
+"km": 13.0,
+"e": 0,
+"dif": 1,
+"m": "Apr–Oct",
+"shape": "t",
+"c": "Switzerland",
+"r": "Graubünden",
+"g": "Alps & Dolomites",
+"t": 1,
+"w": "Ruinaulta",
+"d": "White limestone cliffs, forest and gravel bars where the young Rhine cut through a giant landslide.",
+"st": "Switzerland",
+"near": 1.5
+},
+{
+"grp": "alpsw",
+"n": "Viamala Gorge",
+"start": {
+"names": [
+"Thusis"
+]
+},
+"stops": [
+{
+"names": [
+"Viamala-Schlucht",
+"Viamala"
+],
+"ll": [
+46.665,
+9.448
+]
+},
+{
+"names": [
+"Zillis"
+],
+"ll": [
+46.634,
+9.442
+]
+}
+],
+"days": 1,
+"km": 12.0,
+"e": 0,
+"dif": 2,
+"m": "Apr–Oct",
+"shape": "t",
+"c": "Switzerland",
+"r": "Graubünden",
+"g": "Alps & Dolomites",
+"t": 2,
+"w": "Viamala",
+"d": "An old and once feared trade route past a deep slot gorge to Zillis and its painted church ceiling.",
+"st": "Switzerland",
+"near": 1.5
+},
+{
+"grp": "alpsw",
+"n": "Via Spluga",
+"start": {
+"names": [
+"Thusis"
+]
+},
+"stops": [
+{
+"names": [
+"Zillis"
+],
+"ll": [
+46.634,
+9.442
+]
+},
+{
+"names": [
+"Andeer"
+],
+"ll": [
+46.603,
+9.426
+]
+},
+{
+"names": [
+"Splügen"
+],
+"ll": [
+46.553,
+9.323
+]
+},
+{
+"names": [
+"Splügenpass",
+"Passo dello Spluga"
+],
+"ll": [
+46.505,
+9.33
+]
+},
+{
+"names": [
+"Isola"
+],
+"ll": [
+46.443,
+9.337
+]
+},
+{
+"names": [
+"Chiavenna"
+],
+"ll": [
+46.32,
+9.398
+]
+}
+],
+"days": 4,
+"km": 65.0,
+"e": 2113,
+"dif": 3,
+"m": "Jun–Oct",
+"shape": "t",
+"c": "Switzerland",
+"r": "Graubünden",
+"g": "Alps & Dolomites",
+"t": 2,
+"w": "Splügen Pass",
+"d": "Four days on a historic mule road from Thusis over the Splügen Pass to Italian Chiavenna.",
+"st": "Switzerland",
+"near": 0.9,
+"rel": [
+"Via Spluga",
+"ViaSpluga"
+]
+},
+{
+"grp": "alpsw",
+"n": "Pass Lunghin",
+"start": {
+"names": [
+"Maloja"
+]
+},
+"stops": [
+{
+"names": [
+"Lägh dal Lunghin"
+],
+"ll": [
+46.417,
+9.675
+]
+},
+{
+"names": [
+"Pass Lunghin"
+],
+"ll": [
+46.42,
+9.663
+]
+}
+],
+"days": 1,
+"km": 11.0,
+"e": 2645,
+"dif": 3,
+"m": "Jul–Sep",
+"shape": "o",
+"c": "Switzerland",
+"r": "Graubünden",
+"g": "Alps & Dolomites",
+"t": 2,
+"w": "Lunghin Pass",
+"d": "Rain falling here can reach the North Sea, the Black Sea or the Adriatic: Europe's triple watershed.",
+"st": "Switzerland",
+"near": 1.5
+},
+{
+"grp": "alpsw",
+"n": "Jöri Lakes",
+"start": {
+"names": [
+"Wägerhus"
+]
+},
+"stops": [
+{
+"names": [
+"Jöriseen"
+],
+"ll": [
+46.775,
+9.975
+]
+}
+],
+"days": 1,
+"km": 11.0,
+"e": 2720,
+"dif": 3,
+"m": "Jul–Sep",
+"shape": "o",
+"c": "Switzerland",
+"r": "Graubünden",
+"g": "Alps & Dolomites",
+"t": 3,
+"w": "",
+"d": "A cluster of differently coloured glacial lakes hidden in the Silvretta near the Flüela Pass.",
+"st": "Switzerland",
+"near": 1.5
+},
+{
+"grp": "alpsw",
+"n": "Strada Alta Leventina",
+"start": {
+"names": [
+"Airolo"
+]
+},
+"stops": [
+{
+"names": [
+"Osco"
+],
+"ll": [
+46.49,
+8.76
+]
+},
+{
+"names": [
+"Anzonico"
+],
+"ll": [
+46.435,
+8.86
+]
+},
+{
+"names": [
+"Biasca"
+],
+"ll": [
+46.36,
+8.97
+]
+}
+],
+"days": 3,
+"km": 45.0,
+"e": 0,
+"dif": 2,
+"m": "Apr–Oct",
+"shape": "t",
+"c": "Switzerland",
+"r": "Ticino",
+"g": "Alps & Dolomites",
+"t": 2,
+"w": "Leventina District",
+"d": "High above the Gotthard railway through stone hamlets, chestnut woods and painted chapels.",
+"st": "Switzerland",
+"near": 0.9,
+"rel": [
+"Strada Alta"
+]
+},
+{
+"grp": "alpsw",
+"n": "Verzasca Valley",
+"start": {
+"names": [
+"Sonogno"
+]
+},
+"stops": [
+{
+"names": [
+"Brione"
+],
+"ll": [
+46.295,
+8.79
+]
+},
+{
+"names": [
+"Lavertezzo"
+],
+"ll": [
+46.259,
+8.837
+]
+}
+],
+"days": 1,
+"km": 14.0,
+"e": 918,
+"dif": 1,
+"m": "Apr–Oct",
+"shape": "t",
+"c": "Switzerland",
+"r": "Ticino",
+"g": "Alps & Dolomites",
+"t": 1,
+"w": "Verzasca",
+"d": "Along an emerald river through granite villages to the double-arched bridge at Lavertezzo.",
+"st": "Switzerland",
+"near": 1.5
+},
+{
+"grp": "alpsw",
+"n": "Monte Tamaro to Monte Lema",
+"start": {
+"names": [
+"Alpe Foppa"
+]
+},
+"stops": [
+{
+"names": [
+"Monte Tamaro"
+],
+"ll": [
+46.104,
+8.866
+]
+},
+{
+"names": [
+"Monte Lema"
+],
+"ll": [
+46.041,
+8.833
+]
+}
+],
+"days": 1,
+"km": 13.0,
+"e": 1962,
+"dif": 3,
+"m": "May–Oct",
+"shape": "t",
+"c": "Switzerland",
+"r": "Ticino",
+"g": "Alps & Dolomites",
+"t": 1,
+"w": "Monte Tamaro",
+"d": "A ridge between two lakes, Maggiore and Lugano, starting by Mario Botta's hilltop chapel.",
+"st": "Switzerland",
+"near": 1.5
+},
+{
+"grp": "alpsw",
+"n": "Ritom and Cadagno Lakes",
+"start": {
+"names": [
+"Piora"
+]
+},
+"stops": [
+{
+"names": [
+"Lago Ritom"
+],
+"ll": [
+46.537,
+8.69
+]
+},
+{
+"names": [
+"Lago di Cadagno",
+"Cadagno"
+],
+"ll": [
+46.55,
+8.712
+]
+},
+{
+"names": [
+"Lago di Tom"
+],
+"ll": [
+46.553,
+8.685
+]
+}
+],
+"days": 1,
+"km": 14.0,
+"e": 2020,
+"dif": 2,
+"m": "Jun–Oct",
+"shape": "l",
+"c": "Switzerland",
+"r": "Ticino",
+"g": "Alps & Dolomites",
+"t": 2,
+"w": "Lago Ritom",
+"d": "A steep old funicular, then a gentle round of high lakes, one famous for its pink layer of bacteria.",
+"st": "Switzerland",
+"near": 1.5
+},
+{
+"grp": "alpsw",
+"n": "San Salvatore to Morcote",
+"start": {
+"names": [
+"Monte San Salvatore",
+"San Salvatore"
+]
+},
+"stops": [
+{
+"names": [
+"Carona"
+],
+"ll": [
+45.957,
+8.937
+]
+},
+{
+"names": [
+"Morcote"
+],
+"ll": [
+45.923,
+8.916
+]
+}
+],
+"days": 1,
+"km": 11.0,
+"e": 912,
+"dif": 2,
+"m": "Mar–Nov",
+"shape": "t",
+"c": "Switzerland",
+"r": "Ticino",
+"g": "Alps & Dolomites",
+"t": 2,
+"w": "Monte San Salvatore",
+"d": "From Lugano's sugarloaf through old villages and woods to the church steps of lakeside Morcote.",
+"st": "Switzerland",
+"near": 1.5
+},
+{
+"grp": "alpsw",
+"n": "Monte Generoso",
+"start": {
+"names": [
+"Mendrisio"
+]
+},
+"stops": [
+{
+"names": [
+"Bellavista"
+],
+"ll": [
+45.905,
+9.01
+]
+},
+{
+"names": [
+"Monte Generoso"
+],
+"ll": [
+45.928,
+9.018
+]
+}
+],
+"days": 1,
+"km": 22.0,
+"e": 1701,
+"dif": 3,
+"m": "Apr–Nov",
+"shape": "o",
+"c": "Switzerland",
+"r": "Ticino",
+"g": "Alps & Dolomites",
+"t": 2,
+"w": "Monte Generoso",
+"d": "A limestone balcony between Lakes Lugano and Como, with a stone-petal restaurant on the edge.",
+"st": "Switzerland",
+"near": 1.5
+},
+{
+"grp": "alpsw",
+"n": "Säntis from Wasserauen",
+"start": {
+"names": [
+"Wasserauen"
+]
+},
+"stops": [
+{
+"names": [
+"Seealpsee"
+],
+"ll": [
+47.27,
+9.4
+]
+},
+{
+"names": [
+"Meglisalp"
+],
+"ll": [
+47.258,
+9.378
+]
+},
+{
+"names": [
+"Säntis"
+],
+"ll": [
+47.249,
+9.343
+]
+}
+],
+"days": 1,
+"km": 11.0,
+"e": 2502,
+"dif": 4,
+"m": "Jul–Oct",
+"shape": "t",
+"c": "Switzerland",
+"r": "Eastern Switzerland",
+"g": "Alps & Dolomites",
+"t": 1,
+"w": "Säntis",
+"d": "Past the Seealpsee and the alp hamlet of Meglisalp to the high point of the Alpstein.",
+"st": "Switzerland",
+"near": 1.5
+},
+{
+"grp": "alpsw",
+"n": "Aescher and Seealpsee",
+"start": {
+"names": [
+"Ebenalp",
+"Wasserauen"
+]
+},
+"stops": [
+{
+"names": [
+"Aescher",
+"Äscher"
+],
+"ll": [
+47.283,
+9.414
+]
+},
+{
+"names": [
+"Seealpsee"
+],
+"ll": [
+47.27,
+9.4
+]
+},
+{
+"names": [
+"Wasserauen"
+],
+"ll": [
+47.284,
+9.426
+]
+}
+],
+"days": 1,
+"km": 8.0,
+"e": 1640,
+"dif": 2,
+"m": "May–Oct",
+"shape": "t",
+"c": "Switzerland",
+"r": "Eastern Switzerland",
+"g": "Alps & Dolomites",
+"t": 1,
+"w": "Aescher",
+"d": "Cave chapel, guesthouse pinned to a cliff, then down to one of Switzerland's most painted lakes.",
+"st": "Switzerland",
+"near": 1.5
+},
+{
+"grp": "alpsw",
+"n": "Hoher Kasten to Fälensee",
+"start": {
+"names": [
+"Hoher Kasten"
+]
+},
+"stops": [
+{
+"names": [
+"Staubern"
+],
+"ll": [
+47.263,
+9.47
+]
+},
+{
+"names": [
+"Saxer Lücke"
+],
+"ll": [
+47.243,
+9.437
+]
+},
+{
+"names": [
+"Fälensee"
+],
+"ll": [
+47.252,
+9.418
+]
+},
+{
+"names": [
+"Brülisau"
+],
+"ll": [
+47.297,
+9.456
+]
+}
+],
+"days": 1,
+"km": 17.0,
+"e": 1860,
+"dif": 3,
+"m": "Jun–Oct",
+"shape": "t",
+"c": "Switzerland",
+"r": "Eastern Switzerland",
+"g": "Alps & Dolomites",
+"t": 1,
+"w": "Hoher Kasten",
+"d": "A geological ridge trail to the Saxer Lücke's tilted slabs, then a fjord-like lake.",
+"st": "Switzerland",
+"near": 1.5
+},
+{
+"grp": "alpsw",
+"n": "Five Lakes Walk, Pizol",
+"start": {
+"names": [
+"Pizolhütte"
+]
+},
+"stops": [
+{
+"names": [
+"Wildsee"
+],
+"ll": [
+46.955,
+9.395
+]
+},
+{
+"names": [
+"Schottensee"
+],
+"ll": [
+46.96,
+9.392
+]
+},
+{
+"names": [
+"Schwarzsee"
+],
+"ll": [
+46.968,
+9.392
+]
+},
+{
+"names": [
+"Baschalvasee"
+],
+"ll": [
+46.975,
+9.405
+]
+}
+],
+"days": 1,
+"km": 11.0,
+"e": 2505,
+"dif": 3,
+"m": "Jul–Sep",
+"shape": "l",
+"c": "Switzerland",
+"r": "Eastern Switzerland",
+"g": "Alps & Dolomites",
+"t": 1,
+"w": "Pizol",
+"d": "Five mountain lakes of five different colours on one circuit from the Pizol hut.",
+"st": "Switzerland",
+"near": 1.5
+},
+{
+"grp": "alpsw",
+"n": "Segnes Pass and Martinsloch",
+"start": {
+"names": [
+"Elm"
+]
+},
+"stops": [
+{
+"names": [
+"Segnespass"
+],
+"ll": [
+46.899,
+9.235
+]
+}
+],
+"days": 1,
+"km": 14.0,
+"e": 2627,
+"dif": 4,
+"m": "Jul–Sep",
+"shape": "o",
+"c": "Switzerland",
+"r": "Eastern Switzerland",
+"g": "Alps & Dolomites",
+"t": 2,
+"w": "Tschingelhörner",
+"d": "To the pass beside a natural window in the rock, in the heart of the Sardona World Heritage site.",
+"st": "Switzerland",
+"near": 1.5
+},
+{
+"grp": "alpsw",
+"n": "Murgsee",
+"start": {
+"names": [
+"Merlen",
+"Murg"
+]
+},
+"stops": [
+{
+"names": [
+"Murgsee"
+],
+"ll": [
+47.045,
+9.17
+]
+}
+],
+"days": 1,
+"km": 12.0,
+"e": 1820,
+"dif": 2,
+"m": "Jun–Oct",
+"shape": "o",
+"c": "Switzerland",
+"r": "Eastern Switzerland",
+"g": "Alps & Dolomites",
+"t": 3,
+"w": "Murgsee",
+"d": "Three lakes, stone pines and a fisherman's hut above the Walensee.",
+"st": "Switzerland",
+"near": 1.5
+},
+{
+"grp": "alpsw",
+"n": "Creux du Van",
+"start": {
+"names": [
+"Noiraigue"
+]
+},
+"stops": [
+{
+"names": [
+"Le Soliat"
+],
+"ll": [
+46.932,
+6.727
+]
+},
+{
+"names": [
+"Creux du Van"
+],
+"ll": [
+46.934,
+6.737
+]
+}
+],
+"days": 1,
+"km": 14.0,
+"e": 1463,
+"dif": 2,
+"m": "Apr–Nov",
+"shape": "l",
+"c": "Switzerland",
+"r": "Jura & Western Switzerland",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Creux du Van",
+"d": "A horseshoe cliff 160 m high in the Jura, usually with ibex and chamois along the rim.",
+"st": "Switzerland",
+"near": 1.5
+},
+{
+"grp": "alpsw",
+"n": "Areuse Gorge",
+"start": {
+"names": [
+"Noiraigue"
+]
+},
+"stops": [
+{
+"names": [
+"Champ-du-Moulin"
+],
+"ll": [
+46.96,
+6.775
+]
+},
+{
+"names": [
+"Boudry"
+],
+"ll": [
+46.95,
+6.838
+]
+}
+],
+"days": 1,
+"km": 11.0,
+"e": 0,
+"dif": 1,
+"m": "Apr–Nov",
+"shape": "t",
+"c": "Switzerland",
+"r": "Jura & Western Switzerland",
+"g": "Rest of Europe",
+"t": 2,
+"w": "Areuse",
+"d": "Footbridges and mossy stone arches through the gorge that drains the Val-de-Travers.",
+"st": "Switzerland",
+"near": 1.5
+},
+{
+"grp": "alpsw",
+"n": "Chasseral via the Combe Grède",
+"start": {
+"names": [
+"Villeret"
+]
+},
+"stops": [
+{
+"names": [
+"Chasseral"
+],
+"ll": [
+47.132,
+7.059
+]
+}
+],
+"days": 1,
+"km": 15.0,
+"e": 1607,
+"dif": 3,
+"m": "May–Oct",
+"shape": "o",
+"c": "Switzerland",
+"r": "Jura & Western Switzerland",
+"g": "Rest of Europe",
+"t": 2,
+"w": "Chasseral",
+"d": "Ladders and forest in a wild ravine, then open Jura pasture to a long view of the Alps.",
+"st": "Switzerland",
+"near": 1.5
+},
+{
+"grp": "alpsw",
+"n": "La Dôle",
+"start": {
+"names": [
+"Saint-Cergue"
+]
+},
+"stops": [
+{
+"names": [
+"La Dôle"
+],
+"ll": [
+46.425,
+6.099
+]
+}
+],
+"days": 1,
+"km": 15.0,
+"e": 1677,
+"dif": 2,
+"m": "May–Oct",
+"shape": "o",
+"c": "Switzerland",
+"r": "Jura & Western Switzerland",
+"g": "Rest of Europe",
+"t": 3,
+"w": "La Dôle",
+"d": "A bare Jura summit with Lake Geneva and Mont Blanc spread across the whole horizon.",
+"st": "Switzerland",
+"near": 1.5
+},
+{
+"grp": "alpsw",
+"n": "Rochers de Naye",
+"start": {
+"names": [
+"Caux",
+"Montreux"
+]
+},
+"stops": [
+{
+"names": [
+"Rochers de Naye"
+],
+"ll": [
+46.432,
+6.976
+]
+}
+],
+"days": 1,
+"km": 14.0,
+"e": 2042,
+"dif": 3,
+"m": "Jun–Oct",
+"shape": "o",
+"c": "Switzerland",
+"r": "Jura & Western Switzerland",
+"g": "Rest of Europe",
+"t": 2,
+"w": "Rochers de Naye",
+"d": "From above Montreux to a cliff edge with an alpine garden and all of Lake Geneva below.",
+"st": "Switzerland",
+"near": 1.5
+},
+{
+"grp": "alpsw",
+"n": "Moléson",
+"start": {
+"names": [
+"Moléson-sur-Gruyères",
+"Moléson-Village"
+]
+},
+"stops": [
+{
+"names": [
+"Le Moléson"
+],
+"ll": [
+46.549,
+7.017
+]
+}
+],
+"days": 1,
+"km": 10.0,
+"e": 2002,
+"dif": 3,
+"m": "May–Oct",
+"shape": "o",
+"c": "Switzerland",
+"r": "Jura & Western Switzerland",
+"g": "Rest of Europe",
+"t": 2,
+"w": "Moléson",
+"d": "The Gruyère region's landmark summit, climbed from cheese-making pastures.",
+"st": "Switzerland",
+"near": 1.5
+},
+{
+"grp": "alpsw",
+"n": "Lavaux Vineyard Terraces",
+"start": {
+"names": [
+"Saint-Saphorin"
+]
+},
+"stops": [
+{
+"names": [
+"Epesses"
+],
+"ll": [
+46.492,
+6.75
+]
+},
+{
+"names": [
+"Cully"
+],
+"ll": [
+46.489,
+6.728
+]
+},
+{
+"names": [
+"Lutry"
+],
+"ll": [
+46.503,
+6.687
+]
+}
+],
+"days": 1,
+"km": 12.0,
+"e": 0,
+"dif": 1,
+"m": "Apr–Nov",
+"shape": "t",
+"c": "Switzerland",
+"r": "Jura & Western Switzerland",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Lavaux",
+"d": "Between stone-walled vines that monks first terraced, with Lake Geneva always below.",
+"st": "Switzerland",
+"near": 1.5
+},
+{
+"grp": "alpsw",
+"n": "Grand Balcon Nord",
+"start": {
+"names": [
+"Plan de l'Aiguille"
+]
+},
+"stops": [
+{
+"names": [
+"Montenvers"
+],
+"ll": [
+45.932,
+6.917
+]
+}
+],
+"days": 1,
+"km": 7.0,
+"e": 2310,
+"dif": 2,
+"m": "Jun–Oct",
+"shape": "t",
+"c": "France",
+"r": "Mont Blanc & Savoie",
+"g": "Alps & Dolomites",
+"t": 1,
+"w": "Chamonix",
+"d": "A high path below the Chamonix needles from the cable car mid-station to the Mer de Glace.",
+"st": "France",
+"near": 1.5
+},
+{
+"grp": "alpsw",
+"n": "Grand Balcon Sud",
+"start": {
+"names": [
+"Planpraz"
+]
+},
+"stops": [
+{
+"names": [
+"La Flégère"
+],
+"ll": [
+45.96,
+6.887
+]
+}
+],
+"days": 1,
+"km": 6.0,
+"e": 2000,
+"dif": 1,
+"m": "Jun–Oct",
+"shape": "t",
+"c": "France",
+"r": "Mont Blanc & Savoie",
+"g": "Alps & Dolomites",
+"t": 2,
+"w": "Aiguilles Rouges",
+"d": "The sunny side of Chamonix, level and easy, with the whole Mont Blanc massif across the valley.",
+"st": "France",
+"near": 1.5
+},
+{
+"grp": "alpsw",
+"n": "La Jonction",
+"start": {
+"names": [
+"Les Bossons"
+]
+},
+"stops": [
+{
+"names": [
+"La Jonction"
+],
+"ll": [
+45.878,
+6.856
+]
+}
+],
+"days": 1,
+"km": 15.0,
+"e": 2589,
+"dif": 4,
+"m": "Jul–Sep",
+"shape": "o",
+"c": "France",
+"r": "Mont Blanc & Savoie",
+"g": "Alps & Dolomites",
+"t": 1,
+"w": "",
+"d": "Where the Bossons and Taconnaz glaciers part, on the line of the first ascent of Mont Blanc.",
+"st": "France",
+"near": 1.5
+},
+{
+"grp": "alpsw",
+"n": "Le Brévent",
+"start": {
+"names": [
+"Chamonix",
+"Chamonix-Mont-Blanc"
+]
+},
+"stops": [
+{
+"names": [
+"Plan Praz",
+"Planpraz"
+],
+"ll": [
+45.936,
+6.853
+]
+},
+{
+"names": [
+"Le Brévent"
+],
+"ll": [
+45.934,
+6.838
+]
+}
+],
+"days": 1,
+"km": 18.0,
+"e": 2525,
+"dif": 3,
+"m": "Jun–Oct",
+"shape": "o",
+"c": "France",
+"r": "Mont Blanc & Savoie",
+"g": "Alps & Dolomites",
+"t": 2,
+"w": "Le Brévent",
+"d": "A big climb from Chamonix to the classic grandstand opposite Mont Blanc.",
+"st": "France",
+"near": 1.5
+},
+{
+"grp": "alpsw",
+"n": "Albert 1er Hut",
+"start": {
+"names": [
+"Le Tour"
+]
+},
+"stops": [
+{
+"names": [
+"Refuge Albert 1er"
+],
+"ll": [
+45.997,
+6.988
+]
+}
+],
+"days": 1,
+"km": 11.0,
+"e": 2702,
+"dif": 3,
+"m": "Jul–Sep",
+"shape": "o",
+"c": "France",
+"r": "Mont Blanc & Savoie",
+"g": "Alps & Dolomites",
+"t": 2,
+"w": "",
+"d": "Along a moraine beside the crevasses of the Tour Glacier to a busy climbers' hut.",
+"st": "France",
+"near": 1.5
+},
+{
+"grp": "alpsw",
+"n": "Lac d'Anterne",
+"start": {
+"names": [
+"Plaine-Joux",
+"Plaine Joux"
+]
+},
+"stops": [
+{
+"names": [
+"Col d'Anterne"
+],
+"ll": [
+45.985,
+6.797
+]
+},
+{
+"names": [
+"Lac d'Anterne"
+],
+"ll": [
+45.995,
+6.79
+]
+}
+],
+"days": 1,
+"km": 20.0,
+"e": 2257,
+"dif": 3,
+"m": "Jun–Sep",
+"shape": "o",
+"c": "France",
+"r": "Mont Blanc & Savoie",
+"g": "Alps & Dolomites",
+"t": 2,
+"w": "",
+"d": "Under the limestone wall of the Fiz to a pass, then a lake in empty meadows.",
+"st": "France",
+"near": 1.5
+},
+{
+"grp": "alpsw",
+"n": "Bout du Monde, Fer-à-Cheval",
+"start": {
+"names": [
+"Plan du Lac",
+"Sixt-Fer-à-Cheval"
+]
+},
+"stops": [
+{
+"names": [
+"Le Bout du Monde",
+"Bout du Monde"
+],
+"ll": [
+46.085,
+6.855
+]
+}
+],
+"days": 1,
+"km": 9.0,
+"e": 0,
+"dif": 1,
+"m": "May–Oct",
+"shape": "o",
+"c": "France",
+"r": "Mont Blanc & Savoie",
+"g": "Alps & Dolomites",
+"t": 2,
+"w": "Cirque du Fer-à-Cheval",
+"d": "A level walk into a horseshoe of cliffs where dozens of waterfalls run in early summer.",
+"st": "France",
+"near": 1.5
+},
+{
+"grp": "alpsw",
+"n": "La Tournette",
+"start": {
+"names": [
+"Montmin"
+]
+},
+"stops": [
+{
+"names": [
+"La Tournette"
+],
+"ll": [
+45.83,
+6.29
+]
+}
+],
+"days": 1,
+"km": 12.0,
+"e": 2351,
+"dif": 4,
+"m": "Jun–Oct",
+"shape": "o",
+"c": "France",
+"r": "Mont Blanc & Savoie",
+"g": "Alps & Dolomites",
+"t": 1,
+"w": "La Tournette",
+"d": "The highest summit around Lake Annecy, with a short ladder up its final rock armchair.",
+"st": "France",
+"near": 1.5
+},
+{
+"grp": "alpsw",
+"n": "Mont Veyrier",
+"start": {
+"names": [
+"Veyrier-du-Lac",
+"Annecy-le-Vieux"
+]
+},
+"stops": [
+{
+"names": [
+"Mont Veyrier"
+],
+"ll": [
+45.885,
+6.178
+]
+}
+],
+"days": 1,
+"km": 9.0,
+"e": 1291,
+"dif": 2,
+"m": "Apr–Nov",
+"shape": "o",
+"c": "France",
+"r": "Mont Blanc & Savoie",
+"g": "Alps & Dolomites",
+"t": 2,
+"w": "Mont Veyrier",
+"d": "Forest paths to the closest balcony above Annecy and its lake.",
+"st": "France",
+"near": 1.5
+},
+{
+"grp": "alpsw",
+"n": "Parmelan",
+"start": {
+"names": [
+"Dingy-Saint-Clair",
+"Anglettaz"
+]
+},
+"stops": [
+{
+"names": [
+"Parmelan",
+"Tête du Parmelan",
+"Refuge Camille Dunant"
+],
+"ll": [
+45.935,
+6.235
+]
+}
+],
+"days": 1,
+"km": 12.0,
+"e": 1832,
+"dif": 3,
+"m": "May–Oct",
+"shape": "o",
+"c": "France",
+"r": "Mont Blanc & Savoie",
+"g": "Alps & Dolomites",
+"t": 2,
+"w": "Parmelan",
+"d": "A cliff-edged plateau of grooved limestone pavement near Annecy.",
+"st": "France",
+"near": 1.5
+},
+{
+"grp": "alpsw",
+"n": "Dent de Crolles",
+"start": {
+"names": [
+"Col du Coq"
+]
+},
+"stops": [
+{
+"names": [
+"Dent de Crolles"
+],
+"ll": [
+45.308,
+5.855
+]
+}
+],
+"days": 1,
+"km": 8.0,
+"e": 2062,
+"dif": 3,
+"m": "May–Oct",
+"shape": "o",
+"c": "France",
+"r": "Mont Blanc & Savoie",
+"g": "Alps & Dolomites",
+"t": 1,
+"w": "Dent de Crolles",
+"d": "The prow of the Chartreuse above Grenoble, standing on one of France's great cave systems.",
+"st": "France",
+"near": 1.5
+},
+{
+"grp": "alpsw",
+"n": "Chamechaude",
+"start": {
+"names": [
+"Col de Porte"
+]
+},
+"stops": [
+{
+"names": [
+"Chamechaude"
+],
+"ll": [
+45.288,
+5.788
+]
+}
+],
+"days": 1,
+"km": 7.0,
+"e": 2082,
+"dif": 3,
+"m": "May–Oct",
+"shape": "o",
+"c": "France",
+"r": "Mont Blanc & Savoie",
+"g": "Alps & Dolomites",
+"t": 2,
+"w": "Chamechaude",
+"d": "The Chartreuse's highest summit, with a final short cable-assisted scramble.",
+"st": "France",
+"near": 1.5
+},
+{
+"grp": "alpsw",
+"n": "Grand Som",
+"start": {
+"names": [
+"La Correrie"
+]
+},
+"stops": [
+{
+"names": [
+"Grand Som"
+],
+"ll": [
+45.367,
+5.807
+]
+}
+],
+"days": 1,
+"km": 13.0,
+"e": 2026,
+"dif": 3,
+"m": "May–Oct",
+"shape": "o",
+"c": "France",
+"r": "Mont Blanc & Savoie",
+"g": "Alps & Dolomites",
+"t": 2,
+"w": "Grand Som",
+"d": "Above the silent monastery of the Grande Chartreuse to a cross looking straight down on its roofs.",
+"st": "France",
+"near": 1.5
+},
+{
+"grp": "alpsw",
+"n": "Mont Granier",
+"start": {
+"names": [
+"Entremont-le-Vieux"
+]
+},
+"stops": [
+{
+"names": [
+"Mont Granier"
+],
+"ll": [
+45.465,
+5.93
+]
+}
+],
+"days": 1,
+"km": 11.0,
+"e": 1933,
+"dif": 3,
+"m": "Jun–Oct",
+"shape": "o",
+"c": "France",
+"r": "Mont Blanc & Savoie",
+"g": "Alps & Dolomites",
+"t": 2,
+"w": "Mont Granier",
+"d": "A flat summit above a huge cliff that collapsed in 1248 and buried villages below.",
+"st": "France",
+"near": 1.5
+},
+{
+"grp": "alpsw",
+"n": "Dent du Chat",
+"start": {
+"names": [
+"Col du Chat"
+]
+},
+"stops": [
+{
+"names": [
+"Dent du Chat"
+],
+"ll": [
+45.667,
+5.823
+]
+}
+],
+"days": 1,
+"km": 9.0,
+"e": 1390,
+"dif": 3,
+"m": "Apr–Nov",
+"shape": "o",
+"c": "France",
+"r": "Mont Blanc & Savoie",
+"g": "Alps & Dolomites",
+"t": 2,
+"w": "Mont du Chat",
+"d": "A tooth of rock over the Lac du Bourget, the largest natural lake lying wholly in France.",
+"st": "France",
+"near": 1.5
+},
+{
+"grp": "alpsw",
+"n": "Croix du Nivolet",
+"start": {
+"names": [
+"Les Déserts",
+"Lovettaz"
+]
+},
+"stops": [
+{
+"names": [
+"Croix du Nivolet"
+],
+"ll": [
+45.615,
+5.968
+]
+}
+],
+"days": 1,
+"km": 9.0,
+"e": 1547,
+"dif": 2,
+"m": "Apr–Nov",
+"shape": "o",
+"c": "France",
+"r": "Mont Blanc & Savoie",
+"g": "Alps & Dolomites",
+"t": 2,
+"w": "Croix du Nivolet",
+"d": "A giant cross on the Bauges cliff edge that lights up over Chambéry at night.",
+"st": "France",
+"near": 1.5
+},
+{
+"grp": "alpsw",
+"n": "Lac des Vaches and Col de la Vanoise",
+"start": {
+"names": [
+"Les Fontanettes",
+"Pralognan-la-Vanoise"
+]
+},
+"stops": [
+{
+"names": [
+"Lac des Vaches"
+],
+"ll": [
+45.39,
+6.77
+]
+},
+{
+"names": [
+"Refuge du Col de la Vanoise"
+],
+"ll": [
+45.392,
+6.795
+]
+}
+],
+"days": 1,
+"km": 14.0,
+"e": 2517,
+"dif": 2,
+"m": "Jun–Sep",
+"shape": "o",
+"c": "France",
+"r": "Mont Blanc & Savoie",
+"g": "Alps & Dolomites",
+"t": 1,
+"w": "Col de la Vanoise",
+"d": "Over a line of stepping stones across a shallow lake, below the ice of the Grande Casse.",
+"st": "France",
+"near": 1.5
+},
+{
+"grp": "alpsw",
+"n": "Merlet Lakes",
+"start": {
+"names": [
+"Courchevel"
+]
+},
+"stops": [
+{
+"names": [
+"Lacs Merlet",
+"Lac Merlet Supérieur"
+],
+"ll": [
+45.378,
+6.685
+]
+}
+],
+"days": 1,
+"km": 9.0,
+"e": 2450,
+"dif": 2,
+"m": "Jun–Sep",
+"shape": "o",
+"c": "France",
+"r": "Mont Blanc & Savoie",
+"g": "Alps & Dolomites",
+"t": 2,
+"w": "",
+"d": "Two still lakes in a nature reserve a short walk from Courchevel's lifts.",
+"st": "France",
+"near": 1.5
+},
+{
+"grp": "alpsw",
+"n": "Évettes Glacier Basin",
+"start": {
+"names": [
+"L'Écot",
+"Bonneval-sur-Arc"
+]
+},
+"stops": [
+{
+"names": [
+"Refuge des Évettes"
+],
+"ll": [
+45.363,
+7.09
+]
+}
+],
+"days": 1,
+"km": 9.0,
+"e": 2590,
+"dif": 2,
+"m": "Jun–Sep",
+"shape": "o",
+"c": "France",
+"r": "Mont Blanc & Savoie",
+"g": "Alps & Dolomites",
+"t": 2,
+"w": "Bonneval-sur-Arc",
+"d": "From a hamlet of stone roofs to an open glacial basin with waterfalls and an old bridge.",
+"st": "France",
+"near": 1.5
+},
+{
+"grp": "alpsw",
+"n": "Dent Parrachée Hut",
+"start": {
+"names": [
+"Plan d'Amont",
+"Aussois"
+]
+},
+"stops": [
+{
+"names": [
+"Refuge de la Dent Parrachée"
+],
+"ll": [
+45.262,
+6.755
+]
+}
+],
+"days": 1,
+"km": 9.0,
+"e": 2511,
+"dif": 2,
+"m": "Jun–Sep",
+"shape": "o",
+"c": "France",
+"r": "Mont Blanc & Savoie",
+"g": "Alps & Dolomites",
+"t": 3,
+"w": "Dent Parrachée",
+"d": "Above the Aussois dams to a wooden hut at the foot of the southern Vanoise.",
+"st": "France",
+"near": 1.5
+},
+{
+"grp": "alpsw",
+"n": "Crêt de la Neige",
+"start": {
+"names": [
+"Lélex"
+]
+},
+"stops": [
+{
+"names": [
+"Crêt de la Neige"
+],
+"ll": [
+46.27,
+5.94
+]
+}
+],
+"days": 1,
+"km": 14.0,
+"e": 1720,
+"dif": 3,
+"m": "May–Oct",
+"shape": "o",
+"c": "France",
+"r": "Jura & Western Switzerland",
+"g": "Rest of Europe",
+"t": 2,
+"w": "Crêt de la Neige",
+"d": "The highest point of the whole Jura, among twisted pines, with Mont Blanc over Lake Geneva.",
+"st": "France",
+"near": 1.5
+},
+{
+"grp": "alpsw",
+"n": "Hérisson Waterfalls",
+"start": {
+"names": [
+"Ilay",
+"Le Frasnois"
+]
+},
+"stops": [
+{
+"names": [
+"Cascades du Hérisson",
+"L'Éventail",
+"Cascade de l'Éventail",
+"Le Grand Saut"
+],
+"ll": [
+46.615,
+5.855
+]
+}
+],
+"days": 1,
+"km": 7.0,
+"e": 0,
+"dif": 1,
+"m": "Apr–Nov",
+"shape": "o",
+"c": "France",
+"r": "Jura & Western Switzerland",
+"g": "Rest of Europe",
+"t": 2,
+"w": "Cascades du Hérisson",
+"d": "Seven main waterfalls in a wooded valley, each reached by steps from the last.",
+"st": "France",
+"near": 1.5
+},
+{
+"grp": "alpsw",
+"n": "Emparis Plateau",
+"start": {
+"names": [
+"Le Chazelet"
+]
+},
+"stops": [
+{
+"names": [
+"Lac Lérié"
+],
+"ll": [
+45.05,
+6.235
+]
+},
+{
+"names": [
+"Lac Noir"
+],
+"ll": [
+45.055,
+6.22
+]
+}
+],
+"days": 1,
+"km": 15.0,
+"e": 2450,
+"dif": 2,
+"m": "Jun–Sep",
+"shape": "o",
+"c": "France",
+"r": "Écrins & Dauphiné",
+"g": "Alps & Dolomites",
+"t": 1,
+"w": "La Grave",
+"d": "Open pasture and small lakes facing the hanging glaciers of La Meije.",
+"st": "France",
+"near": 1.5
+},
+{
+"grp": "alpsw",
+"n": "Lac de la Muzelle",
+"start": {
+"names": [
+"Bourg-d'Arud",
+"Vénosc"
+]
+},
+"stops": [
+{
+"names": [
+"Lac de la Muzelle"
+],
+"ll": [
+44.95,
+6.095
+]
+}
+],
+"days": 1,
+"km": 14.0,
+"e": 2105,
+"dif": 3,
+"m": "Jun–Sep",
+"shape": "o",
+"c": "France",
+"r": "Écrins & Dauphiné",
+"g": "Alps & Dolomites",
+"t": 2,
+"w": "",
+"d": "A steep path to a green lake under the Roche de la Muzelle, with a hut on the shore.",
+"st": "France",
+"near": 1.5
+},
+{
+"grp": "alpsw",
+"n": "Lac du Lauvitel",
+"start": {
+"names": [
+"La Danchère"
+]
+},
+"stops": [
+{
+"names": [
+"Lac du Lauvitel"
+],
+"ll": [
+44.967,
+6.065
+]
+}
+],
+"days": 1,
+"km": 7.0,
+"e": 1530,
+"dif": 2,
+"m": "May–Oct",
+"shape": "o",
+"c": "France",
+"r": "Écrins & Dauphiné",
+"g": "Alps & Dolomites",
+"t": 2,
+"w": "Lac Lauvitel",
+"d": "The largest lake in the Écrins, held in by an ancient rockfall and changing level with the seasons.",
+"st": "France",
+"near": 1.5
+},
+{
+"grp": "alpsw",
+"n": "Glacier Blanc",
+"start": {
+"names": [
+"Pré de Madame Carle"
+]
+},
+"stops": [
+{
+"names": [
+"Refuge du Glacier Blanc"
+],
+"ll": [
+44.937,
+6.408
+]
+}
+],
+"days": 1,
+"km": 10.0,
+"e": 2542,
+"dif": 3,
+"m": "Jun–Sep",
+"shape": "o",
+"c": "France",
+"r": "Écrins & Dauphiné",
+"g": "Alps & Dolomites",
+"t": 1,
+"w": "Glacier Blanc",
+"d": "To a hut beside the snout of the biggest glacier in the Écrins.",
+"st": "France",
+"near": 1.5
+},
+{
+"grp": "alpsw",
+"n": "Lac de l'Eychauda",
+"start": {
+"names": [
+"Chambran"
+]
+},
+"stops": [
+{
+"names": [
+"Lac de l'Eychauda"
+],
+"ll": [
+44.917,
+6.455
+]
+}
+],
+"days": 1,
+"km": 9.0,
+"e": 2514,
+"dif": 2,
+"m": "Jul–Sep",
+"shape": "o",
+"c": "France",
+"r": "Écrins & Dauphiné",
+"g": "Alps & Dolomites",
+"t": 2,
+"w": "",
+"d": "A pale, silty lake near Vallouise where ice often floats well into summer.",
+"st": "France",
+"near": 1.5
+},
+{
+"grp": "alpsw",
+"n": "La Pilatte Valley",
+"start": {
+"names": [
+"La Bérarde"
+]
+},
+"stops": [
+{
+"names": [
+"Refuge du Carrelet"
+],
+"ll": [
+44.905,
+6.3
+]
+},
+{
+"names": [
+"Refuge de la Pilatte"
+],
+"ll": [
+44.872,
+6.33
+]
+}
+],
+"days": 1,
+"km": 18.0,
+"e": 2577,
+"dif": 3,
+"m": "Jun–Sep",
+"shape": "o",
+"c": "France",
+"r": "Écrins & Dauphiné",
+"g": "Alps & Dolomites",
+"t": 2,
+"w": "La Bérarde",
+"d": "Up the wild head of the Vénéon among the big faces of the Écrins. Check access: floods hit La Bérarde in 2024.",
+"st": "France",
+"near": 1.5
+},
+{
+"grp": "alpsw",
+"n": "Lac Laramon and Lac du Serpent",
+"start": {
+"names": [
+"Fontcouverte"
+]
+},
+"stops": [
+{
+"names": [
+"Lac Laramon"
+],
+"ll": [
+45.045,
+6.615
+]
+},
+{
+"names": [
+"Lac du Serpent"
+],
+"ll": [
+45.04,
+6.608
+]
+}
+],
+"days": 1,
+"km": 11.0,
+"e": 2448,
+"dif": 2,
+"m": "Jun–Oct",
+"shape": "o",
+"c": "France",
+"r": "Écrins & Dauphiné",
+"g": "Alps & Dolomites",
+"t": 1,
+"w": "Névache",
+"d": "Larch woods and two mirror lakes above the Clarée, with the Cerces peaks behind.",
+"st": "France",
+"near": 1.5
+},
+{
+"grp": "alpsw",
+"n": "Mont Thabor",
+"start": {
+"names": [
+"Névache",
+"Laval"
+]
+},
+"stops": [
+{
+"names": [
+"Mont Thabor"
+],
+"ll": [
+45.113,
+6.563
+]
+}
+],
+"days": 2,
+"km": 28.0,
+"e": 3178,
+"dif": 3,
+"m": "Jul–Sep",
+"shape": "o",
+"c": "France",
+"r": "Écrins & Dauphiné",
+"g": "Alps & Dolomites",
+"t": 2,
+"w": "Mont Thabor (France)",
+"d": "A chapel and a summit above 3,000 m that walkers can reach, on the edge of France and Italy.",
+"st": "France",
+"near": 1.5
+},
+{
+"grp": "alpsw",
+"n": "Egorgéou and Foréant Lakes",
+"start": {
+"names": [
+"L'Échalp"
+]
+},
+"stops": [
+{
+"names": [
+"Lac Egorgéou"
+],
+"ll": [
+44.712,
+6.99
+]
+},
+{
+"names": [
+"Lac Foréant"
+],
+"ll": [
+44.7,
+6.985
+]
+}
+],
+"days": 1,
+"km": 13.0,
+"e": 2618,
+"dif": 2,
+"m": "Jun–Sep",
+"shape": "o",
+"c": "France",
+"r": "Écrins & Dauphiné",
+"g": "Alps & Dolomites",
+"t": 2,
+"w": "Queyras",
+"d": "Two lakes in the Queyras on the way to a pass that frames Monte Viso.",
+"st": "France",
+"near": 1.5
+},
+{
+"grp": "alpsw",
+"n": "Tour of the Queyras",
+"start": {
+"names": [
+"Saint-Véran"
+]
+},
+"stops": [
+{
+"names": [
+"Refuge Agnel"
+],
+"ll": [
+44.685,
+6.98
+]
+},
+{
+"names": [
+"L'Échalp"
+],
+"ll": [
+44.752,
+6.995
+]
+},
+{
+"names": [
+"Abriès"
+],
+"ll": [
+44.79,
+6.93
+]
+},
+{
+"names": [
+"Souliers"
+],
+"ll": [
+44.79,
+6.8
+]
+},
+{
+"names": [
+"Ceillac"
+],
+"ll": [
+44.667,
+6.78
+]
+}
+],
+"days": 7,
+"km": 110.0,
+"e": 2800,
+"dif": 3,
+"m": "Jun–Sep",
+"shape": "l",
+"c": "France",
+"r": "Écrins & Dauphiné",
+"g": "Alps & Dolomites",
+"t": 1,
+"w": "Queyras",
+"d": "A week from village to village in the sunniest corner of the French Alps.",
+"st": "France",
+"near": 0.9,
+"rel": [
+"GR 58",
+"Tour du Queyras"
+]
+},
+{
+"grp": "alpsw",
+"n": "Pain de Sucre",
+"start": {
+"names": [
+"Col Agnel"
+]
+},
+"stops": [
+{
+"names": [
+"Pain de Sucre"
+],
+"ll": [
+44.69,
+6.99
+]
+}
+],
+"days": 1,
+"km": 5.0,
+"e": 3208,
+"dif": 4,
+"m": "Jul–Sep",
+"shape": "o",
+"c": "France",
+"r": "Écrins & Dauphiné",
+"g": "Alps & Dolomites",
+"t": 2,
+"w": "Pain de Sucre",
+"d": "A short, steep summit scramble above the Agnel road with Monte Viso filling the view.",
+"st": "France",
+"near": 1.5
+},
+{
+"grp": "alpsw",
+"n": "Lac Miroir and Lac Sainte-Anne",
+"start": {
+"names": [
+"Chaurionde",
+"Ceillac"
+]
+},
+"stops": [
+{
+"names": [
+"Lac Miroir"
+],
+"ll": [
+44.64,
+6.8
+]
+},
+{
+"names": [
+"Lac Sainte-Anne"
+],
+"ll": [
+44.632,
+6.815
+]
+}
+],
+"days": 1,
+"km": 11.0,
+"e": 2415,
+"dif": 2,
+"m": "Jun–Oct",
+"shape": "o",
+"c": "France",
+"r": "Écrins & Dauphiné",
+"g": "Alps & Dolomites",
+"t": 1,
+"w": "Ceillac",
+"d": "Larches, a lake that lives up to its name, then a blue-green one under the Font Sancte.",
+"st": "France",
+"near": 1.5
+},
+{
+"grp": "alpsw",
+"n": "Grand Veymont",
+"start": {
+"names": [
+"Gresse-en-Vercors"
+]
+},
+"stops": [
+{
+"names": [
+"Grand Veymont"
+],
+"ll": [
+44.87,
+5.526
+]
+}
+],
+"days": 1,
+"km": 15.0,
+"e": 2341,
+"dif": 3,
+"m": "Jun–Oct",
+"shape": "o",
+"c": "France",
+"r": "Écrins & Dauphiné",
+"g": "Alps & Dolomites",
+"t": 1,
+"w": "Grand Veymont",
+"d": "The roof of the Vercors, a long rock crest between empty plateau and the Trièves valley.",
+"st": "France",
+"near": 1.5
+},
+{
+"grp": "alpsw",
+"n": "Vercors High Plateau",
+"start": {
+"names": [
+"Corrençon-en-Vercors"
+]
+},
+"stops": [
+{
+"names": [
+"Cabane de la Jasse du Play",
+"Jasse du Play"
+],
+"ll": [
+44.89,
+5.5
+]
+},
+{
+"names": [
+"Cabane de Pré Peyret",
+"Pré Peyret"
+],
+"ll": [
+44.8,
+5.49
+]
+},
+{
+"names": [
+"Châtillon-en-Diois"
+],
+"ll": [
+44.693,
+5.488
+]
+}
+],
+"days": 4,
+"km": 58.0,
+"e": 0,
+"dif": 3,
+"m": "Jun–Oct",
+"shape": "t",
+"c": "France",
+"r": "Écrins & Dauphiné",
+"g": "Alps & Dolomites",
+"t": 1,
+"w": "Vercors Massif",
+"d": "Days without a road or village across France's largest nature reserve on land; carry water.",
+"st": "France",
+"near": 0.9
+},
+{
+"grp": "alpsw",
+"n": "Moucherotte",
+"start": {
+"names": [
+"Saint-Nizier-du-Moucherotte"
+]
+},
+"stops": [
+{
+"names": [
+"Moucherotte"
+],
+"ll": [
+45.148,
+5.64
+]
+}
+],
+"days": 1,
+"km": 13.0,
+"e": 1901,
+"dif": 2,
+"m": "May–Oct",
+"shape": "o",
+"c": "France",
+"r": "Écrins & Dauphiné",
+"g": "Alps & Dolomites",
+"t": 2,
+"w": "Le Moucherotte",
+"d": "Past the abandoned ski jump of the 1968 Olympics to a bare summit over Grenoble.",
+"st": "France",
+"near": 1.5
+},
+{
+"grp": "alpsw",
+"n": "Trois Becs",
+"start": {
+"names": [
+"Col de la Chaudière"
+]
+},
+"stops": [
+{
+"names": [
+"Le Veyou"
+],
+"ll": [
+44.642,
+5.18
+]
+},
+{
+"names": [
+"Roche Courbe"
+],
+"ll": [
+44.63,
+5.17
+]
+}
+],
+"days": 1,
+"km": 8.0,
+"e": 1589,
+"dif": 3,
+"m": "Apr–Nov",
+"shape": "o",
+"c": "France",
+"r": "Écrins & Dauphiné",
+"g": "Alps & Dolomites",
+"t": 2,
+"w": "Forêt de Saoû",
+"d": "Three limestone horns at the tip of the Saoû forest, a hidden valley ringed by cliffs.",
+"st": "France",
+"near": 1.5
+},
+{
+"grp": "alpsw",
+"n": "Lac Achard",
+"start": {
+"names": [
+"Chamrousse"
+]
+},
+"stops": [
+{
+"names": [
+"Lac Achard"
+],
+"ll": [
+45.1,
+5.895
+]
+}
+],
+"days": 1,
+"km": 7.0,
+"e": 1920,
+"dif": 1,
+"m": "May–Oct",
+"shape": "o",
+"c": "France",
+"r": "Écrins & Dauphiné",
+"g": "Alps & Dolomites",
+"t": 3,
+"w": "Chamrousse",
+"d": "An easy forest walk to a dark tarn among old mountain pines.",
+"st": "France",
+"near": 1.5
+},
+{
+"grp": "alpsw",
+"n": "Lac du Crozet",
+"start": {
+"names": [
+"Pré Raymond",
+"Revel"
+]
+},
+"stops": [
+{
+"names": [
+"Lac du Crozet"
+],
+"ll": [
+45.165,
+5.98
+]
+}
+],
+"days": 1,
+"km": 9.0,
+"e": 1974,
+"dif": 2,
+"m": "Jun–Oct",
+"shape": "o",
+"c": "France",
+"r": "Écrins & Dauphiné",
+"g": "Alps & Dolomites",
+"t": 2,
+"w": "Belledonne",
+"d": "A favourite climb of Grenoble walkers to a lake in the granite of Belledonne.",
+"st": "France",
+"near": 1.5
+},
+{
+"grp": "alpsw",
+"n": "Sept Laux",
+"start": {
+"names": [
+"Le Pleynet"
+]
+},
+"stops": [
+{
+"names": [
+"Refuge des Sept Laux",
+"Lac Carré",
+"Lac de la Motte",
+"Lac Cottepens"
+],
+"ll": [
+45.218,
+6.083
+]
+}
+],
+"days": 1,
+"km": 17.0,
+"e": 2184,
+"dif": 3,
+"m": "Jul–Sep",
+"shape": "o",
+"c": "France",
+"r": "Écrins & Dauphiné",
+"g": "Alps & Dolomites",
+"t": 2,
+"w": "Belledonne",
+"d": "A long string of lakes on a high shelf in the wild northern Belledonne.",
+"st": "France",
+"near": 1.5
+},
+{
+"grp": "alpsw",
+"n": "Thabor Hut to Aiguilles d'Arves Hut",
+"start": {
+"names": [
+"Bonnenuit"
+]
+},
+"stops": [
+{
+"names": [
+"Refuge des Aiguilles d'Arves"
+],
+"ll": [
+45.12,
+6.355
+]
+}
+],
+"days": 1,
+"km": 8.0,
+"e": 2260,
+"dif": 2,
+"m": "Jun–Sep",
+"shape": "o",
+"c": "France",
+"r": "Écrins & Dauphiné",
+"g": "Alps & Dolomites",
+"t": 3,
+"w": "Aiguilles d'Arves",
+"d": "To a simple hut directly under the three black teeth of the Aiguilles d'Arves.",
+"st": "France",
+"near": 1.5
+},
+{
+"grp": "alpsw",
+"n": "Lac d'Allos",
+"start": {
+"names": [
+"Allos",
+"Parking du Laus"
+]
+},
+"stops": [
+{
+"names": [
+"Lac d'Allos"
+],
+"ll": [
+44.233,
+6.71
+]
+}
+],
+"days": 1,
+"km": 8.0,
+"e": 2230,
+"dif": 1,
+"m": "Jun–Oct",
+"shape": "o",
+"c": "France",
+"r": "Southern French Alps",
+"g": "Alps & Dolomites",
+"t": 1,
+"w": "Lac d'Allos",
+"d": "The largest natural lake of its height in Europe, under the pale towers of the Grandes Tours.",
+"st": "France",
+"near": 1.5
+},
+{
+"grp": "alpsw",
+"n": "Mont Pelat",
+"start": {
+"names": [
+"Lac d'Allos",
+"Allos"
+]
+},
+"stops": [
+{
+"names": [
+"Mont Pelat"
+],
+"ll": [
+44.265,
+6.7
+]
+}
+],
+"days": 1,
+"km": 14.0,
+"e": 3051,
+"dif": 3,
+"m": "Jul–Sep",
+"shape": "o",
+"c": "France",
+"r": "Southern French Alps",
+"g": "Alps & Dolomites",
+"t": 2,
+"w": "Mont Pelat",
+"d": "One of the simplest 3,000 m summits in the Alps, on a path all the way.",
+"st": "France",
+"near": 1.5
+},
+{
+"grp": "alpsw",
+"n": "Vallée des Merveilles",
+"start": {
+"names": [
+"Lac des Mesches",
+"Casterino"
+]
+},
+"stops": [
+{
+"names": [
+"Refuge des Merveilles"
+],
+"ll": [
+44.06,
+7.442
+]
+}
+],
+"days": 2,
+"km": 21.0,
+"e": 2111,
+"dif": 2,
+"m": "Jun–Oct",
+"shape": "o",
+"c": "France",
+"r": "Southern French Alps",
+"g": "Alps & Dolomites",
+"t": 1,
+"w": "Vallée des Merveilles",
+"d": "Tens of thousands of Bronze Age carvings on coloured slabs below Mont Bégo.",
+"st": "France",
+"near": 1.5
+},
+{
+"grp": "alpsw",
+"n": "Lac de Fenestre",
+"start": {
+"names": [
+"Madone de Fenestre"
+]
+},
+"stops": [
+{
+"names": [
+"Lac de Fenestre"
+],
+"ll": [
+44.107,
+7.375
+]
+}
+],
+"days": 1,
+"km": 7.0,
+"e": 2266,
+"dif": 2,
+"m": "Jun–Oct",
+"shape": "o",
+"c": "France",
+"r": "Southern French Alps",
+"g": "Alps & Dolomites",
+"t": 3,
+"w": "Mercantour National Park",
+"d": "From a mountain sanctuary to a lake on the old salt road into Italy.",
+"st": "France",
+"near": 1.5
+},
+{
+"grp": "alpsw",
+"n": "Lac de Trécolpas",
+"start": {
+"names": [
+"Le Boréon"
+]
+},
+"stops": [
+{
+"names": [
+"Lac de Trécolpas"
+],
+"ll": [
+44.112,
+7.335
+]
+}
+],
+"days": 1,
+"km": 14.0,
+"e": 2150,
+"dif": 2,
+"m": "Jun–Oct",
+"shape": "o",
+"c": "France",
+"r": "Southern French Alps",
+"g": "Alps & Dolomites",
+"t": 2,
+"w": "Mercantour National Park",
+"d": "A forest and torrent walk to a round lake with an island, good for chamois.",
+"st": "France",
+"near": 1.5
+},
+{
+"grp": "alpsw",
+"n": "Blanc-Martel Trail, Verdon Gorge",
+"start": {
+"names": [
+"La Maline",
+"Chalet de la Maline"
+]
+},
+"stops": [
+{
+"names": [
+"Point Sublime",
+"Rougon"
+],
+"ll": [
+43.795,
+6.4
+]
+}
+],
+"days": 1,
+"km": 15.0,
+"e": 0,
+"dif": 3,
+"m": "Apr–Oct",
+"shape": "t",
+"c": "France",
+"r": "Southern French Alps",
+"g": "Alps & Dolomites",
+"t": 1,
+"w": "Verdon Gorge",
+"d": "Down to the river and through old tunnels at the bottom of Europe's most famous limestone canyon. Take a torch.",
+"st": "France",
+"near": 1.5
+},
+{
+"grp": "alpsw",
+"n": "Mont Ventoux",
+"start": {
+"names": [
+"Bédoin",
+"Sainte-Colombe"
+]
+},
+"stops": [
+{
+"names": [
+"Mont Ventoux"
+],
+"ll": [
+44.174,
+5.279
+]
+}
+],
+"days": 1,
+"km": 28.0,
+"e": 1909,
+"dif": 4,
+"m": "Apr–Nov",
+"shape": "o",
+"c": "France",
+"r": "Southern French Alps",
+"g": "Alps & Dolomites",
+"t": 1,
+"w": "Mont Ventoux",
+"d": "The Giant of Provence on foot through cedar woods, then white scree and wind.",
+"st": "France",
+"near": 1.5
+},
+{
+"grp": "alpsw",
+"n": "Calanques: Cassis to Callelongue",
+"start": {
+"names": [
+"Cassis"
+]
+},
+"stops": [
+{
+"names": [
+"Calanque d'En-Vau"
+],
+"ll": [
+43.203,
+5.5
+]
+},
+{
+"names": [
+"Calanque de Morgiou",
+"Morgiou"
+],
+"ll": [
+43.212,
+5.443
+]
+},
+{
+"names": [
+"Calanque de Sormiou",
+"Sormiou"
+],
+"ll": [
+43.211,
+5.42
+]
+},
+{
+"names": [
+"Callelongue"
+],
+"ll": [
+43.212,
+5.353
+]
+}
+],
+"days": 2,
+"km": 24.0,
+"e": 0,
+"dif": 3,
+"m": "Mar–May, Sep–Nov",
+"shape": "t",
+"c": "France",
+"r": "Southern French Alps",
+"g": "Alps & Dolomites",
+"t": 1,
+"w": "Calanques National Park",
+"d": "White limestone inlets and turquoise water all the way to the edge of Marseille. Often closed on fire-risk days.",
+"st": "France",
+"near": 1.5
+},
+{
+"grp": "alpsw",
+"n": "Calanque d'En-Vau",
+"start": {
+"names": [
+"Cassis"
+]
+},
+"stops": [
+{
+"names": [
+"Calanque de Port-Pin"
+],
+"ll": [
+43.203,
+5.517
+]
+},
+{
+"names": [
+"Calanque d'En-Vau"
+],
+"ll": [
+43.203,
+5.5
+]
+}
+],
+"days": 1,
+"km": 9.0,
+"e": 0,
+"dif": 2,
+"m": "Mar–Jun, Sep–Nov",
+"shape": "o",
+"c": "France",
+"r": "Southern French Alps",
+"g": "Alps & Dolomites",
+"t": 1,
+"w": "Calanques National Park",
+"d": "The most photographed of the calanques, a steep path down to a pebble cove between cliffs.",
+"st": "France",
+"near": 1.5
+},
+{
+"grp": "alpsw",
+"n": "Montagne Sainte-Victoire",
+"start": {
+"names": [
+"Vauvenargues"
+]
+},
+"stops": [
+{
+"names": [
+"Prieuré de Sainte-Victoire",
+"Croix de Provence"
+],
+"ll": [
+43.533,
+5.563
+]
+}
+],
+"days": 1,
+"km": 10.0,
+"e": 946,
+"dif": 3,
+"m": "Mar–Jun, Sep–Nov",
+"shape": "o",
+"c": "France",
+"r": "Southern French Alps",
+"g": "Alps & Dolomites",
+"t": 1,
+"w": "Montagne Sainte-Victoire",
+"d": "The mountain Cézanne painted again and again, up to a priory and the Croix de Provence.",
+"st": "France",
+"near": 1.5
+},
+{
+"grp": "alpsw",
+"n": "Cap Roux, Esterel",
+"start": {
+"names": [
+"Agay",
+"Le Trayas"
+]
+},
+"stops": [
+{
+"names": [
+"Pic du Cap Roux"
+],
+"ll": [
+43.455,
+6.915
+]
+}
+],
+"days": 1,
+"km": 9.0,
+"e": 453,
+"dif": 2,
+"m": "Feb–Jun, Sep–Dec",
+"shape": "o",
+"c": "France",
+"r": "Southern French Alps",
+"g": "Alps & Dolomites",
+"t": 2,
+"w": "Massif de l'Esterel",
+"d": "Red volcanic rock dropping straight into a very blue Mediterranean.",
+"st": "France",
+"near": 1.5
+},
+{
+"grp": "alpsw",
+"n": "Nietzsche Path, Èze",
+"start": {
+"names": [
+"Èze-sur-Mer",
+"Gare d'Èze-sur-Mer"
+]
+},
+"stops": [
+{
+"names": [
+"Èze"
+],
+"ll": [
+43.728,
+7.362
+]
+}
+],
+"days": 1,
+"km": 5.0,
+"e": 429,
+"dif": 2,
+"m": "Feb–Jun, Sep–Dec",
+"shape": "o",
+"c": "France",
+"r": "Southern French Alps",
+"g": "Alps & Dolomites",
+"t": 2,
+"w": "Èze",
+"d": "From the sea to a perched village on the path where Nietzsche is said to have worked out part of Zarathustra.",
+"st": "France",
+"near": 1.5
+},
+{
+"grp": "alpsw",
+"n": "Vens Lakes",
+"start": {
+"names": [
+"Le Pra",
+"Saint-Étienne-de-Tinée"
+]
+},
+"stops": [
+{
+"names": [
+"Refuge de Vens"
+],
+"ll": [
+44.3,
+6.93
+]
+}
+],
+"days": 2,
+"km": 16.0,
+"e": 2380,
+"dif": 3,
+"m": "Jun–Sep",
+"shape": "o",
+"c": "France",
+"r": "Southern French Alps",
+"g": "Alps & Dolomites",
+"t": 2,
+"w": "",
+"d": "Five linked lakes high in the Tinée, with a hut and rock arches above.",
+"st": "France",
+"near": 1.5
+},
+{
+"grp": "alpsw",
+"n": "Petite Cayolle Loop",
+"start": {
+"names": [
+"Col de la Cayolle"
+]
+},
+"stops": [
+{
+"names": [
+"Pas du Lausson"
+],
+"ll": [
+44.247,
+6.73
+]
+},
+{
+"names": [
+"Col de la Petite Cayolle"
+],
+"ll": [
+44.252,
+6.728
+]
+}
+],
+"days": 1,
+"km": 11.0,
+"e": 2639,
+"dif": 2,
+"m": "Jul–Sep",
+"shape": "l",
+"c": "France",
+"r": "Southern French Alps",
+"g": "Alps & Dolomites",
+"t": 2,
+"w": "Col de la Cayolle",
+"d": "Two passes and quiet lakes from a high road in the Mercantour, with ibex often close by.",
+"st": "France",
+"near": 1.5
+},
+{
+"grp": "alpsw",
+"n": "Chambeyron Lakes",
+"start": {
+"names": [
+"Fouillouse"
+]
+},
+"stops": [
+{
+"names": [
+"Refuge du Chambeyron"
+],
+"ll": [
+44.546,
+6.835
+]
+},
+{
+"names": [
+"Lac des Neuf Couleurs"
+],
+"ll": [
+44.56,
+6.848
+]
+}
+],
+"days": 1,
+"km": 18.0,
+"e": 2834,
+"dif": 3,
+"m": "Jul–Sep",
+"shape": "o",
+"c": "France",
+"r": "Southern French Alps",
+"g": "Alps & Dolomites",
+"t": 2,
+"w": "Aiguille de Chambeyron",
+"d": "Past Lac Long and Lac Rond to a lake said to show nine colours.",
+"st": "France",
+"near": 1.5
+},
+{
+"grp": "alpsw",
+"n": "Rifugio Bertone to Bonatti",
+"start": {
+"names": [
+"Villair",
+"Courmayeur"
+]
+},
+"stops": [
+{
+"names": [
+"Rifugio Bertone"
+],
+"ll": [
+45.808,
+6.982
+]
+},
+{
+"names": [
+"Rifugio Bonatti"
+],
+"ll": [
+45.847,
+7.033
+]
+}
+],
+"days": 1,
+"km": 13.0,
+"e": 2030,
+"dif": 2,
+"m": "Jun–Sep",
+"shape": "t",
+"c": "Italy",
+"r": "Aosta Valley",
+"g": "Alps & Dolomites",
+"t": 1,
+"w": "Val Ferret",
+"d": "The finest balcony of the Tour du Mont Blanc, facing the Grandes Jorasses from hut to hut.",
+"st": "Italy",
+"near": 1.5
+},
+{
+"grp": "alpsw",
+"n": "Vittorio Sella Hut",
+"start": {
+"names": [
+"Valnontey"
+]
+},
+"stops": [
+{
+"names": [
+"Rifugio Vittorio Sella"
+],
+"ll": [
+45.578,
+7.302
+]
+}
+],
+"days": 1,
+"km": 10.0,
+"e": 2588,
+"dif": 2,
+"m": "Jun–Sep",
+"shape": "o",
+"c": "Italy",
+"r": "Aosta Valley",
+"g": "Alps & Dolomites",
+"t": 1,
+"w": "Gran Paradiso National Park",
+"d": "A former royal hunting lodge in Gran Paradiso, where ibex graze near the hut at dusk.",
+"st": "Italy",
+"near": 1.5
+},
+{
+"grp": "alpsw",
+"n": "Vittorio Emanuele II Hut",
+"start": {
+"names": [
+"Pont"
+]
+},
+"stops": [
+{
+"names": [
+"Rifugio Vittorio Emanuele II"
+],
+"ll": [
+45.512,
+7.227
+]
+}
+],
+"days": 1,
+"km": 10.0,
+"e": 2735,
+"dif": 2,
+"m": "Jun–Sep",
+"shape": "o",
+"c": "Italy",
+"r": "Aosta Valley",
+"g": "Alps & Dolomites",
+"t": 2,
+"w": "Gran Paradiso",
+"d": "Up a royal mule track to the base camp for Gran Paradiso.",
+"st": "Italy",
+"near": 1.5
+},
+{
+"grp": "alpsw",
+"n": "Nivolet Plain",
+"start": {
+"names": [
+"Pont"
+]
+},
+"stops": [
+{
+"names": [
+"Rifugio Savoia",
+"Colle del Nivolet"
+],
+"ll": [
+45.48,
+7.142
+]
+}
+],
+"days": 1,
+"km": 18.0,
+"e": 2612,
+"dif": 2,
+"m": "Jun–Oct",
+"shape": "o",
+"c": "Italy",
+"r": "Aosta Valley",
+"g": "Alps & Dolomites",
+"t": 2,
+"w": "Gran Paradiso National Park",
+"d": "A long, high meadow of looping streams between Valsavarenche and the Nivolet lakes.",
+"st": "Italy",
+"near": 1.5
+},
+{
+"grp": "alpsw",
+"n": "Lac Goillet",
+"start": {
+"names": [
+"Breuil-Cervinia"
+]
+},
+"stops": [
+{
+"names": [
+"Lago Goillet"
+],
+"ll": [
+45.932,
+7.665
+]
+}
+],
+"days": 1,
+"km": 9.0,
+"e": 2526,
+"dif": 2,
+"m": "Jun–Oct",
+"shape": "o",
+"c": "Italy",
+"r": "Aosta Valley",
+"g": "Alps & Dolomites",
+"t": 2,
+"w": "Breuil-Cervinia",
+"d": "A reservoir above Cervinia that holds the Italian face of the Matterhorn upside down.",
+"st": "Italy",
+"near": 1.5
+},
+{
+"grp": "alpsw",
+"n": "Lago d'Arpy",
+"start": {
+"names": [
+"Colle San Carlo"
+]
+},
+"stops": [
+{
+"names": [
+"Lago d'Arpy"
+],
+"ll": [
+45.722,
+6.998
+]
+}
+],
+"days": 1,
+"km": 6.0,
+"e": 2066,
+"dif": 1,
+"m": "May–Oct",
+"shape": "o",
+"c": "Italy",
+"r": "Aosta Valley",
+"g": "Alps & Dolomites",
+"t": 2,
+"w": "Arpy Lake",
+"d": "A flat forest stroll to a lake with the Grandes Jorasses behind.",
+"st": "Italy",
+"near": 1.5
+},
+{
+"grp": "alpsw",
+"n": "Gran Lago, Mont Avic",
+"start": {
+"names": [
+"Veulla"
+]
+},
+"stops": [
+{
+"names": [
+"Rifugio Barbustel"
+],
+"ll": [
+45.645,
+7.545
+]
+},
+{
+"names": [
+"Gran Lago"
+],
+"ll": [
+45.64,
+7.54
+]
+}
+],
+"days": 1,
+"km": 17.0,
+"e": 2492,
+"dif": 3,
+"m": "Jun–Oct",
+"shape": "o",
+"c": "Italy",
+"r": "Aosta Valley",
+"g": "Alps & Dolomites",
+"t": 3,
+"w": "Mont Avic Natural Park",
+"d": "The largest lake in the Aosta Valley, among pines and dark serpentine.",
+"st": "Italy",
+"near": 1.5
+},
+{
+"grp": "alpsw",
+"n": "Alta Via 1 (Aosta Valley)",
+"start": {
+"names": [
+"Gressoney-Saint-Jean"
+]
+},
+"stops": [
+{
+"names": [
+"Saint-Jacques"
+],
+"ll": [
+45.856,
+7.722
+]
+},
+{
+"names": [
+"Crétaz",
+"Valtournenche"
+],
+"ll": [
+45.872,
+7.622
+]
+},
+{
+"names": [
+"Rifugio Barmasse"
+],
+"ll": [
+45.848,
+7.572
+]
+},
+{
+"names": [
+"Rifugio Cuney"
+],
+"ll": [
+45.83,
+7.488
+]
+},
+{
+"names": [
+"Closé",
+"Oyace"
+],
+"ll": [
+45.86,
+7.39
+]
+},
+{
+"names": [
+"Saint-Rhémy-en-Bosses",
+"Saint-Rhémy"
+],
+"ll": [
+45.835,
+7.18
+]
+},
+{
+"names": [
+"Rifugio Frassati"
+],
+"ll": [
+45.853,
+7.1
+]
+},
+{
+"names": [
+"Courmayeur"
+],
+"ll": [
+45.79,
+6.97
+]
+}
+],
+"days": 9,
+"km": 120.0,
+"e": 2925,
+"dif": 4,
+"m": "Jul–Sep",
+"shape": "t",
+"c": "Italy",
+"r": "Aosta Valley",
+"g": "Alps & Dolomites",
+"t": 1,
+"w": "",
+"d": "The Giants' Trail: under Monte Rosa, the Matterhorn and the Grand Combin to the foot of Mont Blanc.",
+"st": "Italy",
+"near": 0.9,
+"rel": [
+"Alta Via 1",
+"Alta Via n. 1",
+"Alta Via dei Giganti"
+]
+},
+{
+"grp": "alpsw",
+"n": "Lago Miserin",
+"start": {
+"names": [
+"Dondena"
+]
+},
+"stops": [
+{
+"names": [
+"Rifugio Misérin",
+"Lago Miserin"
+],
+"ll": [
+45.594,
+7.52
+]
+}
+],
+"days": 1,
+"km": 10.0,
+"e": 2582,
+"dif": 2,
+"m": "Jun–Sep",
+"shape": "o",
+"c": "Italy",
+"r": "Aosta Valley",
+"g": "Alps & Dolomites",
+"t": 3,
+"w": "Champorcher",
+"d": "A lake with a white pilgrim church on its shore, on the old hunting road of the kings.",
+"st": "Italy",
+"near": 1.5
+},
+{
+"grp": "alpsw",
+"n": "Quintino Sella Hut and the Source of the Po",
+"start": {
+"names": [
+"Pian del Re"
+]
+},
+"stops": [
+{
+"names": [
+"Lago Chiaretto"
+],
+"ll": [
+44.69,
+7.105
+]
+},
+{
+"names": [
+"Rifugio Quintino Sella al Monviso",
+"Rifugio Quintino Sella"
+],
+"ll": [
+44.7,
+7.115
+]
+}
+],
+"days": 1,
+"km": 11.0,
+"e": 2640,
+"dif": 3,
+"m": "Jun–Sep",
+"shape": "o",
+"c": "Italy",
+"r": "Piedmont Alps",
+"g": "Alps & Dolomites",
+"t": 1,
+"w": "Monte Viso",
+"d": "From the spring where Italy's longest river begins, past lakes to the climbers' hut on Monviso.",
+"st": "Italy",
+"near": 1.5
+},
+{
+"grp": "alpsw",
+"n": "Tour of Monviso",
+"start": {
+"names": [
+"Pian del Re"
+]
+},
+"stops": [
+{
+"names": [
+"Rifugio Quintino Sella al Monviso",
+"Rifugio Quintino Sella"
+],
+"ll": [
+44.7,
+7.115
+]
+},
+{
+"names": [
+"Rifugio Vallanta"
+],
+"ll": [
+44.658,
+7.068
+]
+},
+{
+"names": [
+"Refuge du Viso"
+],
+"ll": [
+44.7,
+7.07
+]
+}
+],
+"days": 3,
+"km": 36.0,
+"e": 2950,
+"dif": 4,
+"m": "Jul–Sep",
+"shape": "l",
+"c": "Italy",
+"r": "Piedmont Alps",
+"g": "Alps & Dolomites",
+"t": 1,
+"w": "Monte Viso",
+"d": "Round the lone pyramid of Monviso through Italy and France, past a tunnel dug in 1480.",
+"st": "Italy",
+"near": 0.9
+},
+{
+"grp": "alpsw",
+"n": "Valasco and Questa Hut",
+"start": {
+"names": [
+"Terme di Valdieri"
+]
+},
+"stops": [
+{
+"names": [
+"Pian del Valasco",
+"Rifugio Valasco"
+],
+"ll": [
+44.203,
+7.23
+]
+},
+{
+"names": [
+"Rifugio Emilio Questa",
+"Rifugio Questa"
+],
+"ll": [
+44.172,
+7.21
+]
+}
+],
+"days": 1,
+"km": 21.0,
+"e": 2388,
+"dif": 3,
+"m": "Jun–Oct",
+"shape": "o",
+"c": "Italy",
+"r": "Piedmont Alps",
+"g": "Alps & Dolomites",
+"t": 2,
+"w": "Maritime Alps Natural Park",
+"d": "A king's hunting castle in a meadow, then superb paved military tracks to a lake and hut.",
+"st": "Italy",
+"near": 1.5
+},
+{
+"grp": "alpsw",
+"n": "Zamboni-Zappa Hut",
+"start": {
+"names": [
+"Macugnaga",
+"Pecetto"
+]
+},
+"stops": [
+{
+"names": [
+"Belvedere"
+],
+"ll": [
+45.963,
+7.925
+]
+},
+{
+"names": [
+"Rifugio Zamboni-Zappa",
+"Rifugio Zamboni Zappa"
+],
+"ll": [
+45.955,
+7.91
+]
+}
+],
+"days": 1,
+"km": 11.0,
+"e": 2070,
+"dif": 2,
+"m": "Jun–Oct",
+"shape": "o",
+"c": "Italy",
+"r": "Piedmont Alps",
+"g": "Alps & Dolomites",
+"t": 1,
+"w": "Macugnaga",
+"d": "Across moraine to a meadow facing the east wall of Monte Rosa, the tallest face in the Alps.",
+"st": "Italy",
+"near": 1.5
+},
+{
+"grp": "alpsw",
+"n": "Pogallo, Val Grande",
+"start": {
+"names": [
+"Cicogna"
+]
+},
+"stops": [
+{
+"names": [
+"Pogallo"
+],
+"ll": [
+46.012,
+8.5
+]
+}
+],
+"days": 1,
+"km": 8.0,
+"e": 800,
+"dif": 2,
+"m": "Apr–Oct",
+"shape": "o",
+"c": "Italy",
+"r": "Piedmont Alps",
+"g": "Alps & Dolomites",
+"t": 2,
+"w": "Val Grande National Park",
+"d": "A stone-paved path above a gorge into the largest wilderness area in the Alps.",
+"st": "Italy",
+"near": 1.5
+},
+{
+"grp": "alpsw",
+"n": "Alpe Veglia",
+"start": {
+"names": [
+"San Domenico"
+]
+},
+"stops": [
+{
+"names": [
+"Alpe Veglia",
+"Cianciavero"
+],
+"ll": [
+46.275,
+8.145
+]
+}
+],
+"days": 1,
+"km": 13.0,
+"e": 1760,
+"dif": 2,
+"m": "Jun–Oct",
+"shape": "o",
+"c": "Italy",
+"r": "Piedmont Alps",
+"g": "Alps & Dolomites",
+"t": 2,
+"w": "Alpe Veglia and Alpe Devero Natural Park",
+"d": "A round, car-free alp under Monte Leone, reached through a narrow gorge.",
+"st": "Italy",
+"near": 1.5
+},
+{
+"grp": "alpsw",
+"n": "Alpe Devero and Codelago",
+"start": {
+"names": [
+"Alpe Devero"
+]
+},
+"stops": [
+{
+"names": [
+"Crampiolo"
+],
+"ll": [
+46.332,
+8.27
+]
+},
+{
+"names": [
+"Lago di Devero",
+"Codelago"
+],
+"ll": [
+46.342,
+8.285
+]
+}
+],
+"days": 1,
+"km": 12.0,
+"e": 1870,
+"dif": 1,
+"m": "May–Oct",
+"shape": "o",
+"c": "Italy",
+"r": "Piedmont Alps",
+"g": "Alps & Dolomites",
+"t": 2,
+"w": "Alpe Veglia and Alpe Devero Natural Park",
+"d": "Wooden hamlets, larches and a long lake, golden in October.",
+"st": "Italy",
+"near": 1.5
+},
+{
+"grp": "alpsw",
+"n": "Sacra di San Michele",
+"start": {
+"names": [
+"Chiusa di San Michele",
+"Sant'Ambrogio di Torino"
+]
+},
+"stops": [
+{
+"names": [
+"Sacra di San Michele"
+],
+"ll": [
+45.098,
+7.343
+]
+}
+],
+"days": 1,
+"km": 7.0,
+"e": 962,
+"dif": 2,
+"m": "Mar–Nov",
+"shape": "o",
+"c": "Italy",
+"r": "Piedmont Alps",
+"g": "Alps & Dolomites",
+"t": 1,
+"w": "Sacra di San Michele",
+"d": "An old mule track to the abbey on a rock spike that helped inspire The Name of the Rose.",
+"st": "Italy",
+"near": 1.5
+},
+{
+"grp": "alpsw",
+"n": "Rocciamelone",
+"start": {
+"names": [
+"La Riposa"
+]
+},
+"stops": [
+{
+"names": [
+"Rifugio Ca' d'Asti"
+],
+"ll": [
+45.195,
+7.075
+]
+},
+{
+"names": [
+"Rocciamelone"
+],
+"ll": [
+45.203,
+7.077
+]
+}
+],
+"days": 1,
+"km": 10.0,
+"e": 3538,
+"dif": 4,
+"m": "Jul–Sep",
+"shape": "o",
+"c": "Italy",
+"r": "Piedmont Alps",
+"g": "Alps & Dolomites",
+"t": 1,
+"w": "Rocciamelone",
+"d": "Pilgrims have climbed to this chapel above 3,500 m since the Middle Ages.",
+"st": "Italy",
+"near": 1.5
+},
+{
+"grp": "alpsw",
+"n": "Monte Chaberton",
+"start": {
+"names": [
+"Claviere"
+]
+},
+"stops": [
+{
+"names": [
+"Monte Chaberton"
+],
+"ll": [
+44.965,
+6.752
+]
+}
+],
+"days": 1,
+"km": 18.0,
+"e": 3131,
+"dif": 4,
+"m": "Jul–Sep",
+"shape": "o",
+"c": "Italy",
+"r": "Piedmont Alps",
+"g": "Alps & Dolomites",
+"t": 2,
+"w": "Mont Chaberton",
+"d": "A summit crowned with eight ruined gun towers of what was once Europe's highest fort.",
+"st": "Italy",
+"near": 1.5
+},
+{
+"grp": "alpsw",
+"n": "Mottarone",
+"start": {
+"names": [
+"Stresa"
+]
+},
+"stops": [
+{
+"names": [
+"Mottarone"
+],
+"ll": [
+45.88,
+8.457
+]
+}
+],
+"days": 1,
+"km": 19.0,
+"e": 1491,
+"dif": 3,
+"m": "Apr–Nov",
+"shape": "o",
+"c": "Italy",
+"r": "Piedmont Alps",
+"g": "Alps & Dolomites",
+"t": 2,
+"w": "Mottarone",
+"d": "From the lakeside promenade to a view of seven lakes and Monte Rosa.",
+"st": "Italy",
+"near": 1.5
+},
+{
+"grp": "alpsw",
+"n": "Sentiero del Viandante, Lake Como",
+"start": {
+"names": [
+"Abbadia Lariana"
+]
+},
+"stops": [
+{
+"names": [
+"Lierna"
+],
+"ll": [
+45.955,
+9.303
+]
+},
+{
+"names": [
+"Varenna"
+],
+"ll": [
+46.01,
+9.285
+]
+},
+{
+"names": [
+"Bellano"
+],
+"ll": [
+46.043,
+9.303
+]
+},
+{
+"names": [
+"Colico"
+],
+"ll": [
+46.135,
+9.37
+]
+}
+],
+"days": 3,
+"km": 45.0,
+"e": 0,
+"dif": 2,
+"m": "Mar–Nov",
+"shape": "t",
+"c": "Italy",
+"r": "Lombardy Alps & Lakes",
+"g": "Alps & Dolomites",
+"t": 1,
+"w": "Lake Como",
+"d": "The wayfarers' path along Como's eastern shore, village to village with trains to hop on.",
+"st": "Italy",
+"near": 0.9,
+"rel": [
+"Sentiero del Viandante"
+]
+},
+{
+"grp": "alpsw",
+"n": "Monte Grona",
+"start": {
+"names": [
+"Breglia"
+]
+},
+"stops": [
+{
+"names": [
+"Rifugio Menaggio"
+],
+"ll": [
+46.045,
+9.205
+]
+},
+{
+"names": [
+"Monte Grona"
+],
+"ll": [
+46.058,
+9.198
+]
+}
+],
+"days": 1,
+"km": 9.0,
+"e": 1736,
+"dif": 3,
+"m": "Apr–Nov",
+"shape": "o",
+"c": "Italy",
+"r": "Lombardy Alps & Lakes",
+"g": "Alps & Dolomites",
+"t": 1,
+"w": "Monte Grona",
+"d": "A rocky lookout above Menaggio where the whole of Lake Como splits in front of you.",
+"st": "Italy",
+"near": 1.5
+},
+{
+"grp": "alpsw",
+"n": "Monte San Primo",
+"start": {
+"names": [
+"Piano Rancio"
+]
+},
+"stops": [
+{
+"names": [
+"Monte San Primo"
+],
+"ll": [
+45.918,
+9.25
+]
+}
+],
+"days": 1,
+"km": 9.0,
+"e": 1682,
+"dif": 2,
+"m": "Apr–Nov",
+"shape": "o",
+"c": "Italy",
+"r": "Lombardy Alps & Lakes",
+"g": "Alps & Dolomites",
+"t": 2,
+"w": "Monte San Primo",
+"d": "The highest point between the two arms of Lake Como, over grassy slopes.",
+"st": "Italy",
+"near": 1.5
+},
+{
+"grp": "alpsw",
+"n": "Monte Resegone",
+"start": {
+"names": [
+"Brumano"
+]
+},
+"stops": [
+{
+"names": [
+"Monte Resegone",
+"Punta Cermenati",
+"Rifugio Azzoni"
+],
+"ll": [
+45.857,
+9.468
+]
+}
+],
+"days": 1,
+"km": 9.0,
+"e": 1875,
+"dif": 3,
+"m": "May–Oct",
+"shape": "o",
+"c": "Italy",
+"r": "Lombardy Alps & Lakes",
+"g": "Alps & Dolomites",
+"t": 2,
+"w": "Resegone",
+"d": "The saw-toothed ridge over Lecco that Manzoni described in The Betrothed.",
+"st": "Italy",
+"near": 1.5
+},
+{
+"grp": "alpsw",
+"n": "Grigna Settentrionale",
+"start": {
+"names": [
+"Cainallo",
+"Vò di Moncodeno"
+]
+},
+"stops": [
+{
+"names": [
+"Grigna Settentrionale",
+"Rifugio Brioschi"
+],
+"ll": [
+45.953,
+9.388
+]
+}
+],
+"days": 1,
+"km": 14.0,
+"e": 2410,
+"dif": 3,
+"m": "Jun–Oct",
+"shape": "o",
+"c": "Italy",
+"r": "Lombardy Alps & Lakes",
+"g": "Alps & Dolomites",
+"t": 1,
+"w": "Grigna",
+"d": "Karst, a hut on the very top and Lake Como far below.",
+"st": "Italy",
+"near": 1.5
+},
+{
+"grp": "alpsw",
+"n": "Grigna Meridionale",
+"start": {
+"names": [
+"Piani dei Resinelli"
+]
+},
+"stops": [
+{
+"names": [
+"Grigna Meridionale"
+],
+"ll": [
+45.922,
+9.386
+]
+}
+],
+"days": 1,
+"km": 8.0,
+"e": 2184,
+"dif": 4,
+"m": "May–Oct",
+"shape": "o",
+"c": "Italy",
+"r": "Lombardy Alps & Lakes",
+"g": "Alps & Dolomites",
+"t": 2,
+"w": "Grigna",
+"d": "Spires and scree on the climbing nursery of Riccardo Cassin's Lecco.",
+"st": "Italy",
+"near": 1.5
+},
+{
+"grp": "alpsw",
+"n": "Val di Mello",
+"start": {
+"names": [
+"San Martino"
+]
+},
+"stops": [
+{
+"names": [
+"Cascina Piana",
+"Rasica"
+],
+"ll": [
+46.255,
+9.67
+]
+}
+],
+"days": 1,
+"km": 10.0,
+"e": 0,
+"dif": 1,
+"m": "Apr–Nov",
+"shape": "o",
+"c": "Italy",
+"r": "Lombardy Alps & Lakes",
+"g": "Alps & Dolomites",
+"t": 1,
+"w": "Val Masino",
+"d": "A flat valley of clear pools between granite walls, often called Italy's little Yosemite.",
+"st": "Italy",
+"near": 1.5
+},
+{
+"grp": "alpsw",
+"n": "Curò Hut and Barbellino Lakes",
+"start": {
+"names": [
+"Valbondione"
+]
+},
+"stops": [
+{
+"names": [
+"Rifugio Curò"
+],
+"ll": [
+46.067,
+10.04
+]
+},
+{
+"names": [
+"Lago Naturale del Barbellino"
+],
+"ll": [
+46.068,
+10.1
+]
+}
+],
+"days": 1,
+"km": 22.0,
+"e": 2130,
+"dif": 3,
+"m": "Jun–Oct",
+"shape": "o",
+"c": "Italy",
+"r": "Lombardy Alps & Lakes",
+"g": "Alps & Dolomites",
+"t": 2,
+"w": "",
+"d": "To the lakes that feed the Serio, whose triple waterfall is one of the tallest in Italy.",
+"st": "Italy",
+"near": 1.5
+},
+{
+"grp": "alpsw",
+"n": "Forni Glacier Trail",
+"start": {
+"names": [
+"Rifugio Forni",
+"Albergo Ghiacciaio dei Forni"
+]
+},
+"stops": [
+{
+"names": [
+"Rifugio Cesare Branca",
+"Rifugio Branca"
+],
+"ll": [
+46.415,
+10.585
+]
+}
+],
+"days": 1,
+"km": 9.0,
+"e": 2487,
+"dif": 2,
+"m": "Jun–Sep",
+"shape": "o",
+"c": "Italy",
+"r": "Lombardy Alps & Lakes",
+"g": "Alps & Dolomites",
+"t": 2,
+"w": "Forni Glacier",
+"d": "To a hut in front of one of the largest glaciers in the Italian Alps, near the lines of the White War.",
+"st": "Italy",
+"near": 1.5
+},
+{
+"grp": "alpsw",
+"n": "Monte Guglielmo",
+"start": {
+"names": [
+"Zone"
+]
+},
+"stops": [
+{
+"names": [
+"Monte Guglielmo",
+"Rifugio Almici"
+],
+"ll": [
+45.757,
+10.175
+]
+}
+],
+"days": 1,
+"km": 14.0,
+"e": 1948,
+"dif": 3,
+"m": "Apr–Nov",
+"shape": "o",
+"c": "Italy",
+"r": "Lombardy Alps & Lakes",
+"g": "Alps & Dolomites",
+"t": 3,
+"w": "Monte Guglielmo",
+"d": "Above Lake Iseo to a monument and a hut, with views to the Adamello.",
+"st": "Italy",
+"near": 1.5
+}
+]

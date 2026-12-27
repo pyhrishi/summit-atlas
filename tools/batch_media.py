@@ -90,12 +90,12 @@ def cands(t):
         toks += [n for n in s['names'][:2]]
     toks = list(dict.fromkeys(toks))[:4]
     for q in toks:
-        if len(out) >= 6:
+        if len(out) >= 5:
             break
         r = get(C, {'action': 'query', 'generator': 'search', 'gsrsearch': f'"{q}" {t["st"]} filetype:bitmap', 'gsrnamespace': 6, 'gsrlimit': 8, 'prop': 'imageinfo',
                     'iiprop': 'url|size|extmetadata|mime', 'iiurlwidth': 960, 'format': 'json'}) or {}
         for x in sorted((r.get('query', {}).get('pages') or {}).values(), key=lambda x: x.get('index', 9)):
-            if len(out) < 6:
+            if len(out) < 5:
                 add('search', x)
         time.sleep(.3)
     if len(out) < 4:
@@ -103,7 +103,7 @@ def cands(t):
         r = get(C, {'action': 'query', 'generator': 'geosearch', 'ggscoord': f'{la}|{lo}', 'ggsradius': 2500, 'ggsnamespace': 6, 'ggslimit': 12, 'prop': 'imageinfo',
                     'iiprop': 'url|size|extmetadata|mime', 'iiurlwidth': 960, 'format': 'json'}) or {}
         for x in (r.get('query', {}).get('pages') or {}).values():
-            if len(out) < 6:
+            if len(out) < 5:
                 add('near', x)
     keep = []
     for k, c in enumerate(out):

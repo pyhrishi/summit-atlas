@@ -586,11 +586,12 @@ out center tags;'''
         return False
     if not huge:
         paths = {'p': [], 't': [], 'r': []}
+        cor = t.get('near') or 2.5  # km either side of the route
         for wy in ways:
             hw_ = wy['tags'].get('highway')
             c = 'p' if hw_ in ('path', 'footway', 'bridleway', 'steps') else 't' if hw_ == 'track' else 'r'
             line = [nodes[i] for i in wy['nodes'] if i in nodes]
-            if len(line) > 1 and nearR(line, 2.5 if c == 'p' else 1.5):
+            if len(line) > 1 and nearR(line, cor if c == 'p' else cor * .6):
                 paths[c].append([r4(p) for p in rdp([list(p) for p in line], .00008)])
         res['paths'] = paths
         q = f'''[out:json][timeout:240][maxsize:300000000];
@@ -611,7 +612,7 @@ out geom qt;'''
                 for g in geoms:
                     if len(g) < 2:
                         continue
-                    if not nearR(g, 6 if tg.get('natural') == 'glacier' else 4):
+                    if not nearR(g, 6 if tg.get('natural') == 'glacier' else min(4, cor * 1.7)):
                         continue
                     g = [r4(p) for p in rdp([list(p) for p in g], .0001)]
                     if tg.get('waterway'):
