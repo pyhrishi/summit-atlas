@@ -170,11 +170,9 @@
 {
 "n": "Malerweg",
 "slug": "malerweg",
-"fail": [
-"not joined up on the map"
-],
+"fail": [],
 "start": {
-"sc": 1.043,
+"sc": 1.04,
 "sim": 1,
 "k": "place",
 "ll": [
@@ -257,45 +255,9 @@
 "label": "Schmilka",
 "off": 0.21,
 "ele": "117"
-},
-{
-"sc": 1.03,
-"sim": 1,
-"k": "peak",
-"ll": [
-50.90109,
-14.11201
-],
-"label": "Gohrisch",
-"off": 1.0,
-"ele": "448"
-},
-{
-"sc": 1.037,
-"sim": 1,
-"k": "peak",
-"ll": [
-50.91843,
-14.06059
-],
-"label": "Königstein",
-"off": 0.66,
-"ele": "361"
-},
-{
-"sc": 0.958,
-"sim": 1,
-"k": "place",
-"ll": [
-50.96169,
-13.93866
-],
-"label": "Pirna",
-"off": 0.1,
-"ele": "118"
 }
 ],
-"on": 0.82,
+"on": 0.89,
 "pts": [
 [
 50.96169,
@@ -324,34 +286,18 @@
 [
 50.89171,
 14.23116
-],
-[
-50.90109,
-14.11201
-],
-[
-50.91843,
-14.06059
-],
-[
-50.96169,
-13.93866
-],
-[
-50.96169,
-13.93866
 ]
 ],
 "s0": "Pirna",
-"routed": "9/10",
-"km": 92.6,
-"exp": 112.0,
-"ratio": 0.83,
+"routed": "6/6",
+"km": 57.2,
+"exp": 70.0,
+"ratio": 0.82,
 "hi": 546,
 "e": 560,
-"ele": 118,
-"gain": 2380,
-"loss": 2374,
+"ele": 117,
+"gain": 1618,
+"loss": 1589,
 "gaps": [
 0.02,
 0.02,
@@ -364,18 +310,12 @@
 0.01,
 0.01,
 0.01,
-0.01,
-0.01,
-0.0,
-0.0,
-0.02,
-0.02,
-0.02
+0.01
 ],
-"foot": 72.1,
-"road": 18.3,
-"gap": 2.0,
-"size": 941366
+"foot": 46.4,
+"road": 9.8,
+"gap": 0.9,
+"size": 736783
 },
 {
 "n": "Mullerthal Trail",
@@ -1173,43 +1113,7 @@
 {
 "n": "Wimbach Valley",
 "slug": "wimbach-valley",
-"fail": [
-"no match: Wimbachgrieshütte"
-],
-"near": [
-[
-[
-0.7,
-"Zirbeneck",
-"peak"
-],
-[
-1.0,
-"Wimbachgrieshütte (Naturfreundehaus)",
-"alpine_hut"
-],
-[
-1.1,
-"Griesspitze",
-"peak"
-],
-[
-1.8,
-"Schönfeld",
-"place"
-],
-[
-2.0,
-"Kirche",
-"peak"
-],
-[
-2.0,
-"Watzmann-Südspitze",
-"peak"
-]
-]
-],
+"fail": [],
 "start": {
 "sc": 1.01,
 "sim": 1,
@@ -1235,8 +1139,53 @@
 "off": 1.41,
 "ele": "930"
 },
-null
+{
+"sc": 0.98,
+"sim": 1,
+"k": "alpine_hut",
+"ll": [
+47.53921,
+12.88825
+],
+"label": "Wimbachgrieshütte (Naturfreundehaus)",
+"off": 0.99,
+"ele": "1327"
+}
+],
+"pts": [
+[
+47.59886,
+12.9219
+],
+[
+47.57223,
+12.89664
+],
+[
+47.53921,
+12.88825
 ]
+],
+"s0": "Wimbachbrücke",
+"routed": "2/2",
+"km": 7.9,
+"exp": 8.5,
+"ratio": 0.93,
+"hi": 1335,
+"e": 1327,
+"ele": 1327,
+"gain": 652,
+"loss": 0,
+"gaps": [
+0.0,
+0.01,
+0.01,
+0.02
+],
+"foot": 7.8,
+"road": 0,
+"gap": 0,
+"size": 173680
 },
 {
 "n": "Schneibstein",
@@ -2543,20 +2492,18 @@ null
 {
 "n": "Saar Loop: Cloef",
 "slug": "saar-loop-cloef",
-"fail": [
-"distance 0.8 vs 5.5 expected"
-],
+"fail": [],
 "start": {
-"sc": 1.042,
+"sc": 0.991,
 "sim": 1,
 "k": "place",
 "ll": [
-49.50576,
-6.53062
+49.49039,
+6.59418
 ],
-"label": "Orscholz",
-"off": 0.57,
-"ele": null
+"label": "Mettlach",
+"off": 4.33,
+"ele": "175"
 },
 "stops": [
 {
@@ -2574,94 +2521,32 @@ null
 ],
 "pts": [
 [
-49.50576,
-6.53062
+49.49039,
+6.59418
 ],
 [
 49.50448,
 6.53833
 ]
 ],
-"s0": "Orscholz",
+"s0": "Mettlach",
 "routed": "1/1",
-"km": 0.8,
+"km": 6.4,
 "exp": 5.5,
-"ratio": 0.15,
-"hi": 399,
+"ratio": 1.16,
+"hi": 396,
 "e": 350,
 "ele": null,
-"gain": 0,
-"loss": 0,
+"gain": 213,
+"loss": 12,
 "gaps": [
-0.01,
+0.04,
 0.0
 ],
-"foot": 0.7,
-"road": 0.0,
+"foot": 5.4,
+"road": 0.9,
 "gap": 0,
-"size": 82675,
-"second": {
-"n": "Saar Loop: Cloef",
-"slug": "saar-loop-cloef",
-"start": {
-"sc": 1.042,
-"sim": 1,
-"k": "place",
-"ll": [
-49.50576,
-6.53062
-],
-"label": "Orscholz",
-"off": 0.57,
-"ele": null
-},
-"stops": [
-{
-"sc": 0.926,
-"sim": 1,
-"k": "trail",
-"ll": [
-49.50448,
-6.53833
-],
-"label": "Baumwipfelpfad Saarschleife",
-"off": 0.72,
-"ele": null
-}
-],
-"fail": [
-"distance 0.4 vs 5.5 expected"
-],
-"roadhead": 1,
-"pts": [
-[
-49.5042,
-6.53345
-],
-[
-49.50448,
-6.53833
-]
-],
-"s0": "Orscholz",
-"routed": "1/1",
-"km": 0.4,
-"exp": 5.5,
-"ratio": 0.07,
-"hi": 399,
-"e": 350,
-"ele": null,
-"gain": 0,
-"loss": 0,
-"gaps": [
-0.0,
-0.0
-],
-"foot": 0.4,
-"road": 0,
-"gap": 0,
-"size": 78826
-}
+"size": 151948
 },
 {
 "n": "High Fens: Botrange",
@@ -3191,43 +3076,7 @@ null
 {
 "n": "Bad Urach Falls",
 "slug": "bad-urach-falls",
-"fail": [
-"no match: Ruine Hohenurach"
-],
-"near": [
-[
-[
-0.3,
-"Upfinger Turm",
-"historic"
-],
-[
-0.3,
-"Burg Hohenurach",
-"fort"
-],
-[
-0.3,
-"Burg Hohenurach",
-"fort"
-],
-[
-0.3,
-"Schlossberg",
-"peak"
-],
-[
-0.3,
-"Felsenhöhle Hohenurach",
-"cave"
-],
-[
-0.4,
-"Spaltenhöhle Hohenurach",
-"cave"
-]
-]
-],
+"fail": [],
 "start": {
 "sc": 1.014,
 "sim": 1,
@@ -3253,8 +3102,53 @@ null
 "off": 0.34,
 "ele": null
 },
-null
+{
+"sc": 1.044,
+"sim": 1,
+"k": "fort",
+"ll": [
+48.49354,
+9.37841
+],
+"label": "Burg Hohenurach",
+"off": 0.32,
+"ele": "692"
+}
+],
+"pts": [
+[
+48.49132,
+9.39641
+],
+[
+48.48222,
+9.36798
+],
+[
+48.49354,
+9.37841
 ]
+],
+"s0": "Bad Urach",
+"routed": "2/2",
+"km": 5.4,
+"exp": 4.5,
+"ratio": 1.2,
+"hi": 666,
+"e": 690,
+"ele": 692,
+"gain": 364,
+"loss": 179,
+"gaps": [
+0.02,
+0.0,
+0.0,
+0.01
+],
+"foot": 5.1,
+"road": 0.3,
+"gap": 0,
+"size": 200975
 },
 {
 "n": "Jochberg",
@@ -3532,9 +3426,17 @@ null
 "n": "Röthbach Falls and Obersee",
 "slug": "rothbach-falls-and-obersee",
 "fail": [
-"no start: Salet"
+"height 1232 vs 640"
 ],
-"start": null,
+"start": {
+"k": "wiki",
+"ll": [
+47.5235,
+12.9795
+],
+"label": "Saletalm",
+"off": 0
+},
 "stops": [
 {
 "sc": 0.851,
@@ -3561,10 +3463,52 @@ null
 "ele": null
 }
 ],
+"pts": [
+[
+47.5235,
+12.9795
+],
+[
+47.51249,
+12.98869
+],
+[
+47.50194,
+13.01219
+]
+],
+"s0": "Saletalm",
+"routed": "2/2",
+"km": 5.3,
+"exp": 3.5,
+"ratio": 1.51,
+"hi": 1232,
+"e": 640,
+"ele": null,
+"gain": 663,
+"loss": 122,
+"gaps": [
+0.21,
+0.0,
+0.0,
+0.09
+],
+"foot": 5.0,
+"road": 0,
+"gap": 0,
+"size": 145118,
 "second": {
 "n": "Röthbach Falls and Obersee",
 "slug": "rothbach-falls-and-obersee",
-"start": null,
+"start": {
+"k": "wiki",
+"ll": [
+47.5235,
+12.9795
+],
+"label": "Saletalm",
+"off": 0
+},
 "stops": [
 {
 "sc": 0.851,
