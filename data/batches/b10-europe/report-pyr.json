@@ -1,0 +1,3670 @@
+[
+{
+"n": "Basque Coast to Saint-Jean-Pied-de-Port",
+"slug": "basque-coast-to-saint-jean-pied-de-port",
+"fail": [],
+"start": {
+"sc": 1.039,
+"sim": 1,
+"k": "place",
+"ll": [
+43.36415,
+-1.76165
+],
+"label": "Hendaye",
+"off": 9.06,
+"ele": null
+},
+"stops": [
+{
+"sc": 0.942,
+"sim": 1,
+"k": "place",
+"ll": [
+43.33643,
+-1.65634
+],
+"label": "Olhette",
+"off": 0.88,
+"ele": null
+},
+{
+"sc": 0.958,
+"sim": 1,
+"k": "place",
+"ll": [
+43.30672,
+-1.49881
+],
+"label": "Ainhoa",
+"off": 0.1,
+"ele": null
+},
+{
+"sc": 0.95,
+"sim": 1,
+"k": "place",
+"ll": [
+43.26707,
+-1.35106
+],
+"label": "Bidarray",
+"off": 0.5,
+"ele": null
+},
+{
+"sc": 0.955,
+"sim": 1,
+"k": "place",
+"ll": [
+43.17689,
+-1.34303
+],
+"label": "Saint-Étienne-de-Baïgorry",
+"off": 0.26,
+"ele": null
+},
+{
+"sc": 0.977,
+"sim": 0.93,
+"k": "fort",
+"ll": [
+43.16241,
+-1.23405
+],
+"label": "Citadelle de Saint Jean Pied de Port",
+"off": 0.17,
+"ele": null
+}
+],
+"on": 0.95,
+"pts": [
+[
+43.35608,
+-1.7581
+],
+[
+43.33643,
+-1.65634
+],
+[
+43.30672,
+-1.49881
+],
+[
+43.26707,
+-1.35106
+],
+[
+43.17689,
+-1.34303
+],
+[
+43.16241,
+-1.23405
+]
+],
+"s0": "Trailhead near Agorreta",
+"routed": "5/5",
+"km": 100.8,
+"exp": 95.0,
+"ratio": 1.06,
+"hi": 1006,
+"e": 1040,
+"ele": null,
+"gain": 4307,
+"loss": 4197,
+"gaps": [
+0.0,
+0.05,
+0.05,
+0.0,
+0.0,
+0.19,
+0.19,
+0.0,
+0.0,
+0.01
+],
+"foot": 72.0,
+"road": 27.9,
+"gap": 0.4,
+"size": 683964
+},
+{
+"n": "Cavalls del Vent",
+"slug": "cavalls-del-vent",
+"fail": [],
+"skipped": [
+"Refugi Sant Jordi"
+],
+"start": {
+"sc": 0.979,
+"sim": 1,
+"k": "alpine_hut",
+"ll": [
+42.24525,
+1.71618
+],
+"label": "Refugi Lluís Estasen",
+"off": 14.67,
+"ele": "1673"
+},
+"stops": [
+{
+"sc": 0.896,
+"sim": 0.97,
+"k": "alpine_hut",
+"ll": [
+42.28725,
+1.88514
+],
+"label": "Refugi de Rebost",
+"off": 2.48,
+"ele": "1628"
+},
+{
+"sc": 0.988,
+"sim": 1,
+"k": "alpine_hut",
+"ll": [
+42.31954,
+1.89333
+],
+"label": "Refugi Niu de l'Àliga",
+"off": 0.62,
+"ele": "2537"
+},
+{
+"sc": 0.891,
+"sim": 0.94,
+"k": "alpine_hut",
+"ll": [
+42.32504,
+1.82878
+],
+"label": "Refugi del Serrat de les Esposes",
+"off": 2.41,
+"ele": "1505"
+},
+{
+"sc": 0.914,
+"sim": 0.95,
+"k": "alpine_hut",
+"ll": [
+42.30958,
+1.79047
+],
+"label": "Refugi de Cortals de l'Ingla",
+"off": 2.04,
+"ele": "1601"
+},
+{
+"sc": 0.983,
+"sim": 1,
+"k": "alpine_hut",
+"ll": [
+42.29719,
+1.71412
+],
+"label": "Refugi Prat d'Aguiló",
+"off": 0.87,
+"ele": "1998"
+}
+],
+"on": 0.99,
+"pts": [
+[
+42.24525,
+1.71618
+],
+[
+42.28725,
+1.88514
+],
+[
+42.31954,
+1.89333
+],
+[
+42.32504,
+1.82878
+],
+[
+42.30958,
+1.79047
+],
+[
+42.29719,
+1.71412
+],
+[
+42.24525,
+1.71618
+]
+],
+"s0": "Refugi Lluís Estasen",
+"routed": "6/6",
+"km": 73.8,
+"exp": 78.0,
+"ratio": 0.95,
+"hi": 2512,
+"e": 2537,
+"ele": 1998,
+"gain": 4332,
+"loss": 4333,
+"gaps": [
+0.01,
+0.01,
+0.01,
+0.02,
+0.02,
+0.01,
+0.01,
+0.01,
+0.01,
+0.01,
+0.01,
+0.01
+],
+"foot": 73.6,
+"road": 0.0,
+"gap": 0,
+"size": 449854
+},
+{
+"n": "Carros de Foc",
+"slug": "carros-de-foc",
+"fail": [],
+"start": {
+"sc": 0.995,
+"sim": 1,
+"k": "alpine_hut",
+"ll": [
+42.57881,
+1.00912
+],
+"label": "Refugi Ernest Mallafré",
+"off": 2.82,
+"ele": "1893.3"
+},
+"stops": [
+{
+"sc": 0.996,
+"sim": 1,
+"k": "alpine_hut",
+"ll": [
+42.59666,
+0.98462
+],
+"label": "Refugi d'Amitges",
+"off": 0.19,
+"ele": "2370"
+},
+{
+"sc": 0.991,
+"sim": 1,
+"k": "alpine_hut",
+"ll": [
+42.62423,
+0.92066
+],
+"label": "Refugi de Colomèrs",
+"off": 0.47,
+"ele": "2135"
+},
+{
+"sc": 0.944,
+"sim": 1,
+"k": "alpine_hut",
+"ll": [
+42.63473,
+0.85464
+],
+"label": "Refugi de la Restanca",
+"off": 2.78,
+"ele": "2010"
+},
+{
+"sc": 0.93,
+"sim": 1,
+"k": "alpine_hut",
+"ll": [
+42.60531,
+0.87739
+],
+"label": "Refugi Ventosa i Calvell",
+"off": 3.48,
+"ele": "2213.8"
+},
+{
+"sc": 0.986,
+"sim": 1,
+"k": "alpine_hut",
+"ll": [
+42.57259,
+0.94237
+],
+"label": "Refugi d'Estany Llong",
+"off": 0.68,
+"ele": "1984.8"
+},
+{
+"sc": 0.998,
+"sim": 1,
+"k": "alpine_hut",
+"ll": [
+42.51949,
+1.00128
+],
+"label": "Refugi Colomina",
+"off": 0.12,
+"ele": "2425"
+},
+{
+"sc": 0.936,
+"sim": 1,
+"k": "alpine_hut",
+"ll": [
+42.54569,
+1.04411
+],
+"label": "Refugi Josep Maria Blanc",
+"off": 3.2,
+"ele": "2320"
+}
+],
+"on": 1.0,
+"pts": [
+[
+42.57881,
+1.00912
+],
+[
+42.59666,
+0.98462
+],
+[
+42.62423,
+0.92066
+],
+[
+42.63473,
+0.85464
+],
+[
+42.60531,
+0.87739
+],
+[
+42.57259,
+0.94237
+],
+[
+42.51949,
+1.00128
+],
+[
+42.54569,
+1.04411
+],
+[
+42.57881,
+1.00912
+]
+],
+"s0": "Refugi Ernest Mallafré",
+"routed": "8/8",
+"km": 64.8,
+"exp": 56.0,
+"ratio": 1.16,
+"hi": 2744,
+"e": 2748,
+"ele": 2320,
+"gain": 3929,
+"loss": 3920,
+"gaps": [
+0.01,
+0.01,
+0.01,
+0.01,
+0.01,
+0.01,
+0.01,
+0.01,
+0.01,
+0.01,
+0.01,
+0.01,
+0.01,
+0.01,
+0.01,
+0.01
+],
+"foot": 64.7,
+"road": 0,
+"gap": 0,
+"size": 514644
+},
+{
+"n": "Monte Perdido",
+"slug": "monte-perdido",
+"fail": [],
+"start": {
+"sc": 1.013,
+"sim": 1,
+"k": "place",
+"ll": [
+42.64923,
+-0.05973
+],
+"label": "Pradera de Ordesa",
+"off": 6.31,
+"ele": null
+},
+"stops": [
+{
+"sc": 0.999,
+"sim": 1,
+"k": "alpine_hut",
+"ll": [
+42.66331,
+0.01501
+],
+"label": "Refugio de Goriz",
+"off": 0.03,
+"ele": "2200"
+},
+{
+"sc": 1.049,
+"sim": 1,
+"k": "peak",
+"ll": [
+42.67555,
+0.03436
+],
+"label": "Punta de Treserols / Monte Perdido",
+"off": 0.06,
+"ele": "3349"
+}
+],
+"pts": [
+[
+42.64923,
+-0.05973
+],
+[
+42.66331,
+0.01501
+],
+[
+42.67555,
+0.03436
+]
+],
+"s0": "Pradera de Ordesa",
+"routed": "2/2",
+"km": 14.4,
+"exp": 16.5,
+"ratio": 0.87,
+"hi": 3182,
+"e": 3348,
+"ele": 3349,
+"gain": 2077,
+"loss": 257,
+"gaps": [
+0.01,
+0.01,
+0.01,
+0.0
+],
+"foot": 14.2,
+"road": 0.2,
+"gap": 0,
+"size": 285154
+},
+{
+"n": "Collioure to Cerbère",
+"slug": "collioure-to-cerbere",
+"fail": [],
+"start": {
+"sc": 1.035,
+"sim": 1,
+"k": "place",
+"ll": [
+42.52505,
+3.08316
+],
+"label": "Collioure",
+"off": 4.51,
+"ele": null
+},
+"stops": [
+{
+"sc": 0.977,
+"sim": 0.93,
+"k": "historic",
+"ll": [
+42.51558,
+3.1367
+],
+"label": "Phare du Cap Béar",
+"off": 0.15,
+"ele": null
+},
+{
+"sc": 0.954,
+"sim": 1,
+"k": "place",
+"ll": [
+42.47941,
+3.12759
+],
+"label": "Banyuls-sur-Mer",
+"off": 0.29,
+"ele": null
+},
+{
+"sc": 0.957,
+"sim": 1,
+"k": "place",
+"ll": [
+42.4413,
+3.1647
+],
+"label": "Cerbère",
+"off": 0.13,
+"ele": null
+}
+],
+"on": 0.89,
+"pts": [
+[
+42.52505,
+3.08316
+],
+[
+42.51558,
+3.1367
+],
+[
+42.47941,
+3.12759
+],
+[
+42.4413,
+3.1647
+]
+],
+"s0": "Collioure",
+"routed": "3/3",
+"km": 27.2,
+"exp": 32.0,
+"ratio": 0.85,
+"hi": 108,
+"e": 0,
+"ele": null,
+"gain": 512,
+"loss": 517,
+"gaps": [
+0.01,
+0.01,
+0.01,
+0.04,
+0.04,
+0.01
+],
+"foot": 19.2,
+"road": 7.3,
+"gap": 0.6,
+"size": 277178
+},
+{
+"n": "Madriu Valley",
+"slug": "madriu-valley",
+"fail": [],
+"start": {
+"sc": 1.017,
+"sim": 1,
+"k": "place",
+"ll": [
+42.509,
+1.54041
+],
+"label": "les Escaldes",
+"off": 4.82,
+"ele": null
+},
+"stops": [
+{
+"sc": 0.971,
+"sim": 1,
+"k": "wilderness_hut",
+"ll": [
+42.49208,
+1.59454
+],
+"label": "Refugi de Fontverd",
+"off": 0.44,
+"ele": "1830"
+},
+{
+"sc": 0.998,
+"sim": 1,
+"k": "alpine_hut",
+"ll": [
+42.49503,
+1.65639
+],
+"label": "Refugi de l'Illa",
+"off": 0.11,
+"ele": "2480"
+}
+],
+"pts": [
+[
+42.509,
+1.54041
+],
+[
+42.49208,
+1.59454
+],
+[
+42.49503,
+1.65639
+]
+],
+"s0": "les Escaldes",
+"routed": "2/2",
+"km": 12.4,
+"exp": 14.0,
+"ratio": 0.89,
+"hi": 2494,
+"e": 2488,
+"ele": 2480,
+"gain": 1427,
+"loss": 0,
+"gaps": [
+0.01,
+0.01,
+0.01,
+0.0
+],
+"foot": 11.7,
+"road": 0.3,
+"gap": 0.3,
+"size": 295294
+},
+{
+"n": "Faja de Pelay",
+"slug": "faja-de-pelay",
+"fail": [],
+"start": {
+"sc": 1.045,
+"sim": 1,
+"k": "place",
+"ll": [
+42.64923,
+-0.05973
+],
+"label": "Pradera de Ordesa",
+"off": 0.98,
+"ele": null
+},
+"stops": [
+{
+"sc": 1.04,
+"sim": 1,
+"k": "viewpoint",
+"ll": [
+42.64142,
+-0.05412
+],
+"label": "Mirador de Calcilarruego",
+"off": 0.51,
+"ele": null
+},
+{
+"sc": 0.978,
+"sim": 0.93,
+"k": "fall",
+"ll": [
+42.65096,
+0.01539
+],
+"label": "Cascada Cola de Caballo",
+"off": 0.11,
+"ele": null
+}
+],
+"pts": [
+[
+42.64923,
+-0.05973
+],
+[
+42.64142,
+-0.05412
+],
+[
+42.65096,
+0.01539
+],
+[
+42.64923,
+-0.05973
+]
+],
+"s0": "Pradera de Ordesa",
+"routed": "3/3",
+"km": 19.4,
+"exp": 21.0,
+"ratio": 0.92,
+"hi": 2179,
+"e": 1950,
+"ele": null,
+"gain": 1547,
+"loss": 1541,
+"gaps": [
+0.01,
+0.0,
+0.0,
+0.04,
+0.04,
+0.01
+],
+"foot": 19.0,
+"road": 0.3,
+"gap": 0,
+"size": 299951
+},
+{
+"n": "Mont Valier",
+"slug": "mont-valier",
+"start": null,
+"stops": [
+{
+"sc": 0.931,
+"sim": 0.94,
+"k": "alpine_hut",
+"ll": [
+42.7974,
+1.0724
+],
+"label": "Refuge «Les Estagnous»",
+"off": 0.65,
+"ele": "2246"
+},
+{
+"sc": 1.048,
+"sim": 1,
+"k": "peak",
+"ll": [
+42.79786,
+1.08573
+],
+"label": "Mont Valier",
+"off": 0.11,
+"ele": "2838"
+}
+],
+"fail": [],
+"roadhead": 1,
+"pts": [
+[
+42.83081,
+1.03166
+],
+[
+42.7974,
+1.0724
+],
+[
+42.79786,
+1.08573
+]
+],
+"s0": "Trailhead near Le Pla Bordes",
+"routed": "2/2",
+"km": 8.8,
+"exp": 9.0,
+"ratio": 0.98,
+"hi": 2781,
+"e": 2838,
+"ele": 2838,
+"gain": 1814,
+"loss": 0,
+"gaps": [
+0.0,
+0.01,
+0.01,
+0.0
+],
+"foot": 8.8,
+"road": 0,
+"gap": 0,
+"size": 175807
+},
+{
+"n": "Ordesa Valley to Cola de Caballo",
+"slug": "ordesa-valley-to-cola-de-caballo",
+"fail": [],
+"start": {
+"sc": 1.001,
+"sim": 1,
+"k": "place",
+"ll": [
+42.64923,
+-0.05973
+],
+"label": "Pradera de Ordesa",
+"off": 5.04,
+"ele": null
+},
+"stops": [
+{
+"sc": 1.022,
+"sim": 1,
+"k": "fall",
+"ll": [
+42.63791,
+-6e-05
+],
+"label": "Gradas de Soaso",
+"off": 1.4,
+"ele": null
+},
+{
+"sc": 0.978,
+"sim": 0.93,
+"k": "fall",
+"ll": [
+42.65096,
+0.01539
+],
+"label": "Cascada Cola de Caballo",
+"off": 0.11,
+"ele": null
+}
+],
+"pts": [
+[
+42.64923,
+-0.05973
+],
+[
+42.63791,
+-6e-05
+],
+[
+42.65096,
+0.01539
+]
+],
+"s0": "Pradera de Ordesa",
+"routed": "2/2",
+"km": 8.9,
+"exp": 9.0,
+"ratio": 0.99,
+"hi": 1877,
+"e": 1760,
+"ele": null,
+"gain": 697,
+"loss": 257,
+"gaps": [
+0.01,
+0.02,
+0.02,
+0.04
+],
+"foot": 8.7,
+"road": 0.2,
+"gap": 0,
+"size": 182453
+},
+{
+"n": "Sant Maurici and Amitges",
+"slug": "sant-maurici-and-amitges",
+"fail": [],
+"start": {
+"sc": 0.99,
+"sim": 1,
+"k": "place",
+"ll": [
+42.58535,
+1.05279
+],
+"label": "Prat de Pierró",
+"off": 4.12,
+"ele": null
+},
+"stops": [
+{
+"sc": 1.046,
+"sim": 1,
+"k": "lake",
+"ll": [
+42.58194,
+1.00272
+],
+"label": "Estany de Sant Maurici",
+"off": 0.22,
+"ele": null
+},
+{
+"sc": 0.996,
+"sim": 1,
+"k": "alpine_hut",
+"ll": [
+42.59666,
+0.98462
+],
+"label": "Refugi d'Amitges",
+"off": 0.19,
+"ele": "2370"
+}
+],
+"pts": [
+[
+42.58535,
+1.05279
+],
+[
+42.58194,
+1.00272
+],
+[
+42.59666,
+0.98462
+]
+],
+"s0": "Prat de Pierró",
+"routed": "2/2",
+"km": 8.7,
+"exp": 9.0,
+"ratio": 0.97,
+"hi": 2353,
+"e": 2380,
+"ele": 2370,
+"gain": 721,
+"loss": 0,
+"gaps": [
+0.12,
+0.13,
+0.13,
+0.01
+],
+"foot": 8.0,
+"road": 0.3,
+"gap": 0,
+"size": 179460
+},
+{
+"n": "Lac de Gaube and Oulettes de Gaube",
+"slug": "lac-de-gaube-and-oulettes-de-gaube",
+"fail": [],
+"start": {
+"sc": 1.029,
+"sim": 1,
+"k": "place",
+"ll": [
+42.85096,
+-0.13951
+],
+"label": "Pont d'Espagne",
+"off": 2.11,
+"ele": null
+},
+"stops": [
+{
+"sc": 1.046,
+"sim": 1,
+"k": "lake",
+"ll": [
+42.83198,
+-0.13972
+],
+"label": "Lac de Gaube",
+"off": 0.22,
+"ele": null
+},
+{
+"sc": 0.982,
+"sim": 1,
+"k": "alpine_hut",
+"ll": [
+42.79292,
+-0.14139
+],
+"label": "Refuge des Oulettes de Gaube",
+"off": 0.89,
+"ele": "2151"
+}
+],
+"pts": [
+[
+42.85096,
+-0.13951
+],
+[
+42.83198,
+-0.13972
+],
+[
+42.79292,
+-0.14139
+]
+],
+"s0": "Pont d'Espagne",
+"routed": "2/2",
+"km": 8.5,
+"exp": 8.5,
+"ratio": 1.0,
+"hi": 2146,
+"e": 2151,
+"ele": 2151,
+"gain": 625,
+"loss": 0,
+"gaps": [
+0.01,
+0.15,
+0.15,
+0.02
+],
+"foot": 8.0,
+"road": 0.1,
+"gap": 0,
+"size": 156879
+},
+{
+"n": "Pic du Midi de Bigorre",
+"slug": "pic-du-midi-de-bigorre",
+"fail": [],
+"start": {
+"sc": 0.968,
+"sim": 1,
+"k": "saddle",
+"ll": [
+42.90839,
+0.1453
+],
+"label": "Col du Tourmalet",
+"off": 3.17,
+"ele": "2115"
+},
+"stops": [
+{
+"sc": 1.049,
+"sim": 1,
+"k": "peak",
+"ll": [
+42.93678,
+0.14161
+],
+"label": "Pic du Midi de Bigorre",
+"off": 0.06,
+"ele": "2877"
+}
+],
+"pts": [
+[
+42.90839,
+0.1453
+],
+[
+42.93678,
+0.14161
+]
+],
+"s0": "Col du Tourmalet",
+"routed": "1/1",
+"km": 6.6,
+"exp": 8.5,
+"ratio": 0.78,
+"hi": 2838,
+"e": 2877,
+"ele": 2877,
+"gain": 713,
+"loss": 0,
+"gaps": [
+0.0,
+0.03
+],
+"foot": 6.6,
+"road": 0.0,
+"gap": 0,
+"size": 103174
+},
+{
+"n": "Añisclo Canyon",
+"slug": "anisclo-canyon",
+"fail": [],
+"start": {
+"sc": 0.899,
+"sim": 1,
+"k": "trail",
+"ll": [
+42.5583,
+0.05234
+],
+"label": "Puente de San Úrbez",
+"off": 5.77,
+"ele": null
+},
+"stops": [
+{
+"sc": 0.937,
+"sim": 1,
+"k": "place",
+"ll": [
+42.61015,
+0.0507
+],
+"label": "La Ripareta",
+"off": 1.13,
+"ele": null
+}
+],
+"pts": [
+[
+42.5583,
+0.05234
+],
+[
+42.61015,
+0.0507
+]
+],
+"s0": "Puente de San Úrbez",
+"routed": "1/1",
+"km": 7.7,
+"exp": 8.0,
+"ratio": 0.96,
+"hi": 1497,
+"e": 1400,
+"ele": null,
+"gain": 741,
+"loss": 371,
+"gaps": [
+0.0,
+0.04
+],
+"foot": 7.6,
+"road": 0,
+"gap": 0,
+"size": 126464
+},
+{
+"n": "Batisielles and Escarpinosa",
+"slug": "batisielles-and-escarpinosa",
+"fail": [],
+"start": {
+"sc": 0.979,
+"sim": 1,
+"k": "place",
+"ll": [
+42.60527,
+0.52373
+],
+"label": "Benasque",
+"off": 4.8,
+"ele": "1140"
+},
+"stops": [
+{
+"sc": 1.002,
+"sim": 1,
+"k": "lake",
+"ll": [
+42.64609,
+0.50468
+],
+"label": "Ibón de Escarpinosa",
+"off": 2.4,
+"ele": "2028"
+}
+],
+"pts": [
+[
+42.60527,
+0.52373
+],
+[
+42.64609,
+0.50468
+]
+],
+"s0": "Benasque",
+"routed": "1/1",
+"km": 10.4,
+"exp": 8.0,
+"ratio": 1.3,
+"hi": 2032,
+"e": 2045,
+"ele": 2028,
+"gain": 901,
+"loss": 12,
+"gaps": [
+0.07,
+0.05
+],
+"foot": 9.9,
+"road": 0.3,
+"gap": 0.2,
+"size": 194404
+},
+{
+"n": "Néouvielle Lakes",
+"slug": "neouvielle-lakes",
+"fail": [],
+"start": {
+"sc": 0.977,
+"sim": 1,
+"k": "lake",
+"ll": [
+42.8255,
+0.16209
+],
+"label": "Lac d'Oredon",
+"off": 2.11,
+"ele": null
+},
+"stops": [
+{
+"sc": 1.048,
+"sim": 1,
+"k": "lake",
+"ll": [
+42.84223,
+0.15
+],
+"label": "Lac d'Aumar",
+"off": 0.09,
+"ele": null
+},
+{
+"sc": 1.041,
+"sim": 1,
+"k": "lake",
+"ll": [
+42.84287,
+0.13703
+],
+"label": "Lac d'Aubert",
+"off": 0.47,
+"ele": null
+},
+{
+"sc": 1.04,
+"sim": 1,
+"k": "saddle",
+"ll": [
+42.8576,
+0.14038
+],
+"label": "Col de Madamète",
+"off": 0.51,
+"ele": "2509"
+}
+],
+"pts": [
+[
+42.8255,
+0.16209
+],
+[
+42.84223,
+0.15
+],
+[
+42.84287,
+0.13703
+],
+[
+42.8576,
+0.14038
+]
+],
+"s0": "Lac d'Oredon",
+"routed": "3/3",
+"km": 13.1,
+"exp": 7.5,
+"ratio": 1.75,
+"hi": 2517,
+"e": 2509,
+"ele": 2509,
+"gain": 1092,
+"loss": 446,
+"gaps": [
+0.16,
+0.07,
+0.07,
+0.48,
+0.48,
+0.0
+],
+"foot": 9.8,
+"road": 2.1,
+"gap": 0,
+"size": 148519
+},
+{
+"n": "Tour of the Pic du Midi d'Ossau",
+"slug": "tour-of-the-pic-du-midi-d-ossau",
+"fail": [],
+"start": {
+"sc": 0.974,
+"sim": 1,
+"k": "lake",
+"ll": [
+42.86695,
+-0.45412
+],
+"label": "Lac de Bious-Artigues",
+"off": 4.14,
+"ele": null
+},
+"stops": [
+{
+"sc": 0.997,
+"sim": 1,
+"k": "alpine_hut",
+"ll": [
+42.83551,
+-0.42696
+],
+"label": "Refuge de Pombie",
+"off": 0.17,
+"ele": "2032"
+},
+{
+"sc": 1.028,
+"sim": 1,
+"k": "saddle",
+"ll": [
+42.847,
+-0.42343
+],
+"label": "Col de Suzon",
+"off": 1.12,
+"ele": "2131"
+}
+],
+"pts": [
+[
+42.86695,
+-0.45412
+],
+[
+42.83551,
+-0.42696
+],
+[
+42.847,
+-0.42343
+],
+[
+42.86695,
+-0.45412
+]
+],
+"s0": "Lac de Bious-Artigues",
+"routed": "3/3",
+"km": 15.1,
+"exp": 15.0,
+"ratio": 1.01,
+"hi": 2120,
+"e": 2127,
+"ele": 2131,
+"gain": 815,
+"loss": 804,
+"gaps": [
+0.22,
+0.01,
+0.01,
+0.0,
+0.0,
+0.22
+],
+"foot": 14.4,
+"road": 0.2,
+"gap": 0,
+"size": 209884
+},
+{
+"n": "Pic Carlit",
+"slug": "pic-carlit",
+"fail": [],
+"start": {
+"sc": 0.964,
+"sim": 1,
+"k": "place",
+"ll": [
+42.55964,
+2.00363
+],
+"label": "Les Bouillouses",
+"off": 5.97,
+"ele": null
+},
+"stops": [
+{
+"sc": 1.03,
+"sim": 1,
+"k": "peak",
+"ll": [
+42.56984,
+1.93209
+],
+"label": "Pic Carlit",
+"off": 0.02,
+"ele": "2921"
+}
+],
+"pts": [
+[
+42.55964,
+2.00363
+],
+[
+42.56984,
+1.93209
+]
+],
+"s0": "Les Bouillouses",
+"routed": "1/1",
+"km": 7.4,
+"exp": 7.5,
+"ratio": 0.99,
+"hi": 2849,
+"e": 2921,
+"ele": 2921,
+"gain": 822,
+"loss": 0,
+"gaps": [
+0.0,
+0.0
+],
+"foot": 7.2,
+"road": 0.1,
+"gap": 0,
+"size": 141097
+},
+{
+"n": "Colomers Lakes",
+"slug": "colomers-lakes",
+"fail": [],
+"start": {
+"sc": 0.869,
+"sim": 0.93,
+"k": "trail",
+"ll": [
+42.65794,
+0.92252
+],
+"label": "Camin des Banhs de Tredòs",
+"off": 3.75,
+"ele": null
+},
+"stops": [
+{
+"sc": 0.991,
+"sim": 1,
+"k": "alpine_hut",
+"ll": [
+42.62423,
+0.92066
+],
+"label": "Refugi de Colomèrs",
+"off": 0.47,
+"ele": "2135"
+}
+],
+"pts": [
+[
+42.65794,
+0.92252
+],
+[
+42.62423,
+0.92066
+]
+],
+"s0": "Camin des Banhs de Tredòs",
+"routed": "1/1",
+"km": 5.9,
+"exp": 7.5,
+"ratio": 0.79,
+"hi": 2153,
+"e": 2135,
+"ele": 2135,
+"gain": 410,
+"loss": 12,
+"gaps": [
+0.0,
+0.01
+],
+"foot": 5.9,
+"road": 0,
+"gap": 0,
+"size": 139334
+},
+{
+"n": "Cap de Creus",
+"slug": "cap-de-creus",
+"fail": [],
+"start": {
+"sc": 1.038,
+"sim": 1,
+"k": "place",
+"ll": [
+42.28935,
+3.27522
+],
+"label": "Cadaqués",
+"off": 1.06,
+"ele": "16"
+},
+"stops": [
+{
+"sc": 0.957,
+"sim": 1,
+"k": "place",
+"ll": [
+42.29405,
+3.28636
+],
+"label": "Portlligat",
+"off": 0.13,
+"ele": null
+},
+{
+"sc": 1.03,
+"sim": 1,
+"k": "viewpoint",
+"ll": [
+42.31891,
+3.31592
+],
+"label": "Far del Cap de Creus",
+"off": 0.01,
+"ele": null
+}
+],
+"pts": [
+[
+42.28935,
+3.27522
+],
+[
+42.29405,
+3.28636
+],
+[
+42.31891,
+3.31592
+]
+],
+"s0": "Cadaqués",
+"routed": "2/2",
+"km": 7.2,
+"exp": 7.5,
+"ratio": 0.96,
+"hi": 78,
+"e": 90,
+"ele": null,
+"gain": 153,
+"loss": 103,
+"gaps": [
+0.02,
+0.02,
+0.02,
+0.02
+],
+"foot": 5.4,
+"road": 1.6,
+"gap": 0.1,
+"size": 110687
+},
+{
+"n": "Marcadau Valley",
+"slug": "marcadau-valley",
+"fail": [],
+"start": {
+"sc": 0.983,
+"sim": 1,
+"k": "place",
+"ll": [
+42.85096,
+-0.13951
+],
+"label": "Pont d'Espagne",
+"off": 5.8,
+"ele": null
+},
+"stops": [
+{
+"sc": 0.951,
+"sim": 0.93,
+"k": "camp_site",
+"ll": [
+42.81912,
+-0.19578
+],
+"label": "Aire de bivouac du Refuge Wallon",
+"off": 1.45,
+"ele": null
+}
+],
+"pts": [
+[
+42.85096,
+-0.13951
+],
+[
+42.81912,
+-0.19578
+]
+],
+"s0": "Pont d'Espagne",
+"routed": "1/1",
+"km": 7.7,
+"exp": 7.0,
+"ratio": 1.1,
+"hi": 1863,
+"e": 1866,
+"ele": null,
+"gain": 353,
+"loss": 0,
+"gaps": [
+0.01,
+0.01
+],
+"foot": 7.7,
+"road": 0.0,
+"gap": 0,
+"size": 188221
+},
+{
+"n": "Lac d'Oô and Lac d'Espingo",
+"slug": "lac-d-oo-and-lac-d-espingo",
+"fail": [],
+"start": {
+"sc": 1.019,
+"sim": 1,
+"k": "place",
+"ll": [
+42.76372,
+0.5022
+],
+"label": "Granges d'Astau",
+"off": 2.69,
+"ele": null
+},
+"stops": [
+{
+"sc": 1.027,
+"sim": 1,
+"k": "lake",
+"ll": [
+42.74057,
+0.4926
+],
+"label": "Lac d'Oô",
+"off": 1.13,
+"ele": "1438"
+},
+{
+"sc": 1.04,
+"sim": 1,
+"k": "lake",
+"ll": [
+42.72849,
+0.49575
+],
+"label": "Lac d'Espingo",
+"off": 0.52,
+"ele": "1882"
+}
+],
+"pts": [
+[
+42.76372,
+0.5022
+],
+[
+42.74057,
+0.4926
+],
+[
+42.72849,
+0.49575
+]
+],
+"s0": "Granges d'Astau",
+"routed": "2/2",
+"km": 7.4,
+"exp": 7.0,
+"ratio": 1.06,
+"hi": 1976,
+"e": 1967,
+"ele": 1882,
+"gain": 874,
+"loss": 128,
+"gaps": [
+0.01,
+0.33,
+0.33,
+0.19
+],
+"foot": 6.4,
+"road": 0.1,
+"gap": 0,
+"size": 135466
+},
+{
+"n": "Aguas Tuertas",
+"slug": "aguas-tuertas",
+"fail": [
+"trail stops 0.86 km short",
+"height 1993 vs 1620"
+],
+"start": {
+"sc": 1.03,
+"sim": 1,
+"k": "place",
+"ll": [
+42.82505,
+-0.64617
+],
+"label": "Guarrinza",
+"off": 1.71,
+"ele": null
+},
+"stops": [
+{
+"sc": 0.96,
+"sim": 0.93,
+"k": "fort",
+"ll": [
+42.8322,
+-0.62755
+],
+"label": "Dolmen d'Aguas Tuertas",
+"off": 1.0,
+"ele": null
+}
+],
+"pts": [
+[
+42.82505,
+-0.64617
+],
+[
+42.8322,
+-0.62755
+]
+],
+"s0": "Guarrinza",
+"routed": "1/1",
+"km": 6.1,
+"exp": 7.0,
+"ratio": 0.87,
+"hi": 1993,
+"e": 1620,
+"ele": null,
+"gain": 243,
+"loss": 615,
+"gaps": [
+0.86,
+0.0
+],
+"foot": 3.5,
+"road": 1.7,
+"gap": 0,
+"size": 117718,
+"second": {
+"n": "Aguas Tuertas",
+"slug": "aguas-tuertas",
+"start": {
+"sc": 1.03,
+"sim": 1,
+"k": "place",
+"ll": [
+42.82505,
+-0.64617
+],
+"label": "Guarrinza",
+"off": 1.71,
+"ele": null
+},
+"stops": [
+{
+"sc": 0.96,
+"sim": 0.93,
+"k": "fort",
+"ll": [
+42.8322,
+-0.62755
+],
+"label": "Dolmen d'Aguas Tuertas",
+"off": 1.0,
+"ele": null
+}
+],
+"fail": [
+"distance 1.1 vs 7.0 expected"
+],
+"roadhead": 1,
+"pts": [
+[
+42.83328,
+-0.6371
+],
+[
+42.8322,
+-0.62755
+]
+],
+"s0": "Trailhead near Cubilar de la Loma",
+"routed": "1/1",
+"km": 1.1,
+"exp": 7.0,
+"ratio": 0.16,
+"hi": 1615,
+"e": 1620,
+"ele": null,
+"gain": 127,
+"loss": 0,
+"gaps": [
+0.0,
+0.0
+],
+"foot": 1.1,
+"road": 0,
+"gap": 0,
+"size": 90393
+}
+},
+{
+"n": "Mont-rebei Gorge",
+"slug": "mont-rebei-gorge",
+"start": {
+"sc": 0.935,
+"sim": 1,
+"k": "place",
+"ll": [
+42.12933,
+0.78265
+],
+"label": "la Masieta",
+"off": 9.88,
+"ele": null
+},
+"stops": [
+{
+"sc": 0.936,
+"sim": 1,
+"k": "place",
+"ll": [
+42.08063,
+0.68242
+],
+"label": "Congost de Mont-rebei",
+"off": 1.21,
+"ele": null
+},
+{
+"sc": 0.921,
+"sim": 0.93,
+"k": "alpine_hut",
+"ll": [
+42.05215,
+0.65537
+],
+"label": "Refugio de Montfalcó Casa Batlle",
+"off": 0.45,
+"ele": null
+}
+],
+"fail": [],
+"roadhead": 1,
+"pts": [
+[
+42.09908,
+0.69952
+],
+[
+42.08063,
+0.68242
+],
+[
+42.05215,
+0.65537
+]
+],
+"s0": "Trailhead near Feixes de la Casota",
+"routed": "2/2",
+"km": 8.3,
+"exp": 7.0,
+"ratio": 1.19,
+"hi": 775,
+"e": 0,
+"ele": null,
+"gain": 524,
+"loss": 308,
+"gaps": [
+0.0,
+0.02,
+0.02,
+0.01
+],
+"foot": 8.3,
+"road": 0,
+"gap": 0,
+"size": 141368
+},
+{
+"n": "Costa Brava: Calella to Begur",
+"slug": "costa-brava-calella-to-begur",
+"fail": [],
+"start": {
+"sc": 1.041,
+"sim": 1,
+"k": "place",
+"ll": [
+41.88972,
+3.18059
+],
+"label": "Calella de Palafrugell",
+"off": 1.36,
+"ele": null
+},
+"stops": [
+{
+"sc": 0.951,
+"sim": 1,
+"k": "place",
+"ll": [
+41.89705,
+3.19376
+],
+"label": "Llafranc",
+"off": 0.46,
+"ele": "7"
+},
+{
+"sc": 0.953,
+"sim": 1,
+"k": "place",
+"ll": [
+41.92037,
+3.20685
+],
+"label": "Tamariu",
+"off": 0.37,
+"ele": "4"
+},
+{
+"sc": 0.955,
+"sim": 1,
+"k": "place",
+"ll": [
+41.93348,
+3.2174
+],
+"label": "Aiguablava",
+"off": 0.26,
+"ele": "36"
+},
+{
+"sc": 0.958,
+"sim": 1,
+"k": "place",
+"ll": [
+41.95419,
+3.20883
+],
+"label": "Begur",
+"off": 0.11,
+"ele": "198"
+}
+],
+"on": 0.75,
+"pts": [
+[
+41.88972,
+3.18059
+],
+[
+41.89705,
+3.19376
+],
+[
+41.92037,
+3.20685
+],
+[
+41.93348,
+3.2174
+],
+[
+41.95419,
+3.20883
+]
+],
+"s0": "Calella de Palafrugell",
+"routed": "4/4",
+"km": 18.2,
+"exp": 14.0,
+"ratio": 1.3,
+"hi": 212,
+"e": 170,
+"ele": 198,
+"gain": 597,
+"loss": 430,
+"gaps": [
+0.03,
+0.02,
+0.02,
+0.01,
+0.01,
+0.01,
+0.01,
+0.03
+],
+"foot": 10.4,
+"road": 6.2,
+"gap": 1.5,
+"size": 191432
+},
+{
+"n": "Coma Pedrosa",
+"slug": "coma-pedrosa",
+"fail": [],
+"start": {
+"sc": 1.016,
+"sim": 1,
+"k": "place",
+"ll": [
+42.57208,
+1.4844
+],
+"label": "Arinsal",
+"off": 2.97,
+"ele": null
+},
+"stops": [
+{
+"sc": 0.99,
+"sim": 1,
+"k": "alpine_hut",
+"ll": [
+42.579,
+1.44935
+],
+"label": "Refugi de Comapedrosa",
+"off": 0.48,
+"ele": "2250"
+},
+{
+"sc": 1.049,
+"sim": 1,
+"k": "peak",
+"ll": [
+42.5918,
+1.44366
+],
+"label": "Pic de Comapedrosa",
+"off": 0.04,
+"ele": "2943"
+}
+],
+"pts": [
+[
+42.57723,
+1.47971
+],
+[
+42.579,
+1.44935
+],
+[
+42.5918,
+1.44366
+]
+],
+"s0": "Trailhead near Arinsal",
+"routed": "2/2",
+"km": 7.1,
+"exp": 7.0,
+"ratio": 1.01,
+"hi": 2902,
+"e": 2942,
+"ele": 2943,
+"gain": 1338,
+"loss": 0,
+"gaps": [
+0.0,
+0.01,
+0.01,
+0.0
+],
+"foot": 7.0,
+"road": 0,
+"gap": 0,
+"size": 141924
+},
+{
+"n": "Cirque de Gavarnie",
+"slug": "cirque-de-gavarnie",
+"fail": [],
+"skipped": [
+"Hôtellerie du Cirque"
+],
+"start": {
+"sc": 0.997,
+"sim": 1,
+"k": "place",
+"ll": [
+42.7322,
+-0.00935
+],
+"label": "Gavarnie",
+"off": 4.34,
+"ele": null
+},
+"stops": [
+{
+"sc": 1.003,
+"sim": 0.96,
+"k": "fall",
+"ll": [
+42.69332,
+-0.00445
+],
+"label": "La Grande Cascade de Gavarnie",
+"off": 0.37,
+"ele": null
+}
+],
+"pts": [
+[
+42.7322,
+-0.00935
+],
+[
+42.69332,
+-0.00445
+]
+],
+"s0": "Gavarnie",
+"routed": "1/1",
+"km": 5.0,
+"exp": 6.5,
+"ratio": 0.77,
+"hi": 1967,
+"e": 1750,
+"ele": null,
+"gain": 592,
+"loss": 0,
+"gaps": [
+0.01,
+0.15
+],
+"foot": 4.7,
+"road": 0.2,
+"gap": 0,
+"size": 141696
+},
+{
+"n": "Ayous Lakes",
+"slug": "ayous-lakes",
+"fail": [],
+"start": {
+"sc": 0.974,
+"sim": 1,
+"k": "lake",
+"ll": [
+42.86695,
+-0.45412
+],
+"label": "Lac de Bious-Artigues",
+"off": 3.66,
+"ele": null
+},
+"stops": [
+{
+"sc": 0.991,
+"sim": 1,
+"k": "alpine_hut",
+"ll": [
+42.8484,
+-0.49118
+],
+"label": "Refuge d'Ayous",
+"off": 0.46,
+"ele": "1982"
+},
+{
+"sc": 1.04,
+"sim": 1,
+"k": "lake",
+"ll": [
+42.83946,
+-0.4949
+],
+"label": "Lac Bersau",
+"off": 0.5,
+"ele": "2083"
+}
+],
+"pts": [
+[
+42.86695,
+-0.45412
+],
+[
+42.8484,
+-0.49118
+],
+[
+42.83946,
+-0.4949
+],
+[
+42.86695,
+-0.45412
+]
+],
+"s0": "Lac de Bious-Artigues",
+"routed": "3/3",
+"km": 13.9,
+"exp": 13.0,
+"ratio": 1.07,
+"hi": 2087,
+"e": 2083,
+"ele": 2083,
+"gain": 807,
+"loss": 796,
+"gaps": [
+0.22,
+0.01,
+0.01,
+0.16,
+0.16,
+0.22
+],
+"foot": 13.2,
+"road": 0,
+"gap": 0,
+"size": 217911
+},
+{
+"n": "Pineta Balcony",
+"slug": "pineta-balcony",
+"start": null,
+"stops": [
+{
+"sc": 0.944,
+"sim": 1,
+"k": "place",
+"ll": [
+42.68924,
+0.04829
+],
+"label": "Balcón de Pineta",
+"off": 0.8,
+"ele": null
+}
+],
+"fail": [],
+"roadhead": 1,
+"pts": [
+[
+42.67703,
+0.08516
+],
+[
+42.68924,
+0.04829
+]
+],
+"s0": "Trailhead near los Sacos",
+"routed": "1/1",
+"km": 6.4,
+"exp": 6.5,
+"ratio": 0.98,
+"hi": 2505,
+"e": 2590,
+"ele": null,
+"gain": 1241,
+"loss": 19,
+"gaps": [
+0.0,
+0.0
+],
+"foot": 6.4,
+"road": 0,
+"gap": 0,
+"size": 135311
+},
+{
+"n": "Ibones de Anayet",
+"slug": "ibones-de-anayet",
+"fail": [],
+"start": {
+"sc": 0.998,
+"sim": 1,
+"k": "place",
+"ll": [
+42.78612,
+-0.39332
+],
+"label": "Corral de las Mulas",
+"off": 4.05,
+"ele": null
+},
+"stops": [
+{
+"sc": 0.971,
+"sim": 0.93,
+"k": "lake",
+"ll": [
+42.78129,
+-0.44251
+],
+"label": "Ibon de Anayet (Pequeño)",
+"off": 0.47,
+"ele": null
+}
+],
+"pts": [
+[
+42.7861,
+-0.39901
+],
+[
+42.78129,
+-0.44251
+]
+],
+"s0": "Corral de las Mulas",
+"routed": "1/1",
+"km": 5.0,
+"exp": 6.0,
+"ratio": 0.83,
+"hi": 2230,
+"e": 2227,
+"ele": null,
+"gain": 614,
+"loss": 0,
+"gaps": [
+0.0,
+0.19
+],
+"foot": 4.8,
+"road": 0,
+"gap": 0,
+"size": 137190
+},
+{
+"n": "Port de Vénasque",
+"slug": "port-de-venasque",
+"fail": [],
+"start": {
+"sc": 1.015,
+"sim": 1,
+"k": "place",
+"ll": [
+42.72163,
+0.65381
+],
+"label": "Hospice de France",
+"off": 2.57,
+"ele": null
+},
+"stops": [
+{
+"sc": 0.994,
+"sim": 1,
+"k": "alpine_hut",
+"ll": [
+42.70023,
+0.64186
+],
+"label": "Refuge de Vénasque",
+"off": 0.32,
+"ele": "2249"
+},
+{
+"sc": 1.035,
+"sim": 1,
+"k": "saddle",
+"ll": [
+42.69282,
+0.64101
+],
+"label": "Port de Vénasque / Puerto de Benasque",
+"off": 0.76,
+"ele": "2444"
+}
+],
+"pts": [
+[
+42.72163,
+0.65381
+],
+[
+42.70023,
+0.64186
+],
+[
+42.69282,
+0.64101
+]
+],
+"s0": "Hospice de France",
+"routed": "2/2",
+"km": 6.0,
+"exp": 5.5,
+"ratio": 1.09,
+"hi": 2430,
+"e": 2444,
+"ele": 2444,
+"gain": 1044,
+"loss": 0,
+"gaps": [
+0.02,
+0.01,
+0.01,
+0.0
+],
+"foot": 6.0,
+"road": 0.0,
+"gap": 0,
+"size": 138461
+},
+{
+"n": "Garrotxa Volcanoes",
+"slug": "garrotxa-volcanoes",
+"fail": [
+"distance 28.0 vs 11.0 expected"
+],
+"start": {
+"sc": 0.913,
+"sim": 0.93,
+"k": "place",
+"ll": [
+42.07773,
+2.59158
+],
+"label": "Serra de Can Mitjana",
+"off": 8.1,
+"ele": null
+},
+"stops": [
+{
+"sc": 1.043,
+"sim": 1,
+"k": "volcano",
+"ll": [
+42.14142,
+2.54392
+],
+"label": "Volcà de Santa Margarida",
+"off": 0.33,
+"ele": "766.0"
+},
+{
+"sc": 1.047,
+"sim": 1,
+"k": "volcano",
+"ll": [
+42.154,
+2.53605
+],
+"label": "Volcà del Croscat",
+"off": 0.14,
+"ele": "788.9"
+}
+],
+"pts": [
+[
+42.07587,
+2.58037
+],
+[
+42.14142,
+2.54392
+],
+[
+42.154,
+2.53605
+],
+[
+42.07587,
+2.58037
+]
+],
+"s0": "Trailhead near Bosc dels Crous",
+"routed": "3/3",
+"km": 28.0,
+"exp": 11.0,
+"ratio": 2.55,
+"hi": 886,
+"e": 700,
+"ele": 789,
+"gain": 1073,
+"loss": 1072,
+"gaps": [
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0
+],
+"foot": 26.0,
+"road": 2.0,
+"gap": 0,
+"size": 262281
+},
+{
+"n": "Sant Jeroni, Montserrat",
+"slug": "sant-jeroni-montserrat",
+"fail": [],
+"start": {
+"sc": 1.014,
+"sim": 1,
+"k": "place",
+"ll": [
+41.59418,
+1.83959
+],
+"label": "Monestir de Montserrat",
+"off": 2.65,
+"ele": "727"
+},
+"stops": [
+{
+"sc": 1.049,
+"sim": 1,
+"k": "peak",
+"ll": [
+41.60537,
+1.8115
+],
+"label": "Sant Jeroni",
+"off": 0.06,
+"ele": "1237.6"
+}
+],
+"pts": [
+[
+41.59418,
+1.83959
+],
+[
+41.60537,
+1.8115
+]
+],
+"s0": "Monestir de Montserrat",
+"routed": "1/1",
+"km": 4.2,
+"exp": 5.5,
+"ratio": 0.76,
+"hi": 1199,
+"e": 1236,
+"ele": 1238,
+"gain": 478,
+"loss": 0,
+"gaps": [
+0.01,
+0.0
+],
+"foot": 4.1,
+"road": 0.1,
+"gap": 0,
+"size": 191470
+},
+{
+"n": "Brèche de Roland",
+"slug": "breche-de-roland",
+"fail": [],
+"start": {
+"sc": 0.965,
+"sim": 1,
+"k": "saddle",
+"ll": [
+42.71377,
+-0.05063
+],
+"label": "Col de Tentes",
+"off": 2.44,
+"ele": "2208"
+},
+"stops": [
+{
+"sc": 0.977,
+"sim": 1,
+"k": "alpine_hut",
+"ll": [
+42.69592,
+-0.03332
+],
+"label": "Refuge de la Breche de Roland",
+"off": 0.16,
+"ele": "2587"
+},
+{
+"sc": 1.05,
+"sim": 1,
+"k": "saddle",
+"ll": [
+42.69108,
+-0.03397
+],
+"label": "Brèche de Roland",
+"off": 0.01,
+"ele": "2807"
+}
+],
+"pts": [
+[
+42.71377,
+-0.05063
+],
+[
+42.69592,
+-0.03332
+],
+[
+42.69108,
+-0.03397
+]
+],
+"s0": "Col de Tentes",
+"routed": "2/2",
+"km": 5.5,
+"exp": 5.0,
+"ratio": 1.1,
+"hi": 2788,
+"e": 2807,
+"ele": 2807,
+"gain": 592,
+"loss": 14,
+"gaps": [
+0.0,
+0.02,
+0.02,
+0.0
+],
+"foot": 5.4,
+"road": 0.1,
+"gap": 0,
+"size": 131206
+},
+{
+"n": "La Rhune",
+"slug": "la-rhune",
+"fail": [],
+"start": {
+"sc": 1.0,
+"sim": 1,
+"k": "place",
+"ll": [
+43.32715,
+-1.60151
+],
+"label": "Col de Saint-Ignace",
+"off": 3.41,
+"ele": "169"
+},
+"stops": [
+{
+"sc": 1.049,
+"sim": 1,
+"k": "peak",
+"ll": [
+43.30904,
+-1.63551
+],
+"label": "Larhun",
+"off": 0.04,
+"ele": "905"
+}
+],
+"pts": [
+[
+43.32715,
+-1.60151
+],
+[
+43.30904,
+-1.63551
+]
+],
+"s0": "Col de Saint-Ignace",
+"routed": "1/1",
+"km": 4.6,
+"exp": 5.0,
+"ratio": 0.92,
+"hi": 850,
+"e": 905,
+"ele": 905,
+"gain": 707,
+"loss": 37,
+"gaps": [
+0.0,
+0.0
+],
+"foot": 4.1,
+"road": 0.5,
+"gap": 0,
+"size": 133364
+},
+{
+"n": "Ibón de Acherito",
+"slug": "ibon-de-acherito",
+"start": null,
+"stops": [
+{
+"sc": 1.042,
+"sim": 1,
+"k": "lake",
+"ll": [
+42.87967,
+-0.70769
+],
+"label": "Ibón de Acherito",
+"off": 0.42,
+"ele": null
+}
+],
+"fail": [],
+"roadhead": 1,
+"pts": [
+[
+42.8532,
+-0.68818
+],
+[
+42.87967,
+-0.70769
+]
+],
+"s0": "Trailhead near La Cantalera",
+"routed": "1/1",
+"km": 5.3,
+"exp": 5.0,
+"ratio": 1.06,
+"hi": 1887,
+"e": 1875,
+"ele": null,
+"gain": 648,
+"loss": 24,
+"gaps": [
+0.0,
+0.07
+],
+"foot": 5.2,
+"road": 0,
+"gap": 0,
+"size": 119850
+},
+{
+"n": "Otal Valley",
+"slug": "otal-valley",
+"fail": [],
+"start": {
+"sc": 0.856,
+"sim": 0.93,
+"k": "camp_site",
+"ll": [
+42.69353,
+-0.10744
+],
+"label": "Camping San Nicolás de Bujaruelo",
+"off": 5.1,
+"ele": null
+},
+"stops": [
+{
+"sc": 0.959,
+"sim": 0.93,
+"k": "fall",
+"ll": [
+42.69145,
+-0.16981
+],
+"label": "Tercera cascada del valle de Otal",
+"off": 1.03,
+"ele": null
+}
+],
+"pts": [
+[
+42.69353,
+-0.10744
+],
+[
+42.69145,
+-0.16981
+]
+],
+"s0": "Camping San Nicolás de Bujaruelo",
+"routed": "1/1",
+"km": 6.1,
+"exp": 5.0,
+"ratio": 1.22,
+"hi": 1823,
+"e": 1640,
+"ele": null,
+"gain": 496,
+"loss": 12,
+"gaps": [
+0.02,
+0.01
+],
+"foot": 6.1,
+"road": 0,
+"gap": 0,
+"size": 130315
+},
+{
+"n": "Puigmal",
+"slug": "puigmal",
+"fail": [],
+"start": {
+"sc": 0.999,
+"sim": 1,
+"k": "station",
+"ll": [
+42.39727,
+2.15487
+],
+"label": "Núria",
+"off": 3.49,
+"ele": null
+},
+"stops": [
+{
+"sc": 1.049,
+"sim": 1,
+"k": "peak",
+"ll": [
+42.38327,
+2.11679
+],
+"label": "Puigmal d'Err",
+"off": 0.03,
+"ele": "2909.94"
+}
+],
+"pts": [
+[
+42.39727,
+2.15487
+],
+[
+42.38327,
+2.11679
+]
+],
+"s0": "Núria",
+"routed": "1/1",
+"km": 4.6,
+"exp": 5.0,
+"ratio": 0.92,
+"hi": 2891,
+"e": 2910,
+"ele": 2910,
+"gain": 915,
+"loss": 0,
+"gaps": [
+0.02,
+0.0
+],
+"foot": 4.6,
+"road": 0,
+"gap": 0,
+"size": 140671
+},
+{
+"n": "Matagalls",
+"slug": "matagalls",
+"fail": [],
+"start": {
+"sc": 0.986,
+"sim": 0.98,
+"k": "place",
+"ll": [
+41.80111,
+2.34754
+],
+"label": "Collformic",
+"off": 3.04,
+"ele": null
+},
+"stops": [
+{
+"sc": 1.046,
+"sim": 1,
+"k": "peak",
+"ll": [
+41.8088,
+2.38272
+],
+"label": "Matagalls",
+"off": 0.21,
+"ele": "1697.2"
+}
+],
+"pts": [
+[
+41.80111,
+2.34754
+],
+[
+41.8088,
+2.38272
+]
+],
+"s0": "Collformic",
+"routed": "1/1",
+"km": 3.6,
+"exp": 5.0,
+"ratio": 0.72,
+"hi": 1674,
+"e": 1697,
+"ele": 1697,
+"gain": 522,
+"loss": 0,
+"gaps": [
+0.01,
+0.01
+],
+"foot": 3.5,
+"road": 0,
+"gap": 0,
+"size": 151517
+},
+{
+"n": "Chemin de la Mâture",
+"slug": "chemin-de-la-mature",
+"fail": [],
+"start": {
+"sc": 1.008,
+"sim": 1,
+"k": "place",
+"ll": [
+42.91243,
+-0.57133
+],
+"label": "Etsaut",
+"off": 2.68,
+"ele": null
+},
+"stops": [
+{
+"sc": 0.946,
+"sim": 1,
+"k": "trail",
+"ll": [
+42.88938,
+-0.56173
+],
+"label": "Chemin de la Mâture",
+"off": 0.68,
+"ele": null
+},
+{
+"sc": 1.025,
+"sim": 1,
+"k": "saddle",
+"ll": [
+42.89119,
+-0.54854
+],
+"label": "Col d'Arras",
+"off": 1.25,
+"ele": "1285"
+}
+],
+"pts": [
+[
+42.90702,
+-0.56933
+],
+[
+42.88938,
+-0.56173
+],
+[
+42.89119,
+-0.54854
+]
+],
+"s0": "Trailhead near Borde de Lafonta",
+"routed": "2/2",
+"km": 5.8,
+"exp": 4.5,
+"ratio": 1.29,
+"hi": 1282,
+"e": 1000,
+"ele": 1285,
+"gain": 745,
+"loss": 114,
+"gaps": [
+0.0,
+0.0,
+0.0,
+0.0
+],
+"foot": 4.0,
+"road": 1.9,
+"gap": 0,
+"size": 156999
+},
+{
+"n": "Canigou",
+"slug": "canigou",
+"fail": [],
+"start": {
+"sc": 0.951,
+"sim": 1,
+"k": "alpine_hut",
+"ll": [
+42.53436,
+2.46503
+],
+"label": "Refuge des Cortalets",
+"off": 1.85,
+"ele": "2148"
+},
+"stops": [
+{
+"sc": 1.049,
+"sim": 1,
+"k": "peak",
+"ll": [
+42.5189,
+2.45656
+],
+"label": "Pic du Canigou",
+"off": 0.04,
+"ele": "2784.66"
+}
+],
+"pts": [
+[
+42.53436,
+2.46503
+],
+[
+42.5189,
+2.45656
+]
+],
+"s0": "Refuge des Cortalets",
+"routed": "1/1",
+"km": 3.7,
+"exp": 4.5,
+"ratio": 0.82,
+"hi": 2712,
+"e": 2784,
+"ele": 2785,
+"gain": 550,
+"loss": 0,
+"gaps": [
+0.02,
+0.0
+],
+"foot": 3.7,
+"road": 0,
+"gap": 0,
+"size": 108404
+},
+{
+"n": "Pedraforca",
+"slug": "pedraforca",
+"fail": [],
+"start": {
+"sc": 0.981,
+"sim": 1,
+"k": "alpine_hut",
+"ll": [
+42.24525,
+1.71618
+],
+"label": "Refugi Lluís Estasen",
+"off": 1.24,
+"ele": "1673"
+},
+"stops": [
+{
+"sc": 1.05,
+"sim": 1,
+"k": "peak",
+"ll": [
+42.23994,
+1.70293
+],
+"label": "Pollegó Superior",
+"off": 0.01,
+"ele": "2506"
+}
+],
+"pts": [
+[
+42.24525,
+1.71618
+],
+[
+42.23994,
+1.70293
+]
+],
+"s0": "Refugi Lluís Estasen",
+"routed": "1/1",
+"km": 3.1,
+"exp": 4.5,
+"ratio": 0.69,
+"hi": 2450,
+"e": 2506,
+"ele": 2506,
+"gain": 800,
+"loss": 25,
+"gaps": [
+0.01,
+0.0
+],
+"foot": 3.1,
+"road": 0,
+"gap": 0,
+"size": 107248
+},
+{
+"n": "Holzarté Footbridge",
+"slug": "holzarte-footbridge",
+"fail": [],
+"start": {
+"sc": 0.979,
+"sim": 1,
+"k": "place",
+"ll": [
+43.0184,
+-0.95593
+],
+"label": "Larrau",
+"off": 3.08,
+"ele": null
+},
+"stops": [
+{
+"sc": 0.916,
+"sim": 1,
+"k": "trail",
+"ll": [
+43.00461,
+-0.92312
+],
+"label": "Passerelle d'Holzarté",
+"off": 2.19,
+"ele": null
+}
+],
+"pts": [
+[
+43.0184,
+-0.95593
+],
+[
+43.00461,
+-0.92312
+]
+],
+"s0": "Larrau",
+"routed": "1/1",
+"km": 4.9,
+"exp": 4.0,
+"ratio": 1.23,
+"hi": 639,
+"e": 650,
+"ele": null,
+"gain": 201,
+"loss": 253,
+"gaps": [
+0.01,
+0.0
+],
+"foot": 2.1,
+"road": 2.9,
+"gap": 0,
+"size": 120116
+},
+{
+"n": "Queralbs to Núria",
+"slug": "queralbs-to-nuria",
+"fail": [],
+"start": {
+"sc": 0.995,
+"sim": 1,
+"k": "station",
+"ll": [
+42.35138,
+2.16559
+],
+"label": "Queralbs",
+"off": 5.19,
+"ele": null
+},
+"stops": [
+{
+"sc": 1.049,
+"sim": 1,
+"k": "temple",
+"ll": [
+42.39719,
+2.15346
+],
+"label": "Basilica of the Mare de Déu of Núria",
+"off": 0.04,
+"ele": null
+}
+],
+"pts": [
+[
+42.35138,
+2.16559
+],
+[
+42.39719,
+2.15346
+]
+],
+"s0": "Queralbs",
+"routed": "1/1",
+"km": 7.6,
+"exp": 8.0,
+"ratio": 0.95,
+"hi": 1989,
+"e": 1967,
+"ele": null,
+"gain": 963,
+"loss": 170,
+"gaps": [
+0.02,
+0.02
+],
+"foot": 7.0,
+"road": 0.6,
+"gap": 0,
+"size": 191907
+},
+{
+"n": "Pic de Casamanya",
+"slug": "pic-de-casamanya",
+"fail": [],
+"start": {
+"sc": 0.942,
+"sim": 1,
+"k": "saddle",
+"ll": [
+42.55609,
+1.57231
+],
+"label": "Coll d'Ordino",
+"off": 3.22,
+"ele": "1980"
+},
+"stops": [
+{
+"sc": 0.97,
+"sim": 0.93,
+"k": "peak",
+"ll": [
+42.58459,
+1.56548
+],
+"label": "Pic Oest de Casamanya",
+"off": 0.51,
+"ele": "2746"
+}
+],
+"pts": [
+[
+42.55609,
+1.57231
+],
+[
+42.58459,
+1.56548
+]
+],
+"s0": "Coll d'Ordino",
+"routed": "1/1",
+"km": 3.6,
+"exp": 3.5,
+"ratio": 1.03,
+"hi": 2691,
+"e": 2740,
+"ele": 2746,
+"gain": 691,
+"loss": 0,
+"gaps": [
+0.0,
+0.0
+],
+"foot": 3.6,
+"road": 0.1,
+"gap": 0,
+"size": 97986
+},
+{
+"n": "Mallos de Riglos Loop",
+"slug": "mallos-de-riglos-loop",
+"fail": [
+"distance 14.0 vs 6.0 expected"
+],
+"start": {
+"sc": 1.023,
+"sim": 1,
+"k": "place",
+"ll": [
+42.34827,
+-0.72673
+],
+"label": "Riglos",
+"off": 2.12,
+"ele": "651"
+},
+"stops": [
+{
+"sc": 1.003,
+"sim": 1,
+"k": "viewpoint",
+"ll": [
+42.33615,
+-0.70685
+],
+"label": "Mirador de los Buitres",
+"off": 2.36,
+"ele": null
+}
+],
+"pts": [
+[
+42.34827,
+-0.72673
+],
+[
+42.33615,
+-0.70685
+],
+[
+42.34827,
+-0.72673
+]
+],
+"s0": "Riglos",
+"routed": "2/2",
+"km": 14.0,
+"exp": 6.0,
+"ratio": 2.33,
+"hi": 1035,
+"e": 950,
+"ele": null,
+"gain": 445,
+"loss": 445,
+"gaps": [
+0.0,
+0.01,
+0.01,
+0.0
+],
+"foot": 13.7,
+"road": 0.3,
+"gap": 0,
+"size": 127591
+},
+{
+"n": "Pic d'Orhy",
+"slug": "pic-d-orhy",
+"fail": [],
+"start": {
+"sc": 0.962,
+"sim": 1,
+"k": "saddle",
+"ll": [
+42.97413,
+-0.99387
+],
+"label": "Larraineko mendatea",
+"off": 1.89,
+"ele": "1573"
+},
+"stops": [
+{
+"sc": 1.049,
+"sim": 1,
+"k": "peak",
+"ll": [
+42.98855,
+-1.0061
+],
+"label": "Orhi",
+"off": 0.06,
+"ele": "2017"
+}
+],
+"pts": [
+[
+42.97413,
+-0.99387
+],
+[
+42.98855,
+-1.0061
+]
+],
+"s0": "Larraineko mendatea",
+"routed": "1/1",
+"km": 2.1,
+"exp": 2.5,
+"ratio": 0.84,
+"hi": 1999,
+"e": 2017,
+"ele": 2017,
+"gain": 430,
+"loss": 0,
+"gaps": [
+0.0,
+0.01
+],
+"foot": 2.1,
+"road": 0,
+"gap": 0,
+"size": 91855
+},
+{
+"n": "Aigualluts Falls",
+"slug": "aigualluts-falls",
+"fail": [],
+"start": {
+"sc": 1.017,
+"sim": 1,
+"k": "place",
+"ll": [
+42.68094,
+0.65466
+],
+"label": "La Besurta",
+"off": 1.67,
+"ele": null
+},
+"stops": [
+{
+"sc": 1.012,
+"sim": 0.97,
+"k": "attraction",
+"ll": [
+42.66831,
+0.66561
+],
+"label": "Forau d'Aiguallut",
+"off": 0.2,
+"ele": null
+}
+],
+"pts": [
+[
+42.68094,
+0.65466
+],
+[
+42.66831,
+0.66561
+]
+],
+"s0": "La Besurta",
+"routed": "1/1",
+"km": 2.4,
+"exp": 2.5,
+"ratio": 0.96,
+"hi": 2030,
+"e": 2030,
+"ele": null,
+"gain": 90,
+"loss": 79,
+"gaps": [
+0.05,
+0.01
+],
+"foot": 2.4,
+"road": 0,
+"gap": 0,
+"size": 120697
+},
+{
+"n": "Tristaina Lakes",
+"slug": "tristaina-lakes",
+"fail": [],
+"start": {
+"sc": 1.032,
+"sim": 1,
+"k": "station",
+"ll": [
+42.63092,
+1.48332
+],
+"label": "la Coma",
+"off": 0.91,
+"ele": null
+},
+"stops": [
+{
+"sc": 1.037,
+"sim": 1,
+"k": "lake",
+"ll": [
+42.63736,
+1.49019
+],
+"label": "Estany Primer",
+"off": 0.65,
+"ele": "2250"
+}
+],
+"pts": [
+[
+42.63092,
+1.48332
+],
+[
+42.63736,
+1.49019
+]
+],
+"s0": "la Coma",
+"routed": "1/1",
+"km": 1.6,
+"exp": 2.5,
+"ratio": 0.64,
+"hi": 2266,
+"e": 2306,
+"ele": 2250,
+"gain": 68,
+"loss": 25,
+"gaps": [
+0.04,
+0.08
+],
+"foot": 1.4,
+"road": 0.1,
+"gap": 0,
+"size": 98122
+},
+{
+"n": "Montségur",
+"slug": "montsegur",
+"fail": [],
+"start": {
+"sc": 1.039,
+"sim": 1,
+"k": "place",
+"ll": [
+42.87075,
+1.83375
+],
+"label": "Montségur",
+"off": 0.56,
+"ele": null
+},
+"stops": [
+{
+"sc": 1.049,
+"sim": 1,
+"k": "fort",
+"ll": [
+42.87573,
+1.83249
+],
+"label": "Château de Montségur",
+"off": 0.05,
+"ele": null
+}
+],
+"pts": [
+[
+42.87075,
+1.83375
+],
+[
+42.87573,
+1.83249
+]
+],
+"s0": "Montségur",
+"routed": "1/1",
+"km": 1.7,
+"exp": 2.0,
+"ratio": 0.85,
+"hi": 1155,
+"e": 1207,
+"ele": null,
+"gain": 234,
+"loss": 0,
+"gaps": [
+0.01,
+0.01
+],
+"foot": 1.1,
+"road": 0.5,
+"gap": 0,
+"size": 72036
+}
+]
