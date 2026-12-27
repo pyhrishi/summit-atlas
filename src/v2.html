@@ -631,6 +631,7 @@ const $=id=>document.getElementById(id);
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const ic=n=>`<svg class="i"><use href="#i-${n}"/></svg>`;
 const fmt=n=>Math.round(n).toLocaleString('en-IN');
+const plu=(n,w)=>n+' '+w+(+n===1?'':'s'),dys=n=>plu(n,'day');
 const MON=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
 const TIER={1:'Icon',2:'Classic',3:'Hidden gem'};
 const TC={peak:'#a9d4f2',trek:'#f2b25e'};
@@ -764,7 +765,7 @@ function trekArt(d,w,h){
 const dotsH=n=>`<span class="dots" aria-label="Difficulty ${n} of 5">${[1,2,3,4,5].map(i=>`<i class="${i<=n?'on':''}"></i>`).join('')}</span>`;
 function cardH(p){
  const mk=marks[p.id],stH=mk?`<span class="st"><span class="${mk}">${ic(mk==='w'?'heart':'check')}</span></span>`:'';
- const meta=p.kind==='peak'?`<span><b>${fmt(p.e)} m</b></span><span>${esc(p.c)}</span>`:`<span><b>${p.days} days</b></span><span>${p.km} km</span><span>to ${fmt(p.e)} m</span>${dotsH(p.dif)}`;
+ const meta=p.kind==='peak'?`<span><b>${fmt(p.e)} m</b></span><span>${esc(p.c)}</span>`:`<span><b>${dys(p.days)}</b></span><span>${p.km} km</span><span>to ${fmt(p.e)} m</span>${dotsH(p.dif)}`;
  if(p.t===1)return `<button class="card tI" data-id="${p.id}"><div class="art${p.pk?' ph':''}">${p.pk?`<img src="${PHS(p)}" alt="" loading="lazy" decoding="async">`:p.kind==='peak'?peakArt(p,600,150,{k:'c',cx:.8}):trekArt(p,600,150)}</div><div class="body"><div class="t"><span>${esc(p.n)}</span>${stH||`<span class="badge bI">Icon</span>`}</div><div class="h">${esc(p.d)}</div><div class="meta">${meta}</div></div></button>`;
  return `<button class="card ${p.t===3?'tH':''}" data-id="${p.id}">${p.pk?`<span class="cic ph" style="--tc:${TC[p.kind]}"><img src="${PHS(p)}" alt="" loading="lazy" decoding="async"></span>`:cicH(p)}<div><div class="t"><span>${esc(p.n)}</span>${stH}</div><div class="h">${esc(p.d)}</div><div class="meta">${meta}</div></div></button>`;
 }
@@ -951,14 +952,14 @@ let wheelHint=0;glc.addEventListener('wheel',e=>{if(!(e.ctrlKey||e.metaKey)){if(
 glc.addEventListener('contextmenu',e=>e.preventDefault());
 function pan(dx,dy){const k=cam.dist/H*1.1,ca=Math.cos(cam.az),sa=Math.sin(cam.az);cam.tx+=(-dx*ca-dy*sa*1.4)*k;cam.tz+=(dx*sa-dy*ca*1.4)*k}
 const hit=(x,y)=>{let best=null,bd=1e9;hits.forEach(h=>{const d=Math.hypot(h.x-x,h.y-y);if(d<h.r&&d<bd){bd=d;best=h}});return best};
-const tip=$('tip');function tipAt(h,x,y){if(!h){tip.style.opacity=0;return}const d=h.id?byId[h.id]:null;tip.innerHTML=d?`<b>${esc(d.n)}</b> · ${d.kind==='peak'?fmt(d.e)+' m':d.days+' days'}`:`<b>${h.cl.length} peaks</b> · tap to fly in`;tip.style.left=x+'px';tip.style.top=y+'px';tip.style.opacity=1}
+const tip=$('tip');function tipAt(h,x,y){if(!h){tip.style.opacity=0;return}const d=h.id?byId[h.id]:null;tip.innerHTML=d?`<b>${esc(d.n)}</b> · ${d.kind==='peak'?fmt(d.e)+' m':dys(d.days)}`:`<b>${h.cl.length} peaks</b> · tap to fly in`;tip.style.left=x+'px';tip.style.top=y+'px';tip.style.opacity=1}
 glc.addEventListener('pointerleave',()=>{tip.style.opacity=0;hover=null});
 $('zin').onclick=()=>flyTo({dist:Math.max(minD(),cam.dist*.62)},500);
 $('zout').onclick=()=>flyTo({dist:Math.min(maxD(),cam.dist*1.6)},500);
 $('zr').onclick=()=>{swayBase=0;flyTo(home,900);setTimeout(()=>{idle=true;t0=performance.now()},950)};
 $('zt').onclick=()=>{const top=cam.pol<.6;flyTo({pol:top?home.pol:.38},700)};
 function select(id,label,fly){sel=id;const d=byId[id],pk=$('peek');
- pk.innerHTML=`<span class="th">${d.kind==='peak'?peakArt(d,60,60,{k:'p',cx:.5}):trekArt(d,60,60)}</span><span><small>${esc(label||(d.kind==='peak'?'Peak':'Trek')+' · '+TIER[d.t])}</small><b>${esc(short(d.n))}</b><span class="m">${d.kind==='peak'?fmt(d.e)+' m · '+esc(d.r):d.days+' days · '+d.km+' km · to '+fmt(d.e)+' m'}</span></span><span class="go" aria-hidden="true">${ic('right')}</span><span class="px" role="button" tabindex="0" aria-label="Dismiss">${ic('x')}</span>`;
+ pk.innerHTML=`<span class="th">${d.kind==='peak'?peakArt(d,60,60,{k:'p',cx:.5}):trekArt(d,60,60)}</span><span><small>${esc(label||(d.kind==='peak'?'Peak':'Trek')+' · '+TIER[d.t])}</small><b>${esc(short(d.n))}</b><span class="m">${d.kind==='peak'?fmt(d.e)+' m · '+esc(d.r):dys(d.days)+' · '+d.km+' km · to '+fmt(d.e)+' m'}</span></span><span class="go" aria-hidden="true">${ic('right')}</span><span class="px" role="button" tabindex="0" aria-label="Dismiss">${ic('x')}</span>`;
  if(d.pk)pk.querySelector('.th').innerHTML=`<img src="${PHS(d)}" alt="">`;else wiki(d,info=>{if(sel===id&&info&&info.i){const th=pk.querySelector('.th');if(th)th.innerHTML=`<img src="${esc(info.i)}" alt="">`}});
  pk.hidden=false;pk.style.animation='none';void pk.offsetWidth;pk.style.animation='';pk.setAttribute('aria-label',`Open ${d.n}`);
  const rg=regionOf(d);if(fly&&rg){const go=()=>{const lon=d.kind==='trek'?d.pts[0][1]:d.lon,lat=d.kind==='trek'?d.pts[0][0]:d.lat,wu=(GX1-GX0)*CO;flyTo({tx:(lon-LON0)*CO,tz:LAT0-lat+(W<700?-wu*.03:wu*.012),ty:hAt(lon,lat)/111000*EX*.7,dist:Math.min(cam.dist,wu*(d.kind==='trek'?.24:.19)),pol:Math.min(cam.pol,1.05)},1100)};switchRegion(rg,go)}}
@@ -1042,7 +1043,7 @@ $('lch').onclick=e=>{const b=e.target.closest('[data-k]');if(!b)return;ladK=b.da
 let ladAll=false;$('ladder').addEventListener('click',e=>{if(e.target.closest('#ladm')){e.stopPropagation();ladAll=!ladAll;ladder();if(!ladAll)$('ladt').scrollIntoView({block:'start',behavior:'smooth'})}},true);
 function ladder(){const [k,,fn,sub]=LADS.find(l=>l[0]===ladK),L=fn();const lo=Math.floor((L[L.length-1].e-150)/100)*100,hi=Math.ceil((L[0].e+50)/100)*100,pos=e=>((e-lo)/(hi-lo)*100).toFixed(1);
  $('lads').textContent=sub;
- $('ladder').innerHTML=`<div class="lax"><span></span><span></span><span class="ax"><span>${fmt(lo)} m</span><span>${fmt(hi)} m</span></span><span></span></div>`+L.map((p,i)=>{const mk=marks[p.id];return `<button class="lr" data-id="${p.id}"${!ladAll&&i>=5?' hidden':''} style="--tc:${p.kind==='trek'?'#f2b25e':p.t===1?'#ff8a65':'#a9d4f2'}"><span class="rk">${i+1}</span><span class="nm"><b>${esc(short(p.n))}</b><small>${p.kind==='trek'?p.days+' days · '+esc(p.c):esc(p.c)}${mk?' · '+(mk==='w'?'on your dream list':'been there'):''}</small></span><span class="tr"><s style="width:${pos(p.e)}%"></s><i style="left:${pos(p.e)}%"></i></span><span class="ev">${fmt(p.e)} m<small>${i?'−'+fmt(L[0].e-p.e)+' m':'highest'}</small></span></button>`}).join('')+(L.length>5?`<button class="more" id="ladm">${ladAll?'Show fewer':'Show all '+L.length}</button>`:'')}
+ $('ladder').innerHTML=`<div class="lax"><span></span><span></span><span class="ax"><span>${fmt(lo)} m</span><span>${fmt(hi)} m</span></span><span></span></div>`+L.map((p,i)=>{const mk=marks[p.id];return `<button class="lr" data-id="${p.id}"${!ladAll&&i>=5?' hidden':''} style="--tc:${p.kind==='trek'?'#f2b25e':p.t===1?'#ff8a65':'#a9d4f2'}"><span class="rk">${i+1}</span><span class="nm"><b>${esc(short(p.n))}</b><small>${p.kind==='trek'?dys(p.days)+' · '+esc(p.c):esc(p.c)}${mk?' · '+(mk==='w'?'on your dream list':'been there'):''}</small></span><span class="tr"><s style="width:${pos(p.e)}%"></s><i style="left:${pos(p.e)}%"></i></span><span class="ev">${fmt(p.e)} m<small>${i?'−'+fmt(L[0].e-p.e)+' m':'highest'}</small></span></button>`}).join('')+(L.length>5?`<button class="more" id="ladm">${ladAll?'Show fewer':'Show all '+L.length}</button>`:'')}
 $('ladder').onclick=e=>{const b=e.target.closest('.lr');if(b)openD(b.dataset.id)};
 
 /* ---------- detail ---------- */
@@ -1080,7 +1081,7 @@ function openD(id,dir){const d=byId[id];cur=id;const dd=$('dd');
  wiki(d,info=>{if(cur!==id)return;if(info&&info.x&&d.d&&info.x.startsWith(d.d.slice(0,30)))$('dhk').hidden=true;if(info&&info.x){$('dwk').innerHTML=`<p>${esc(info.x)}</p><div class="wf"><span>From Wikipedia${d.pf?` · <a href="https://commons.wikimedia.org/wiki/File:${encodeURIComponent(d.pf)}" target="_blank" rel="noopener" style="display:inline;font-weight:500;color:var(--mute)">photo</a>`:''}</span><a href="https://en.wikipedia.org/wiki/${encodeURIComponent(info.t.replace(/ /g,'_'))}" target="_blank" rel="noopener">Read more ${ic('right')}</a></div>`;$('lw').href=`https://en.wikipedia.org/wiki/${encodeURIComponent(info.t.replace(/ /g,'_'))}`}else $('dwk').innerHTML='';if(!d.pk&&info&&(info.I||info.i))$('dpc').innerHTML=`<img src="${esc(info.i&&info.i.replace(/\/\d+px-/,'/1280px-')||info.I)}" alt="${esc(d.n)}" onerror="this.src='${esc(info.I||info.i)}'">`});
  const km=Math.round(gc(BLR,[d.lat,d.lon])),fl=km/750+.6;
  const rows=d.kind==='peak'?[['Country',d.c],['Area',d.r],['Rank',TIER[d.t]],['From Bengaluru',fmt(km)+' km'],['Flight',`~${fl.toFixed(1)} h direct`],[d.ap?'Coordinates (approx.)':'Coordinates',`${d.lat.toFixed(2)}°, ${d.lon.toFixed(2)}°`]]
-  :[['Duration',d.days+' days'],['Distance',d.km+' km'],['Difficulty',`${d.dif} of 5`],['Best months',d.m],['Country',d.c],['From Bengaluru',`${fmt(km)} km · ~${fl.toFixed(1)} h`]];
+  :[['Duration',dys(d.days)],['Distance',d.km+' km'],['Difficulty',`${d.dif} of 5`],['Best months',d.m],['Country',d.c],['From Bengaluru',`${fmt(km)} km · ~${fl.toFixed(1)} h`]];
  $('drows').innerHTML=rows.map(([a,b])=>`<div><span>${a}</span><b>${esc(b)}</b></div>`).join('');
  // same as the 15,000 Places app: every app searches for "Name, Country"
  const co=coOf(d),q=encodeURIComponent(short(d.n)+', '+co);
