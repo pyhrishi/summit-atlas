@@ -28689,41 +28689,6 @@
 },
 {
 "grp": "balkan",
-"n": "Hajdučka Vrata, Čvrsnica",
-"start": {
-"names": [
-"Masna Luka",
-"Blidinje"
-]
-},
-"stops": [
-{
-"names": [
-"Hajdučka vrata"
-],
-"ll": [
-43.59,
-17.59
-]
-}
-],
-"days": 1,
-"km": 18.0,
-"e": 2000,
-"dif": 3,
-"m": "Jun–Oct",
-"shape": "o",
-"c": "Bosnia and Herzegovina",
-"r": "Dinaric Alps & Adriatic",
-"g": "Rest of Europe",
-"t": 2,
-"w": "Čvrsnica",
-"d": "A natural stone ring on a high karst plateau, with the canyon of Diva Grabovica below.",
-"st": "Bosnia and Herzegovina",
-"near": 1.5
-},
-{
-"grp": "balkan",
 "n": "Bobotov Kuk",
 "start": {
 "names": [
@@ -28815,20 +28780,12 @@
 },
 {
 "names": [
-"Popadija"
+"Popadija",
+"Maja e Popadisë"
 ],
 "ll": [
 42.5,
 19.785
-]
-},
-{
-"names": [
-"Talijanka"
-],
-"ll": [
-42.495,
-19.775
 ]
 }
 ],
@@ -28995,7 +28952,7 @@
 ],
 "days": 1,
 "km": 9.0,
-"e": 800,
+"e": 660,
 "dif": 2,
 "m": "May–Oct",
 "shape": "o",
@@ -29162,7 +29119,7 @@
 ],
 "days": 1,
 "km": 5.0,
-"e": 100,
+"e": 205,
 "dif": 1,
 "m": "Apr–Oct",
 "shape": "o",
@@ -29345,7 +29302,7 @@
 ],
 "days": 1,
 "km": 10.0,
-"e": 450,
+"e": 380,
 "dif": 1,
 "m": "Mar–Nov",
 "shape": "o",
@@ -29522,7 +29479,8 @@
 "ll": [
 42.203,
 23.313
-]
+],
+"src": "wiki"
 },
 {
 "names": [
@@ -29531,21 +29489,10 @@
 "Eye Lake"
 ],
 "ll": [
-42.198,
-23.306
-]
-},
-{
-"names": [
-"Salzata",
-"Sulzata",
-"The Tear",
-"Tear Lake"
+42.1987,
+23.3058
 ],
-"ll": [
-42.195,
-23.31
-]
+"src": "wiki"
 }
 ],
 "days": 1,
@@ -30293,9 +30240,7 @@
 "stops": [
 {
 "names": [
-"Zas",
-"Mount Zas",
-"Zeus"
+"Ζας (ή Ζεύς)"
 ],
 "ll": [
 37.031,
@@ -32857,7 +32802,7 @@
 },
 {
 "names": [
-"Wimbachgrieshütte"
+"Wimbachgrieshütte (Naturfreundehaus)"
 ],
 "ll": [
 47.548,
@@ -32885,8 +32830,15 @@
 "n": "Röthbach Falls and Obersee",
 "start": {
 "names": [
+"Saletalm",
+"Anlegestelle Salet",
 "Salet"
-]
+],
+"ll": [
+47.5235,
+12.9795
+],
+"src": "wiki"
 },
 "stops": [
 {
@@ -33602,47 +33554,20 @@
 50.89,
 14.23
 ]
-},
-{
-"names": [
-"Gohrisch"
-],
-"ll": [
-50.91,
-14.11
-]
-},
-{
-"names": [
-"Königstein"
-],
-"ll": [
-50.919,
-14.07
-]
-},
-{
-"names": [
-"Pirna"
-],
-"ll": [
-50.962,
-13.94
-]
 }
 ],
-"days": 8,
-"km": 112.0,
+"days": 5,
+"km": 70.0,
 "e": 560,
 "dif": 2,
 "m": "Apr–Oct",
-"shape": "l",
+"shape": "t",
 "c": "Germany",
 "r": "German Uplands & Coast",
 "g": "Rest of Europe",
 "t": 1,
 "w": "Malerweg",
-"d": "The Painters' Way that Caspar David Friedrich's generation walked through Saxon Switzerland.",
+"d": "The Painters' Way that Caspar David Friedrich's generation walked, down the wilder bank of the Elbe.",
 "st": "Germany",
 "near": 0.9,
 "rel": [
@@ -34276,8 +34201,7 @@
 },
 {
 "names": [
-"Ruine Hohenurach",
-"Hohenurach"
+"Burg Hohenurach"
 ],
 "ll": [
 48.492,
@@ -34430,7 +34354,6 @@
 "n": "Saar Loop: Cloef",
 "start": {
 "names": [
-"Orscholz",
 "Mettlach"
 ]
 },
