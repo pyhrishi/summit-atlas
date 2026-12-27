@@ -1,6 +1,6 @@
 """Build real trail data for every trek (runs in GitHub Actions).
 
-For each trek it writes data/trails/<slug>.json and data/trails/<slug>.png:
+For each trek it writes data/trails/<slug>.json and data/trails/<slug>.webp:
   * OSM path network, huts, villages, passes, water, checkpoints  (Overpass API)
   * real route: itinerary stops matched to OSM names, then routed along the path network
   * DEM heightmap (AWS Terrain Tiles, terrarium encoding) cropped to the trek, for the offline map
@@ -12,6 +12,7 @@ Resumable: treks that already have a JSON are skipped unless FORCE=1.
 import json, math, re, os, io, sys, time, heapq, difflib, unicodedata, subprocess, urllib.request, urllib.parse
 from PIL import Image
 import numpy as np
+from shrink_dem import encode
 
 UA = {'User-Agent': 'SummitAtlas/1.0 (https://github.com/pyhrishi/summit-atlas)'}
 OVER = ['https://overpass-api.de/api/interpreter', 'https://overpass.kumi.systems/api/interpreter',
@@ -130,6 +131,20 @@ def unmerc_lat(y, z):
     return math.degrees(math.atan(math.sinh(math.pi * (1 - 2 * y / n))))
 
 
+def tile(z, x, y):
+    d = os.environ.get('TILE_CACHE')
+    f = d and f'{d}/{z}-{x}-{y}.png'
+    if f and os.path.exists(f):
+        return open(f, 'rb').read()
+    raw = http(TILE.format(z=z, x=x, y=y), timeout=60)
+    if f:
+        os.makedirs(d, exist_ok=True)
+        with open(f'{f}.{os.getpid()}', 'wb') as o:
+            o.write(raw)
+        os.replace(f'{f}.{os.getpid()}', f)
+    return raw
+
+
 class DEM:
     def __init__(self, s, w, n, e):
         z = 12
@@ -147,7 +162,7 @@ class DEM:
         arr = np.zeros((H, W), dtype=np.float32)
         for tx in range(tx0, tx1 + 1):
             for ty in range(ty0, ty1 + 1):
-                raw = http(TILE.format(z=z, x=tx, y=ty), timeout=60)
+                raw = tile(z, tx, ty)
                 im = np.asarray(Image.open(io.BytesIO(raw)).convert('RGB'), dtype=np.float32)
                 h = im[:, :, 0] * 256 + im[:, :, 1] + im[:, :, 2] / 256 - 32768
                 arr[(ty - ty0) * 256:(ty - ty0 + 1) * 256, (tx - tx0) * 256:(tx - tx0 + 1) * 256] = h
@@ -171,13 +186,9 @@ class DEM:
         sc = min(1, maxside / max(w, h))
         W, H = max(2, round(w * sc)), max(2, round(h * sc))
         im = Image.fromarray(sub, mode='F').resize((W, H), Image.BILINEAR)
-        hv = np.asarray(im, dtype=np.float64) + 32768
-        hv = np.clip(hv, 0, 65535.99)
-        R = np.floor(hv / 256)
-        G = np.floor(hv) % 256
-        B = np.floor((hv - np.floor(hv)) * 256)
-        rgb = np.stack([R, G, B], axis=-1).astype(np.uint8)
-        Image.fromarray(rgb, 'RGB').save(path, optimize=True)
+        # whole metres only: the fraction is noise, and leaving it out makes the file a third of the size
+        with open(path, 'wb') as f:
+            f.write(encode(np.asarray(im, dtype=np.float64)))
         # exact lat/lon of the crop edges (mercator-aligned)
         n = unmerc_lat(self.oy + cy0, self.z)
         s = unmerc_lat(self.oy + cy1, self.z)
@@ -341,10 +352,11 @@ def build(t, IT):
     name = t['n']
     sl = slug(name)
     pts = [tuple(p) for p in t['pts']]
-    s = min(p[0] for p in pts) - .09
-    n = max(p[0] for p in pts) + .09
-    w = min(p[1] for p in pts) - .09
-    e = max(p[1] for p in pts) + .09
+    pad = t.get('pad', .09)  # short hikes use a tighter frame, which keeps their offline map small
+    s = min(p[0] for p in pts) - pad
+    n = max(p[0] for p in pts) + pad
+    w = min(p[1] for p in pts) - pad
+    e = max(p[1] for p in pts) + pad
     huge = (n - s) > 1.3 or (e - w) > 1.6
     if huge:
         cy, cx = (n + s) / 2, (e + w) / 2
@@ -432,7 +444,7 @@ out center tags;'''
     if not huge:
         try:
             dem = DEM(s, w, n, e)
-            res['dem'] = dem.save(f'{OUT}/{sl}.png')
+            res['dem'] = dem.save(f'{OUT}/{sl}.webp')
         except Exception as ex:
             log('   DEM failed', ex)
             dem = None
