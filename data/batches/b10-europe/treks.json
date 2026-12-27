@@ -23110,6 +23110,7 @@
 "n": "Buarbreen",
 "start": {
 "names": [
+"Buer",
 "Buar"
 ]
 },
@@ -23119,8 +23120,8 @@
 "Nedre Buarbreen"
 ],
 "ll": [
-60.025,
-6.41
+60.0333,
+6.4313
 ]
 }
 ],
@@ -23449,32 +23450,37 @@
 "n": "Romsdalseggen",
 "start": {
 "names": [
-"Vengedalen"
+"Vengedalssetra",
+"Venjesdalssetra",
+"Venjedalssetra",
+"Vengjedalssetra"
 ],
 "ll": [
-62.5125,
-7.7775
+62.535,
+7.805
 ],
-"src": "fix"
+"src": "wiki"
 },
 "stops": [
 {
 "names": [
-"Mjølva"
+"Mjølvafjellet"
 ],
 "ll": [
-62.55,
-7.71
-]
+62.54192,
+7.76394
+],
+"src": "fix"
 },
 {
 "names": [
 "Rampestreken"
 ],
 "ll": [
-62.56,
+62.562,
 7.7
-]
+],
+"lim": 3.0
 },
 {
 "names": [
@@ -23509,10 +23515,10 @@
 "Nerdal"
 ],
 "ll": [
-62.74,
-8.73
+62.742,
+8.7
 ],
-"lim": 9.0
+"src": "fix"
 },
 "stops": [
 {
@@ -23936,11 +23942,11 @@
 "n": "Reinebringen",
 "start": {
 "names": [
-"Ramsvika"
+"Reinebringen trailhead"
 ],
 "ll": [
-67.9238,
-13.0853
+67.92233,
+13.07836
 ],
 "src": "fix"
 },
@@ -24557,93 +24563,6 @@
 },
 {
 "grp": "nordic",
-"n": "Padjelanta Trail",
-"start": {
-"names": [
-"Kvikkjokk"
-]
-},
-"stops": [
-{
-"names": [
-"Njunjes",
-"Njunjesstugan"
-],
-"ll": [
-66.95,
-17.33
-]
-},
-{
-"names": [
-"Tarraluoppal"
-],
-"ll": [
-67.03,
-16.75
-]
-},
-{
-"names": [
-"Stáloluokta",
-"Staloluokta"
-],
-"ll": [
-67.318,
-16.7
-]
-},
-{
-"names": [
-"Låddejåkk",
-"Låddejåkkstugan"
-],
-"ll": [
-67.42,
-16.95
-]
-},
-{
-"names": [
-"Kisuris",
-"Kisurisstugan"
-],
-"ll": [
-67.6,
-17.35
-]
-},
-{
-"names": [
-"Änonjálmme"
-],
-"ll": [
-67.664,
-17.47
-],
-"src": "fix"
-}
-],
-"days": 9,
-"km": 140.0,
-"e": 900,
-"dif": 3,
-"m": "Jul–Sep",
-"shape": "t",
-"c": "Sweden",
-"r": "Swedish Lapland",
-"g": "Rest of Europe",
-"t": 1,
-"w": "Padjelanta National Park",
-"d": "Through Sweden's largest national park and the summer lands of Sámi reindeer herders.",
-"st": "Sweden",
-"near": 0.9,
-"rel": [
-"Padjelantaleden"
-]
-},
-{
-"grp": "nordic",
 "n": "Nuolja",
 "start": {
 "names": [
@@ -24940,7 +24859,7 @@
 ],
 "days": 1,
 "km": 7.0,
-"e": 180,
+"e": 90,
 "dif": 1,
 "m": "All year",
 "shape": "o",
@@ -25689,8 +25608,13 @@
 "n": "Dettifoss to Ásbyrgi",
 "start": {
 "names": [
-"Dettifoss"
-]
+"Dettifoss west bank"
+],
+"ll": [
+65.8158,
+-16.3945
+],
+"src": "fix"
 },
 "stops": [
 {
