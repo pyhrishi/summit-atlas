@@ -17247,5 +17247,8988 @@
 "d": "To stone hamlets that were almost abandoned and are now being brought back.",
 "st": "Portugal",
 "near": 1.5
+},
+{
+"grp": "uk",
+"n": "West Highland Way",
+"start": {
+"names": [
+"Milngavie"
+]
+},
+"stops": [
+{
+"names": [
+"Drymen"
+],
+"ll": [
+56.066,
+-4.452
+]
+},
+{
+"names": [
+"Rowardennan"
+],
+"ll": [
+56.153,
+-4.642
+]
+},
+{
+"names": [
+"Inverarnan"
+],
+"ll": [
+56.327,
+-4.722
+]
+},
+{
+"names": [
+"Tyndrum"
+],
+"ll": [
+56.436,
+-4.712
+]
+},
+{
+"names": [
+"Kings House Hotel",
+"Kingshouse"
+],
+"ll": [
+56.651,
+-4.841
+]
+},
+{
+"names": [
+"Kinlochleven"
+],
+"ll": [
+56.714,
+-4.965
+]
+},
+{
+"names": [
+"Fort William"
+],
+"ll": [
+56.817,
+-5.112
+]
+}
+],
+"days": 7,
+"km": 154.0,
+"e": 550,
+"dif": 3,
+"m": "Apr–Oct",
+"shape": "t",
+"c": "United Kingdom",
+"r": "Scottish Highlands & Islands",
+"g": "Rest of Europe",
+"t": 1,
+"w": "West Highland Way",
+"d": "From the edge of Glasgow along Loch Lomond and over Rannoch Moor to the foot of Ben Nevis.",
+"st": "United Kingdom",
+"near": 0.9,
+"rel": [
+"West Highland Way"
+]
+},
+{
+"grp": "uk",
+"n": "Great Glen Way",
+"start": {
+"names": [
+"Fort William"
+]
+},
+"stops": [
+{
+"names": [
+"Gairlochy"
+],
+"ll": [
+56.913,
+-4.998
+]
+},
+{
+"names": [
+"Laggan"
+],
+"ll": [
+57.04,
+-4.81
+]
+},
+{
+"names": [
+"Fort Augustus"
+],
+"ll": [
+57.145,
+-4.68
+]
+},
+{
+"names": [
+"Drumnadrochit"
+],
+"ll": [
+57.335,
+-4.48
+]
+},
+{
+"names": [
+"Inverness"
+],
+"ll": [
+57.478,
+-4.225
+]
+}
+],
+"days": 6,
+"km": 125.0,
+"e": 400,
+"dif": 2,
+"m": "Apr–Oct",
+"shape": "t",
+"c": "United Kingdom",
+"r": "Scottish Highlands & Islands",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Great Glen Way",
+"d": "Coast to coast along the fault line that holds Loch Ness, mostly on canal towpath and forest track.",
+"st": "United Kingdom",
+"near": 0.9,
+"rel": [
+"Great Glen Way"
+]
+},
+{
+"grp": "uk",
+"n": "Ben Nevis Mountain Track",
+"start": {
+"names": [
+"Glen Nevis Visitor Centre",
+"Achintee",
+"Glen Nevis"
+]
+},
+"stops": [
+{
+"names": [
+"Ben Nevis",
+"Beinn Nibheis"
+],
+"ll": [
+56.797,
+-5.004
+]
+}
+],
+"days": 1,
+"km": 17.0,
+"e": 1345,
+"dif": 3,
+"m": "May–Oct",
+"shape": "o",
+"c": "United Kingdom",
+"r": "Scottish Highlands & Islands",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Ben Nevis",
+"d": "The highest mountain in the British Isles by its stony old pony track. Snow can linger near the top into June.",
+"st": "United Kingdom",
+"near": 1.5
+},
+{
+"grp": "uk",
+"n": "Steall Falls",
+"start": {
+"names": [
+"Glen Nevis upper car park",
+"Upper Falls Car Park"
+]
+},
+"stops": [
+{
+"names": [
+"Steall Waterfall",
+"An Steall Bàn",
+"Steall Falls",
+"An Steall Ban"
+],
+"ll": [
+56.77,
+-4.978
+]
+}
+],
+"days": 1,
+"km": 4.0,
+"e": 270,
+"dif": 2,
+"m": "Apr–Oct",
+"shape": "o",
+"c": "United Kingdom",
+"r": "Scottish Highlands & Islands",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Steall Waterfall",
+"d": "Through a wild gorge to a hidden meadow with a 120 m fall and a bridge made of three wires.",
+"st": "United Kingdom",
+"near": 1.5
+},
+{
+"grp": "uk",
+"n": "The Lost Valley, Glencoe",
+"start": {
+"names": [
+"Three Sisters",
+"Glen Coe",
+"Glencoe"
+]
+},
+"stops": [
+{
+"names": [
+"Coire Gabhail"
+],
+"ll": [
+56.654,
+-5.0
+]
+}
+],
+"days": 1,
+"km": 5.0,
+"e": 400,
+"dif": 3,
+"m": "Apr–Oct",
+"shape": "o",
+"c": "United Kingdom",
+"r": "Scottish Highlands & Islands",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Glen Coe",
+"d": "A boulder-choked entrance opens into the flat glen where the MacDonalds hid their cattle.",
+"st": "United Kingdom",
+"near": 1.5
+},
+{
+"grp": "uk",
+"n": "Bidean nam Bian",
+"start": {
+"names": [
+"Three Sisters",
+"Achnambeithach",
+"Glencoe"
+]
+},
+"stops": [
+{
+"names": [
+"Stob Coire nan Lochan"
+],
+"ll": [
+56.653,
+-5.02
+]
+},
+{
+"names": [
+"Bidean nam Bian"
+],
+"ll": [
+56.643,
+-5.03
+]
+}
+],
+"days": 1,
+"km": 10.0,
+"e": 1150,
+"dif": 5,
+"m": "May–Oct",
+"shape": "o",
+"c": "United Kingdom",
+"r": "Scottish Highlands & Islands",
+"g": "Rest of Europe",
+"t": 2,
+"w": "Bidean nam Bian",
+"d": "The tangled high point above Glencoe's Three Sisters, for confident mountain walkers.",
+"st": "United Kingdom",
+"near": 1.5
+},
+{
+"grp": "uk",
+"n": "Buachaille Etive Mòr",
+"start": {
+"names": [
+"Altnafeadh"
+]
+},
+"stops": [
+{
+"names": [
+"Stob Dearg"
+],
+"ll": [
+56.654,
+-4.9
+]
+}
+],
+"days": 1,
+"km": 8.0,
+"e": 1021,
+"dif": 4,
+"m": "May–Oct",
+"shape": "o",
+"c": "United Kingdom",
+"r": "Scottish Highlands & Islands",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Buachaille Etive Mòr",
+"d": "The arrowhead that guards Glencoe, up the stony bowl of Coire na Tulaich.",
+"st": "United Kingdom",
+"near": 1.5
+},
+{
+"grp": "uk",
+"n": "Devil's Staircase",
+"start": {
+"names": [
+"Altnafeadh"
+]
+},
+"stops": [
+{
+"names": [
+"Kinlochleven"
+],
+"ll": [
+56.714,
+-4.965
+]
+}
+],
+"days": 1,
+"km": 9.0,
+"e": 548,
+"dif": 2,
+"m": "Apr–Oct",
+"shape": "t",
+"c": "United Kingdom",
+"r": "Scottish Highlands & Islands",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Devil's Staircase",
+"d": "The highest point of the West Highland Way, over a military road from the 1750s.",
+"st": "United Kingdom",
+"near": 1.5
+},
+{
+"grp": "uk",
+"n": "Ben Lomond",
+"start": {
+"names": [
+"Rowardennan"
+]
+},
+"stops": [
+{
+"names": [
+"Ben Lomond"
+],
+"ll": [
+56.19,
+-4.633
+]
+}
+],
+"days": 1,
+"km": 12.0,
+"e": 974,
+"dif": 2,
+"m": "Apr–Oct",
+"shape": "o",
+"c": "United Kingdom",
+"r": "Scottish Highlands & Islands",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Ben Lomond",
+"d": "The most southerly Munro, with Loch Lomond and its islands opening out behind you.",
+"st": "United Kingdom",
+"near": 1.5
+},
+{
+"grp": "uk",
+"n": "The Cobbler",
+"start": {
+"names": [
+"Succoth",
+"Arrochar"
+]
+},
+"stops": [
+{
+"names": [
+"The Cobbler",
+"Ben Arthur"
+],
+"ll": [
+56.212,
+-4.807
+]
+}
+],
+"days": 1,
+"km": 11.0,
+"e": 884,
+"dif": 3,
+"m": "Apr–Oct",
+"shape": "o",
+"c": "United Kingdom",
+"r": "Scottish Highlands & Islands",
+"g": "Rest of Europe",
+"t": 1,
+"w": "The Cobbler",
+"d": "Three odd-shaped rock peaks; to stand on the very top you must thread a hole in the summit block.",
+"st": "United Kingdom",
+"near": 1.5
+},
+{
+"grp": "uk",
+"n": "Ben Lawers",
+"start": {
+"names": [
+"Ben Lawers car park",
+"Edramucky",
+"Lawers"
+]
+},
+"stops": [
+{
+"names": [
+"Beinn Ghlas"
+],
+"ll": [
+56.536,
+-4.236
+]
+},
+{
+"names": [
+"Ben Lawers"
+],
+"ll": [
+56.545,
+-4.221
+]
+}
+],
+"days": 1,
+"km": 11.0,
+"e": 1214,
+"dif": 3,
+"m": "Apr–Oct",
+"shape": "o",
+"c": "United Kingdom",
+"r": "Scottish Highlands & Islands",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Ben Lawers",
+"d": "Over Beinn Ghlas to the highest summit in the southern Highlands, famous for alpine flowers.",
+"st": "United Kingdom",
+"near": 1.5
+},
+{
+"grp": "uk",
+"n": "Schiehallion",
+"start": {
+"names": [
+"Braes of Foss"
+]
+},
+"stops": [
+{
+"names": [
+"Schiehallion"
+],
+"ll": [
+56.667,
+-4.1
+]
+}
+],
+"days": 1,
+"km": 10.0,
+"e": 1083,
+"dif": 3,
+"m": "Apr–Oct",
+"shape": "o",
+"c": "United Kingdom",
+"r": "Scottish Highlands & Islands",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Schiehallion",
+"d": "The fairy hill used in 1774 to weigh the Earth, with a long bouldery ridge.",
+"st": "United Kingdom",
+"near": 1.5
+},
+{
+"grp": "uk",
+"n": "Cairn Gorm and Ben Macdui",
+"start": {
+"names": [
+"Cairngorm Mountain",
+"Coire Cas",
+"Coire na Ciste"
+]
+},
+"stops": [
+{
+"names": [
+"Ben Macdui"
+],
+"ll": [
+57.07,
+-3.669
+]
+}
+],
+"days": 1,
+"km": 18.0,
+"e": 1309,
+"dif": 4,
+"m": "May–Oct",
+"shape": "o",
+"c": "United Kingdom",
+"r": "Scottish Highlands & Islands",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Ben Macdui",
+"d": "Across a true arctic plateau to Britain's second highest summit, said to be haunted by a grey man.",
+"st": "United Kingdom",
+"near": 1.5
+},
+{
+"grp": "uk",
+"n": "Lairig Ghru",
+"start": {
+"names": [
+"Coylumbridge",
+"Aviemore"
+]
+},
+"stops": [
+{
+"names": [
+"Pools of Dee"
+],
+"ll": [
+57.092,
+-3.695
+]
+},
+{
+"names": [
+"Corrour Bothy"
+],
+"ll": [
+57.043,
+-3.68
+]
+},
+{
+"names": [
+"Linn of Dee"
+],
+"ll": [
+56.989,
+-3.545
+]
+}
+],
+"days": 2,
+"km": 31.0,
+"e": 835,
+"dif": 4,
+"m": "May–Oct",
+"shape": "t",
+"c": "United Kingdom",
+"r": "Scottish Highlands & Islands",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Lairig Ghru",
+"d": "The great pass through the Cairngorms, an old drovers' route between Speyside and Deeside.",
+"st": "United Kingdom",
+"near": 0.9
+},
+{
+"grp": "uk",
+"n": "Lochnagar",
+"start": {
+"names": [
+"Spittal of Glenmuick",
+"Loch Muick"
+]
+},
+"stops": [
+{
+"names": [
+"Cac Càrn Beag",
+"Lochnagar"
+],
+"ll": [
+56.96,
+-3.245
+]
+}
+],
+"days": 1,
+"km": 19.0,
+"e": 1155,
+"dif": 4,
+"m": "May–Oct",
+"shape": "o",
+"c": "United Kingdom",
+"r": "Scottish Highlands & Islands",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Lochnagar",
+"d": "A dark granite corrie above Balmoral that Byron wrote a poem about.",
+"st": "United Kingdom",
+"near": 1.5
+},
+{
+"grp": "uk",
+"n": "Loch Muick Circuit",
+"start": {
+"names": [
+"Spittal of Glenmuick",
+"Loch Muick"
+]
+},
+"stops": [
+{
+"names": [
+"Glas-allt-Shiel"
+],
+"ll": [
+56.93,
+-3.198
+]
+}
+],
+"days": 1,
+"km": 10.0,
+"e": 430,
+"dif": 1,
+"m": "Apr–Oct",
+"shape": "o",
+"c": "United Kingdom",
+"r": "Scottish Highlands & Islands",
+"g": "Rest of Europe",
+"t": 2,
+"w": "Loch Muick",
+"d": "A level shore path to the lonely house Queen Victoria built after Albert died.",
+"st": "United Kingdom",
+"near": 1.5
+},
+{
+"grp": "uk",
+"n": "Ben Vrackie",
+"start": {
+"names": [
+"Moulin",
+"Pitlochry"
+]
+},
+"stops": [
+{
+"names": [
+"Loch a' Choire"
+],
+"ll": [
+56.735,
+-3.72
+]
+},
+{
+"names": [
+"Ben Vrackie"
+],
+"ll": [
+56.745,
+-3.72
+]
+}
+],
+"days": 1,
+"km": 10.0,
+"e": 841,
+"dif": 2,
+"m": "All year",
+"shape": "o",
+"c": "United Kingdom",
+"r": "Scottish Highlands & Islands",
+"g": "Rest of Europe",
+"t": 2,
+"w": "Ben Vrackie",
+"d": "A sharp little summit above Pitlochry with a view far bigger than its height.",
+"st": "United Kingdom",
+"near": 1.5
+},
+{
+"grp": "uk",
+"n": "Old Man of Storr",
+"start": {
+"names": [
+"The Storr",
+"Storr car park"
+]
+},
+"stops": [
+{
+"names": [
+"Old Man of Storr"
+],
+"ll": [
+57.507,
+-6.175
+]
+}
+],
+"days": 1,
+"km": 5.0,
+"e": 450,
+"dif": 2,
+"m": "Apr–Oct",
+"shape": "o",
+"c": "United Kingdom",
+"r": "Scottish Highlands & Islands",
+"g": "Rest of Europe",
+"t": 1,
+"w": "The Storr",
+"d": "A leaning needle and its companions left behind by an ancient landslide on Skye.",
+"st": "United Kingdom",
+"near": 1.5
+},
+{
+"grp": "uk",
+"n": "The Quiraing",
+"start": {
+"names": [
+"Quiraing car park",
+"Quiraing"
+]
+},
+"stops": [
+{
+"names": [
+"The Needle",
+"Quiraing"
+],
+"ll": [
+57.641,
+-6.27
+]
+},
+{
+"names": [
+"Meall na Suiramach"
+],
+"ll": [
+57.644,
+-6.283
+]
+}
+],
+"days": 1,
+"km": 7.0,
+"e": 543,
+"dif": 2,
+"m": "Apr–Oct",
+"shape": "l",
+"c": "United Kingdom",
+"r": "Scottish Highlands & Islands",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Quiraing",
+"d": "Through the Prison, the Needle and the Table, the strangest landforms on Skye.",
+"st": "United Kingdom",
+"near": 1.5
+},
+{
+"grp": "uk",
+"n": "Fairy Pools",
+"start": {
+"names": [
+"Fairy Pools car park",
+"Glenbrittle"
+]
+},
+"stops": [
+{
+"names": [
+"Fairy Pools"
+],
+"ll": [
+57.25,
+-6.255
+]
+}
+],
+"days": 1,
+"km": 4.0,
+"e": 150,
+"dif": 1,
+"m": "Apr–Oct",
+"shape": "o",
+"c": "United Kingdom",
+"r": "Scottish Highlands & Islands",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Fairy Pools",
+"d": "Clear, cold pools and small falls right under the Black Cuillin.",
+"st": "United Kingdom",
+"near": 1.5
+},
+{
+"grp": "uk",
+"n": "Coire Lagan",
+"start": {
+"names": [
+"Glenbrittle",
+"Glen Brittle"
+]
+},
+"stops": [
+{
+"names": [
+"Loch Coire Lagan"
+],
+"ll": [
+57.206,
+-6.236
+]
+}
+],
+"days": 1,
+"km": 9.0,
+"e": 570,
+"dif": 3,
+"m": "May–Oct",
+"shape": "o",
+"c": "United Kingdom",
+"r": "Scottish Highlands & Islands",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Cuillin",
+"d": "Up slabs polished by ice to a small loch in the heart of the Black Cuillin.",
+"st": "United Kingdom",
+"near": 1.5
+},
+{
+"grp": "uk",
+"n": "Sligachan to Loch Coruisk",
+"start": {
+"names": [
+"Sligachan"
+]
+},
+"stops": [
+{
+"names": [
+"Loch Coruisk",
+"Loch Coir' Uisg"
+],
+"ll": [
+57.21,
+-6.165
+]
+}
+],
+"days": 1,
+"km": 25.0,
+"e": 320,
+"dif": 4,
+"m": "May–Oct",
+"shape": "o",
+"c": "United Kingdom",
+"r": "Scottish Highlands & Islands",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Loch Coruisk",
+"d": "A long, wild glen between the Red and Black Cuillin to a loch ringed by bare rock.",
+"st": "United Kingdom",
+"near": 1.5
+},
+{
+"grp": "uk",
+"n": "Trotternish Ridge",
+"start": {
+"names": [
+"The Storr",
+"Portree"
+]
+},
+"stops": [
+{
+"names": [
+"The Storr"
+],
+"ll": [
+57.507,
+-6.183
+]
+},
+{
+"names": [
+"Bealach nan Coisichean"
+],
+"ll": [
+57.585,
+-6.25
+]
+},
+{
+"names": [
+"Quiraing",
+"Meall na Suiramach"
+],
+"ll": [
+57.644,
+-6.283
+]
+}
+],
+"days": 2,
+"km": 32.0,
+"e": 719,
+"dif": 4,
+"m": "May–Oct",
+"shape": "t",
+"c": "United Kingdom",
+"r": "Scottish Highlands & Islands",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Trotternish",
+"d": "The longest landslip in Britain from end to end, on a grassy crest above the sea.",
+"st": "United Kingdom",
+"near": 0.9
+},
+{
+"grp": "uk",
+"n": "Blà Bheinn",
+"start": {
+"names": [
+"Loch Slapin",
+"Torrin"
+]
+},
+"stops": [
+{
+"names": [
+"Blà Bheinn",
+"Bla Bheinn"
+],
+"ll": [
+57.22,
+-6.093
+]
+}
+],
+"days": 1,
+"km": 8.0,
+"e": 928,
+"dif": 4,
+"m": "May–Oct",
+"shape": "o",
+"c": "United Kingdom",
+"r": "Scottish Highlands & Islands",
+"g": "Rest of Europe",
+"t": 2,
+"w": "Blà Bheinn",
+"d": "The outlying Cuillin that looks straight at the main ridge.",
+"st": "United Kingdom",
+"near": 1.5
+},
+{
+"grp": "uk",
+"n": "Coire Mhic Fhearchair, Beinn Eighe",
+"start": {
+"names": [
+"Coire Dubh Mòr",
+"Coire Dubh car park",
+"Torridon"
+]
+},
+"stops": [
+{
+"names": [
+"Loch Coire Mhic Fhearchair"
+],
+"ll": [
+57.59,
+-5.466
+]
+}
+],
+"days": 1,
+"km": 15.0,
+"e": 600,
+"dif": 3,
+"m": "Apr–Oct",
+"shape": "o",
+"c": "United Kingdom",
+"r": "Scottish Highlands & Islands",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Beinn Eighe",
+"d": "A loch below the Triple Buttress, in one of the grandest corries of the Highlands.",
+"st": "United Kingdom",
+"near": 1.5
+},
+{
+"grp": "uk",
+"n": "Beinn Alligin",
+"start": {
+"names": [
+"Torridon",
+"Torridon House"
+]
+},
+"stops": [
+{
+"names": [
+"Sgùrr Mhòr",
+"Sgurr Mor",
+"Sgùrr Mòr"
+],
+"ll": [
+57.593,
+-5.572
+]
+}
+],
+"days": 1,
+"km": 11.0,
+"e": 986,
+"dif": 4,
+"m": "May–Oct",
+"shape": "o",
+"c": "United Kingdom",
+"r": "Scottish Highlands & Islands",
+"g": "Rest of Europe",
+"t": 2,
+"w": "Beinn Alligin",
+"d": "The Jewelled Mountain of Torridon, with a great gash called Eag Dhubh in its summit.",
+"st": "United Kingdom",
+"near": 1.5
+},
+{
+"grp": "uk",
+"n": "Stac Pollaidh",
+"start": {
+"names": [
+"Stac Pollaidh car park",
+"Loch Lurgainn"
+]
+},
+"stops": [
+{
+"names": [
+"Stac Pollaidh"
+],
+"ll": [
+58.044,
+-5.207
+]
+}
+],
+"days": 1,
+"km": 5.0,
+"e": 612,
+"dif": 2,
+"m": "Apr–Oct",
+"shape": "o",
+"c": "United Kingdom",
+"r": "Scottish Highlands & Islands",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Stac Pollaidh",
+"d": "A small mountain that looks like a burnt-out castle, with a giant view over Assynt.",
+"st": "United Kingdom",
+"near": 1.5
+},
+{
+"grp": "uk",
+"n": "Suilven",
+"start": {
+"names": [
+"Glencanisp Lodge",
+"Lochinver"
+]
+},
+"stops": [
+{
+"names": [
+"Bealach Mòr"
+],
+"ll": [
+58.116,
+-5.14
+]
+},
+{
+"names": [
+"Suilven"
+],
+"ll": [
+58.118,
+-5.138
+]
+}
+],
+"days": 1,
+"km": 20.0,
+"e": 731,
+"dif": 4,
+"m": "May–Oct",
+"shape": "o",
+"c": "United Kingdom",
+"r": "Scottish Highlands & Islands",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Suilven",
+"d": "A sandstone whale-back rising alone from a moor of lochans, with a drystone wall near its top.",
+"st": "United Kingdom",
+"near": 1.5
+},
+{
+"grp": "uk",
+"n": "Sandwood Bay",
+"start": {
+"names": [
+"Blairmore"
+]
+},
+"stops": [
+{
+"names": [
+"Sandwood Bay"
+],
+"ll": [
+58.54,
+-5.06
+]
+}
+],
+"days": 1,
+"km": 13.0,
+"e": 150,
+"dif": 1,
+"m": "Apr–Oct",
+"shape": "o",
+"c": "United Kingdom",
+"r": "Scottish Highlands & Islands",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Sandwood Bay",
+"d": "A mile of pink-gold sand and a sea stack that no road goes near.",
+"st": "United Kingdom",
+"near": 1.5
+},
+{
+"grp": "uk",
+"n": "Falls of Glomach",
+"start": {
+"names": [
+"Morvich"
+]
+},
+"stops": [
+{
+"names": [
+"Falls of Glomach"
+],
+"ll": [
+57.28,
+-5.29
+]
+}
+],
+"days": 1,
+"km": 18.0,
+"e": 520,
+"dif": 3,
+"m": "Apr–Oct",
+"shape": "o",
+"c": "United Kingdom",
+"r": "Scottish Highlands & Islands",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Falls of Glomach",
+"d": "Over a high pass to a 113 m fall in one of the remotest corners of Kintail.",
+"st": "United Kingdom",
+"near": 1.5
+},
+{
+"grp": "uk",
+"n": "Kinloch Hourn to Inverie",
+"start": {
+"names": [
+"Kinloch Hourn"
+]
+},
+"stops": [
+{
+"names": [
+"Barrisdale"
+],
+"ll": [
+57.08,
+-5.52
+]
+},
+{
+"names": [
+"Inverie"
+],
+"ll": [
+57.038,
+-5.684
+]
+}
+],
+"days": 2,
+"km": 26.0,
+"e": 450,
+"dif": 3,
+"m": "Apr–Oct",
+"shape": "t",
+"c": "United Kingdom",
+"r": "Scottish Highlands & Islands",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Knoydart",
+"d": "Into Knoydart, which has a village and a pub but no road from the rest of Britain.",
+"st": "United Kingdom",
+"near": 0.9
+},
+{
+"grp": "uk",
+"n": "Goat Fell",
+"start": {
+"names": [
+"Cladach",
+"Brodick"
+]
+},
+"stops": [
+{
+"names": [
+"Goat Fell"
+],
+"ll": [
+55.626,
+-5.192
+]
+}
+],
+"days": 1,
+"km": 11.0,
+"e": 874,
+"dif": 3,
+"m": "Apr–Oct",
+"shape": "o",
+"c": "United Kingdom",
+"r": "Scottish Highlands & Islands",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Goat Fell",
+"d": "From the beach at Brodick to the top of Arran, with half of western Scotland in view.",
+"st": "United Kingdom",
+"near": 1.5
+},
+{
+"grp": "uk",
+"n": "An Sgùrr, Eigg",
+"start": {
+"names": [
+"Galmisdale"
+]
+},
+"stops": [
+{
+"names": [
+"An Sgùrr"
+],
+"ll": [
+56.885,
+-6.158
+]
+}
+],
+"days": 1,
+"km": 8.0,
+"e": 393,
+"dif": 2,
+"m": "Apr–Oct",
+"shape": "o",
+"c": "United Kingdom",
+"r": "Scottish Highlands & Islands",
+"g": "Rest of Europe",
+"t": 2,
+"w": "An Sgùrr (Eigg)",
+"d": "A gigantic wall of pitchstone on an island its own residents bought in 1997.",
+"st": "United Kingdom",
+"near": 1.5
+},
+{
+"grp": "uk",
+"n": "Ben More, Mull",
+"start": {
+"names": [
+"Dhiseig"
+]
+},
+"stops": [
+{
+"names": [
+"Ben More"
+],
+"ll": [
+56.425,
+-6.013
+]
+}
+],
+"days": 1,
+"km": 10.0,
+"e": 966,
+"dif": 3,
+"m": "Apr–Oct",
+"shape": "o",
+"c": "United Kingdom",
+"r": "Scottish Highlands & Islands",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Ben More (Mull)",
+"d": "The only island Munro outside Skye, climbed from the shore of Loch na Keal.",
+"st": "United Kingdom",
+"near": 1.5
+},
+{
+"grp": "uk",
+"n": "Clisham",
+"start": {
+"names": [
+"Àird a' Mhulaidh",
+"Ardvourlie"
+]
+},
+"stops": [
+{
+"names": [
+"An Cliseam",
+"Clisham"
+],
+"ll": [
+57.964,
+-6.812
+]
+}
+],
+"days": 1,
+"km": 8.0,
+"e": 799,
+"dif": 3,
+"m": "Apr–Oct",
+"shape": "o",
+"c": "United Kingdom",
+"r": "Scottish Highlands & Islands",
+"g": "Rest of Europe",
+"t": 2,
+"w": "Clisham",
+"d": "The highest point of the Outer Hebrides, rough, short and often in cloud.",
+"st": "United Kingdom",
+"near": 1.5
+},
+{
+"grp": "uk",
+"n": "Old Man of Hoy",
+"start": {
+"names": [
+"Rackwick"
+]
+},
+"stops": [
+{
+"names": [
+"Old Man of Hoy"
+],
+"ll": [
+58.886,
+-3.43
+]
+}
+],
+"days": 1,
+"km": 9.0,
+"e": 150,
+"dif": 1,
+"m": "Apr–Oct",
+"shape": "o",
+"c": "United Kingdom",
+"r": "Scottish Highlands & Islands",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Old Man of Hoy",
+"d": "Orkney cliffs and a 137 m sea stack that may not stand for many centuries more.",
+"st": "United Kingdom",
+"near": 1.5
+},
+{
+"grp": "uk",
+"n": "Hermaness",
+"start": {
+"names": [
+"Hermaness National Nature Reserve",
+"Hermaness Visitor Centre"
+]
+},
+"stops": [
+{
+"names": [
+"Hermaness Hill"
+],
+"ll": [
+60.84,
+-0.89
+]
+}
+],
+"days": 1,
+"km": 8.0,
+"e": 200,
+"dif": 2,
+"m": "May–Sep",
+"shape": "o",
+"c": "United Kingdom",
+"r": "Scottish Highlands & Islands",
+"g": "Rest of Europe",
+"t": 2,
+"w": "Hermaness",
+"d": "Gannets, great skuas and the last lighthouse in Britain from the north of Unst.",
+"st": "United Kingdom",
+"near": 1.5
+},
+{
+"grp": "uk",
+"n": "Loch Skeen",
+"start": {
+"names": [
+"Grey Mare's Tail"
+]
+},
+"stops": [
+{
+"names": [
+"Loch Skeen"
+],
+"ll": [
+55.43,
+-3.31
+]
+}
+],
+"days": 1,
+"km": 5.0,
+"e": 510,
+"dif": 2,
+"m": "Apr–Oct",
+"shape": "o",
+"c": "United Kingdom",
+"r": "Scottish Highlands & Islands",
+"g": "Rest of Europe",
+"t": 2,
+"w": "Grey Mare's Tail, Moffat Hills",
+"d": "Beside a 60 m hanging-valley fall to a hill loch with feral goats around it.",
+"st": "United Kingdom",
+"near": 1.5
+},
+{
+"grp": "uk",
+"n": "Arthur's Seat",
+"start": {
+"names": [
+"Holyrood",
+"Holyrood Park"
+]
+},
+"stops": [
+{
+"names": [
+"Arthur's Seat"
+],
+"ll": [
+55.944,
+-3.162
+]
+}
+],
+"days": 1,
+"km": 4.0,
+"e": 251,
+"dif": 1,
+"m": "All year",
+"shape": "o",
+"c": "United Kingdom",
+"r": "Scottish Highlands & Islands",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Arthur's Seat",
+"d": "An extinct volcano in the middle of Edinburgh.",
+"st": "United Kingdom",
+"near": 1.5
+},
+{
+"grp": "uk",
+"n": "Eildon Hills",
+"start": {
+"names": [
+"Melrose"
+]
+},
+"stops": [
+{
+"names": [
+"Eildon Mid Hill"
+],
+"ll": [
+55.58,
+-2.715
+]
+}
+],
+"days": 1,
+"km": 7.0,
+"e": 422,
+"dif": 2,
+"m": "All year",
+"shape": "o",
+"c": "United Kingdom",
+"r": "Scottish Highlands & Islands",
+"g": "Rest of Europe",
+"t": 2,
+"w": "Eildon Hill",
+"d": "Three heathery cones over Melrose Abbey, with a huge hillfort and a Roman signal post.",
+"st": "United Kingdom",
+"near": 1.5
+},
+{
+"grp": "uk",
+"n": "The Merrick",
+"start": {
+"names": [
+"Bruce's Stone",
+"Glentrool"
+]
+},
+"stops": [
+{
+"names": [
+"Merrick"
+],
+"ll": [
+55.139,
+-4.468
+]
+}
+],
+"days": 1,
+"km": 14.0,
+"e": 843,
+"dif": 3,
+"m": "Apr–Oct",
+"shape": "o",
+"c": "United Kingdom",
+"r": "Scottish Highlands & Islands",
+"g": "Rest of Europe",
+"t": 2,
+"w": "Merrick, Galloway",
+"d": "The highest hill in southern Scotland, in the wild heart of the Galloway forest.",
+"st": "United Kingdom",
+"near": 1.5
+},
+{
+"grp": "uk",
+"n": "Fife Coast: Elie to Crail",
+"start": {
+"names": [
+"Elie"
+]
+},
+"stops": [
+{
+"names": [
+"St Monans"
+],
+"ll": [
+56.205,
+-2.765
+]
+},
+{
+"names": [
+"Pittenweem"
+],
+"ll": [
+56.213,
+-2.73
+]
+},
+{
+"names": [
+"Anstruther"
+],
+"ll": [
+56.222,
+-2.7
+]
+},
+{
+"names": [
+"Crail"
+],
+"ll": [
+56.26,
+-2.626
+]
+}
+],
+"days": 1,
+"km": 18.0,
+"e": 0,
+"dif": 1,
+"m": "All year",
+"shape": "t",
+"c": "United Kingdom",
+"r": "Scottish Highlands & Islands",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Fife Coastal Path",
+"d": "A string of old fishing villages with harbours, smokehouses and a windmill.",
+"st": "United Kingdom",
+"near": 1.5,
+"rel": [
+"Fife Coastal Path"
+]
+},
+{
+"grp": "uk",
+"n": "St Cuthbert's Way",
+"start": {
+"names": [
+"Melrose"
+]
+},
+"stops": [
+{
+"names": [
+"Harestanes"
+],
+"ll": [
+55.52,
+-2.505
+]
+},
+{
+"names": [
+"Kirk Yetholm"
+],
+"ll": [
+55.546,
+-2.277
+]
+},
+{
+"names": [
+"Wooler"
+],
+"ll": [
+55.547,
+-2.013
+]
+},
+{
+"names": [
+"Lindisfarne",
+"Holy Island"
+],
+"ll": [
+55.67,
+-1.8
+]
+}
+],
+"days": 5,
+"km": 100.0,
+"e": 370,
+"dif": 2,
+"m": "Apr–Oct",
+"shape": "t",
+"c": "United Kingdom",
+"r": "Scottish Highlands & Islands",
+"g": "Rest of Europe",
+"t": 1,
+"w": "St Cuthbert's Way",
+"d": "From the saint's first abbey to Lindisfarne, ending across the sands at low tide. Check the tide tables.",
+"st": "United Kingdom",
+"near": 0.9,
+"rel": [
+"St Cuthbert's Way"
+]
+},
+{
+"grp": "uk",
+"n": "Skye Trail",
+"start": {
+"names": [
+"Duntulm",
+"Rubha Hunish"
+]
+},
+"stops": [
+{
+"names": [
+"Flodigarry"
+],
+"ll": [
+57.66,
+-6.25
+]
+},
+{
+"names": [
+"The Storr"
+],
+"ll": [
+57.507,
+-6.183
+]
+},
+{
+"names": [
+"Portree"
+],
+"ll": [
+57.413,
+-6.194
+]
+},
+{
+"names": [
+"Sligachan"
+],
+"ll": [
+57.29,
+-6.174
+]
+},
+{
+"names": [
+"Elgol"
+],
+"ll": [
+57.147,
+-6.106
+]
+},
+{
+"names": [
+"Torrin"
+],
+"ll": [
+57.21,
+-6.02
+]
+},
+{
+"names": [
+"Broadford"
+],
+"ll": [
+57.243,
+-5.911
+]
+}
+],
+"days": 7,
+"km": 125.0,
+"e": 719,
+"dif": 5,
+"m": "May–Sep",
+"shape": "t",
+"c": "United Kingdom",
+"r": "Scottish Highlands & Islands",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Isle of Skye",
+"d": "An unofficial, mostly unmarked week from Skye's northern tip through its best landscapes.",
+"st": "United Kingdom",
+"near": 0.9,
+"rel": [
+"Skye Trail"
+]
+},
+{
+"grp": "uk",
+"n": "Scafell Pike from Wasdale",
+"start": {
+"names": [
+"Wasdale Head"
+]
+},
+"stops": [
+{
+"names": [
+"Scafell Pike"
+],
+"ll": [
+54.454,
+-3.212
+]
+}
+],
+"days": 1,
+"km": 9.0,
+"e": 978,
+"dif": 3,
+"m": "Apr–Oct",
+"shape": "o",
+"c": "United Kingdom",
+"r": "England",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Scafell Pike",
+"d": "The shortest way up England's highest mountain, from the shore of its deepest lake.",
+"st": "United Kingdom",
+"near": 1.5
+},
+{
+"grp": "uk",
+"n": "Helvellyn by Striding Edge",
+"start": {
+"names": [
+"Glenridding"
+]
+},
+"stops": [
+{
+"names": [
+"Hole-in-the-Wall",
+"Hole in the Wall"
+],
+"ll": [
+54.532,
+-2.985
+]
+},
+{
+"names": [
+"Striding Edge"
+],
+"ll": [
+54.525,
+-3.0
+]
+},
+{
+"names": [
+"Helvellyn"
+],
+"ll": [
+54.527,
+-3.017
+]
+},
+{
+"names": [
+"Catstye Cam",
+"Swirral Edge"
+],
+"ll": [
+54.531,
+-3.01
+]
+}
+],
+"days": 1,
+"km": 14.0,
+"e": 950,
+"dif": 4,
+"m": "May–Oct",
+"shape": "l",
+"c": "United Kingdom",
+"r": "England",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Helvellyn",
+"d": "Lakeland's favourite rocky arête above Red Tarn. A serious winter route when there is snow.",
+"st": "United Kingdom",
+"near": 1.5
+},
+{
+"grp": "uk",
+"n": "Catbells",
+"start": {
+"names": [
+"Hawes End",
+"Hawse End"
+]
+},
+"stops": [
+{
+"names": [
+"Cat Bells",
+"Catbells"
+],
+"ll": [
+54.568,
+-3.171
+]
+}
+],
+"days": 1,
+"km": 6.0,
+"e": 451,
+"dif": 2,
+"m": "All year",
+"shape": "o",
+"c": "United Kingdom",
+"r": "England",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Catbells",
+"d": "A small fell with a big ridge and Derwentwater laid out beneath it.",
+"st": "United Kingdom",
+"near": 1.5
+},
+{
+"grp": "uk",
+"n": "Haystacks",
+"start": {
+"names": [
+"Gatesgarth"
+]
+},
+"stops": [
+{
+"names": [
+"Scarth Gap"
+],
+"ll": [
+54.51,
+-3.255
+]
+},
+{
+"names": [
+"Haystacks"
+],
+"ll": [
+54.507,
+-3.245
+]
+}
+],
+"days": 1,
+"km": 8.0,
+"e": 597,
+"dif": 2,
+"m": "Apr–Oct",
+"shape": "o",
+"c": "United Kingdom",
+"r": "England",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Haystacks (Lake District)",
+"d": "Alfred Wainwright's favourite, where his ashes were scattered beside Innominate Tarn.",
+"st": "United Kingdom",
+"near": 1.5
+},
+{
+"grp": "uk",
+"n": "Old Man of Coniston",
+"start": {
+"names": [
+"Coniston"
+]
+},
+"stops": [
+{
+"names": [
+"Low Water"
+],
+"ll": [
+54.373,
+-3.113
+]
+},
+{
+"names": [
+"The Old Man of Coniston",
+"Old Man of Coniston"
+],
+"ll": [
+54.37,
+-3.12
+]
+}
+],
+"days": 1,
+"km": 10.0,
+"e": 803,
+"dif": 3,
+"m": "Apr–Oct",
+"shape": "o",
+"c": "United Kingdom",
+"r": "England",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Old Man of Coniston",
+"d": "Up through the ruins of slate quarries to a wide view of the coast and the Isle of Man.",
+"st": "United Kingdom",
+"near": 1.5
+},
+{
+"grp": "uk",
+"n": "Fairfield Horseshoe",
+"start": {
+"names": [
+"Rydal",
+"Ambleside"
+]
+},
+"stops": [
+{
+"names": [
+"Heron Pike"
+],
+"ll": [
+54.464,
+-2.995
+]
+},
+{
+"names": [
+"Fairfield"
+],
+"ll": [
+54.497,
+-2.992
+]
+},
+{
+"names": [
+"Dove Crag"
+],
+"ll": [
+54.486,
+-2.968
+]
+},
+{
+"names": [
+"Low Pike"
+],
+"ll": [
+54.457,
+-2.968
+]
+}
+],
+"days": 1,
+"km": 17.0,
+"e": 873,
+"dif": 3,
+"m": "Apr–Oct",
+"shape": "l",
+"c": "United Kingdom",
+"r": "England",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Fairfield horseshoe",
+"d": "Up one long ridge and down the other from Ambleside.",
+"st": "United Kingdom",
+"near": 1.5
+},
+{
+"grp": "uk",
+"n": "Blencathra",
+"start": {
+"names": [
+"Threlkeld",
+"Scales"
+]
+},
+"stops": [
+{
+"names": [
+"Blencathra"
+],
+"ll": [
+54.64,
+-3.05
+]
+}
+],
+"days": 1,
+"km": 8.0,
+"e": 868,
+"dif": 3,
+"m": "Apr–Oct",
+"shape": "o",
+"c": "United Kingdom",
+"r": "England",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Blencathra",
+"d": "A mountain sold off by an earl to pay his tax bill, and still everyone's favourite from the A66.",
+"st": "United Kingdom",
+"near": 1.5
+},
+{
+"grp": "uk",
+"n": "Skiddaw",
+"start": {
+"names": [
+"Keswick"
+]
+},
+"stops": [
+{
+"names": [
+"Skiddaw"
+],
+"ll": [
+54.651,
+-3.148
+]
+}
+],
+"days": 1,
+"km": 18.0,
+"e": 931,
+"dif": 2,
+"m": "Apr–Oct",
+"shape": "o",
+"c": "United Kingdom",
+"r": "England",
+"g": "Rest of Europe",
+"t": 2,
+"w": "Skiddaw",
+"d": "A long, friendly path to one of England's four 3,000-footers.",
+"st": "United Kingdom",
+"near": 1.5
+},
+{
+"grp": "uk",
+"n": "Langdale Pikes",
+"start": {
+"names": [
+"New Dungeon Ghyll",
+"Stickle Ghyll",
+"Great Langdale"
+]
+},
+"stops": [
+{
+"names": [
+"Stickle Tarn"
+],
+"ll": [
+54.457,
+-3.1
+]
+},
+{
+"names": [
+"Harrison Stickle"
+],
+"ll": [
+54.457,
+-3.108
+]
+},
+{
+"names": [
+"Pike of Stickle",
+"Pike o' Stickle"
+],
+"ll": [
+54.456,
+-3.121
+]
+}
+],
+"days": 1,
+"km": 9.0,
+"e": 736,
+"dif": 3,
+"m": "Apr–Oct",
+"shape": "o",
+"c": "United Kingdom",
+"r": "England",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Langdale Pikes",
+"d": "Knuckles of rock where Stone Age people quarried axes traded all over Britain.",
+"st": "United Kingdom",
+"near": 1.5
+},
+{
+"grp": "uk",
+"n": "Buttermere Lake Walk",
+"start": {
+"names": [
+"Buttermere"
+]
+},
+"stops": [
+{
+"names": [
+"Gatesgarth"
+],
+"ll": [
+54.52,
+-3.257
+]
+}
+],
+"days": 1,
+"km": 7.0,
+"e": 120,
+"dif": 1,
+"m": "All year",
+"shape": "l",
+"c": "United Kingdom",
+"r": "England",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Buttermere",
+"d": "All the way round one of Lakeland's quietest lakes, through a small rock tunnel.",
+"st": "United Kingdom",
+"near": 1.5
+},
+{
+"grp": "uk",
+"n": "Cumbria Way",
+"start": {
+"names": [
+"Ulverston"
+]
+},
+"stops": [
+{
+"names": [
+"Coniston"
+],
+"ll": [
+54.369,
+-3.075
+]
+},
+{
+"names": [
+"Dungeon Ghyll",
+"Old Dungeon Ghyll"
+],
+"ll": [
+54.445,
+-3.105
+]
+},
+{
+"names": [
+"Keswick"
+],
+"ll": [
+54.6,
+-3.135
+]
+},
+{
+"names": [
+"Caldbeck"
+],
+"ll": [
+54.748,
+-3.05
+]
+},
+{
+"names": [
+"Carlisle"
+],
+"ll": [
+54.895,
+-2.935
+]
+}
+],
+"days": 5,
+"km": 112.0,
+"e": 658,
+"dif": 3,
+"m": "Apr–Oct",
+"shape": "t",
+"c": "United Kingdom",
+"r": "England",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Cumbria Way",
+"d": "South to north through the whole Lake District, mostly in the valleys.",
+"st": "United Kingdom",
+"near": 0.9,
+"rel": [
+"Cumbria Way"
+]
+},
+{
+"grp": "uk",
+"n": "Hadrian's Wall: Steel Rigg to Housesteads",
+"start": {
+"names": [
+"Steel Rigg"
+]
+},
+"stops": [
+{
+"names": [
+"Sycamore Gap"
+],
+"ll": [
+55.004,
+-2.374
+]
+},
+{
+"names": [
+"Hotbank Crags",
+"Hot Bank"
+],
+"ll": [
+55.01,
+-2.355
+]
+},
+{
+"names": [
+"Housesteads Roman Fort",
+"Housesteads"
+],
+"ll": [
+55.013,
+-2.331
+]
+}
+],
+"days": 1,
+"km": 11.0,
+"e": 325,
+"dif": 2,
+"m": "All year",
+"shape": "o",
+"c": "United Kingdom",
+"r": "England",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Hadrian's Wall",
+"d": "The best-preserved miles of the Roman frontier, switchbacking over dark crags.",
+"st": "United Kingdom",
+"near": 1.5
+},
+{
+"grp": "uk",
+"n": "Malham Cove and Gordale Scar",
+"start": {
+"names": [
+"Malham"
+]
+},
+"stops": [
+{
+"names": [
+"Janet's Foss"
+],
+"ll": [
+54.066,
+-2.135
+]
+},
+{
+"names": [
+"Gordale Scar"
+],
+"ll": [
+54.072,
+-2.13
+]
+},
+{
+"names": [
+"Malham Cove"
+],
+"ll": [
+54.073,
+-2.158
+]
+}
+],
+"days": 1,
+"km": 9.0,
+"e": 320,
+"dif": 2,
+"m": "All year",
+"shape": "l",
+"c": "United Kingdom",
+"r": "England",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Malham Cove",
+"d": "A curved white cliff, a limestone pavement and a roofless cave with a waterfall.",
+"st": "United Kingdom",
+"near": 1.5
+},
+{
+"grp": "uk",
+"n": "Yorkshire Three Peaks",
+"start": {
+"names": [
+"Horton in Ribblesdale",
+"Horton-in-Ribblesdale"
+]
+},
+"stops": [
+{
+"names": [
+"Pen-y-ghent"
+],
+"ll": [
+54.156,
+-2.249
+]
+},
+{
+"names": [
+"Ribblehead"
+],
+"ll": [
+54.205,
+-2.36
+]
+},
+{
+"names": [
+"Whernside"
+],
+"ll": [
+54.228,
+-2.403
+]
+},
+{
+"names": [
+"Ingleborough"
+],
+"ll": [
+54.166,
+-2.398
+]
+}
+],
+"days": 1,
+"km": 39.0,
+"e": 736,
+"dif": 4,
+"m": "Apr–Oct",
+"shape": "l",
+"c": "United Kingdom",
+"r": "England",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Yorkshire Three Peaks",
+"d": "Three flat-topped hills and a great viaduct, traditionally done within twelve hours.",
+"st": "United Kingdom",
+"near": 0.9,
+"rel": [
+"Yorkshire Three Peaks"
+]
+},
+{
+"grp": "uk",
+"n": "High Cup Nick",
+"start": {
+"names": [
+"Dufton"
+]
+},
+"stops": [
+{
+"names": [
+"High Cup Nick",
+"High Cup"
+],
+"ll": [
+54.625,
+-2.405
+]
+}
+],
+"days": 1,
+"km": 13.0,
+"e": 590,
+"dif": 2,
+"m": "Apr–Oct",
+"shape": "o",
+"c": "United Kingdom",
+"r": "England",
+"g": "Rest of Europe",
+"t": 1,
+"w": "High Cup Gill",
+"d": "A perfect U-shaped valley rimmed with black rock on the Pennine Way.",
+"st": "United Kingdom",
+"near": 1.5
+},
+{
+"grp": "uk",
+"n": "Swaledale: Keld to Muker",
+"start": {
+"names": [
+"Keld"
+]
+},
+"stops": [
+{
+"names": [
+"Muker"
+],
+"ll": [
+54.377,
+-2.14
+]
+}
+],
+"days": 1,
+"km": 5.0,
+"e": 350,
+"dif": 1,
+"m": "All year",
+"shape": "t",
+"c": "United Kingdom",
+"r": "England",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Swaledale",
+"d": "Waterfalls, stone barns and hay meadows full of flowers in June.",
+"st": "United Kingdom",
+"near": 1.5
+},
+{
+"grp": "uk",
+"n": "Roseberry Topping",
+"start": {
+"names": [
+"Newton under Roseberry",
+"Great Ayton"
+]
+},
+"stops": [
+{
+"names": [
+"Roseberry Topping"
+],
+"ll": [
+54.505,
+-1.107
+]
+}
+],
+"days": 1,
+"km": 5.0,
+"e": 320,
+"dif": 1,
+"m": "All year",
+"shape": "o",
+"c": "United Kingdom",
+"r": "England",
+"g": "Rest of Europe",
+"t": 2,
+"w": "Roseberry Topping",
+"d": "Yorkshire's little Matterhorn, and Captain Cook's boyhood hill.",
+"st": "United Kingdom",
+"near": 1.5
+},
+{
+"grp": "uk",
+"n": "Cleveland Way",
+"start": {
+"names": [
+"Helmsley"
+]
+},
+"stops": [
+{
+"names": [
+"Sutton Bank"
+],
+"ll": [
+54.24,
+-1.21
+]
+},
+{
+"names": [
+"Osmotherley"
+],
+"ll": [
+54.37,
+-1.3
+]
+},
+{
+"names": [
+"Kildale"
+],
+"ll": [
+54.477,
+-1.068
+]
+},
+{
+"names": [
+"Saltburn-by-the-Sea"
+],
+"ll": [
+54.583,
+-0.973
+]
+},
+{
+"names": [
+"Whitby"
+],
+"ll": [
+54.486,
+-0.614
+]
+},
+{
+"names": [
+"Scarborough"
+],
+"ll": [
+54.28,
+-0.4
+]
+},
+{
+"names": [
+"Filey"
+],
+"ll": [
+54.21,
+-0.29
+]
+}
+],
+"days": 9,
+"km": 175.0,
+"e": 454,
+"dif": 2,
+"m": "Apr–Oct",
+"shape": "t",
+"c": "United Kingdom",
+"r": "England",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Cleveland Way",
+"d": "Heather moor for the first half, fishing villages and cliffs for the second.",
+"st": "United Kingdom",
+"near": 0.9,
+"rel": [
+"Cleveland Way"
+]
+},
+{
+"grp": "uk",
+"n": "Whitby to Robin Hood's Bay",
+"start": {
+"names": [
+"Whitby"
+]
+},
+"stops": [
+{
+"names": [
+"Saltwick Bay"
+],
+"ll": [
+54.485,
+-0.588
+]
+},
+{
+"names": [
+"Robin Hood's Bay"
+],
+"ll": [
+54.434,
+-0.535
+]
+}
+],
+"days": 1,
+"km": 11.0,
+"e": 90,
+"dif": 1,
+"m": "All year",
+"shape": "t",
+"c": "United Kingdom",
+"r": "England",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Robin Hood's Bay",
+"d": "From Dracula's abbey along the cliffs to a smugglers' village.",
+"st": "United Kingdom",
+"near": 1.5
+},
+{
+"grp": "uk",
+"n": "Kinder Scout by Jacob's Ladder",
+"start": {
+"names": [
+"Edale"
+]
+},
+"stops": [
+{
+"names": [
+"Upper Booth"
+],
+"ll": [
+53.367,
+-1.845
+]
+},
+{
+"names": [
+"Jacob's Ladder"
+],
+"ll": [
+53.373,
+-1.877
+]
+},
+{
+"names": [
+"Kinder Low"
+],
+"ll": [
+53.38,
+-1.88
+]
+},
+{
+"names": [
+"Grindslow Knoll"
+],
+"ll": [
+53.378,
+-1.83
+]
+}
+],
+"days": 1,
+"km": 14.0,
+"e": 633,
+"dif": 3,
+"m": "All year",
+"shape": "l",
+"c": "United Kingdom",
+"r": "England",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Kinder Scout",
+"d": "The moor where the 1932 mass trespass helped win the right to roam.",
+"st": "United Kingdom",
+"near": 1.5
+},
+{
+"grp": "uk",
+"n": "Mam Tor and the Great Ridge",
+"start": {
+"names": [
+"Castleton"
+]
+},
+"stops": [
+{
+"names": [
+"Mam Tor"
+],
+"ll": [
+53.349,
+-1.81
+]
+},
+{
+"names": [
+"Hollins Cross"
+],
+"ll": [
+53.355,
+-1.79
+]
+},
+{
+"names": [
+"Lose Hill"
+],
+"ll": [
+53.368,
+-1.775
+]
+}
+],
+"days": 1,
+"km": 12.0,
+"e": 517,
+"dif": 2,
+"m": "All year",
+"shape": "l",
+"c": "United Kingdom",
+"r": "England",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Mam Tor",
+"d": "The Shivering Mountain and a paved ridge between two Peak District dales.",
+"st": "United Kingdom",
+"near": 1.5
+},
+{
+"grp": "uk",
+"n": "Stanage Edge",
+"start": {
+"names": [
+"Hathersage"
+]
+},
+"stops": [
+{
+"names": [
+"Stanage Edge",
+"High Neb"
+],
+"ll": [
+53.355,
+-1.65
+]
+}
+],
+"days": 1,
+"km": 13.0,
+"e": 458,
+"dif": 2,
+"m": "All year",
+"shape": "o",
+"c": "United Kingdom",
+"r": "England",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Stanage Edge",
+"d": "Miles of gritstone cliff, abandoned millstones and Mr Rochester's house below.",
+"st": "United Kingdom",
+"near": 1.5
+},
+{
+"grp": "uk",
+"n": "Dovedale",
+"start": {
+"names": [
+"Thorpe",
+"Dovedale car park"
+]
+},
+"stops": [
+{
+"names": [
+"Milldale"
+],
+"ll": [
+53.088,
+-1.795
+]
+}
+],
+"days": 1,
+"km": 10.0,
+"e": 0,
+"dif": 1,
+"m": "All year",
+"shape": "o",
+"c": "United Kingdom",
+"r": "England",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Dovedale",
+"d": "Stepping stones, limestone spires and one of England's prettiest trout rivers.",
+"st": "United Kingdom",
+"near": 1.5
+},
+{
+"grp": "uk",
+"n": "The Roaches and Lud's Church",
+"start": {
+"names": [
+"Upper Hulme"
+]
+},
+"stops": [
+{
+"names": [
+"The Roaches"
+],
+"ll": [
+53.165,
+-1.995
+]
+},
+{
+"names": [
+"Lud's Church"
+],
+"ll": [
+53.187,
+-2.02
+]
+}
+],
+"days": 1,
+"km": 14.0,
+"e": 505,
+"dif": 2,
+"m": "All year",
+"shape": "o",
+"c": "United Kingdom",
+"r": "England",
+"g": "Rest of Europe",
+"t": 2,
+"w": "The Roaches",
+"d": "Along a gritstone edge to a mossy chasm linked with Sir Gawain and the Green Knight.",
+"st": "United Kingdom",
+"near": 1.5
+},
+{
+"grp": "uk",
+"n": "Malvern Hills End to End",
+"start": {
+"names": [
+"Chase End Hill",
+"Hollybush"
+]
+},
+"stops": [
+{
+"names": [
+"Herefordshire Beacon",
+"British Camp"
+],
+"ll": [
+52.058,
+-2.352
+]
+},
+{
+"names": [
+"Worcestershire Beacon"
+],
+"ll": [
+52.105,
+-2.338
+]
+},
+{
+"names": [
+"North Hill"
+],
+"ll": [
+52.12,
+-2.335
+]
+}
+],
+"days": 1,
+"km": 15.0,
+"e": 425,
+"dif": 2,
+"m": "All year",
+"shape": "t",
+"c": "United Kingdom",
+"r": "England",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Malvern Hills",
+"d": "A thin line of ancient hills between two counties that Elgar walked for ideas.",
+"st": "United Kingdom",
+"near": 1.5
+},
+{
+"grp": "uk",
+"n": "Long Mynd: Carding Mill Valley",
+"start": {
+"names": [
+"Church Stretton"
+]
+},
+"stops": [
+{
+"names": [
+"Carding Mill Valley"
+],
+"ll": [
+52.545,
+-2.82
+]
+},
+{
+"names": [
+"Pole Bank"
+],
+"ll": [
+52.545,
+-2.865
+]
+}
+],
+"days": 1,
+"km": 10.0,
+"e": 516,
+"dif": 2,
+"m": "All year",
+"shape": "o",
+"c": "United Kingdom",
+"r": "England",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Long Mynd",
+"d": "Up a steep little valley to a heather plateau with wild ponies.",
+"st": "United Kingdom",
+"near": 1.5
+},
+{
+"grp": "uk",
+"n": "Cotswold Way",
+"start": {
+"names": [
+"Chipping Campden"
+]
+},
+"stops": [
+{
+"names": [
+"Broadway"
+],
+"ll": [
+52.035,
+-1.855
+]
+},
+{
+"names": [
+"Winchcombe"
+],
+"ll": [
+51.953,
+-1.965
+]
+},
+{
+"names": [
+"Painswick"
+],
+"ll": [
+51.787,
+-2.194
+]
+},
+{
+"names": [
+"Dursley"
+],
+"ll": [
+51.681,
+-2.353
+]
+},
+{
+"names": [
+"Tormarton"
+],
+"ll": [
+51.51,
+-2.335
+]
+},
+{
+"names": [
+"Bath"
+],
+"ll": [
+51.381,
+-2.359
+]
+}
+],
+"days": 8,
+"km": 164.0,
+"e": 330,
+"dif": 2,
+"m": "All year",
+"shape": "t",
+"c": "United Kingdom",
+"r": "England",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Cotswold Way",
+"d": "Honey-coloured villages, beech woods and the edge of a limestone scarp to Bath Abbey.",
+"st": "United Kingdom",
+"near": 0.9,
+"rel": [
+"Cotswold Way"
+]
+},
+{
+"grp": "uk",
+"n": "Seven Sisters",
+"start": {
+"names": [
+"Exceat",
+"Seven Sisters Country Park"
+]
+},
+"stops": [
+{
+"names": [
+"Birling Gap"
+],
+"ll": [
+50.743,
+0.2
+]
+},
+{
+"names": [
+"Beachy Head"
+],
+"ll": [
+50.737,
+0.247
+]
+},
+{
+"names": [
+"Eastbourne"
+],
+"ll": [
+50.768,
+0.284
+]
+}
+],
+"days": 1,
+"km": 14.0,
+"e": 162,
+"dif": 2,
+"m": "All year",
+"shape": "t",
+"c": "United Kingdom",
+"r": "England",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Seven Sisters, Sussex",
+"d": "A roller coaster of pure white chalk above the English Channel. Stay well back from the edge.",
+"st": "United Kingdom",
+"near": 1.5
+},
+{
+"grp": "uk",
+"n": "White Cliffs of Dover",
+"start": {
+"names": [
+"Dover"
+]
+},
+"stops": [
+{
+"names": [
+"South Foreland Lighthouse"
+],
+"ll": [
+51.14,
+1.37
+]
+},
+{
+"names": [
+"St Margaret's at Cliffe",
+"St. Margaret's Bay"
+],
+"ll": [
+51.15,
+1.38
+]
+}
+],
+"days": 1,
+"km": 7.0,
+"e": 120,
+"dif": 1,
+"m": "All year",
+"shape": "t",
+"c": "United Kingdom",
+"r": "England",
+"g": "Rest of Europe",
+"t": 1,
+"w": "White Cliffs of Dover",
+"d": "Chalk, ferries and France on the horizon, with wartime tunnels under your feet.",
+"st": "United Kingdom",
+"near": 1.5
+},
+{
+"grp": "uk",
+"n": "Lulworth Cove to Durdle Door",
+"start": {
+"names": [
+"Lulworth Cove",
+"West Lulworth"
+]
+},
+"stops": [
+{
+"names": [
+"Durdle Door"
+],
+"ll": [
+50.621,
+-2.277
+]
+}
+],
+"days": 1,
+"km": 5.0,
+"e": 125,
+"dif": 1,
+"m": "All year",
+"shape": "o",
+"c": "United Kingdom",
+"r": "England",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Durdle Door",
+"d": "From a round cove to a stone arch standing in the sea on the Jurassic Coast.",
+"st": "United Kingdom",
+"near": 1.5
+},
+{
+"grp": "uk",
+"n": "Old Harry Rocks",
+"start": {
+"names": [
+"Studland"
+]
+},
+"stops": [
+{
+"names": [
+"Old Harry Rocks"
+],
+"ll": [
+50.642,
+-1.923
+]
+}
+],
+"days": 1,
+"km": 5.0,
+"e": 50,
+"dif": 1,
+"m": "All year",
+"shape": "o",
+"c": "United Kingdom",
+"r": "England",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Old Harry Rocks",
+"d": "Chalk stacks at the end of the Purbeck hills, opposite the Needles.",
+"st": "United Kingdom",
+"near": 1.5
+},
+{
+"grp": "uk",
+"n": "Golden Cap",
+"start": {
+"names": [
+"Seatown"
+]
+},
+"stops": [
+{
+"names": [
+"Golden Cap"
+],
+"ll": [
+50.728,
+-2.84
+]
+}
+],
+"days": 1,
+"km": 4.0,
+"e": 191,
+"dif": 2,
+"m": "All year",
+"shape": "o",
+"c": "United Kingdom",
+"r": "England",
+"g": "Rest of Europe",
+"t": 2,
+"w": "Golden Cap",
+"d": "The highest sea cliff on England's south coast, with a cap of yellow sandstone.",
+"st": "United Kingdom",
+"near": 1.5
+},
+{
+"grp": "uk",
+"n": "High Willhays and Yes Tor",
+"start": {
+"names": [
+"Meldon Reservoir",
+"Okehampton Camp"
+]
+},
+"stops": [
+{
+"names": [
+"Yes Tor"
+],
+"ll": [
+50.694,
+-4.007
+]
+},
+{
+"names": [
+"High Willhays"
+],
+"ll": [
+50.685,
+-4.01
+]
+}
+],
+"days": 1,
+"km": 11.0,
+"e": 621,
+"dif": 3,
+"m": "All year",
+"shape": "o",
+"c": "United Kingdom",
+"r": "England",
+"g": "Rest of Europe",
+"t": 2,
+"w": "High Willhays",
+"d": "The roof of Dartmoor. Part of it is an army range, so check firing times first.",
+"st": "United Kingdom",
+"near": 1.5
+},
+{
+"grp": "uk",
+"n": "Wistman's Wood",
+"start": {
+"names": [
+"Two Bridges"
+]
+},
+"stops": [
+{
+"names": [
+"Wistman's Wood"
+],
+"ll": [
+50.577,
+-3.961
+]
+}
+],
+"days": 1,
+"km": 5.0,
+"e": 400,
+"dif": 1,
+"m": "All year",
+"shape": "o",
+"c": "United Kingdom",
+"r": "England",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Wistman's Wood",
+"d": "Dwarf oaks hung with moss and ferns in the middle of bare Dartmoor.",
+"st": "United Kingdom",
+"near": 1.5
+},
+{
+"grp": "uk",
+"n": "Dunkery Beacon",
+"start": {
+"names": [
+"Webber's Post",
+"Horner"
+]
+},
+"stops": [
+{
+"names": [
+"Dunkery Beacon"
+],
+"ll": [
+51.162,
+-3.587
+]
+}
+],
+"days": 1,
+"km": 8.0,
+"e": 519,
+"dif": 2,
+"m": "All year",
+"shape": "o",
+"c": "United Kingdom",
+"r": "England",
+"g": "Rest of Europe",
+"t": 2,
+"w": "Dunkery Beacon",
+"d": "The top of Exmoor, purple in August, with red deer in the combes below.",
+"st": "United Kingdom",
+"near": 1.5
+},
+{
+"grp": "uk",
+"n": "St Ives to Zennor",
+"start": {
+"names": [
+"St Ives"
+]
+},
+"stops": [
+{
+"names": [
+"Zennor"
+],
+"ll": [
+50.192,
+-5.567
+]
+}
+],
+"days": 1,
+"km": 11.0,
+"e": 100,
+"dif": 3,
+"m": "All year",
+"shape": "t",
+"c": "United Kingdom",
+"r": "England",
+"g": "Rest of Europe",
+"t": 1,
+"w": "South West Coast Path",
+"d": "One of the toughest and wildest stretches of the Cornish coast, ending at the mermaid's church.",
+"st": "United Kingdom",
+"near": 1.5
+},
+{
+"grp": "uk",
+"n": "Land's End to Porthcurno",
+"start": {
+"names": [
+"Land's End"
+]
+},
+"stops": [
+{
+"names": [
+"Nanjizal"
+],
+"ll": [
+50.053,
+-5.695
+]
+},
+{
+"names": [
+"Porthcurno"
+],
+"ll": [
+50.043,
+-5.65
+]
+}
+],
+"days": 1,
+"km": 9.0,
+"e": 70,
+"dif": 2,
+"m": "All year",
+"shape": "t",
+"c": "United Kingdom",
+"r": "England",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Land's End",
+"d": "Granite cliffs, a song-like sea cave and an open-air theatre above turquoise water.",
+"st": "United Kingdom",
+"near": 1.5
+},
+{
+"grp": "uk",
+"n": "Kynance Cove and the Lizard",
+"start": {
+"names": [
+"Lizard",
+"The Lizard"
+]
+},
+"stops": [
+{
+"names": [
+"Lizard Point"
+],
+"ll": [
+49.959,
+-5.206
+]
+},
+{
+"names": [
+"Kynance Cove"
+],
+"ll": [
+49.975,
+-5.232
+]
+}
+],
+"days": 1,
+"km": 7.0,
+"e": 70,
+"dif": 1,
+"m": "All year",
+"shape": "l",
+"c": "United Kingdom",
+"r": "England",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Kynance Cove",
+"d": "The southern tip of mainland Britain and a cove of red and green serpentine.",
+"st": "United Kingdom",
+"near": 1.5
+},
+{
+"grp": "uk",
+"n": "Boscastle to Tintagel",
+"start": {
+"names": [
+"Boscastle"
+]
+},
+"stops": [
+{
+"names": [
+"Rocky Valley"
+],
+"ll": [
+50.674,
+-4.732
+]
+},
+{
+"names": [
+"Tintagel Castle"
+],
+"ll": [
+50.668,
+-4.759
+]
+}
+],
+"days": 1,
+"km": 9.0,
+"e": 100,
+"dif": 2,
+"m": "All year",
+"shape": "t",
+"c": "United Kingdom",
+"r": "England",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Tintagel Castle",
+"d": "Harbour, slate cliffs and the headland where King Arthur is said to have been conceived.",
+"st": "United Kingdom",
+"near": 1.5
+},
+{
+"grp": "uk",
+"n": "Dunstanburgh Castle",
+"start": {
+"names": [
+"Craster"
+]
+},
+"stops": [
+{
+"names": [
+"Dunstanburgh Castle"
+],
+"ll": [
+55.49,
+-1.595
+]
+}
+],
+"days": 1,
+"km": 5.0,
+"e": 40,
+"dif": 1,
+"m": "All year",
+"shape": "o",
+"c": "United Kingdom",
+"r": "England",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Dunstanburgh Castle",
+"d": "From a kipper village along the shore to a huge, broken castle.",
+"st": "United Kingdom",
+"near": 1.5
+},
+{
+"grp": "uk",
+"n": "Craster to Bamburgh",
+"start": {
+"names": [
+"Craster"
+]
+},
+"stops": [
+{
+"names": [
+"Low Newton-by-the-Sea"
+],
+"ll": [
+55.515,
+-1.62
+]
+},
+{
+"names": [
+"Beadnell"
+],
+"ll": [
+55.552,
+-1.633
+]
+},
+{
+"names": [
+"Seahouses"
+],
+"ll": [
+55.583,
+-1.655
+]
+},
+{
+"names": [
+"Bamburgh"
+],
+"ll": [
+55.608,
+-1.71
+]
+}
+],
+"days": 1,
+"km": 23.0,
+"e": 50,
+"dif": 2,
+"m": "All year",
+"shape": "t",
+"c": "United Kingdom",
+"r": "England",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Northumberland Coast National Landscape",
+"d": "Empty beaches and two great castles on the Northumberland coast.",
+"st": "United Kingdom",
+"near": 1.5
+},
+{
+"grp": "uk",
+"n": "The Cheviot",
+"start": {
+"names": [
+"Langleeford"
+]
+},
+"stops": [
+{
+"names": [
+"Scald Hill"
+],
+"ll": [
+55.488,
+-2.115
+]
+},
+{
+"names": [
+"The Cheviot"
+],
+"ll": [
+55.478,
+-2.145
+]
+}
+],
+"days": 1,
+"km": 13.0,
+"e": 815,
+"dif": 3,
+"m": "Apr–Oct",
+"shape": "o",
+"c": "United Kingdom",
+"r": "England",
+"g": "Rest of Europe",
+"t": 2,
+"w": "The Cheviot",
+"d": "An extinct volcano with a boggy crown on the border of England and Scotland.",
+"st": "United Kingdom",
+"near": 1.5
+},
+{
+"grp": "uk",
+"n": "Tennyson Down and the Needles",
+"start": {
+"names": [
+"Freshwater Bay"
+]
+},
+"stops": [
+{
+"names": [
+"Tennyson's Monument",
+"Tennyson Down"
+],
+"ll": [
+50.668,
+-1.54
+]
+},
+{
+"names": [
+"The Needles",
+"Needles Battery",
+"The Needles Old Battery"
+],
+"ll": [
+50.662,
+-1.585
+]
+}
+],
+"days": 1,
+"km": 11.0,
+"e": 147,
+"dif": 1,
+"m": "All year",
+"shape": "o",
+"c": "United Kingdom",
+"r": "England",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Tennyson Down",
+"d": "Over the poet's favourite down to the chalk stacks at the end of the Isle of Wight.",
+"st": "United Kingdom",
+"near": 1.5
+},
+{
+"grp": "uk",
+"n": "Box Hill",
+"start": {
+"names": [
+"Box Hill & Westhumble"
+]
+},
+"stops": [
+{
+"names": [
+"Box Hill",
+"Salomons Memorial"
+],
+"ll": [
+51.248,
+-0.31
+]
+}
+],
+"days": 1,
+"km": 5.0,
+"e": 180,
+"dif": 1,
+"m": "All year",
+"shape": "o",
+"c": "United Kingdom",
+"r": "England",
+"g": "Rest of Europe",
+"t": 2,
+"w": "Box Hill, Surrey",
+"d": "Stepping stones, steep steps and a famous picnic view close to London.",
+"st": "United Kingdom",
+"near": 1.5
+},
+{
+"grp": "uk",
+"n": "Snowdon by the Llanberis Path",
+"start": {
+"names": [
+"Llanberis"
+]
+},
+"stops": [
+{
+"names": [
+"Clogwyn"
+],
+"ll": [
+53.085,
+-4.078
+]
+},
+{
+"names": [
+"Yr Wyddfa",
+"Snowdon"
+],
+"ll": [
+53.068,
+-4.076
+]
+}
+],
+"days": 1,
+"km": 14.0,
+"e": 1085,
+"dif": 3,
+"m": "Apr–Oct",
+"shape": "o",
+"c": "United Kingdom",
+"r": "Wales",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Snowdon",
+"d": "The longest and gentlest way up Yr Wyddfa, beside the mountain railway.",
+"st": "United Kingdom",
+"near": 1.5
+},
+{
+"grp": "uk",
+"n": "Snowdon by the Pyg and Miners' Tracks",
+"start": {
+"names": [
+"Pen-y-Pass"
+]
+},
+"stops": [
+{
+"names": [
+"Yr Wyddfa",
+"Snowdon"
+],
+"ll": [
+53.068,
+-4.076
+]
+},
+{
+"names": [
+"Llyn Llydaw"
+],
+"ll": [
+53.073,
+-4.04
+]
+}
+],
+"days": 1,
+"km": 13.0,
+"e": 1085,
+"dif": 3,
+"m": "Apr–Oct",
+"shape": "l",
+"c": "United Kingdom",
+"r": "Wales",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Snowdon",
+"d": "Up one classic track and down the other, past the blue-green lakes of the great horseshoe.",
+"st": "United Kingdom",
+"near": 1.5
+},
+{
+"grp": "uk",
+"n": "Cwm Idwal and Glyder Fawr",
+"start": {
+"names": [
+"Ogwen Cottage",
+"Ogwen"
+]
+},
+"stops": [
+{
+"names": [
+"Llyn Idwal"
+],
+"ll": [
+53.115,
+-4.028
+]
+},
+{
+"names": [
+"Llyn y Cŵn"
+],
+"ll": [
+53.101,
+-4.043
+]
+},
+{
+"names": [
+"Glyder Fawr"
+],
+"ll": [
+53.101,
+-4.029
+]
+}
+],
+"days": 1,
+"km": 10.0,
+"e": 1001,
+"dif": 4,
+"m": "Apr–Oct",
+"shape": "o",
+"c": "United Kingdom",
+"r": "Wales",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Glyder Fawr",
+"d": "From Darwin's glacial bowl up beside the Devil's Kitchen to a summit of spiky slabs.",
+"st": "United Kingdom",
+"near": 1.5
+},
+{
+"grp": "uk",
+"n": "Cwm Idwal",
+"start": {
+"names": [
+"Ogwen Cottage",
+"Ogwen"
+]
+},
+"stops": [
+{
+"names": [
+"Llyn Idwal"
+],
+"ll": [
+53.115,
+-4.028
+]
+}
+],
+"days": 1,
+"km": 3.0,
+"e": 375,
+"dif": 1,
+"m": "All year",
+"shape": "o",
+"c": "United Kingdom",
+"r": "Wales",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Cwm Idwal",
+"d": "Where Charles Darwin realised that ice had shaped Wales; the climbing slabs came later.",
+"st": "United Kingdom",
+"near": 1.5
+},
+{
+"grp": "uk",
+"n": "Cadair Idris",
+"start": {
+"names": [
+"Minffordd"
+]
+},
+"stops": [
+{
+"names": [
+"Llyn Cau"
+],
+"ll": [
+52.694,
+-3.9
+]
+},
+{
+"names": [
+"Penygadair",
+"Penygader"
+],
+"ll": [
+52.7,
+-3.909
+]
+}
+],
+"days": 1,
+"km": 10.0,
+"e": 893,
+"dif": 3,
+"m": "Apr–Oct",
+"shape": "o",
+"c": "United Kingdom",
+"r": "Wales",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Cadair Idris",
+"d": "The giant's chair: sleep on it, says the legend, and wake up a poet or mad.",
+"st": "United Kingdom",
+"near": 1.5
+},
+{
+"grp": "uk",
+"n": "Pen y Fan and Corn Du",
+"start": {
+"names": [
+"Storey Arms",
+"Pont ar Daf"
+]
+},
+"stops": [
+{
+"names": [
+"Corn Du"
+],
+"ll": [
+51.882,
+-3.442
+]
+},
+{
+"names": [
+"Pen y Fan"
+],
+"ll": [
+51.884,
+-3.437
+]
+}
+],
+"days": 1,
+"km": 7.0,
+"e": 886,
+"dif": 2,
+"m": "All year",
+"shape": "o",
+"c": "United Kingdom",
+"r": "Wales",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Pen y Fan",
+"d": "The highest summit in southern Britain, on a broad red path.",
+"st": "United Kingdom",
+"near": 1.5
+},
+{
+"grp": "uk",
+"n": "Four Waterfalls Walk",
+"start": {
+"names": [
+"Cwm Porth",
+"Ystradfellte"
+]
+},
+"stops": [
+{
+"names": [
+"Sgwd Clun-gwyn"
+],
+"ll": [
+51.783,
+-3.56
+]
+},
+{
+"names": [
+"Sgwd yr Eira"
+],
+"ll": [
+51.777,
+-3.553
+]
+}
+],
+"days": 1,
+"km": 9.0,
+"e": 0,
+"dif": 2,
+"m": "All year",
+"shape": "o",
+"c": "United Kingdom",
+"r": "Wales",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Waterfall Country",
+"d": "Four falls in one wooded gorge; you can walk behind the last of them.",
+"st": "United Kingdom",
+"near": 1.5
+},
+{
+"grp": "uk",
+"n": "Pembrokeshire Coast Path",
+"start": {
+"names": [
+"St Dogmaels"
+]
+},
+"stops": [
+{
+"names": [
+"Newport"
+],
+"ll": [
+52.018,
+-4.835
+]
+},
+{
+"names": [
+"Fishguard"
+],
+"ll": [
+51.994,
+-4.976
+]
+},
+{
+"names": [
+"St Davids"
+],
+"ll": [
+51.882,
+-5.268
+]
+},
+{
+"names": [
+"Broad Haven"
+],
+"ll": [
+51.779,
+-5.103
+]
+},
+{
+"names": [
+"Dale"
+],
+"ll": [
+51.708,
+-5.17
+]
+},
+{
+"names": [
+"Pembroke"
+],
+"ll": [
+51.676,
+-4.915
+]
+},
+{
+"names": [
+"Bosherston"
+],
+"ll": [
+51.616,
+-4.937
+]
+},
+{
+"names": [
+"Tenby"
+],
+"ll": [
+51.672,
+-4.703
+]
+},
+{
+"names": [
+"Amroth"
+],
+"ll": [
+51.733,
+-4.655
+]
+}
+],
+"days": 14,
+"km": 299.0,
+"e": 175,
+"dif": 3,
+"m": "Apr–Oct",
+"shape": "t",
+"c": "United Kingdom",
+"r": "Wales",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Pembrokeshire Coast Path",
+"d": "Almost every beach, cliff, puffin island and smugglers' cove in south-west Wales.",
+"st": "United Kingdom",
+"near": 0.9,
+"rel": [
+"Pembrokeshire Coast Path"
+]
+},
+{
+"grp": "uk",
+"n": "St Davids Head",
+"start": {
+"names": [
+"Whitesands Bay",
+"Whitesands"
+]
+},
+"stops": [
+{
+"names": [
+"St Davids Head",
+"St David's Head",
+"Penmaen Dewi"
+],
+"ll": [
+51.905,
+-5.31
+]
+}
+],
+"days": 1,
+"km": 6.0,
+"e": 50,
+"dif": 1,
+"m": "All year",
+"shape": "o",
+"c": "United Kingdom",
+"r": "Wales",
+"g": "Rest of Europe",
+"t": 1,
+"w": "St Davids Head",
+"d": "Prehistoric walls, wild ponies and the best sunset in Pembrokeshire.",
+"st": "United Kingdom",
+"near": 1.5
+},
+{
+"grp": "uk",
+"n": "Barafundle Bay and Bosherston Lily Ponds",
+"start": {
+"names": [
+"Stackpole Quay"
+]
+},
+"stops": [
+{
+"names": [
+"Barafundle Bay"
+],
+"ll": [
+51.618,
+-4.9
+]
+},
+{
+"names": [
+"Bosherston"
+],
+"ll": [
+51.616,
+-4.937
+]
+}
+],
+"days": 1,
+"km": 9.0,
+"e": 30,
+"dif": 1,
+"m": "Apr–Oct",
+"shape": "t",
+"c": "United Kingdom",
+"r": "Wales",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Barafundle Bay",
+"d": "A beach with no road to it, then lakes full of lilies and otters.",
+"st": "United Kingdom",
+"near": 1.5
+},
+{
+"grp": "uk",
+"n": "Rhossili and Worm's Head",
+"start": {
+"names": [
+"Rhossili"
+]
+},
+"stops": [
+{
+"names": [
+"Worms Head",
+"Worm's Head"
+],
+"ll": [
+51.565,
+-4.325
+]
+}
+],
+"days": 1,
+"km": 6.0,
+"e": 50,
+"dif": 2,
+"m": "All year",
+"shape": "o",
+"c": "United Kingdom",
+"r": "Wales",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Worm's Head",
+"d": "A sea-serpent of rock you can only reach for a few hours around low tide.",
+"st": "United Kingdom",
+"near": 1.5
+},
+{
+"grp": "uk",
+"n": "Hay Bluff and Offa's Dyke",
+"start": {
+"names": [
+"Hay-on-Wye"
+]
+},
+"stops": [
+{
+"names": [
+"Hay Bluff"
+],
+"ll": [
+52.023,
+-3.09
+]
+},
+{
+"names": [
+"Pandy"
+],
+"ll": [
+51.9,
+-2.965
+]
+}
+],
+"days": 1,
+"km": 28.0,
+"e": 703,
+"dif": 3,
+"m": "Apr–Oct",
+"shape": "t",
+"c": "United Kingdom",
+"r": "Wales",
+"g": "Rest of Europe",
+"t": 2,
+"w": "Offa's Dyke Path",
+"d": "From the town of books along the eastern wall of the Black Mountains.",
+"st": "United Kingdom",
+"near": 0.9,
+"rel": [
+"Offa's Dyke Path"
+]
+},
+{
+"grp": "uk",
+"n": "Holyhead Mountain",
+"start": {
+"names": [
+"South Stack"
+]
+},
+"stops": [
+{
+"names": [
+"Holyhead Mountain",
+"Mynydd Twr"
+],
+"ll": [
+53.313,
+-4.675
+]
+}
+],
+"days": 1,
+"km": 6.0,
+"e": 220,
+"dif": 1,
+"m": "All year",
+"shape": "o",
+"c": "United Kingdom",
+"r": "Wales",
+"g": "Rest of Europe",
+"t": 2,
+"w": "Holyhead Mountain",
+"d": "Puffins and a lighthouse below, then the top of Anglesey with Ireland in view.",
+"st": "United Kingdom",
+"near": 1.5
+},
+{
+"grp": "uk",
+"n": "Moel Famau",
+"start": {
+"names": [
+"Bwlch Penbarras"
+]
+},
+"stops": [
+{
+"names": [
+"Moel Famau",
+"Moel Famau"
+],
+"ll": [
+53.154,
+-3.256
+]
+}
+],
+"days": 1,
+"km": 5.0,
+"e": 554,
+"dif": 1,
+"m": "All year",
+"shape": "o",
+"c": "United Kingdom",
+"r": "Wales",
+"g": "Rest of Europe",
+"t": 2,
+"w": "Moel Famau",
+"d": "The highest of the Clwydian hills, with the stump of a jubilee tower on top.",
+"st": "United Kingdom",
+"near": 1.5
+},
+{
+"grp": "uk",
+"n": "Carnedd Llewelyn",
+"start": {
+"names": [
+"Tal-y-braich",
+"Helyg",
+"Ogwen"
+]
+},
+"stops": [
+{
+"names": [
+"Craig yr Ysfa"
+],
+"ll": [
+53.153,
+-3.955
+]
+},
+{
+"names": [
+"Carnedd Llewelyn"
+],
+"ll": [
+53.16,
+-3.97
+]
+}
+],
+"days": 1,
+"km": 14.0,
+"e": 1064,
+"dif": 4,
+"m": "Apr–Oct",
+"shape": "o",
+"c": "United Kingdom",
+"r": "Wales",
+"g": "Rest of Europe",
+"t": 2,
+"w": "Carnedd Llewelyn",
+"d": "A great whaleback ridge that carries a prince's name and wild Carneddau ponies.",
+"st": "United Kingdom",
+"near": 1.5
+},
+{
+"grp": "uk",
+"n": "Aber Falls",
+"start": {
+"names": [
+"Abergwyngregyn"
+]
+},
+"stops": [
+{
+"names": [
+"Rhaeadr Fawr",
+"Aber Falls"
+],
+"ll": [
+53.213,
+-3.998
+]
+}
+],
+"days": 1,
+"km": 7.0,
+"e": 180,
+"dif": 1,
+"m": "All year",
+"shape": "o",
+"c": "United Kingdom",
+"r": "Wales",
+"g": "Rest of Europe",
+"t": 2,
+"w": "Abergwyngregyn",
+"d": "A wooded valley to a 37 m fall at the northern edge of the Carneddau.",
+"st": "United Kingdom",
+"near": 1.5
+},
+{
+"grp": "uk",
+"n": "Sugar Loaf, Abergavenny",
+"start": {
+"names": [
+"Abergavenny",
+"Llanwenarth"
+]
+},
+"stops": [
+{
+"names": [
+"Sugar Loaf",
+"Mynydd Pen-y-Fal"
+],
+"ll": [
+51.863,
+-3.058
+]
+}
+],
+"days": 1,
+"km": 13.0,
+"e": 596,
+"dif": 2,
+"m": "All year",
+"shape": "o",
+"c": "United Kingdom",
+"r": "Wales",
+"g": "Rest of Europe",
+"t": 2,
+"w": "Sugar Loaf, Monmouthshire",
+"d": "A shapely cone above vineyards and oak woods on the edge of the Black Mountains.",
+"st": "United Kingdom",
+"near": 1.5
+},
+{
+"grp": "uk",
+"n": "Slieve Donard",
+"start": {
+"names": [
+"Newcastle",
+"Donard Park"
+]
+},
+"stops": [
+{
+"names": [
+"Slieve Donard"
+],
+"ll": [
+54.18,
+-5.92
+]
+}
+],
+"days": 1,
+"km": 9.0,
+"e": 850,
+"dif": 3,
+"m": "All year",
+"shape": "o",
+"c": "United Kingdom",
+"r": "Ireland & Northern Ireland",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Slieve Donard",
+"d": "From the seaside up a wooded river to the top of the Mournes and the great dry-stone wall.",
+"st": "United Kingdom",
+"near": 1.5
+},
+{
+"grp": "uk",
+"n": "Giant's Causeway Cliff Path",
+"start": {
+"names": [
+"Dunseverick",
+"Dunseverick Castle"
+]
+},
+"stops": [
+{
+"names": [
+"Giant's Causeway"
+],
+"ll": [
+55.241,
+-6.511
+]
+}
+],
+"days": 1,
+"km": 8.0,
+"e": 110,
+"dif": 1,
+"m": "All year",
+"shape": "t",
+"c": "United Kingdom",
+"r": "Ireland & Northern Ireland",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Giant's Causeway",
+"d": "Along the cliffs to forty thousand basalt columns that a giant is said to have laid.",
+"st": "United Kingdom",
+"near": 1.5
+},
+{
+"grp": "uk",
+"n": "Causeway Coast Way",
+"start": {
+"names": [
+"Ballycastle"
+]
+},
+"stops": [
+{
+"names": [
+"Ballintoy"
+],
+"ll": [
+55.242,
+-6.367
+]
+},
+{
+"names": [
+"Giant's Causeway"
+],
+"ll": [
+55.241,
+-6.511
+]
+},
+{
+"names": [
+"Portrush"
+],
+"ll": [
+55.204,
+-6.654
+]
+}
+],
+"days": 2,
+"km": 42.0,
+"e": 110,
+"dif": 2,
+"m": "All year",
+"shape": "t",
+"c": "United Kingdom",
+"r": "Ireland & Northern Ireland",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Causeway Coast Way",
+"d": "Rope bridge, ruined castles and world-famous rocks on Northern Ireland's finest shore.",
+"st": "United Kingdom",
+"near": 0.9,
+"rel": [
+"Causeway Coast Way"
+]
+},
+{
+"grp": "uk",
+"n": "Cuilcagh Boardwalk",
+"start": {
+"names": [
+"Killykeegan",
+"Legnabrocky",
+"Cuilcagh Boardwalk Car Park"
+]
+},
+"stops": [
+{
+"names": [
+"Cuilcagh"
+],
+"ll": [
+54.2,
+-7.811
+]
+}
+],
+"days": 1,
+"km": 15.0,
+"e": 665,
+"dif": 2,
+"m": "All year",
+"shape": "o",
+"c": "United Kingdom",
+"r": "Ireland & Northern Ireland",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Cuilcagh",
+"d": "The Stairway to Heaven: a wooden path over blanket bog to a table mountain.",
+"st": "United Kingdom",
+"near": 1.5
+},
+{
+"grp": "uk",
+"n": "Slieve Binnian",
+"start": {
+"names": [
+"Carrick Little",
+"Carrick Little Car Park"
+]
+},
+"stops": [
+{
+"names": [
+"Slieve Binnian"
+],
+"ll": [
+54.142,
+-5.975
+]
+}
+],
+"days": 1,
+"km": 10.0,
+"e": 747,
+"dif": 3,
+"m": "All year",
+"shape": "o",
+"c": "United Kingdom",
+"r": "Ireland & Northern Ireland",
+"g": "Rest of Europe",
+"t": 2,
+"w": "Slieve Binnian",
+"d": "Granite tors and the Silent Valley reservoir in the wild southern Mournes.",
+"st": "United Kingdom",
+"near": 1.5
+},
+{
+"grp": "uk",
+"n": "Carrauntoohil",
+"start": {
+"names": [
+"Cronin's Yard"
+]
+},
+"stops": [
+{
+"names": [
+"Devil's Ladder"
+],
+"ll": [
+51.995,
+-9.74
+]
+},
+{
+"names": [
+"Carrauntoohil",
+"Corrán Tuathail"
+],
+"ll": [
+51.999,
+-9.743
+]
+}
+],
+"days": 1,
+"km": 13.0,
+"e": 1039,
+"dif": 4,
+"m": "Apr–Oct",
+"shape": "o",
+"c": "Ireland",
+"r": "Ireland & Northern Ireland",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Carrauntoohil",
+"d": "Ireland's highest mountain, traditionally by the loose gully of the Devil's Ladder.",
+"st": "Ireland",
+"near": 1.5
+},
+{
+"grp": "uk",
+"n": "Croagh Patrick",
+"start": {
+"names": [
+"Murrisk"
+]
+},
+"stops": [
+{
+"names": [
+"Croagh Patrick"
+],
+"ll": [
+53.76,
+-9.658
+]
+}
+],
+"days": 1,
+"km": 7.0,
+"e": 764,
+"dif": 3,
+"m": "All year",
+"shape": "o",
+"c": "Ireland",
+"r": "Ireland & Northern Ireland",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Croagh Patrick",
+"d": "The holy mountain over Clew Bay; thousands climb it in July, some of them barefoot.",
+"st": "Ireland",
+"near": 1.5
+},
+{
+"grp": "uk",
+"n": "Diamond Hill",
+"start": {
+"names": [
+"Letterfrack",
+"Connemara National Park"
+]
+},
+"stops": [
+{
+"names": [
+"Diamond Hill"
+],
+"ll": [
+53.545,
+-9.907
+]
+}
+],
+"days": 1,
+"km": 7.0,
+"e": 442,
+"dif": 2,
+"m": "All year",
+"shape": "o",
+"c": "Ireland",
+"r": "Ireland & Northern Ireland",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Connemara National Park",
+"d": "Boardwalk and stone steps to a quartzite cone with Kylemore Abbey below.",
+"st": "Ireland",
+"near": 1.5
+},
+{
+"grp": "uk",
+"n": "Cliffs of Moher Coastal Walk",
+"start": {
+"names": [
+"Doolin"
+]
+},
+"stops": [
+{
+"names": [
+"Cliffs of Moher",
+"O'Brien's Tower"
+],
+"ll": [
+52.973,
+-9.43
+]
+},
+{
+"names": [
+"Hag's Head"
+],
+"ll": [
+52.946,
+-9.468
+]
+}
+],
+"days": 1,
+"km": 13.0,
+"e": 214,
+"dif": 2,
+"m": "Apr–Oct",
+"shape": "t",
+"c": "Ireland",
+"r": "Ireland & Northern Ireland",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Cliffs of Moher",
+"d": "Eight kilometres of 200 m cliffs loud with puffins and guillemots. Some sections may be closed for repair.",
+"st": "Ireland",
+"near": 1.5
+},
+{
+"grp": "uk",
+"n": "The Spinc, Glendalough",
+"start": {
+"names": [
+"Glendalough"
+]
+},
+"stops": [
+{
+"names": [
+"Poulanass Waterfall",
+"Poulanass"
+],
+"ll": [
+53.004,
+-6.34
+]
+},
+{
+"names": [
+"Spinc",
+"The Spinc"
+],
+"ll": [
+53.005,
+-6.36
+]
+}
+],
+"days": 1,
+"km": 9.0,
+"e": 490,
+"dif": 2,
+"m": "All year",
+"shape": "l",
+"c": "Ireland",
+"r": "Ireland & Northern Ireland",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Glendalough",
+"d": "Six hundred timber steps to a view down on two lakes and a sixth-century monastery.",
+"st": "Ireland",
+"near": 1.5
+},
+{
+"grp": "uk",
+"n": "Wicklow Way",
+"start": {
+"names": [
+"Marlay Park"
+]
+},
+"stops": [
+{
+"names": [
+"Knockree"
+],
+"ll": [
+53.19,
+-6.2
+]
+},
+{
+"names": [
+"Roundwood"
+],
+"ll": [
+53.065,
+-6.225
+]
+},
+{
+"names": [
+"Glendalough"
+],
+"ll": [
+53.01,
+-6.327
+]
+},
+{
+"names": [
+"Glenmalure"
+],
+"ll": [
+52.955,
+-6.355
+]
+},
+{
+"names": [
+"Moyne"
+],
+"ll": [
+52.87,
+-6.44
+]
+},
+{
+"names": [
+"Tinahely"
+],
+"ll": [
+52.798,
+-6.464
+]
+},
+{
+"names": [
+"Clonegal"
+],
+"ll": [
+52.69,
+-6.645
+]
+}
+],
+"days": 7,
+"km": 130.0,
+"e": 630,
+"dif": 2,
+"m": "All year",
+"shape": "t",
+"c": "Ireland",
+"r": "Ireland & Northern Ireland",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Wicklow Way",
+"d": "Ireland's first waymarked trail, from the suburbs of Dublin through the Garden of Ireland.",
+"st": "Ireland",
+"near": 0.9,
+"rel": [
+"Wicklow Way"
+]
+},
+{
+"grp": "uk",
+"n": "Howth Cliff Walk",
+"start": {
+"names": [
+"Howth"
+]
+},
+"stops": [
+{
+"names": [
+"Baily Lighthouse"
+],
+"ll": [
+53.362,
+-6.053
+]
+}
+],
+"days": 1,
+"km": 8.0,
+"e": 130,
+"dif": 1,
+"m": "All year",
+"shape": "o",
+"c": "Ireland",
+"r": "Ireland & Northern Ireland",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Howth Head",
+"d": "Heather, seabirds and a lighthouse at the end of Dublin's train line.",
+"st": "Ireland",
+"near": 1.5
+},
+{
+"grp": "uk",
+"n": "Slieve League",
+"start": {
+"names": [
+"Bunglass",
+"Teelin"
+]
+},
+"stops": [
+{
+"names": [
+"Slieve League",
+"Sliabh Liag"
+],
+"ll": [
+54.655,
+-8.71
+]
+}
+],
+"days": 1,
+"km": 10.0,
+"e": 595,
+"dif": 3,
+"m": "Apr–Oct",
+"shape": "o",
+"c": "Ireland",
+"r": "Ireland & Northern Ireland",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Slieve League",
+"d": "Along some of the highest sea cliffs in Europe, with a narrow bit called One Man's Pass.",
+"st": "Ireland",
+"near": 1.5
+},
+{
+"grp": "uk",
+"n": "Errigal",
+"start": {
+"names": [
+"Dunlewey",
+"Errigal car park"
+]
+},
+"stops": [
+{
+"names": [
+"Errigal"
+],
+"ll": [
+55.034,
+-8.113
+]
+}
+],
+"days": 1,
+"km": 5.0,
+"e": 751,
+"dif": 3,
+"m": "All year",
+"shape": "o",
+"c": "Ireland",
+"r": "Ireland & Northern Ireland",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Errigal",
+"d": "Donegal's gleaming quartz pyramid, with a tiny summit you can only just share.",
+"st": "Ireland",
+"near": 1.5
+},
+{
+"grp": "uk",
+"n": "Mount Brandon",
+"start": {
+"names": [
+"Faha",
+"Cloghane"
+]
+},
+"stops": [
+{
+"names": [
+"Mount Brandon"
+],
+"ll": [
+52.235,
+-10.254
+]
+}
+],
+"days": 1,
+"km": 9.0,
+"e": 952,
+"dif": 4,
+"m": "Apr–Oct",
+"shape": "o",
+"c": "Ireland",
+"r": "Ireland & Northern Ireland",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Mount Brandon",
+"d": "The pilgrims' route past a staircase of tarns, named for Saint Brendan the Navigator.",
+"st": "Ireland",
+"near": 1.5
+},
+{
+"grp": "uk",
+"n": "Dingle Way",
+"start": {
+"names": [
+"Tralee"
+]
+},
+"stops": [
+{
+"names": [
+"Camp"
+],
+"ll": [
+52.22,
+-9.91
+]
+},
+{
+"names": [
+"Annascaul"
+],
+"ll": [
+52.152,
+-10.055
+]
+},
+{
+"names": [
+"Dingle"
+],
+"ll": [
+52.141,
+-10.268
+]
+},
+{
+"names": [
+"Dunquin"
+],
+"ll": [
+52.125,
+-10.455
+]
+},
+{
+"names": [
+"Ballydavid"
+],
+"ll": [
+52.215,
+-10.36
+]
+},
+{
+"names": [
+"Cloghane"
+],
+"ll": [
+52.232,
+-10.19
+]
+},
+{
+"names": [
+"Castlegregory"
+],
+"ll": [
+52.255,
+-10.02
+]
+}
+],
+"days": 8,
+"km": 170.0,
+"e": 650,
+"dif": 3,
+"m": "Apr–Oct",
+"shape": "t",
+"c": "Ireland",
+"r": "Ireland & Northern Ireland",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Dingle Way",
+"d": "Round the peninsula of beehive huts, traditional music and Ireland's longest beach.",
+"st": "Ireland",
+"near": 0.9,
+"rel": [
+"Dingle Way"
+]
+},
+{
+"grp": "uk",
+"n": "Kerry Way",
+"start": {
+"names": [
+"Killarney"
+]
+},
+"stops": [
+{
+"names": [
+"Black Valley"
+],
+"ll": [
+51.98,
+-9.67
+]
+},
+{
+"names": [
+"Glenbeigh"
+],
+"ll": [
+52.057,
+-9.94
+]
+},
+{
+"names": [
+"Cahersiveen"
+],
+"ll": [
+51.947,
+-10.225
+]
+},
+{
+"names": [
+"Waterville"
+],
+"ll": [
+51.827,
+-10.173
+]
+},
+{
+"names": [
+"Sneem"
+],
+"ll": [
+51.838,
+-9.9
+]
+},
+{
+"names": [
+"Kenmare"
+],
+"ll": [
+51.88,
+-9.584
+]
+}
+],
+"days": 9,
+"km": 200.0,
+"e": 385,
+"dif": 3,
+"m": "Apr–Oct",
+"shape": "l",
+"c": "Ireland",
+"r": "Ireland & Northern Ireland",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Kerry Way",
+"d": "The walkers' Ring of Kerry, on green roads and butter paths far from the coaches.",
+"st": "Ireland",
+"near": 0.9,
+"rel": [
+"Kerry Way"
+]
+},
+{
+"grp": "uk",
+"n": "Mullaghmore, the Burren",
+"start": {
+"names": [
+"Gortlecka",
+"Gortlecka Crossroads"
+]
+},
+"stops": [
+{
+"names": [
+"Mullaghmore",
+"Mullaghmore Mountain"
+],
+"ll": [
+52.995,
+-9.003
+]
+}
+],
+"days": 1,
+"km": 6.0,
+"e": 180,
+"dif": 2,
+"m": "Apr–Oct",
+"shape": "o",
+"c": "Ireland",
+"r": "Ireland & Northern Ireland",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Mullaghmore (Clare)",
+"d": "Folded grey limestone with alpine and Mediterranean flowers growing side by side.",
+"st": "Ireland",
+"near": 1.5
+},
+{
+"grp": "uk",
+"n": "Galtymore",
+"start": {
+"names": [
+"Black Road",
+"Skeheenaranky"
+]
+},
+"stops": [
+{
+"names": [
+"Galtymore"
+],
+"ll": [
+52.366,
+-8.179
+]
+}
+],
+"days": 1,
+"km": 11.0,
+"e": 918,
+"dif": 3,
+"m": "All year",
+"shape": "o",
+"c": "Ireland",
+"r": "Ireland & Northern Ireland",
+"g": "Rest of Europe",
+"t": 2,
+"w": "Galtymore",
+"d": "The top of Ireland's highest inland range, above a string of corrie lakes.",
+"st": "Ireland",
+"near": 1.5
+},
+{
+"grp": "uk",
+"n": "Coumshingaun",
+"start": {
+"names": [
+"Kilclooney",
+"Kilclooney Wood"
+]
+},
+"stops": [
+{
+"names": [
+"Coumshingaun Lough"
+],
+"ll": [
+52.248,
+-7.523
+]
+}
+],
+"days": 1,
+"km": 5.0,
+"e": 400,
+"dif": 2,
+"m": "All year",
+"shape": "o",
+"c": "Ireland",
+"r": "Ireland & Northern Ireland",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Comeragh Mountains",
+"d": "To one of the finest glacial amphitheatres in Europe, in the Comeraghs of Waterford.",
+"st": "Ireland",
+"near": 1.5
+},
+{
+"grp": "uk",
+"n": "Lugnaquilla",
+"start": {
+"names": [
+"Baravore",
+"Glenmalure"
+]
+},
+"stops": [
+{
+"names": [
+"Fraughan Rock Glen"
+],
+"ll": [
+52.985,
+-6.44
+]
+},
+{
+"names": [
+"Lugnaquilla",
+"Lugnaquillia"
+],
+"ll": [
+52.967,
+-6.464
+]
+}
+],
+"days": 1,
+"km": 14.0,
+"e": 925,
+"dif": 3,
+"m": "All year",
+"shape": "o",
+"c": "Ireland",
+"r": "Ireland & Northern Ireland",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Lugnaquilla",
+"d": "The highest summit outside Kerry, by a waterfall valley. Watch the army range on the west side.",
+"st": "Ireland",
+"near": 1.5
+},
+{
+"grp": "uk",
+"n": "Slievemore, Achill",
+"start": {
+"names": [
+"Dugort",
+"Slievemore"
+]
+},
+"stops": [
+{
+"names": [
+"Slievemore"
+],
+"ll": [
+54.01,
+-10.055
+]
+}
+],
+"days": 1,
+"km": 6.0,
+"e": 671,
+"dif": 3,
+"m": "Apr–Oct",
+"shape": "o",
+"c": "Ireland",
+"r": "Ireland & Northern Ireland",
+"g": "Rest of Europe",
+"t": 2,
+"w": "Slievemore",
+"d": "A cone above a silent village of stone houses abandoned after the Great Famine.",
+"st": "Ireland",
+"near": 1.5
+},
+{
+"grp": "uk",
+"n": "Torc Mountain",
+"start": {
+"names": [
+"Torc Waterfall",
+"Muckross"
+]
+},
+"stops": [
+{
+"names": [
+"Torc Mountain"
+],
+"ll": [
+52.0,
+-9.523
+]
+}
+],
+"days": 1,
+"km": 9.0,
+"e": 535,
+"dif": 2,
+"m": "All year",
+"shape": "o",
+"c": "Ireland",
+"r": "Ireland & Northern Ireland",
+"g": "Rest of Europe",
+"t": 2,
+"w": "Torc Mountain",
+"d": "Boardwalk to a view over all of Killarney's lakes, starting at a waterfall.",
+"st": "Ireland",
+"near": 1.5
+},
+{
+"grp": "nordic",
+"n": "Trolltunga",
+"start": {
+"names": [
+"Skjeggedal"
+]
+},
+"stops": [
+{
+"names": [
+"Trolltunga"
+],
+"ll": [
+60.124,
+6.74
+]
+}
+],
+"days": 1,
+"km": 28.0,
+"e": 1180,
+"dif": 4,
+"m": "Jun–Sep",
+"shape": "o",
+"c": "Norway",
+"r": "Western Norway",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Trolltunga",
+"d": "A tongue of rock 700 m above a lake, at the end of one of Norway's longest day hikes.",
+"st": "Norway",
+"near": 1.5
+},
+{
+"grp": "nordic",
+"n": "Preikestolen",
+"start": {
+"names": [
+"Preikestolen fjellstue",
+"Preikestolhytta",
+"Preikestolen BaseCamp"
+]
+},
+"stops": [
+{
+"names": [
+"Preikestolen"
+],
+"ll": [
+58.986,
+6.19
+]
+}
+],
+"days": 1,
+"km": 8.0,
+"e": 604,
+"dif": 2,
+"m": "Apr–Oct",
+"shape": "o",
+"c": "Norway",
+"r": "Western Norway",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Preikestolen",
+"d": "A flat square platform with a clean 604 m drop to the Lysefjord.",
+"st": "Norway",
+"near": 1.5
+},
+{
+"grp": "nordic",
+"n": "Kjeragbolten",
+"start": {
+"names": [
+"Øygardstøl"
+]
+},
+"stops": [
+{
+"names": [
+"Kjeragbolten",
+"Kjerag"
+],
+"ll": [
+59.034,
+6.593
+]
+}
+],
+"days": 1,
+"km": 11.0,
+"e": 1050,
+"dif": 4,
+"m": "Jun–Sep",
+"shape": "o",
+"c": "Norway",
+"r": "Western Norway",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Kjeragbolten",
+"d": "A boulder wedged in a crack a kilometre above the fjord. Chains help on the steep slabs.",
+"st": "Norway",
+"near": 1.5
+},
+{
+"grp": "nordic",
+"n": "Dronningstien",
+"start": {
+"names": [
+"Kinsarvik",
+"Huse"
+]
+},
+"stops": [
+{
+"names": [
+"Nosi"
+],
+"ll": [
+60.35,
+6.72
+]
+},
+{
+"names": [
+"Lofthus"
+],
+"ll": [
+60.326,
+6.66
+]
+}
+],
+"days": 1,
+"km": 16.0,
+"e": 1100,
+"dif": 4,
+"m": "Jun–Sep",
+"shape": "t",
+"c": "Norway",
+"r": "Western Norway",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Lofthus, Norway",
+"d": "Queen Sonja's favourite: high above the orchards of the Hardangerfjord, down past the Monk Steps.",
+"st": "Norway",
+"near": 1.5
+},
+{
+"grp": "nordic",
+"n": "Buarbreen",
+"start": {
+"names": [
+"Buar"
+]
+},
+"stops": [
+{
+"names": [
+"Buarbreen"
+],
+"ll": [
+60.025,
+6.41
+]
+}
+],
+"days": 1,
+"km": 6.0,
+"e": 650,
+"dif": 3,
+"m": "Jun–Sep",
+"shape": "o",
+"c": "Norway",
+"r": "Western Norway",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Buarbreen",
+"d": "Ropes, ladders and river crossings to a blue arm of the Folgefonna ice cap.",
+"st": "Norway",
+"near": 1.5
+},
+{
+"grp": "nordic",
+"n": "Aurlandsdalen",
+"start": {
+"names": [
+"Østerbø"
+]
+},
+"stops": [
+{
+"names": [
+"Sinjarheim"
+],
+"ll": [
+60.87,
+7.41
+]
+},
+{
+"names": [
+"Vassbygdi"
+],
+"ll": [
+60.885,
+7.27
+]
+}
+],
+"days": 1,
+"km": 19.0,
+"e": 820,
+"dif": 3,
+"m": "Jun–Sep",
+"shape": "t",
+"c": "Norway",
+"r": "Western Norway",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Aurlandsdalen",
+"d": "Norway's Grand Canyon, past farms that people lived on until the last century.",
+"st": "Norway",
+"near": 1.5
+},
+{
+"grp": "nordic",
+"n": "Finse to Aurlandsdalen",
+"start": {
+"names": [
+"Finse"
+]
+},
+"stops": [
+{
+"names": [
+"Geiterygghytta"
+],
+"ll": [
+60.76,
+7.61
+]
+},
+{
+"names": [
+"Steinbergdalshytta",
+"Steinbergdalen"
+],
+"ll": [
+60.82,
+7.52
+]
+},
+{
+"names": [
+"Østerbø"
+],
+"ll": [
+60.86,
+7.53
+]
+},
+{
+"names": [
+"Vassbygdi"
+],
+"ll": [
+60.885,
+7.27
+]
+}
+],
+"days": 4,
+"km": 55.0,
+"e": 1690,
+"dif": 3,
+"m": "Jul–Sep",
+"shape": "t",
+"c": "Norway",
+"r": "Western Norway",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Aurlandsdalen",
+"d": "Hut to hut from a mountain railway station with no road down to the fjord.",
+"st": "Norway",
+"near": 0.9
+},
+{
+"grp": "nordic",
+"n": "Briksdal Glacier",
+"start": {
+"names": [
+"Briksdalsbre Fjellstove",
+"Briksdal"
+]
+},
+"stops": [
+{
+"names": [
+"Briksdalsbreen",
+"Briksdalsbrevatnet",
+"Briksdalsvatnet"
+],
+"ll": [
+61.66,
+6.865
+]
+}
+],
+"days": 1,
+"km": 6.0,
+"e": 350,
+"dif": 1,
+"m": "May–Oct",
+"shape": "o",
+"c": "Norway",
+"r": "Western Norway",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Briksdalsbreen",
+"d": "Past a roaring fall to a green lake under a tongue of the Jostedal ice cap.",
+"st": "Norway",
+"near": 1.5
+},
+{
+"grp": "nordic",
+"n": "Mount Skåla",
+"start": {
+"names": [
+"Loen",
+"Tjugen"
+]
+},
+"stops": [
+{
+"names": [
+"Skålatårnet",
+"Skåla"
+],
+"ll": [
+61.875,
+6.95
+]
+}
+],
+"days": 1,
+"km": 16.0,
+"e": 1848,
+"dif": 5,
+"m": "Jun–Sep",
+"shape": "o",
+"c": "Norway",
+"r": "Western Norway",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Skåla (Vestland)",
+"d": "Sea level to a round stone tower at 1,848 m, on steps laid by Sherpas.",
+"st": "Norway",
+"near": 1.5
+},
+{
+"grp": "nordic",
+"n": "Molden",
+"start": {
+"names": [
+"Krossen"
+]
+},
+"stops": [
+{
+"names": [
+"Molden"
+],
+"ll": [
+61.365,
+7.31
+]
+}
+],
+"days": 1,
+"km": 8.0,
+"e": 1116,
+"dif": 2,
+"m": "May–Oct",
+"shape": "o",
+"c": "Norway",
+"r": "Western Norway",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Luster, Norway",
+"d": "A straightforward climb to the edge of the Lusterfjord, green water a kilometre down.",
+"st": "Norway",
+"near": 1.5
+},
+{
+"grp": "nordic",
+"n": "Vidden: Ulriken to Fløyen",
+"start": {
+"names": [
+"Ulriken"
+]
+},
+"stops": [
+{
+"names": [
+"Turnerhytten",
+"Turnerhytta"
+],
+"ll": [
+60.4,
+5.4
+]
+},
+{
+"names": [
+"Fløyen"
+],
+"ll": [
+60.394,
+5.343
+]
+}
+],
+"days": 1,
+"km": 16.0,
+"e": 643,
+"dif": 3,
+"m": "May–Oct",
+"shape": "t",
+"c": "Norway",
+"r": "Western Norway",
+"g": "Rest of Europe",
+"t": 1,
+"w": "The Seven Mountains, Bergen",
+"d": "Across the plateau between two of Bergen's seven mountains, cable car to funicular.",
+"st": "Norway",
+"near": 1.5
+},
+{
+"grp": "nordic",
+"n": "Skageflå Farm",
+"start": {
+"names": [
+"Geiranger",
+"Homlong"
+]
+},
+"stops": [
+{
+"names": [
+"Skageflå"
+],
+"ll": [
+62.105,
+7.11
+]
+}
+],
+"days": 1,
+"km": 10.0,
+"e": 480,
+"dif": 3,
+"m": "May–Oct",
+"shape": "o",
+"c": "Norway",
+"r": "Western Norway",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Geirangerfjord",
+"d": "To a farm on a ledge over the Geirangerfjord where, they say, the ladder was pulled up for the taxman.",
+"st": "Norway",
+"near": 1.5
+},
+{
+"grp": "nordic",
+"n": "Saksa",
+"start": {
+"names": [
+"Urke"
+]
+},
+"stops": [
+{
+"names": [
+"Saksa"
+],
+"ll": [
+62.235,
+6.6
+]
+}
+],
+"days": 1,
+"km": 6.0,
+"e": 1073,
+"dif": 3,
+"m": "May–Oct",
+"shape": "o",
+"c": "Norway",
+"r": "Western Norway",
+"g": "Rest of Europe",
+"t": 2,
+"w": "Hjørundfjorden",
+"d": "A steep, short climb with stone stairs above the Hjørundfjord.",
+"st": "Norway",
+"near": 1.5
+},
+{
+"grp": "nordic",
+"n": "Slogen",
+"start": {
+"names": [
+"Øye"
+]
+},
+"stops": [
+{
+"names": [
+"Slogen"
+],
+"ll": [
+62.207,
+6.695
+]
+}
+],
+"days": 1,
+"km": 9.0,
+"e": 1564,
+"dif": 5,
+"m": "Jul–Sep",
+"shape": "o",
+"c": "Norway",
+"r": "Western Norway",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Slogen",
+"d": "Sea to summit on one of the great natural pyramids of the Sunnmøre Alps.",
+"st": "Norway",
+"near": 1.5
+},
+{
+"grp": "nordic",
+"n": "Romsdalseggen",
+"start": {
+"names": [
+"Vengedalen"
+]
+},
+"stops": [
+{
+"names": [
+"Mjølva"
+],
+"ll": [
+62.55,
+7.71
+]
+},
+{
+"names": [
+"Rampestreken"
+],
+"ll": [
+62.56,
+7.7
+]
+},
+{
+"names": [
+"Åndalsnes"
+],
+"ll": [
+62.567,
+7.688
+]
+}
+],
+"days": 1,
+"km": 10.0,
+"e": 1216,
+"dif": 4,
+"m": "Jul–Sep",
+"shape": "t",
+"c": "Norway",
+"r": "Western Norway",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Romsdalseggen",
+"d": "A sharp ridge with the Troll Wall across the valley, ending on a steel walkway over Åndalsnes.",
+"st": "Norway",
+"near": 1.5
+},
+{
+"grp": "nordic",
+"n": "Innerdalen",
+"start": {
+"names": [
+"Nerdal",
+"Innerdal"
+]
+},
+"stops": [
+{
+"names": [
+"Renndølsetra",
+"Innerdalshytta"
+],
+"ll": [
+62.715,
+8.8
+]
+}
+],
+"days": 1,
+"km": 9.0,
+"e": 420,
+"dif": 1,
+"m": "May–Oct",
+"shape": "o",
+"c": "Norway",
+"r": "Western Norway",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Innerdalen",
+"d": "Often called Norway's most beautiful mountain valley, with a tower peak behind grass-roofed huts.",
+"st": "Norway",
+"near": 1.5
+},
+{
+"grp": "nordic",
+"n": "Besseggen",
+"start": {
+"names": [
+"Memurubu"
+]
+},
+"stops": [
+{
+"names": [
+"Bjørnbøltjønn"
+],
+"ll": [
+61.503,
+8.665
+]
+},
+{
+"names": [
+"Veslfjellet"
+],
+"ll": [
+61.505,
+8.735
+]
+},
+{
+"names": [
+"Gjendesheim"
+],
+"ll": [
+61.495,
+8.81
+]
+}
+],
+"days": 1,
+"km": 14.0,
+"e": 1743,
+"dif": 4,
+"m": "Jun–Sep",
+"shape": "t",
+"c": "Norway",
+"r": "Central & Eastern Norway",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Besseggen",
+"d": "A narrow ridge between a green lake and a blue one 400 m higher. Norway's most walked mountain day.",
+"st": "Norway",
+"near": 1.5
+},
+{
+"grp": "nordic",
+"n": "Galdhøpiggen from Spiterstulen",
+"start": {
+"names": [
+"Spiterstulen"
+]
+},
+"stops": [
+{
+"names": [
+"Galdhøpiggen"
+],
+"ll": [
+61.636,
+8.312
+]
+}
+],
+"days": 1,
+"km": 13.0,
+"e": 2469,
+"dif": 4,
+"m": "Jun–Sep",
+"shape": "o",
+"c": "Norway",
+"r": "Central & Eastern Norway",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Galdhøpiggen",
+"d": "To the highest point of northern Europe without crossing a glacier.",
+"st": "Norway",
+"near": 1.5
+},
+{
+"grp": "nordic",
+"n": "Glittertind",
+"start": {
+"names": [
+"Spiterstulen",
+"Glitterheim"
+]
+},
+"stops": [
+{
+"names": [
+"Glittertinden",
+"Glittertind"
+],
+"ll": [
+61.651,
+8.557
+]
+}
+],
+"days": 1,
+"km": 16.0,
+"e": 2460,
+"dif": 4,
+"m": "Jul–Sep",
+"shape": "o",
+"c": "Norway",
+"r": "Central & Eastern Norway",
+"g": "Rest of Europe",
+"t": 2,
+"w": "Glittertind",
+"d": "Norway's second summit, still wearing a cap of snow on the edge of a cliff.",
+"st": "Norway",
+"near": 1.5
+},
+{
+"grp": "nordic",
+"n": "Jotunheimen Hut Circuit",
+"start": {
+"names": [
+"Gjendesheim"
+]
+},
+"stops": [
+{
+"names": [
+"Memurubu"
+],
+"ll": [
+61.49,
+8.62
+]
+},
+{
+"names": [
+"Gjendebu"
+],
+"ll": [
+61.47,
+8.46
+]
+},
+{
+"names": [
+"Leirvassbu"
+],
+"ll": [
+61.55,
+8.25
+]
+},
+{
+"names": [
+"Spiterstulen"
+],
+"ll": [
+61.627,
+8.404
+]
+},
+{
+"names": [
+"Glitterheim"
+],
+"ll": [
+61.64,
+8.65
+]
+}
+],
+"days": 6,
+"km": 110.0,
+"e": 1900,
+"dif": 4,
+"m": "Jul–Sep",
+"shape": "l",
+"c": "Norway",
+"r": "Central & Eastern Norway",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Jotunheimen",
+"d": "Through the Home of the Giants, sleeping at a different mountain lodge each night.",
+"st": "Norway",
+"near": 0.9
+},
+{
+"grp": "nordic",
+"n": "Gaustatoppen",
+"start": {
+"names": [
+"Stavsro"
+]
+},
+"stops": [
+{
+"names": [
+"Gaustatoppen"
+],
+"ll": [
+59.854,
+8.648
+]
+}
+],
+"days": 1,
+"km": 9.0,
+"e": 1883,
+"dif": 3,
+"m": "Jun–Oct",
+"shape": "o",
+"c": "Norway",
+"r": "Central & Eastern Norway",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Gaustatoppen",
+"d": "On a clear day you can see a sixth of mainland Norway from here.",
+"st": "Norway",
+"near": 1.5
+},
+{
+"grp": "nordic",
+"n": "Snøhetta",
+"start": {
+"names": [
+"Snøheim"
+]
+},
+"stops": [
+{
+"names": [
+"Snøhetta"
+],
+"ll": [
+62.32,
+9.268
+]
+}
+],
+"days": 1,
+"km": 13.0,
+"e": 2286,
+"dif": 3,
+"m": "Jul–Sep",
+"shape": "o",
+"c": "Norway",
+"r": "Central & Eastern Norway",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Snøhetta",
+"d": "The highest peak outside Jotunheimen, in a land of musk oxen. Keep 200 m away from them.",
+"st": "Norway",
+"near": 1.5
+},
+{
+"grp": "nordic",
+"n": "Rondane Hut Circuit",
+"start": {
+"names": [
+"Spranget",
+"Mysusæter"
+]
+},
+"stops": [
+{
+"names": [
+"Rondvassbu"
+],
+"ll": [
+61.88,
+9.795
+]
+},
+{
+"names": [
+"Dørålseter"
+],
+"ll": [
+61.98,
+9.785
+]
+},
+{
+"names": [
+"Bjørnhollia"
+],
+"ll": [
+61.9,
+10.07
+]
+}
+],
+"days": 4,
+"km": 72.0,
+"e": 1500,
+"dif": 3,
+"m": "Jul–Sep",
+"shape": "l",
+"c": "Norway",
+"r": "Central & Eastern Norway",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Rondane National Park",
+"d": "Round and lichen-pale mountains in Norway's oldest national park.",
+"st": "Norway",
+"near": 0.9
+},
+{
+"grp": "nordic",
+"n": "Rondvassbu",
+"start": {
+"names": [
+"Spranget"
+]
+},
+"stops": [
+{
+"names": [
+"Rondvassbu"
+],
+"ll": [
+61.88,
+9.795
+]
+}
+],
+"days": 1,
+"km": 13.0,
+"e": 1175,
+"dif": 1,
+"m": "Jun–Oct",
+"shape": "o",
+"c": "Norway",
+"r": "Central & Eastern Norway",
+"g": "Rest of Europe",
+"t": 2,
+"w": "Rondane National Park",
+"d": "An easy track to a lodge at the end of a long lake squeezed between peaks.",
+"st": "Norway",
+"near": 1.5
+},
+{
+"grp": "nordic",
+"n": "Trollheimen Triangle",
+"start": {
+"names": [
+"Gjevilvasshytta"
+]
+},
+"stops": [
+{
+"names": [
+"Jøldalshytta"
+],
+"ll": [
+62.85,
+9.56
+]
+},
+{
+"names": [
+"Trollheimshytta"
+],
+"ll": [
+62.825,
+9.2
+]
+}
+],
+"days": 3,
+"km": 57.0,
+"e": 1600,
+"dif": 4,
+"m": "Jul–Sep",
+"shape": "l",
+"c": "Norway",
+"r": "Central & Eastern Norway",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Trollheimen",
+"d": "Three classic huts and three hard days in the Home of the Trolls.",
+"st": "Norway",
+"near": 0.9
+},
+{
+"grp": "nordic",
+"n": "Reinebringen",
+"start": {
+"names": [
+"Reine"
+]
+},
+"stops": [
+{
+"names": [
+"Reinebringen"
+],
+"ll": [
+67.927,
+13.075
+]
+}
+],
+"days": 1,
+"km": 4.0,
+"e": 448,
+"dif": 3,
+"m": "May–Oct",
+"shape": "o",
+"c": "Norway",
+"r": "Lofoten & Northern Norway",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Reinebringen",
+"d": "Nearly two thousand Sherpa-laid steps to the postcard view of Lofoten.",
+"st": "Norway",
+"near": 1.5
+},
+{
+"grp": "nordic",
+"n": "Ryten and Kvalvika Beach",
+"start": {
+"names": [
+"Innersand",
+"Fredvang"
+]
+},
+"stops": [
+{
+"names": [
+"Ryten"
+],
+"ll": [
+68.087,
+13.1
+]
+},
+{
+"names": [
+"Kvalvika"
+],
+"ll": [
+68.075,
+13.085
+]
+}
+],
+"days": 1,
+"km": 10.0,
+"e": 543,
+"dif": 3,
+"m": "May–Oct",
+"shape": "o",
+"c": "Norway",
+"r": "Lofoten & Northern Norway",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Kvalvika",
+"d": "A cliff-edge photograph above a golden Arctic beach that no road reaches.",
+"st": "Norway",
+"near": 1.5
+},
+{
+"grp": "nordic",
+"n": "Haukland to Uttakleiv",
+"start": {
+"names": [
+"Haukland",
+"Hauklandstranda"
+]
+},
+"stops": [
+{
+"names": [
+"Uttakleiv"
+],
+"ll": [
+68.21,
+13.505
+]
+}
+],
+"days": 1,
+"km": 10.0,
+"e": 100,
+"dif": 1,
+"m": "Apr–Oct",
+"shape": "o",
+"c": "Norway",
+"r": "Lofoten & Northern Norway",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Uttakleiv",
+"d": "An old coastal road round a headland between two of Lofoten's white beaches.",
+"st": "Norway",
+"near": 1.5
+},
+{
+"grp": "nordic",
+"n": "Festvågtind",
+"start": {
+"names": [
+"Festvåg"
+]
+},
+"stops": [
+{
+"names": [
+"Heiavatnet"
+],
+"ll": [
+68.17,
+14.225
+]
+},
+{
+"names": [
+"Festvågtinden",
+"Festvågtind"
+],
+"ll": [
+68.175,
+14.235
+]
+}
+],
+"days": 1,
+"km": 4.0,
+"e": 541,
+"dif": 4,
+"m": "Jun–Sep",
+"shape": "o",
+"c": "Norway",
+"r": "Lofoten & Northern Norway",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Henningsvær",
+"d": "A short, very steep climb to a bird's-eye view of the football pitch at Henningsvær.",
+"st": "Norway",
+"near": 1.5
+},
+{
+"grp": "nordic",
+"n": "Munkebu Hut",
+"start": {
+"names": [
+"Sørvågen"
+]
+},
+"stops": [
+{
+"names": [
+"Munkebu",
+"Munkebu hytte",
+"Munkebuhytta"
+],
+"ll": [
+67.905,
+12.98
+]
+}
+],
+"days": 1,
+"km": 10.0,
+"e": 460,
+"dif": 2,
+"m": "Jun–Sep",
+"shape": "o",
+"c": "Norway",
+"r": "Lofoten & Northern Norway",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Moskenesøya",
+"d": "Past waterfalls and deep lakes to a red cabin under Hermannsdalstinden.",
+"st": "Norway",
+"near": 1.5
+},
+{
+"grp": "nordic",
+"n": "Bunes Beach",
+"start": {
+"names": [
+"Vindstad"
+]
+},
+"stops": [
+{
+"names": [
+"Bunessanden",
+"Bunesstranda",
+"Bunes"
+],
+"ll": [
+67.97,
+12.96
+]
+}
+],
+"days": 1,
+"km": 6.0,
+"e": 80,
+"dif": 1,
+"m": "May–Sep",
+"shape": "o",
+"c": "Norway",
+"r": "Lofoten & Northern Norway",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Moskenesøya",
+"d": "A ferry ride, a small pass and a huge, empty beach under a wall of rock.",
+"st": "Norway",
+"near": 1.5
+},
+{
+"grp": "nordic",
+"n": "Offersøykammen",
+"start": {
+"names": [
+"Offersøy",
+"Skreda"
+]
+},
+"stops": [
+{
+"names": [
+"Offersøykammen"
+],
+"ll": [
+68.165,
+13.57
+]
+}
+],
+"days": 1,
+"km": 4.0,
+"e": 436,
+"dif": 2,
+"m": "May–Oct",
+"shape": "o",
+"c": "Norway",
+"r": "Lofoten & Northern Norway",
+"g": "Rest of Europe",
+"t": 2,
+"w": "Vestvågøy",
+"d": "Twenty minutes of zigzags, then half of Lofoten.",
+"st": "Norway",
+"near": 1.5
+},
+{
+"grp": "nordic",
+"n": "Segla",
+"start": {
+"names": [
+"Fjordgård"
+]
+},
+"stops": [
+{
+"names": [
+"Segla"
+],
+"ll": [
+69.52,
+17.61
+]
+}
+],
+"days": 1,
+"km": 5.0,
+"e": 639,
+"dif": 4,
+"m": "Jun–Sep",
+"shape": "o",
+"c": "Norway",
+"r": "Lofoten & Northern Norway",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Segla (Senja)",
+"d": "The sail of Senja: grass on one side, a 600 m drop on the other.",
+"st": "Norway",
+"near": 1.5
+},
+{
+"grp": "nordic",
+"n": "Husfjellet",
+"start": {
+"names": [
+"Skaland",
+"Bergsbotn"
+]
+},
+"stops": [
+{
+"names": [
+"Husfjellet"
+],
+"ll": [
+69.455,
+17.33
+]
+}
+],
+"days": 1,
+"km": 8.0,
+"e": 632,
+"dif": 2,
+"m": "May–Oct",
+"shape": "o",
+"c": "Norway",
+"r": "Lofoten & Northern Norway",
+"g": "Rest of Europe",
+"t": 2,
+"w": "Senja",
+"d": "A gentle way up for the full row of Senja's fangs.",
+"st": "Norway",
+"near": 1.5
+},
+{
+"grp": "nordic",
+"n": "Queen's Route, Vesterålen",
+"start": {
+"names": [
+"Stø"
+]
+},
+"stops": [
+{
+"names": [
+"Finngamheia"
+],
+"ll": [
+69.01,
+15.06
+]
+},
+{
+"names": [
+"Nyksund"
+],
+"ll": [
+68.995,
+15.03
+]
+}
+],
+"days": 1,
+"km": 15.0,
+"e": 517,
+"dif": 3,
+"m": "Jun–Sep",
+"shape": "l",
+"c": "Norway",
+"r": "Lofoten & Northern Norway",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Nyksund",
+"d": "Between two fishing villages, out over the ridge and home by the sea.",
+"st": "Norway",
+"near": 1.5,
+"rel": [
+"Dronningruta"
+]
+},
+{
+"grp": "nordic",
+"n": "Tromsdalstinden",
+"start": {
+"names": [
+"Tromsdalen"
+]
+},
+"stops": [
+{
+"names": [
+"Tromsdalstinden"
+],
+"ll": [
+69.61,
+19.14
+]
+}
+],
+"days": 1,
+"km": 15.0,
+"e": 1238,
+"dif": 3,
+"m": "Jun–Sep",
+"shape": "o",
+"c": "Norway",
+"r": "Lofoten & Northern Norway",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Tromsdalstinden",
+"d": "Sálašoaivi in Sámi, the peak behind the Arctic Cathedral of Tromsø.",
+"st": "Norway",
+"near": 1.5
+},
+{
+"grp": "nordic",
+"n": "Keiservarden",
+"start": {
+"names": [
+"Turisthytta",
+"Bodø"
+]
+},
+"stops": [
+{
+"names": [
+"Keiservarden"
+],
+"ll": [
+67.31,
+14.49
+]
+}
+],
+"days": 1,
+"km": 6.0,
+"e": 366,
+"dif": 1,
+"m": "All year",
+"shape": "o",
+"c": "Norway",
+"r": "Lofoten & Northern Norway",
+"g": "Rest of Europe",
+"t": 2,
+"w": "Bodø",
+"d": "Bodø's hill for midnight sun, with Lofoten across the water.",
+"st": "Norway",
+"near": 1.5
+},
+{
+"grp": "nordic",
+"n": "Knivskjellodden",
+"start": {
+"names": [
+"Knivskjellodden",
+"Skarsvåg"
+]
+},
+"stops": [
+{
+"names": [
+"Knivskjellodden"
+],
+"ll": [
+71.185,
+25.675
+]
+}
+],
+"days": 1,
+"km": 18.0,
+"e": 250,
+"dif": 2,
+"m": "Jun–Sep",
+"shape": "o",
+"c": "Norway",
+"r": "Lofoten & Northern Norway",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Knivskjellodden",
+"d": "The true northern tip of Magerøya, further north than the famous North Cape cliff.",
+"st": "Norway",
+"near": 1.5
+},
+{
+"grp": "nordic",
+"n": "Kungsleden: Abisko to Nikkaluokta",
+"start": {
+"names": [
+"Abisko Turiststation",
+"Abisko turiststation",
+"Abisko"
+]
+},
+"stops": [
+{
+"names": [
+"Abiskojaure",
+"Abiskojaurestugorna"
+],
+"ll": [
+68.305,
+18.6
+]
+},
+{
+"names": [
+"Alesjaure",
+"Alesjaurestugorna"
+],
+"ll": [
+68.135,
+18.415
+]
+},
+{
+"names": [
+"Tjäktja",
+"Tjäktjastugan"
+],
+"ll": [
+68.055,
+18.24
+]
+},
+{
+"names": [
+"Sälka",
+"Sälkastugorna"
+],
+"ll": [
+67.955,
+18.275
+]
+},
+{
+"names": [
+"Singi",
+"Singistugorna"
+],
+"ll": [
+67.855,
+18.335
+]
+},
+{
+"names": [
+"Kebnekaise Fjällstation",
+"Kebnekaise fjällstation"
+],
+"ll": [
+67.868,
+18.615
+]
+},
+{
+"names": [
+"Nikkaluokta"
+],
+"ll": [
+67.85,
+19.01
+]
+}
+],
+"days": 7,
+"km": 105.0,
+"e": 1140,
+"dif": 3,
+"m": "Jun–Sep",
+"shape": "t",
+"c": "Sweden",
+"r": "Swedish Lapland",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Kungsleden",
+"d": "The King's Trail through Arctic valleys, with a warden's hut and often a sauna each night.",
+"st": "Sweden",
+"near": 0.9
+},
+{
+"grp": "nordic",
+"n": "Kebnekaise",
+"start": {
+"names": [
+"Kebnekaise Fjällstation",
+"Kebnekaise fjällstation"
+]
+},
+"stops": [
+{
+"names": [
+"Kebnekaise",
+"Sydtoppen",
+"Kebnekaise sydtopp"
+],
+"ll": [
+67.901,
+18.517
+]
+}
+],
+"days": 1,
+"km": 18.0,
+"e": 2096,
+"dif": 4,
+"m": "Jul–Sep",
+"shape": "o",
+"c": "Sweden",
+"r": "Swedish Lapland",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Kebnekaise",
+"d": "Sweden's highest mountain by the western route; its ice summit is melting lower each year.",
+"st": "Sweden",
+"near": 1.5
+},
+{
+"grp": "nordic",
+"n": "Kungsleden: Saltoluokta to Kvikkjokk",
+"start": {
+"names": [
+"Saltoluokta",
+"Saltoluokta Fjällstation"
+]
+},
+"stops": [
+{
+"names": [
+"Sitojaure",
+"Sitojaurestugorna"
+],
+"ll": [
+67.27,
+18.4
+]
+},
+{
+"names": [
+"Aktse",
+"Aktsestugorna"
+],
+"ll": [
+67.15,
+18.3
+]
+},
+{
+"names": [
+"Pårte",
+"Pårtestugorna"
+],
+"ll": [
+67.03,
+17.83
+]
+},
+{
+"names": [
+"Kvikkjokk"
+],
+"ll": [
+66.955,
+17.72
+]
+}
+],
+"days": 5,
+"km": 73.0,
+"e": 940,
+"dif": 3,
+"m": "Jun–Sep",
+"shape": "t",
+"c": "Sweden",
+"r": "Swedish Lapland",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Kungsleden",
+"d": "The quieter southern half, rowing yourself across lakes on the edge of Sarek.",
+"st": "Sweden",
+"near": 0.9
+},
+{
+"grp": "nordic",
+"n": "Skierfe",
+"start": {
+"names": [
+"Aktse",
+"Aktsestugorna"
+]
+},
+"stops": [
+{
+"names": [
+"Skierfe",
+"Skierffe"
+],
+"ll": [
+67.175,
+18.23
+]
+}
+],
+"days": 1,
+"km": 15.0,
+"e": 1179,
+"dif": 3,
+"m": "Jul–Sep",
+"shape": "o",
+"c": "Sweden",
+"r": "Swedish Lapland",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Skierfe",
+"d": "A cliff over the coiling river delta of Rapadalen, the picture that sells Sarek.",
+"st": "Sweden",
+"near": 1.5
+},
+{
+"grp": "nordic",
+"n": "Padjelanta Trail",
+"start": {
+"names": [
+"Kvikkjokk"
+]
+},
+"stops": [
+{
+"names": [
+"Njunjes",
+"Njunjesstugan"
+],
+"ll": [
+66.95,
+17.33
+]
+},
+{
+"names": [
+"Tarraluoppal"
+],
+"ll": [
+67.03,
+16.75
+]
+},
+{
+"names": [
+"Staloluokta"
+],
+"ll": [
+67.318,
+16.7
+]
+},
+{
+"names": [
+"Låddejåkk",
+"Låddejåkkstugan"
+],
+"ll": [
+67.42,
+16.95
+]
+},
+{
+"names": [
+"Kisuris",
+"Kisurisstugan"
+],
+"ll": [
+67.6,
+17.35
+]
+},
+{
+"names": [
+"Änonjálmme"
+],
+"ll": [
+67.665,
+17.52
+]
+}
+],
+"days": 9,
+"km": 140.0,
+"e": 900,
+"dif": 3,
+"m": "Jul–Sep",
+"shape": "t",
+"c": "Sweden",
+"r": "Swedish Lapland",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Padjelanta National Park",
+"d": "Through Sweden's largest national park and the summer lands of Sámi reindeer herders.",
+"st": "Sweden",
+"near": 0.9,
+"rel": [
+"Padjelantaleden"
+]
+},
+{
+"grp": "nordic",
+"n": "Nuolja",
+"start": {
+"names": [
+"Abisko Turiststation",
+"Abisko"
+]
+},
+"stops": [
+{
+"names": [
+"Nuolja",
+"Njulla"
+],
+"ll": [
+68.365,
+18.71
+]
+}
+],
+"days": 1,
+"km": 10.0,
+"e": 1164,
+"dif": 2,
+"m": "Jun–Sep",
+"shape": "o",
+"c": "Sweden",
+"r": "Swedish Lapland",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Abisko National Park",
+"d": "A flower-rich slope above Abisko with the U-shaped Lapporten gate across the valley.",
+"st": "Sweden",
+"near": 1.5
+},
+{
+"grp": "nordic",
+"n": "Jämtland Triangle",
+"start": {
+"names": [
+"Storulvåns Fjällstation",
+"Storulvån"
+]
+},
+"stops": [
+{
+"names": [
+"Sylarnas Fjällstation",
+"Sylarnas fjällstation",
+"Sylarna"
+],
+"ll": [
+63.04,
+12.245
+]
+},
+{
+"names": [
+"Blåhammarens Fjällstation",
+"Blåhammaren"
+],
+"ll": [
+63.178,
+12.17
+]
+}
+],
+"days": 3,
+"km": 47.0,
+"e": 1086,
+"dif": 2,
+"m": "Jun–Sep",
+"shape": "l",
+"c": "Sweden",
+"r": "Central & Southern Sweden",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Jämtland Triangle",
+"d": "Three mountain stations, easy going and good food: Sweden's classic first hut trek.",
+"st": "Sweden",
+"near": 0.9
+},
+{
+"grp": "nordic",
+"n": "Helags Glacier",
+"start": {
+"names": [
+"Kläppen"
+]
+},
+"stops": [
+{
+"names": [
+"Helags Fjällstation",
+"Helags fjällstation",
+"Helags"
+],
+"ll": [
+62.92,
+12.51
+]
+},
+{
+"names": [
+"Helagsfjället"
+],
+"ll": [
+62.91,
+12.457
+]
+}
+],
+"days": 2,
+"km": 32.0,
+"e": 1797,
+"dif": 3,
+"m": "Jun–Sep",
+"shape": "o",
+"c": "Sweden",
+"r": "Central & Southern Sweden",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Helagsfjället",
+"d": "The highest mountain south of the Arctic Circle in Sweden, with its southernmost glacier.",
+"st": "Sweden",
+"near": 1.5
+},
+{
+"grp": "nordic",
+"n": "High Coast Trail",
+"start": {
+"names": [
+"Hornöberget",
+"Hornöberg"
+]
+},
+"stops": [
+{
+"names": [
+"Lappuddens",
+"Lappudden"
+],
+"ll": [
+62.87,
+18.07
+]
+},
+{
+"names": [
+"Ullånger"
+],
+"ll": [
+63.02,
+18.18
+]
+},
+{
+"names": [
+"Skuleberget"
+],
+"ll": [
+63.08,
+18.35
+]
+},
+{
+"names": [
+"Köpmanholmen"
+],
+"ll": [
+63.17,
+18.58
+]
+},
+{
+"names": [
+"Örnsköldsvik"
+],
+"ll": [
+63.29,
+18.716
+]
+}
+],
+"days": 7,
+"km": 130.0,
+"e": 286,
+"dif": 2,
+"m": "May–Oct",
+"shape": "t",
+"c": "Sweden",
+"r": "Central & Southern Sweden",
+"g": "Rest of Europe",
+"t": 1,
+"w": "High Coast",
+"d": "Along a coast still rising out of the sea after the last Ice Age.",
+"st": "Sweden",
+"near": 0.9,
+"rel": [
+"Höga Kustenleden",
+"Höga Kusten-leden"
+]
+},
+{
+"grp": "nordic",
+"n": "Slåttdalsskrevan",
+"start": {
+"names": [
+"Entré Syd",
+"Skuleskogens entré syd",
+"Näs"
+]
+},
+"stops": [
+{
+"names": [
+"Slåttdalsskrevan"
+],
+"ll": [
+63.115,
+18.53
+]
+}
+],
+"days": 1,
+"km": 9.0,
+"e": 280,
+"dif": 2,
+"m": "May–Oct",
+"shape": "o",
+"c": "Sweden",
+"r": "Central & Southern Sweden",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Skuleskogen National Park",
+"d": "A 200 m long crack through pink granite, just wide enough to walk in.",
+"st": "Sweden",
+"near": 1.5
+},
+{
+"grp": "nordic",
+"n": "Njupeskär",
+"start": {
+"names": [
+"Naturum Fulufjället",
+"Fulufjällets nationalpark"
+]
+},
+"stops": [
+{
+"names": [
+"Njupeskär",
+"Njupeskärs vattenfall"
+],
+"ll": [
+61.635,
+12.69
+]
+}
+],
+"days": 1,
+"km": 5.0,
+"e": 800,
+"dif": 1,
+"m": "May–Oct",
+"shape": "o",
+"c": "Sweden",
+"r": "Central & Southern Sweden",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Njupeskär",
+"d": "Sweden's tallest waterfall, not far from Old Tjikko, a spruce with roots over nine thousand years old.",
+"st": "Sweden",
+"near": 1.5
+},
+{
+"grp": "nordic",
+"n": "Kullaberg",
+"start": {
+"names": [
+"Mölle"
+]
+},
+"stops": [
+{
+"names": [
+"Kullens fyr",
+"Kullen Lighthouse"
+],
+"ll": [
+56.301,
+12.452
+]
+}
+],
+"days": 1,
+"km": 7.0,
+"e": 180,
+"dif": 1,
+"m": "All year",
+"shape": "o",
+"c": "Sweden",
+"r": "Central & Southern Sweden",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Kullaberg",
+"d": "Sea cliffs, caves and a lighthouse at the mouth of the Øresund.",
+"st": "Sweden",
+"near": 1.5
+},
+{
+"grp": "nordic",
+"n": "Karhunkierros",
+"start": {
+"names": [
+"Hautajärvi"
+]
+},
+"stops": [
+{
+"names": [
+"Savinajoki",
+"Savilampi"
+],
+"ll": [
+66.43,
+29.15
+]
+},
+{
+"names": [
+"Oulanka",
+"Oulangan luontokeskus",
+"Oulanka Visitor Centre"
+],
+"ll": [
+66.37,
+29.32
+]
+},
+{
+"names": [
+"Jussinkämppä"
+],
+"ll": [
+66.31,
+29.42
+]
+},
+{
+"names": [
+"Juuma"
+],
+"ll": [
+66.255,
+29.4
+]
+},
+{
+"names": [
+"Rukatunturi",
+"Ruka"
+],
+"ll": [
+66.17,
+29.15
+]
+}
+],
+"days": 5,
+"km": 82.0,
+"e": 490,
+"dif": 3,
+"m": "Jun–Sep",
+"shape": "t",
+"c": "Finland",
+"r": "Finland",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Karhunkierros",
+"d": "The Bear's Trail: rapids, hanging bridges and free wilderness huts near the Arctic Circle.",
+"st": "Finland",
+"near": 0.9,
+"rel": [
+"Karhunkierros"
+]
+},
+{
+"grp": "nordic",
+"n": "Little Bear's Ring",
+"start": {
+"names": [
+"Juuma",
+"Retki-Etappi"
+]
+},
+"stops": [
+{
+"names": [
+"Myllykoski"
+],
+"ll": [
+66.265,
+29.42
+]
+},
+{
+"names": [
+"Jyrävä"
+],
+"ll": [
+66.27,
+29.45
+]
+}
+],
+"days": 1,
+"km": 12.0,
+"e": 300,
+"dif": 1,
+"m": "May–Oct",
+"shape": "l",
+"c": "Finland",
+"r": "Finland",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Oulanka National Park",
+"d": "Finland's best-loved day hike, over four suspension bridges and past the Jyrävä falls.",
+"st": "Finland",
+"near": 1.5,
+"rel": [
+"Pieni Karhunkierros"
+]
+},
+{
+"grp": "nordic",
+"n": "Koli: Ukko-Koli Ridge",
+"start": {
+"names": [
+"Koli",
+"Luontokeskus Ukko"
+]
+},
+"stops": [
+{
+"names": [
+"Ukko-Koli"
+],
+"ll": [
+63.097,
+29.806
+]
+},
+{
+"names": [
+"Mäkrä"
+],
+"ll": [
+63.075,
+29.825
+]
+}
+],
+"days": 1,
+"km": 8.0,
+"e": 347,
+"dif": 1,
+"m": "May–Oct",
+"shape": "o",
+"c": "Finland",
+"r": "Finland",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Koli National Park",
+"d": "White quartzite over Lake Pielinen, the view that shaped Finland's idea of itself.",
+"st": "Finland",
+"near": 1.5
+},
+{
+"grp": "nordic",
+"n": "Hetta to Pallas",
+"start": {
+"names": [
+"Hetta",
+"Enontekiö"
+]
+},
+"stops": [
+{
+"names": [
+"Pyhäkero"
+],
+"ll": [
+68.33,
+23.75
+]
+},
+{
+"names": [
+"Hannukuru"
+],
+"ll": [
+68.2,
+23.85
+]
+},
+{
+"names": [
+"Montelli"
+],
+"ll": [
+68.09,
+24.02
+]
+},
+{
+"names": [
+"Pallas",
+"Pallastunturi"
+],
+"ll": [
+68.045,
+24.07
+]
+}
+],
+"days": 4,
+"km": 55.0,
+"e": 800,
+"dif": 2,
+"m": "Jun–Sep",
+"shape": "t",
+"c": "Finland",
+"r": "Finland",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Pallas-Yllästunturi National Park",
+"d": "Bare, rounded fells and the clean air of Finnish Lapland, on the country's oldest marked trail.",
+"st": "Finland",
+"near": 0.9,
+"rel": [
+"Hetta-Pallas",
+"Hetta-Pallas vaellusreitti"
+]
+},
+{
+"grp": "nordic",
+"n": "Saana",
+"start": {
+"names": [
+"Kilpisjärvi"
+]
+},
+"stops": [
+{
+"names": [
+"Saana"
+],
+"ll": [
+69.044,
+20.853
+]
+}
+],
+"days": 1,
+"km": 9.0,
+"e": 1029,
+"dif": 2,
+"m": "Jun–Sep",
+"shape": "o",
+"c": "Finland",
+"r": "Finland",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Saana",
+"d": "A holy Sámi fell above the lake where Finland, Sweden and Norway meet.",
+"st": "Finland",
+"near": 1.5
+},
+{
+"grp": "nordic",
+"n": "Nuuksio: Haukkalampi",
+"start": {
+"names": [
+"Haukkalampi"
+]
+},
+"stops": [
+{
+"names": [
+"Mustalampi"
+],
+"ll": [
+60.31,
+24.505
+]
+}
+],
+"days": 1,
+"km": 4.0,
+"e": 110,
+"dif": 1,
+"m": "All year",
+"shape": "o",
+"c": "Finland",
+"r": "Finland",
+"g": "Rest of Europe",
+"t": 2,
+"w": "Nuuksio National Park",
+"d": "Lakes, bare rock and flying squirrels half an hour from Helsinki.",
+"st": "Finland",
+"near": 1.5
+},
+{
+"grp": "nordic",
+"n": "Repovesi: Olhava Cliff",
+"start": {
+"names": [
+"Lapinsalmi"
+]
+},
+"stops": [
+{
+"names": [
+"Ketunlossi"
+],
+"ll": [
+61.19,
+26.88
+]
+},
+{
+"names": [
+"Olhavanvuori",
+"Olhava"
+],
+"ll": [
+61.2,
+26.92
+]
+}
+],
+"days": 1,
+"km": 10.0,
+"e": 130,
+"dif": 1,
+"m": "May–Oct",
+"shape": "o",
+"c": "Finland",
+"r": "Finland",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Repovesi National Park",
+"d": "A hanging bridge, a hand-pulled ferry and a rock wall straight out of a black lake.",
+"st": "Finland",
+"near": 1.5
+},
+{
+"grp": "nordic",
+"n": "Rautulampi, Urho Kekkonen Park",
+"start": {
+"names": [
+"Kiilopää",
+"Suomen Latu Kiilopää"
+]
+},
+"stops": [
+{
+"names": [
+"Rautulampi"
+],
+"ll": [
+68.3,
+27.57
+]
+}
+],
+"days": 1,
+"km": 20.0,
+"e": 540,
+"dif": 2,
+"m": "Jun–Oct",
+"shape": "o",
+"c": "Finland",
+"r": "Finland",
+"g": "Rest of Europe",
+"t": 2,
+"w": "Urho Kekkonen National Park",
+"d": "Over open fells to a bare lake at the edge of a huge roadless wilderness.",
+"st": "Finland",
+"near": 1.5
+},
+{
+"grp": "nordic",
+"n": "Laugavegur",
+"start": {
+"names": [
+"Landmannalaugar"
+]
+},
+"stops": [
+{
+"names": [
+"Hrafntinnusker",
+"Höskuldsskáli"
+],
+"ll": [
+63.933,
+-19.168
+]
+},
+{
+"names": [
+"Álftavatn"
+],
+"ll": [
+63.858,
+-19.227
+]
+},
+{
+"names": [
+"Emstrur",
+"Botnar"
+],
+"ll": [
+63.766,
+-19.374
+]
+},
+{
+"names": [
+"Langidalur",
+"Húsadalur",
+"Þórsmörk"
+],
+"ll": [
+63.684,
+-19.51
+]
+}
+],
+"days": 4,
+"km": 54.0,
+"e": 1050,
+"dif": 3,
+"m": "Jul–Sep",
+"shape": "t",
+"c": "Iceland",
+"r": "Iceland",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Laugavegur (hiking trail)",
+"d": "Rainbow mountains, steam, black desert and birch wood: Iceland in four days.",
+"st": "Iceland",
+"near": 0.9,
+"rel": [
+"Laugavegur",
+"Laugavegurinn"
+]
+},
+{
+"grp": "nordic",
+"n": "Fimmvörðuháls",
+"start": {
+"names": [
+"Skógar",
+"Skógafoss"
+]
+},
+"stops": [
+{
+"names": [
+"Fimmvörðuskáli",
+"Fimmvörðuháls",
+"Baldvinsskáli"
+],
+"ll": [
+63.622,
+-19.45
+]
+},
+{
+"names": [
+"Básar"
+],
+"ll": [
+63.677,
+-19.483
+]
+}
+],
+"days": 2,
+"km": 25.0,
+"e": 1070,
+"dif": 4,
+"m": "Jul–Sep",
+"shape": "t",
+"c": "Iceland",
+"r": "Iceland",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Fimmvörðuháls",
+"d": "Past some twenty-five waterfalls and between two glaciers, over lava from the 2010 eruption.",
+"st": "Iceland",
+"near": 1.5
+},
+{
+"grp": "nordic",
+"n": "Bláhnúkur and Brennisteinsalda",
+"start": {
+"names": [
+"Landmannalaugar"
+]
+},
+"stops": [
+{
+"names": [
+"Bláhnúkur",
+"Bláhnjúkur"
+],
+"ll": [
+63.977,
+-19.065
+]
+},
+{
+"names": [
+"Brennisteinsalda"
+],
+"ll": [
+63.982,
+-19.1
+]
+}
+],
+"days": 1,
+"km": 9.0,
+"e": 940,
+"dif": 2,
+"m": "Jul–Sep",
+"shape": "l",
+"c": "Iceland",
+"r": "Iceland",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Landmannalaugar",
+"d": "One blue-green peak and one of almost every other colour, then a hot spring to finish.",
+"st": "Iceland",
+"near": 1.5
+},
+{
+"grp": "nordic",
+"n": "Reykjadalur Hot River",
+"start": {
+"names": [
+"Hveragerði"
+]
+},
+"stops": [
+{
+"names": [
+"Reykjadalur"
+],
+"ll": [
+64.045,
+-21.215
+]
+}
+],
+"days": 1,
+"km": 7.0,
+"e": 350,
+"dif": 1,
+"m": "Apr–Oct",
+"shape": "o",
+"c": "Iceland",
+"r": "Iceland",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Reykjadalur",
+"d": "A steaming valley where the river itself is the bath.",
+"st": "Iceland",
+"near": 1.5
+},
+{
+"grp": "nordic",
+"n": "Glymur",
+"start": {
+"names": [
+"Botnsdalur",
+"Stóri Botn",
+"Stóribotn"
+]
+},
+"stops": [
+{
+"names": [
+"Glymur"
+],
+"ll": [
+64.391,
+-21.252
+]
+}
+],
+"days": 1,
+"km": 7.0,
+"e": 350,
+"dif": 3,
+"m": "Jun–Oct",
+"shape": "o",
+"c": "Iceland",
+"r": "Iceland",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Glymur",
+"d": "Through a cave, across a log and along a gorge to a 198 m fall.",
+"st": "Iceland",
+"near": 1.5
+},
+{
+"grp": "nordic",
+"n": "Mount Esja",
+"start": {
+"names": [
+"Mógilsá",
+"Esjustofa"
+]
+},
+"stops": [
+{
+"names": [
+"Steinn"
+],
+"ll": [
+64.225,
+-21.72
+]
+},
+{
+"names": [
+"Þverfellshorn"
+],
+"ll": [
+64.232,
+-21.718
+]
+}
+],
+"days": 1,
+"km": 7.0,
+"e": 780,
+"dif": 3,
+"m": "May–Oct",
+"shape": "o",
+"c": "Iceland",
+"r": "Iceland",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Esja",
+"d": "Reykjavík's mountain, whose rock Steinn is where most people sign the book and turn back.",
+"st": "Iceland",
+"near": 1.5
+},
+{
+"grp": "nordic",
+"n": "Svartifoss and Sjónarsker",
+"start": {
+"names": [
+"Skaftafell"
+]
+},
+"stops": [
+{
+"names": [
+"Svartifoss"
+],
+"ll": [
+64.028,
+-16.975
+]
+},
+{
+"names": [
+"Sjónarsker"
+],
+"ll": [
+64.03,
+-16.985
+]
+}
+],
+"days": 1,
+"km": 6.0,
+"e": 310,
+"dif": 1,
+"m": "Apr–Oct",
+"shape": "l",
+"c": "Iceland",
+"r": "Iceland",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Svartifoss",
+"d": "The black organ-pipe waterfall that inspired Reykjavík's great church.",
+"st": "Iceland",
+"near": 1.5
+},
+{
+"grp": "nordic",
+"n": "Kristínartindar",
+"start": {
+"names": [
+"Skaftafell"
+]
+},
+"stops": [
+{
+"names": [
+"Sjónarnípa"
+],
+"ll": [
+64.045,
+-16.945
+]
+},
+{
+"names": [
+"Kristínartindar"
+],
+"ll": [
+64.055,
+-16.96
+]
+}
+],
+"days": 1,
+"km": 17.0,
+"e": 1126,
+"dif": 4,
+"m": "Jun–Sep",
+"shape": "o",
+"c": "Iceland",
+"r": "Iceland",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Skaftafell",
+"d": "A sharp peak between two glacier tongues, with Iceland's highest summit opposite.",
+"st": "Iceland",
+"near": 1.5
+},
+{
+"grp": "nordic",
+"n": "Dettifoss to Ásbyrgi",
+"start": {
+"names": [
+"Dettifoss"
+]
+},
+"stops": [
+{
+"names": [
+"Hólmatungur"
+],
+"ll": [
+65.87,
+-16.4
+]
+},
+{
+"names": [
+"Vesturdalur",
+"Hljóðaklettar"
+],
+"ll": [
+65.935,
+-16.4
+]
+},
+{
+"names": [
+"Ásbyrgi"
+],
+"ll": [
+66.01,
+-16.51
+]
+}
+],
+"days": 2,
+"km": 34.0,
+"e": 350,
+"dif": 3,
+"m": "Jun–Sep",
+"shape": "t",
+"c": "Iceland",
+"r": "Iceland",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Jökulsárgljúfur",
+"d": "Down the canyon of Europe's most powerful waterfall to a horseshoe cliff made by Odin's horse.",
+"st": "Iceland",
+"near": 0.9
+},
+{
+"grp": "nordic",
+"n": "Hornbjarg, Hornstrandir",
+"start": {
+"names": [
+"Höfn",
+"Hornvík",
+"Horn"
+]
+},
+"stops": [
+{
+"names": [
+"Hornbjarg",
+"Kálfatindar"
+],
+"ll": [
+66.458,
+-22.4
+]
+}
+],
+"days": 1,
+"km": 16.0,
+"e": 534,
+"dif": 3,
+"m": "Jun–Aug",
+"shape": "o",
+"c": "Iceland",
+"r": "Iceland",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Hornstrandir",
+"d": "Arctic foxes, millions of seabirds and total solitude; you arrive by boat.",
+"st": "Iceland",
+"near": 1.5
+},
+{
+"grp": "nordic",
+"n": "Stórurð",
+"start": {
+"names": [
+"Vatnsskarð"
+]
+},
+"stops": [
+{
+"names": [
+"Stórurð"
+],
+"ll": [
+65.51,
+-13.99
+]
+}
+],
+"days": 1,
+"km": 16.0,
+"e": 450,
+"dif": 3,
+"m": "Jul–Sep",
+"shape": "o",
+"c": "Iceland",
+"r": "Iceland",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Dyrfjöll",
+"d": "House-sized boulders in a turquoise pond, below the Door Mountains of the east.",
+"st": "Iceland",
+"near": 1.5
+},
+{
+"grp": "nordic",
+"n": "Hengifoss",
+"start": {
+"names": [
+"Hengifossá",
+"Hengifoss"
+]
+},
+"stops": [
+{
+"names": [
+"Litlanesfoss"
+],
+"ll": [
+65.09,
+-14.887
+]
+},
+{
+"names": [
+"Hengifoss"
+],
+"ll": [
+65.096,
+-14.89
+]
+}
+],
+"days": 1,
+"km": 5.0,
+"e": 500,
+"dif": 1,
+"m": "May–Oct",
+"shape": "o",
+"c": "Iceland",
+"r": "Iceland",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Hengifoss",
+"d": "Bands of red clay behind a 128 m drop, and a second fall set in basalt columns.",
+"st": "Iceland",
+"near": 1.5
+},
+{
+"grp": "nordic",
+"n": "Arnarstapi to Hellnar",
+"start": {
+"names": [
+"Arnarstapi"
+]
+},
+"stops": [
+{
+"names": [
+"Hellnar"
+],
+"ll": [
+64.75,
+-23.645
+]
+}
+],
+"days": 1,
+"km": 5.0,
+"e": 30,
+"dif": 1,
+"m": "All year",
+"shape": "o",
+"c": "Iceland",
+"r": "Iceland",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Arnarstapi",
+"d": "Arches, lava and nesting kittiwakes under the glacier volcano Snæfellsjökull.",
+"st": "Iceland",
+"near": 1.5
+},
+{
+"grp": "nordic",
+"n": "Valahnúkur, Þórsmörk",
+"start": {
+"names": [
+"Langidalur",
+"Húsadalur"
+]
+},
+"stops": [
+{
+"names": [
+"Valahnúkur",
+"Valahnjúkur"
+],
+"ll": [
+63.685,
+-19.53
+]
+}
+],
+"days": 1,
+"km": 4.0,
+"e": 458,
+"dif": 2,
+"m": "Jun–Sep",
+"shape": "o",
+"c": "Iceland",
+"r": "Iceland",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Þórsmörk",
+"d": "A quick climb for Iceland's best view per metre: three glaciers and braided rivers.",
+"st": "Iceland",
+"near": 1.5
+},
+{
+"grp": "nordic",
+"n": "Slættaratindur",
+"start": {
+"names": [
+"Eiðisskarð"
+]
+},
+"stops": [
+{
+"names": [
+"Slættaratindur"
+],
+"ll": [
+62.29,
+-7.014
+]
+}
+],
+"days": 1,
+"km": 4.0,
+"e": 880,
+"dif": 3,
+"m": "May–Sep",
+"shape": "o",
+"c": "Faroe Islands",
+"r": "Faroe Islands",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Slættaratindur",
+"d": "The highest point of the Faroes; on a rare clear day you can see every island.",
+"st": "Faroe Islands",
+"near": 1.5
+},
+{
+"grp": "nordic",
+"n": "Kallur Lighthouse",
+"start": {
+"names": [
+"Trøllanes"
+]
+},
+"stops": [
+{
+"names": [
+"Kallur"
+],
+"ll": [
+62.383,
+-6.8
+]
+}
+],
+"days": 1,
+"km": 5.0,
+"e": 200,
+"dif": 2,
+"m": "May–Sep",
+"shape": "o",
+"c": "Faroe Islands",
+"r": "Faroe Islands",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Kalsoy",
+"d": "A tiny red-and-white lighthouse on a green blade of land at the end of Kalsoy.",
+"st": "Faroe Islands",
+"near": 1.5
+},
+{
+"grp": "nordic",
+"n": "Trælanípa and Bøsdalafossur",
+"start": {
+"names": [
+"Miðvágur"
+]
+},
+"stops": [
+{
+"names": [
+"Trælanípa"
+],
+"ll": [
+62.04,
+-7.23
+]
+},
+{
+"names": [
+"Bøsdalafossur"
+],
+"ll": [
+62.037,
+-7.245
+]
+}
+],
+"days": 1,
+"km": 7.0,
+"e": 142,
+"dif": 1,
+"m": "Apr–Oct",
+"shape": "o",
+"c": "Faroe Islands",
+"r": "Faroe Islands",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Sørvágsvatn",
+"d": "The lake that seems to hang above the ocean. A guide and fee are now part of the visit.",
+"st": "Faroe Islands",
+"near": 1.5
+},
+{
+"grp": "nordic",
+"n": "Old Postman's Path to Gásadalur",
+"start": {
+"names": [
+"Bøur"
+]
+},
+"stops": [
+{
+"names": [
+"Gásadalur"
+],
+"ll": [
+62.112,
+-7.435
+]
+}
+],
+"days": 1,
+"km": 6.0,
+"e": 430,
+"dif": 3,
+"m": "May–Sep",
+"shape": "t",
+"c": "Faroe Islands",
+"r": "Faroe Islands",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Gásadalur",
+"d": "The only way to this village and its sea waterfall until a tunnel opened in 2004.",
+"st": "Faroe Islands",
+"near": 1.5
+},
+{
+"grp": "nordic",
+"n": "Villingadalsfjall",
+"start": {
+"names": [
+"Viðareiði"
+]
+},
+"stops": [
+{
+"names": [
+"Villingadalsfjall"
+],
+"ll": [
+62.385,
+-6.55
+]
+}
+],
+"days": 1,
+"km": 6.0,
+"e": 841,
+"dif": 4,
+"m": "Jun–Sep",
+"shape": "o",
+"c": "Faroe Islands",
+"r": "Faroe Islands",
+"g": "Rest of Europe",
+"t": 2,
+"w": "Villingadalsfjall",
+"d": "Up from the northernmost village to look over at the huge cliff of Cape Enniberg.",
+"st": "Faroe Islands",
+"near": 1.5
+},
+{
+"grp": "nordic",
+"n": "Saksun to Tjørnuvík",
+"start": {
+"names": [
+"Saksun"
+]
+},
+"stops": [
+{
+"names": [
+"Tjørnuvík"
+],
+"ll": [
+62.288,
+-7.145
+]
+}
+],
+"days": 1,
+"km": 8.0,
+"e": 500,
+"dif": 3,
+"m": "May–Sep",
+"shape": "t",
+"c": "Faroe Islands",
+"r": "Faroe Islands",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Saksun",
+"d": "From a church beside a tidal lagoon over the pass to a beach facing the Giant and the Witch.",
+"st": "Faroe Islands",
+"near": 1.5
 }
 ]
