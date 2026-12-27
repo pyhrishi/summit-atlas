@@ -2026,43 +2026,6 @@
 {
 "n": "Grebaje Ridge: Volušnica",
 "slug": "grebaje-ridge-volusnica",
-"fail": [
-"no match: Talijanka"
-],
-"near": [
-[
-[
-0.6,
-"Forca (Fortit)",
-"peak"
-],
-[
-0.6,
-"Južni Vrh",
-"peak"
-],
-[
-0.6,
-"Xhevahirit",
-"peak"
-],
-[
-0.7,
-"Ropojanska vrata",
-"saddle"
-],
-[
-1.0,
-"Veliki vrh",
-"peak"
-],
-[
-1.0,
-"Vojušit(Edhave)",
-"peak"
-]
-]
-],
 "start": null,
 "stops": [
 {
@@ -2088,9 +2051,44 @@
 "label": "Popadija/Maja e Popadijes",
 "off": 3.05,
 "ele": "2030"
-},
-null
+}
+],
+"fail": [],
+"roadhead": 1,
+"pts": [
+[
+42.5249,
+19.78811
+],
+[
+42.51743,
+19.7757
+],
+[
+42.52024,
+19.7598
 ]
+],
+"s0": "Trailhead near Škala",
+"routed": "2/2",
+"km": 5.4,
+"exp": 6.0,
+"ratio": 0.9,
+"hi": 2004,
+"e": 2057,
+"ele": 2030,
+"gain": 931,
+"loss": 94,
+"gaps": [
+0.0,
+0.0,
+0.0,
+0.0
+],
+"foot": 5.4,
+"road": 0,
+"gap": 0,
+"size": 110720
 },
 {
 "n": "Ladder of Kotor",
@@ -2688,7 +2686,7 @@ null
 "exp": 5.0,
 "ratio": 0.74,
 "hi": 371,
-"e": 450,
+"e": 380,
 "ele": null,
 "gain": 50,
 "loss": 37,
@@ -2704,47 +2702,73 @@ null
 {
 "n": "Seven Rila Lakes",
 "slug": "seven-rila-lakes",
-"fail": [
-"no match: Salzata"
+"fail": [],
+"start": {
+"sc": 0.911,
+"sim": 1,
+"k": "alpine_hut",
+"ll": [
+42.21984,
+23.32164
 ],
-"skipped": [
-"Babreka",
-"Okoto"
+"label": "Rilski Ezera",
+"off": 2.0,
+"ele": "2135"
+},
+"stops": [
+{
+"k": "wiki",
+"ll": [
+42.203,
+23.313
 ],
-"near": [
-[
-[
-0.2,
-"Views of the 7 lakes (all along the ridge)",
-"viewpoint"
+"label": "Babreka",
+"off": 0
+},
+{
+"k": "wiki",
+"ll": [
+42.1987,
+23.3058
 ],
-[
-0.4,
-"Ezeren Peak",
-"peak"
+"label": "Okoto",
+"off": 0
+}
 ],
+"pts": [
 [
-0.4,
-"Seven Rila Lakes View",
-"viewpoint"
-],
-[
-0.7,
-"Razdela",
-"saddle"
-],
-[
-1.0,
-"Seven Rila Lakes",
-"attraction"
+42.21984,
+23.32164
 ],
 [
-1.1,
-"Haramiyata",
-"peak"
+42.203,
+23.313
+],
+[
+42.1987,
+23.3058
 ]
-]
-]
+],
+"s0": "Rilski Ezera",
+"routed": "2/2",
+"km": 3.8,
+"exp": 5.0,
+"ratio": 0.76,
+"hi": 2441,
+"e": 2535,
+"ele": null,
+"gain": 342,
+"loss": 13,
+"gaps": [
+0.02,
+0.09,
+0.09,
+0.19
+],
+"foot": 3.5,
+"road": 0,
+"gap": 0,
+"size": 135041
 },
 {
 "n": "Fira to Oia",
@@ -2887,7 +2911,7 @@ null
 "exp": 4.5,
 "ratio": 0.62,
 "hi": 658,
-"e": 800,
+"e": 660,
 "ele": null,
 "gain": 152,
 "loss": 38,
@@ -3537,7 +3561,7 @@ null
 "n": "Mount Zas",
 "slug": "mount-zas",
 "fail": [
-"no match: Zas"
+"no match: Ζας (ή Ζεύς)"
 ],
 "near": [
 [
@@ -3577,6 +3601,7 @@ null
 {
 "n": "Gjipe Beach",
 "slug": "gjipe-beach",
+"fail": [],
 "start": {
 "sc": 0.994,
 "sim": 1,
@@ -3603,12 +3628,10 @@ null
 "ele": null
 }
 ],
-"fail": [],
-"roadhead": 1,
 "pts": [
 [
-40.13267,
-19.6723
+40.14029,
+19.67623
 ],
 [
 40.12661,
@@ -3617,21 +3640,21 @@ null
 ],
 "s0": "Trailhead near Ilias",
 "routed": "1/1",
-"km": 1.2,
+"km": 2.3,
 "exp": 2.5,
-"ratio": 0.48,
-"hi": 202,
-"e": 100,
+"ratio": 0.92,
+"hi": 242,
+"e": 205,
 "ele": null,
 "gain": 0,
-"loss": 187,
+"loss": 228,
 "gaps": [
 0.0,
 0.03
 ],
-"foot": 1.2,
+"foot": 2.3,
 "road": 0,
 "gap": 0,
-"size": 37820
+"size": 46212
 }
 ]
