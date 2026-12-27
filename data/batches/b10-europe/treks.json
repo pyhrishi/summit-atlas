@@ -186,7 +186,7 @@
 ],
 "days": 2,
 "km": 34.0,
-"e": 2690,
+"e": 0,
 "dif": 4,
 "m": "Jul–Sep",
 "shape": "t",
@@ -197,7 +197,10 @@
 "w": "Europaweg",
 "d": "High above the Mattertal between Grächen and Zermatt, exposed in places, with the Weisshorn across the valley.",
 "st": "Switzerland",
-"near": 0.9
+"near": 0.9,
+"rel": [
+"Europaweg"
+]
 },
 {
 "grp": "alpsw",
@@ -374,9 +377,10 @@
 "Lauchernalp"
 ],
 "ll": [
-46.413,
-7.768
-]
+46.4135,
+7.7685
+],
+"src": "fix"
 }
 ],
 "days": 1,
@@ -418,9 +422,10 @@
 "Lauchernalp"
 ],
 "ll": [
-46.413,
-7.768
-]
+46.4135,
+7.7685
+],
+"src": "fix"
 }
 ],
 "days": 1,
@@ -547,27 +552,18 @@
 "stops": [
 {
 "names": [
-"Refuge du Glacier",
 "Chalet du Glacier"
 ],
 "ll": [
-46.035,
-7.01
-]
-},
-{
-"names": [
-"Glacier du Trient"
+46.0345,
+7.0085
 ],
-"ll": [
-46.02,
-7.02
-]
+"src": "fix"
 }
 ],
 "days": 1,
 "km": 9.0,
-"e": 1700,
+"e": 0,
 "dif": 1,
 "m": "Jun–Oct",
 "shape": "o",
@@ -610,7 +606,7 @@
 },
 {
 "names": [
-"Mex"
+"Mex VS"
 ],
 "ll": [
 46.183,
@@ -1248,18 +1244,20 @@
 "Allmendhubel"
 ],
 "ll": [
-46.565,
-7.885
-]
+46.5655,
+7.886
+],
+"src": "fix"
 },
 {
 "names": [
 "Schiltalp"
 ],
 "ll": [
-46.553,
-7.877
-]
+46.5535,
+7.866
+],
+"src": "fix"
 }
 ],
 "days": 1,
@@ -1325,7 +1323,6 @@
 "n": "Niesen",
 "start": {
 "names": [
-"Mülenen",
 "Wimmis"
 ]
 },
@@ -1447,7 +1444,7 @@
 ],
 "days": 1,
 "km": 11.0,
-"e": 1870,
+"e": 1740,
 "dif": 3,
 "m": "Jun–Oct",
 "shape": "o",
@@ -1535,9 +1532,10 @@
 "Engstligenalp"
 ],
 "ll": [
-46.445,
-7.56
-]
+46.4465,
+7.558
+],
+"src": "fix"
 }
 ],
 "days": 1,
@@ -1962,9 +1960,8 @@
 "stops": [
 {
 "names": [
-"Hotel Roseg",
-"Roseg Gletscher",
-"Hotel Restaurant Roseg Gletscher"
+"Restaurant Roseg Gletscher",
+"Roseg"
 ],
 "ll": [
 46.435,
@@ -2032,12 +2029,14 @@
 "stops": [
 {
 "names": [
-"Alp Trupchun"
+"Alp Trupchun",
+"Trupchun"
 ],
 "ll": [
-46.6,
-10.08
-]
+46.59,
+10.078
+],
+"lim": 9.0
 }
 ],
 "days": 1,
@@ -3296,7 +3295,12 @@
 "start": {
 "names": [
 "Plan de l'Aiguille"
-]
+],
+"ll": [
+45.9035,
+6.8835
+],
+"src": "fix"
 },
 "stops": [
 {
@@ -5351,12 +5355,16 @@
 "stops": [
 {
 "names": [
+"Lac de Vens",
+"Lacs de Vens",
+"Lac Supérieur de Vens",
 "Refuge de Vens"
 ],
 "ll": [
-44.3,
+44.312,
 6.93
-]
+],
+"lim": 9.0
 }
 ],
 "days": 2,
@@ -5481,7 +5489,7 @@
 },
 {
 "names": [
-"Rifugio Bonatti"
+"Rifugio Walter Bonatti"
 ],
 "ll": [
 45.847,
@@ -5583,6 +5591,16 @@
 "stops": [
 {
 "names": [
+"Piano del Nivolet"
+],
+"ll": [
+45.503,
+7.167
+],
+"src": "fix"
+},
+{
+"names": [
 "Rifugio Savoia",
 "Colle del Nivolet"
 ],
@@ -5618,7 +5636,7 @@
 "stops": [
 {
 "names": [
-"Lago Goillet"
+"Lago Diga del Goillet"
 ],
 "ll": [
 45.932,
@@ -6021,8 +6039,7 @@
 },
 {
 "names": [
-"Rifugio Zamboni-Zappa",
-"Rifugio Zamboni Zappa"
+"Rifugio Rodolfo Zamboni e Mario Zappa"
 ],
 "ll": [
 45.955,
@@ -6134,8 +6151,8 @@
 },
 {
 "names": [
-"Lago di Devero",
-"Codelago"
+"Lago di Devero - Codelago",
+"Alpe Codelago"
 ],
 "ll": [
 46.342,
@@ -6456,14 +6473,16 @@
 "stops": [
 {
 "names": [
-"Monte Resegone",
 "Punta Cermenati",
+"Rifugio Luigi Azzoni",
 "Rifugio Azzoni"
 ],
 "ll": [
 45.857,
 9.468
-]
+],
+"lim": 2.0,
+"src": "wiki"
 }
 ],
 "days": 1,
@@ -6606,12 +6625,15 @@
 },
 {
 "names": [
-"Lago Naturale del Barbellino"
+"Rifugio Barbellino",
+"Lago Barbellino Naturale",
+"Lago Naturale"
 ],
 "ll": [
 46.068,
 10.1
-]
+],
+"src": "wiki"
 }
 ],
 "days": 1,
@@ -17782,6 +17804,15 @@
 "stops": [
 {
 "names": [
+"Cairn Gorm"
+],
+"ll": [
+57.117,
+-3.644
+]
+},
+{
+"names": [
 "Ben Macdui"
 ],
 "ll": [
@@ -18253,10 +18284,13 @@
 "n": "Coire Mhic Fhearchair, Beinn Eighe",
 "start": {
 "names": [
-"Coire Dubh Mòr",
-"Coire Dubh car park",
-"Torridon"
-]
+"Coire Dubh Mòr car park"
+],
+"ll": [
+57.5487,
+-5.4205
+],
+"src": "fix"
 },
 "stops": [
 {
@@ -20664,9 +20698,10 @@
 "Wistman's Wood"
 ],
 "ll": [
-50.577,
--3.961
-]
+50.5777,
+-3.9612
+],
+"src": "fix"
 }
 ],
 "days": 1,
@@ -21111,15 +21146,6 @@
 ]
 },
 "stops": [
-{
-"names": [
-"Clogwyn"
-],
-"ll": [
-53.085,
--4.078
-]
-},
 {
 "names": [
 "Yr Wyddfa",
@@ -22270,7 +22296,12 @@
 "start": {
 "names": [
 "Marlay Park"
-]
+],
+"ll": [
+53.2747,
+-6.2672
+],
+"src": "fix"
 },
 "stops": [
 {
@@ -22369,9 +22400,10 @@
 "Baily Lighthouse"
 ],
 "ll": [
-53.362,
--6.053
-]
+53.3617,
+-6.0527
+],
+"src": "fix"
 }
 ],
 "days": 1,
@@ -23049,7 +23081,7 @@
 "stops": [
 {
 "names": [
-"Buarbreen"
+"Nedre Buarbreen"
 ],
 "ll": [
 60.025,
@@ -23114,68 +23146,6 @@
 "d": "Norway's Grand Canyon, past farms that people lived on until the last century.",
 "st": "Norway",
 "near": 1.5
-},
-{
-"grp": "nordic",
-"n": "Finse to Aurlandsdalen",
-"start": {
-"names": [
-"Finse"
-]
-},
-"stops": [
-{
-"names": [
-"Geiterygghytta"
-],
-"ll": [
-60.76,
-7.61
-]
-},
-{
-"names": [
-"Steinbergdalshytta",
-"Steinbergdalen"
-],
-"ll": [
-60.82,
-7.52
-]
-},
-{
-"names": [
-"Østerbø"
-],
-"ll": [
-60.86,
-7.53
-]
-},
-{
-"names": [
-"Vassbygdi"
-],
-"ll": [
-60.885,
-7.27
-]
-}
-],
-"days": 4,
-"km": 55.0,
-"e": 1690,
-"dif": 3,
-"m": "Jul–Sep",
-"shape": "t",
-"c": "Norway",
-"r": "Western Norway",
-"g": "Rest of Europe",
-"t": 1,
-"w": "Aurlandsdalen",
-"d": "Hut to hut from a mountain railway station with no road down to the fjord.",
-"st": "Norway",
-"near": 0.9
 },
 {
 "grp": "nordic",
@@ -23295,12 +23265,20 @@
 "stops": [
 {
 "names": [
-"Turnerhytten",
-"Turnerhytta"
+"Turnerhytten"
 ],
 "ll": [
-60.4,
-5.4
+60.423,
+5.415
+]
+},
+{
+"names": [
+"Rundemanen"
+],
+"ll": [
+60.4135,
+5.365
 ]
 },
 {
@@ -23437,7 +23415,12 @@
 "start": {
 "names": [
 "Vengedalen"
-]
+],
+"ll": [
+62.5125,
+7.7775
+],
+"src": "fix"
 },
 "stops": [
 {
@@ -23488,9 +23471,13 @@
 "n": "Innerdalen",
 "start": {
 "names": [
-"Nerdal",
-"Innerdal"
-]
+"Nerdal"
+],
+"ll": [
+62.74,
+8.73
+],
+"lim": 9.0
 },
 "stops": [
 {
@@ -23819,8 +23806,8 @@
 ],
 "days": 4,
 "km": 72.0,
-"e": 1500,
-"dif": 3,
+"e": 0,
+"dif": 4,
 "m": "Jul–Sep",
 "shape": "l",
 "c": "Norway",
@@ -23896,7 +23883,7 @@
 ],
 "days": 3,
 "km": 57.0,
-"e": 1600,
+"e": 1310,
 "dif": 4,
 "m": "Jul–Sep",
 "shape": "l",
@@ -23914,8 +23901,13 @@
 "n": "Reinebringen",
 "start": {
 "names": [
-"Reine"
-]
+"Ramsvika"
+],
+"ll": [
+67.9238,
+13.0853
+],
+"src": "fix"
 },
 "stops": [
 {
@@ -23984,41 +23976,6 @@
 "t": 1,
 "w": "Kvalvika",
 "d": "A cliff-edge photograph above a golden Arctic beach that no road reaches.",
-"st": "Norway",
-"near": 1.5
-},
-{
-"grp": "nordic",
-"n": "Haukland to Uttakleiv",
-"start": {
-"names": [
-"Haukland",
-"Hauklandstranda"
-]
-},
-"stops": [
-{
-"names": [
-"Uttakleiv"
-],
-"ll": [
-68.21,
-13.505
-]
-}
-],
-"days": 1,
-"km": 10.0,
-"e": 100,
-"dif": 1,
-"m": "Apr–Oct",
-"shape": "o",
-"c": "Norway",
-"r": "Lofoten & Northern Norway",
-"g": "Rest of Europe",
-"t": 1,
-"w": "Uttakleiv",
-"d": "An old coastal road round a headland between two of Lofoten's white beaches.",
 "st": "Norway",
 "near": 1.5
 },
@@ -24113,14 +24070,13 @@
 "stops": [
 {
 "names": [
-"Bunessanden",
-"Bunesstranda",
-"Bunes"
+"Bunes Beach"
 ],
 "ll": [
-67.97,
-12.96
-]
+67.9795,
+12.9585
+],
+"src": "fix"
 }
 ],
 "days": 1,
@@ -24405,8 +24361,7 @@
 "stops": [
 {
 "names": [
-"Abiskojaure",
-"Abiskojaurestugorna"
+"Abiskojaure"
 ],
 "ll": [
 68.305,
@@ -24415,43 +24370,43 @@
 },
 {
 "names": [
-"Alesjaure",
-"Alesjaurestugorna"
+"Alesjaure"
 ],
 "ll": [
-68.135,
-18.415
-]
+68.1355,
+18.4155
+],
+"src": "fix"
 },
 {
 "names": [
-"Tjäktja",
-"Tjäktjastugan"
+"Tjäktja"
 ],
 "ll": [
-68.055,
-18.24
-]
+68.0572,
+18.2365
+],
+"src": "fix"
 },
 {
 "names": [
-"Sälka",
-"Sälkastugorna"
+"Sälka"
 ],
 "ll": [
-67.955,
-18.275
-]
+67.9565,
+18.2805
+],
+"src": "fix"
 },
 {
 "names": [
-"Singi",
-"Singistugorna"
+"Singi"
 ],
 "ll": [
-67.855,
-18.335
-]
+67.8577,
+18.3386
+],
+"src": "fix"
 },
 {
 "names": [
@@ -24527,77 +24482,16 @@
 },
 {
 "grp": "nordic",
-"n": "Kungsleden: Saltoluokta to Kvikkjokk",
-"start": {
-"names": [
-"Saltoluokta",
-"Saltoluokta Fjällstation"
-]
-},
-"stops": [
-{
-"names": [
-"Sitojaure",
-"Sitojaurestugorna"
-],
-"ll": [
-67.27,
-18.4
-]
-},
-{
-"names": [
-"Aktse",
-"Aktsestugorna"
-],
-"ll": [
-67.15,
-18.3
-]
-},
-{
-"names": [
-"Pårte",
-"Pårtestugorna"
-],
-"ll": [
-67.03,
-17.83
-]
-},
-{
-"names": [
-"Kvikkjokk"
-],
-"ll": [
-66.955,
-17.72
-]
-}
-],
-"days": 5,
-"km": 73.0,
-"e": 940,
-"dif": 3,
-"m": "Jun–Sep",
-"shape": "t",
-"c": "Sweden",
-"r": "Swedish Lapland",
-"g": "Rest of Europe",
-"t": 1,
-"w": "Kungsleden",
-"d": "The quieter southern half, rowing yourself across lakes on the edge of Sarek.",
-"st": "Sweden",
-"near": 0.9
-},
-{
-"grp": "nordic",
 "n": "Skierfe",
 "start": {
 "names": [
-"Aktse",
-"Aktsestugorna"
-]
+"Aktse"
+],
+"ll": [
+67.1505,
+18.306
+],
+"src": "fix"
 },
 "stops": [
 {
@@ -24656,6 +24550,7 @@
 },
 {
 "names": [
+"Stáloluokta",
 "Staloluokta"
 ],
 "ll": [
@@ -24688,9 +24583,10 @@
 "Änonjálmme"
 ],
 "ll": [
-67.665,
-17.52
-]
+67.664,
+17.47
+],
+"src": "fix"
 }
 ],
 "days": 9,
@@ -24998,13 +24894,13 @@
 "stops": [
 {
 "names": [
-"Kullens fyr",
 "Kullen Lighthouse"
 ],
 "ll": [
-56.301,
-12.452
-]
+56.3013,
+12.4527
+],
+"src": "fix"
 }
 ],
 "days": 1,
@@ -25111,11 +25007,20 @@
 "stops": [
 {
 "names": [
-"Myllykoski"
+"Kallioportti"
 ],
 "ll": [
-66.265,
-29.42
+66.258,
+29.44
+]
+},
+{
+"names": [
+"Harrisuvanto"
+],
+"ll": [
+66.262,
+29.47
 ]
 },
 {
@@ -25126,6 +25031,16 @@
 66.27,
 29.45
 ]
+},
+{
+"names": [
+"Myllykoski"
+],
+"ll": [
+66.2655,
+29.4155
+],
+"src": "fix"
 }
 ],
 "days": 1,
@@ -25229,13 +25144,13 @@
 },
 {
 "names": [
-"Pallas",
 "Pallastunturi"
 ],
 "ll": [
-68.045,
+68.046,
 24.07
-]
+],
+"src": "fix"
 }
 ],
 "days": 4,
@@ -25288,40 +25203,6 @@
 "t": 1,
 "w": "Saana",
 "d": "A holy Sámi fell above the lake where Finland, Sweden and Norway meet.",
-"st": "Finland",
-"near": 1.5
-},
-{
-"grp": "nordic",
-"n": "Nuuksio: Haukkalampi",
-"start": {
-"names": [
-"Haukkalampi"
-]
-},
-"stops": [
-{
-"names": [
-"Mustalampi"
-],
-"ll": [
-60.31,
-24.505
-]
-}
-],
-"days": 1,
-"km": 4.0,
-"e": 110,
-"dif": 1,
-"m": "All year",
-"shape": "o",
-"c": "Finland",
-"r": "Finland",
-"g": "Rest of Europe",
-"t": 2,
-"w": "Nuuksio National Park",
-"d": "Lakes, bare rock and flying squirrels half an hour from Helsinki.",
 "st": "Finland",
 "near": 1.5
 },
@@ -25568,8 +25449,13 @@
 "n": "Reykjadalur Hot River",
 "start": {
 "names": [
-"Hveragerði"
-]
+"Reykjadalur car park"
+],
+"ll": [
+64.0228,
+-21.2117
+],
+"src": "fix"
 },
 "stops": [
 {
@@ -25777,19 +25663,20 @@
 "Hólmatungur"
 ],
 "ll": [
-65.87,
--16.4
-]
+65.8905,
+-16.4405
+],
+"src": "fix"
 },
 {
 "names": [
-"Vesturdalur",
-"Hljóðaklettar"
+"Vesturdalur"
 ],
 "ll": [
-65.935,
--16.4
-]
+65.9343,
+-16.3975
+],
+"src": "fix"
 },
 {
 "names": [
@@ -25874,7 +25761,7 @@
 ],
 "days": 1,
 "km": 16.0,
-"e": 450,
+"e": 700,
 "dif": 3,
 "m": "Jul–Sep",
 "shape": "o",
