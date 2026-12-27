@@ -13,6 +13,7 @@ jobs:
       batch: ${{ steps.p.outputs.batch }}
       groups: ${{ steps.p.outputs.groups }}
       media: ${{ steps.p.outputs.media }}
+      retry: ${{ steps.p.outputs.retry }}
     steps:
       - uses: actions/checkout@v4
       - id: p
@@ -20,7 +21,7 @@ jobs:
           python3 - <<'P' >> $GITHUB_OUTPUT
           import json,glob
           f=max(glob.glob('data/batches/*/go-regions.json'),key=lambda f:json.load(open(f))['at']); g=json.load(open(f))
-          print('batch='+f.split('/')[2]); print('groups='+json.dumps(g['groups'])); print('media='+str(bool(g.get('media'))).lower())
+          print('batch='+f.split('/')[2]); print('groups='+json.dumps(g['groups'])); print('media='+str(bool(g.get('media'))).lower()); print('retry='+('1' if g.get('retry') else '0'))
           P
   routes:
     needs: plan
@@ -111,6 +112,7 @@ jobs:
       - run: pip install -q pillow
       - env:
           GL: ${{ needs.plan.outputs.groups }}
+          RETRY: ${{ needs.plan.outputs.retry }}
         run: |
           export GROUPS_=$(python -c "import json,os;print(','.join(json.loads(os.environ['GL'])))")
           python tools/batch_media.py ${{ needs.plan.outputs.batch }}

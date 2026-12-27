@@ -469,10 +469,10 @@ def one(t):
             Net.only, r['norel'] = False, 1
         pts, res = [], []
         for s in t['stops']:
-            m = find(s, idx, s['ll'], s.get('lim', 6), False, avoid=t['start']['names'] if t['shape'] == 'o' else None)
+            m = find(s, idx, s['ll'], s.get('lim', 6), False, avoid=t['start']['names'] if t['shape'] == 'o' else None) if s.get('src') != 'fix' else None
             if m:
                 pts.append(m['ll'])
-            elif s.get('src') == 'wiki':
+            elif s.get('src') in ('wiki', 'fix'):  # fix: use this very point
                 pts.append(s['ll'])
                 m = {'k': 'wiki', 'll': s['ll'], 'label': s['names'][0], 'off': 0}
             elif s is not t['stops'][-1]:
@@ -487,7 +487,9 @@ def one(t):
         if not pts:
             return r
         a = t['start']
-        m = find(a, idx, a.get('ll') or pts[0], 6 if a.get('ll') else max(6, one_way * 1.05 + 3), True, away=pts[0] if one_way > .7 else None)
+        m = find(a, idx, a.get('ll') or pts[0], 6 if a.get('ll') else max(6, one_way * 1.05 + 3), True, away=pts[0] if one_way > .7 else None) if a.get('src') != 'fix' else None
+        if not m and a.get('src') in ('wiki', 'fix'):
+            m = {'k': 'wiki', 'll': a['ll'], 'label': a['names'][0], 'off': 0}
         if m:
             pts.insert(0, m['ll'])
         elif t['shape'] == 'l':

@@ -6778,12 +6778,32 @@
 },
 {
 "names": [
+"Rifugio Pian de Fontana"
+],
+"ll": [
+46.248,
+12.155
+]
+},
+{
+"names": [
+"Rifugio Furio Bianchet",
+"Rifugio Bianchet"
+],
+"ll": [
+46.228,
+12.165
+]
+},
+{
+"names": [
 "La Pissa"
 ],
 "ll": [
-46.21,
-12.22
-]
+46.212,
+12.125
+],
+"lim": 5.0
 }
 ],
 "days": 9,
@@ -7162,8 +7182,7 @@
 "stops": [
 {
 "names": [
-"Rifugio Giussani",
-"Rifugio Camillo Giussani"
+"Camillo Giussani"
 ],
 "ll": [
 46.542,
@@ -7581,21 +7600,21 @@
 {
 "names": [
 "Gschnagenhardt Alm",
-"Gschnagenhardtalm"
+"Gschnagenhardtalm",
+"Gschnagenhardt"
 ],
 "ll": [
 46.62,
-11.74
+11.745
 ]
 },
 {
 "names": [
-"Geisleralm",
-"Rifugio delle Odle"
+"Geislerkino"
 ],
 "ll": [
-46.618,
-11.735
+46.62,
+11.74
 ]
 }
 ],
@@ -7612,7 +7631,11 @@
 "w": "Odle",
 "d": "Forest and meadow right under the north walls of the Odle in the Funes valley.",
 "st": "Italy",
-"near": 1.5
+"near": 1.5,
+"rel": [
+"Adolf-Munkel-Weg",
+"Via delle Odle"
+]
 },
 {
 "grp": "alpse",
@@ -8010,9 +8033,14 @@
 "n": "Sesto Dolomites Loop",
 "start": {
 "names": [
-"Fischleinboden",
-"Talschlusshütte"
-]
+"Fischleintal",
+"Fischleintal - Val Fiscalina"
+],
+"ll": [
+46.665,
+12.355
+],
+"src": "wiki"
 },
 "stops": [
 {
@@ -9216,11 +9244,14 @@
 "stops": [
 {
 "names": [
-"Tulfeinalm"
+"Tulfeinalm",
+"Tulfein Alm",
+"Tulfein",
+"Tulfein-Alm"
 ],
 "ll": [
-47.222,
-11.552
+47.2225,
+11.521
 ]
 }
 ],
@@ -9816,11 +9847,12 @@
 },
 {
 "names": [
-"Matreier Tauernhaus"
+"Matreier Tauernhaus",
+"Tauer"
 ],
 "ll": [
-47.12,
-12.5
+47.1195,
+12.4995
 ]
 }
 ],
@@ -10467,7 +10499,7 @@
 "e": 2618,
 "dif": 4,
 "m": "Jul–Sep",
-"shape": "t",
+"shape": "l",
 "c": "Austria",
 "r": "Styria, Carinthia & Lower Austria",
 "g": "Alps & Dolomites",
@@ -10672,7 +10704,7 @@
 {
 "names": [
 "Ruine Dürnstein",
-"Burgruine Dürnstein"
+"Dürnstein Castle"
 ],
 "ll": [
 48.398,
@@ -10681,8 +10713,7 @@
 },
 {
 "names": [
-"Fesslhütte",
-"Fesslhütte"
+"Starhembergwarte"
 ],
 "ll": [
 48.41,
@@ -12807,41 +12838,6 @@
 },
 {
 "grp": "pyr",
-"n": "Aguas Tuertas",
-"start": {
-"names": [
-"Guarrinza",
-"La Mina"
-]
-},
-"stops": [
-{
-"names": [
-"Aguas Tuertas"
-],
-"ll": [
-42.825,
--0.635
-]
-}
-],
-"days": 1,
-"km": 14.0,
-"e": 1620,
-"dif": 1,
-"m": "May–Nov",
-"shape": "o",
-"c": "Spain",
-"r": "Pyrenees",
-"g": "Rest of Europe",
-"t": 2,
-"w": "Hecho Valley",
-"d": "A flat meadow where the Aragón Subordán ties itself in knots, with a dolmen at the edge.",
-"st": "Spain",
-"near": 1.5
-},
-{
-"grp": "pyr",
 "n": "Aigualluts Falls",
 "start": {
 "names": [
@@ -12947,41 +12943,6 @@
 "t": 2,
 "w": "Torla-Ordesa",
 "d": "From a medieval bridge to a flat green valley where cows spend the summer.",
-"st": "Spain",
-"near": 1.5
-},
-{
-"grp": "pyr",
-"n": "Mallos de Riglos Loop",
-"start": {
-"names": [
-"Riglos"
-]
-},
-"stops": [
-{
-"names": [
-"Mirador de los Buitres",
-"Mirador de Espinablo"
-],
-"ll": [
-42.355,
--0.72
-]
-}
-],
-"days": 1,
-"km": 6.0,
-"e": 950,
-"dif": 2,
-"m": "Mar–Nov",
-"shape": "l",
-"c": "Spain",
-"r": "Pyrenees",
-"g": "Rest of Europe",
-"t": 1,
-"w": "Mallos de Riglos",
-"d": "Round the back of 300 m pudding-stone towers with griffon vultures circling at eye level.",
 "st": "Spain",
 "near": 1.5
 },
@@ -13394,7 +13355,12 @@
 "start": {
 "names": [
 "Can Serra"
-]
+],
+"ll": [
+42.1525,
+2.5117
+],
+"src": "fix"
 },
 "stops": [
 {
@@ -13902,6 +13868,8 @@
 "stops": [
 {
 "names": [
+"Bulnes de Abajo",
+"La Villa de Bulnes",
 "Bulnes"
 ],
 "ll": [
@@ -14174,7 +14142,8 @@
 "stops": [
 {
 "names": [
-"Aizkorri"
+"Aizkorriko gurutzea",
+"Aitxuri"
 ],
 "ll": [
 42.953,
@@ -14242,8 +14211,7 @@
 "stops": [
 {
 "names": [
-"Txindoki",
-"Larrunarri"
+"Larrunarri (Txindoki)"
 ],
 "ll": [
 43.02,
@@ -14320,13 +14288,13 @@
 "stops": [
 {
 "names": [
-"Nacedero del Urederra",
-"Nacedero del Río Urederra"
+"Nacedero del Urederra"
 ],
 "ll": [
-42.8,
--2.13
-]
+42.8003,
+-2.1262
+],
+"src": "fix"
 }
 ],
 "days": 1,
@@ -14449,8 +14417,8 @@
 "stops": [
 {
 "names": [
-"Faro de Cíes",
-"Faro das Cíes"
+"Alto de Montefaro",
+"Miradoiro do Farol de Sías"
 ],
 "ll": [
 42.213,
@@ -14478,9 +14446,13 @@
 "n": "Fragas do Eume",
 "start": {
 "names": [
-"Monasterio de Caaveiro",
 "Ombre"
-]
+],
+"ll": [
+43.4177,
+-8.1221
+],
+"src": "wiki"
 },
 "stops": [
 {
@@ -14577,7 +14549,7 @@
 ]
 },
 {
-"grp": "iberia",
+"grp": "pyr",
 "n": "Camino over the Pyrenees",
 "start": {
 "names": [
@@ -14628,7 +14600,12 @@
 "w": "Roncesvalles Pass",
 "d": "The first and hardest day of the French Way, on the route Napoleon chose into Spain.",
 "st": "Spain",
-"near": 1.5
+"near": 1.5,
+"rel": [
+"Camino Francés",
+"Chemin de Saint-Jacques-de-Compostelle",
+"GR 65"
+]
 },
 {
 "grp": "iberia",
@@ -14810,12 +14787,16 @@
 },
 {
 "names": [
-"El Yelmo"
+"El Yelmo",
+"Yelmo",
+"Peña del Diezmo"
 ],
 "ll": [
 40.757,
 -3.862
-]
+],
+"lim": 1.5,
+"src": "wiki"
 }
 ],
 "days": 1,
@@ -15018,12 +14999,16 @@
 "stops": [
 {
 "names": [
-"Montgó"
+"Alt del Montgó",
+"Cim del Montgó",
+"el Montgó"
 ],
 "ll": [
-38.804,
-0.128
-]
+38.8035,
+0.1285
+],
+"lim": 1.2,
+"src": "wiki"
 }
 ],
 "days": 1,
@@ -15065,7 +15050,7 @@
 ],
 "days": 1,
 "km": 14.0,
-"e": 700,
+"e": 530,
 "dif": 3,
 "m": "Oct–May",
 "shape": "l",
@@ -15086,8 +15071,13 @@
 "n": "Caminito del Rey",
 "start": {
 "names": [
-"Ardales"
-]
+"Caminito del Rey north entrance"
+],
+"ll": [
+36.9322,
+-4.8034
+],
+"src": "fix"
 },
 "stops": [
 {
@@ -15138,9 +15128,10 @@
 "Mulhacén"
 ],
 "ll": [
-37.053,
--3.311
-]
+37.0535,
+-3.3115
+],
+"src": "fix"
 }
 ],
 "days": 1,
@@ -15248,14 +15239,16 @@
 "stops": [
 {
 "names": [
-"Cahorros",
-"Los Cahorros",
-"Puente colgante"
+"Puente Colgante de los Cahorros",
+"Puente colgante",
+"Los Cahorros"
 ],
 "ll": [
-37.125,
--3.51
-]
+37.128,
+-3.525
+],
+"lim": 1.6,
+"src": "wiki"
 }
 ],
 "days": 1,
@@ -15285,11 +15278,12 @@
 "stops": [
 {
 "names": [
-"Cueva Secreta"
+"Cueva Secreta",
+"Junta de los Ríos"
 ],
 "ll": [
-37.09,
--3.33
+37.093,
+-3.328
 ]
 }
 ],
@@ -15631,7 +15625,7 @@
 },
 {
 "names": [
-"Es Refugi"
+"Refugi de s'Arxiduc"
 ],
 "ll": [
 39.727,
@@ -15865,8 +15859,13 @@
 "n": "Teide via Montaña Blanca",
 "start": {
 "names": [
-"Montaña Blanca"
-]
+"Montaña Blanca trailhead"
+],
+"ll": [
+28.2598,
+-16.6036
+],
+"src": "fix"
 },
 "stops": [
 {
@@ -16033,9 +16032,10 @@
 "Faro de Anaga"
 ],
 "ll": [
-28.58,
--16.14
-]
+28.5812,
+-16.1412
+],
+"src": "fix"
 }
 ],
 "days": 1,
@@ -16058,8 +16058,14 @@
 "n": "Paisaje Lunar",
 "start": {
 "names": [
+"Vilaflor de Chasna",
 "Vilaflor"
-]
+],
+"ll": [
+28.1575,
+-16.636
+],
+"src": "wiki"
 },
 "stops": [
 {
@@ -16225,9 +16231,10 @@
 "La Viña"
 ],
 "ll": [
-28.685,
--17.905
-]
+28.6858,
+-17.9087
+],
+"src": "fix"
 }
 ],
 "days": 1,
@@ -16296,7 +16303,12 @@
 "n": "Marcos and Cordero Springs",
 "start": {
 "names": [
-"Casa del Monte"
+"Casa del Monte",
+"Nacientes de Marcos y Cordero",
+"Nacientes de Marcos",
+"Naciente de Marcos",
+"Nacientes de Cordero",
+"Naciente de Cordero"
 ]
 },
 "stops": [
@@ -16662,41 +16674,6 @@
 },
 {
 "grp": "iberia",
-"n": "Levada do Rei",
-"start": {
-"names": [
-"Quebradas",
-"São Jorge"
-]
-},
-"stops": [
-{
-"names": [
-"Ribeiro Bonito"
-],
-"ll": [
-32.79,
--16.94
-]
-}
-],
-"days": 1,
-"km": 11.0,
-"e": 600,
-"dif": 1,
-"m": "All year",
-"shape": "o",
-"c": "Portugal",
-"r": "Madeira & Azores",
-"g": "Rest of Europe",
-"t": 2,
-"w": "Laurisilva of Madeira",
-"d": "A quiet water channel into deep forest from an old working watermill.",
-"st": "Portugal",
-"near": 1.5
-},
-{
-"grp": "iberia",
 "n": "Mount Pico",
 "start": {
 "names": [
@@ -16746,9 +16723,10 @@
 "Sete Cidades"
 ],
 "ll": [
-37.863,
--25.795
-]
+37.8635,
+-25.7965
+],
+"src": "fix"
 }
 ],
 "days": 1,
@@ -17141,7 +17119,12 @@
 "start": {
 "names": [
 "Areinho"
-]
+],
+"ll": [
+40.9527,
+-8.1772
+],
+"src": "fix"
 },
 "stops": [
 {
@@ -30823,7 +30806,7 @@
 ],
 "days": 1,
 "km": 11.0,
-"e": 280,
+"e": 470,
 "dif": 2,
 "m": "Mar–Nov",
 "shape": "t",
@@ -31190,9 +31173,10 @@
 "Siena"
 ],
 "ll": [
-43.318,
-11.33
-]
+43.3285,
+11.3283
+],
+"src": "fix"
 }
 ],
 "days": 3,
@@ -31669,7 +31653,7 @@
 "stops": [
 {
 "names": [
-"Punta Campanella"
+"Torre Minerva"
 ],
 "ll": [
 40.569,
@@ -31809,20 +31793,19 @@
 "n": "Etna: Schiena dell'Asino",
 "start": {
 "names": [
-"Rifugio Sapienza",
-"Schiena dell'Asino"
+"Demanio Forestale 'Schiena dell'Asino'"
 ]
 },
 "stops": [
 {
 "names": [
-"Schiena dell'Asino",
-"Schiena dell'asino"
+"Belvedere Valle del Bove"
 ],
 "ll": [
-37.7,
-15.02
-]
+37.714,
+15.022
+],
+"src": "fix"
 }
 ],
 "days": 1,
@@ -31888,9 +31871,8 @@
 "stops": [
 {
 "names": [
-"Osservatorio",
-"L'Osservatorio",
-"Punta Labronzo"
+"Viewpoint free access - 290m",
+"Panorama sulla sciara di fuoco"
 ],
 "ll": [
 38.807,
@@ -32042,7 +32024,7 @@
 }
 ],
 "days": 1,
-"km": 9.0,
+"km": 3.0,
 "e": 400,
 "dif": 2,
 "m": "Mar–Jun, Sep–Nov",
@@ -32552,7 +32534,12 @@
 "names": [
 "Macinaggio",
 "Macinaghju"
-]
+],
+"ll": [
+42.962,
+9.452
+],
+"src": "wiki"
 },
 "stops": [
 {
@@ -32659,13 +32646,13 @@
 "stops": [
 {
 "names": [
-"Phare de Pertusato",
-"Capu Pertusatu"
+"Capo Pertusato"
 ],
 "ll": [
-41.367,
-9.185
-]
+41.3665,
+9.1855
+],
+"src": "fix"
 }
 ],
 "days": 1,
@@ -35345,9 +35332,7 @@
 "n": "Puy Mary",
 "start": {
 "names": [
-"Pas de Peyrol",
-"Mandailles-Saint-Julien",
-"Mandailles"
+"Mandailles-Saint-Julien"
 ]
 },
 "stops": [
@@ -35698,51 +35683,6 @@
 },
 {
 "grp": "france",
-"n": "Jonte and Méjean Ledges",
-"start": {
-"names": [
-"Le Rozier",
-"Peyreleau"
-]
-},
-"stops": [
-{
-"names": [
-"Rocher de Capluc"
-],
-"ll": [
-44.195,
-3.21
-]
-},
-{
-"names": [
-"Col de Francbouteille",
-"Col des Deux Canyons"
-],
-"ll": [
-44.21,
-3.215
-]
-}
-],
-"days": 1,
-"km": 9.0,
-"e": 850,
-"dif": 3,
-"m": "Apr–Nov",
-"shape": "o",
-"c": "France",
-"r": "Vosges, Auvergne & Cévennes",
-"g": "Rest of Europe",
-"t": 2,
-"w": "Gorges de la Jonte",
-"d": "Vultures at arm's length on the cliffs where the Tarn meets the Jonte.",
-"st": "France",
-"near": 1.5
-},
-{
-"grp": "france",
 "n": "Pink Granite Coast",
 "start": {
 "names": [
@@ -35856,15 +35796,6 @@
 "stops": [
 {
 "names": [
-"Pointe du Van"
-],
-"ll": [
-48.06,
--4.715
-]
-},
-{
-"names": [
 "Pointe du Raz"
 ],
 "ll": [
@@ -35874,17 +35805,17 @@
 }
 ],
 "days": 1,
-"km": 9.0,
+"km": 6.0,
 "e": 80,
 "dif": 2,
 "m": "All year",
-"shape": "t",
+"shape": "o",
 "c": "France",
 "r": "Brittany, Normandy & the Channel",
 "g": "Rest of Europe",
 "t": 1,
 "w": "Pointe du Raz",
-"d": "Between two headlands above one of the fiercest tidal races in Europe.",
+"d": "From a surf beach to the headland above one of the fiercest tidal races in Europe.",
 "st": "France",
 "near": 1.5
 },

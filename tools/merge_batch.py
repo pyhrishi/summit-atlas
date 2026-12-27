@@ -63,6 +63,8 @@ for t in L:
             wp['n'] = max(names, key=lambda x: sim(nn(x), nn(lab or x)))
     if new:
         T['n'], T['slug'] = new, sl
+    if r.get('start') and T['wps'][0]['n'] == r['start'].get('label'):  # and the start
+        T['wps'][0]['n'] = max(t['start']['names'], key=lambda x: sim(nn(x), nn(T['wps'][0]['n'])))
     json.dump(T, open(f'data/trails/{sl}.json', 'w'), separators=(',', ':'), ensure_ascii=False)
     if t.get('old'):
         fixed += 1
