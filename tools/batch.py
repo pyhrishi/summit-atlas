@@ -25,7 +25,7 @@ ONFOOT = {'path', 'footway', 'track', 'bridleway', 'steps'}
 def box(t):
     lls = [s['ll'] for s in [t['start']] + t['stops'] if s.get('ll')]
     one = t['km'] / 2 if t['shape'] == 'o' else t['km']
-    r = min(60, max(9, one * .8) + 9) if len(lls) < 2 else 14
+    r = min(60, max(9, one * .8) + 9) if len(lls) < 2 else max(14, min(30, one * .5 + 8))
     s, n = min(p[0] for p in lls), max(p[0] for p in lls)
     w, e = min(p[1] for p in lls), max(p[1] for p in lls)
     dy, dx = r / 111, r / (111 * math.cos(math.radians((s + n) / 2)))
@@ -329,8 +329,11 @@ if __name__ == '__main__':
             old = {r['n']: r for r in json.load(open(f'{B}/report.json'))}
         old.update({r['n']: r for r in R})
         R = list(old.values())
-        for r in R:  # keep files only for treks that pass
-            if r['fail']:
+        old_app = {t['n'] for t in L if t.get('old')}
+        for r in R:  # keep files only for treks that pass; a trek already in the app keeps its current files
+            if r['fail'] and r['n'] in old_app:
+                os.system(f"git checkout -q -- '{T.OUT}/{r['slug']}.json' '{T.OUT}/{r['slug']}.webp'")
+            elif r['fail']:
                 for f in glob.glob(f"{T.OUT}/{r['slug']}.*"):
                     if f.rsplit('/', 1)[1].rsplit('.', 1)[0] == r['slug'] and not os.environ.get('KEEP'):
                         os.remove(f)

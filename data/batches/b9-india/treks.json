@@ -389,7 +389,7 @@
 "r": "Garhwal & Kumaon",
 "g": "Himalaya",
 "t": 3,
-"w": "George Everest",
+"w": "",
 "d": "The surveyor's restored house and the prayer-flag hill behind it, west of Mussoorie.",
 "key": "uk56"
 },
@@ -2647,7 +2647,7 @@
 "r": "Himachal & Kashmir",
 "g": "Himalaya",
 "t": 2,
-"w": "Friendship Peak",
+"w": "",
 "d": "A first Himalayan snow summit for many, with rope, crampons and a guide required.",
 "key": "hp210"
 },
@@ -6512,7 +6512,7 @@
 "r": "Western Ghats",
 "g": "Rest of Asia",
 "t": 1,
-"w": "Sandhan Valley",
+"w": "",
 "d": "A narrow slot over 200 m deep below Ratangad; dry season only, as the rains turn it into a river.",
 "key": "mh117"
 },
@@ -7302,7 +7302,7 @@
 "r": "Western Ghats",
 "g": "Rest of Asia",
 "t": 3,
-"w": "Ajoba",
+"w": "",
 "d": "Forest to an old ashram and stream beneath one of the Sahyadri's tallest walls.",
 "key": "mh211"
 },
@@ -8588,7 +8588,7 @@
 "r": "Western Ghats",
 "g": "Rest of Asia",
 "t": 3,
-"w": "Nandgiri Fort",
+"w": "",
 "d": "A dark cave holding a waist-deep pool and Jain images lies inside this fort's hill.",
 "key": null
 },
@@ -11877,7 +11877,7 @@
 "r": "Peninsular India",
 "g": "Rest of Asia",
 "t": 3,
-"w": "Krishnagiri Fort",
+"w": "",
 "d": "Smooth, steep granite to a Vijayanagara fort that beat back British attacks.",
 "key": null
 },
@@ -15644,7 +15644,7 @@
 "r": "Northeast India",
 "g": "Rest of Asia",
 "t": 3,
-"w": "Mount Tiyi",
+"w": "",
 "d": "The Lotha Nagas' mountain of souls, above Wokha town, with a legendary hidden orchard.",
 "key": "nl25"
 },
@@ -15918,7 +15918,7 @@
 "r": "Bhutan & Arunachal",
 "g": "Himalaya",
 "t": 2,
-"w": "Gorichen",
+"w": "",
 "d": "Through Monpa and Brokpa yak country to the glacier foot of Arunachal's best-known climb.",
 "key": null
 },
@@ -16044,5 +16044,1089 @@
 "w": "Chidiya Tapu",
 "d": "A short sea-cliff path to the southern tip of South Andaman.",
 "key": null
+},
+{
+"n": "Pin Parvati Pass",
+"start": {
+"names": [
+"Barshaini",
+"Barsheni",
+"Pulga"
+]
+},
+"stops": [
+{
+"names": [
+"Kheerganga",
+"Khirganga"
+],
+"key": "hp52",
+"ll": [
+31.995,
+77.508
+]
+},
+{
+"names": [
+"Tunda Bhuj"
+],
+"ll": [
+31.96,
+77.55
+]
+},
+{
+"names": [
+"Mantalai",
+"Mantalai Lake"
+],
+"ll": [
+31.87,
+77.75
+]
+},
+{
+"names": [
+"Pin Parvati Pass",
+"Pin Parbati Pass"
+],
+"ll": [
+31.84,
+77.83
+]
+},
+{
+"names": [
+"Mudh",
+"Mud"
+],
+"ll": [
+31.96,
+78.03
+]
+}
+],
+"days": 11,
+"km": 110,
+"e": 5319,
+"dif": 5,
+"shape": "t",
+"st": "",
+"photo": "",
+"w": "",
+"old": 1
+},
+{
+"n": "Shrikhand Mahadev Kailash",
+"start": {
+"names": [
+"Jaon",
+"Singhgad",
+"Jaun"
+]
+},
+"stops": [
+{
+"names": [
+"Thachru",
+"Thatchru"
+],
+"ll": [
+31.62,
+77.62
+]
+},
+{
+"names": [
+"Bhim Dwari",
+"Bhimdwari",
+"Bheem Dwari"
+],
+"ll": [
+31.66,
+77.63
+]
+},
+{
+"names": [
+"Shrikhand Mahadev",
+"Shrikhand Mahadev Peak"
+],
+"ll": [
+31.7,
+77.66
+]
+}
+],
+"days": 5,
+"km": 64,
+"e": 5227,
+"dif": 5,
+"shape": "o",
+"st": "",
+"photo": "",
+"w": "",
+"old": 1
+},
+{
+"n": "Manimahesh Lake",
+"start": {
+"names": [
+"Hadsar"
+]
+},
+"stops": [
+{
+"names": [
+"Dhancho",
+"Dhanchho"
+],
+"ll": [
+32.41,
+76.61
+]
+},
+{
+"names": [
+"Manimahesh",
+"Manimahesh Lake",
+"Manimahesh Dal Lake"
+],
+"ll": [
+32.395,
+76.637
+]
+}
+],
+"days": 2,
+"km": 26,
+"e": 4080,
+"dif": 2,
+"shape": "o",
+"st": "",
+"photo": "",
+"w": "",
+"old": 1
+},
+{
+"n": "Pindari Glacier",
+"start": {
+"names": [
+"Kharkiya",
+"Khati",
+"Loharkhet"
+]
+},
+"stops": [
+{
+"names": [
+"Dwali",
+"Dhwali"
+],
+"ll": [
+30.17,
+79.99
+]
+},
+{
+"names": [
+"Phurkia",
+"Phurkiya"
+],
+"ll": [
+30.21,
+80.0
+]
+},
+{
+"names": [
+"Zero Point",
+"Pindari Zero Point",
+"Pindari Glacier",
+"Pindari"
+],
+"ll": [
+30.25,
+80.0
+]
+}
+],
+"days": 6,
+"km": 90,
+"e": 3660,
+"dif": 2,
+"shape": "o",
+"st": "",
+"photo": "",
+"w": "",
+"old": 1
+},
+{
+"n": "Kafni Glacier",
+"start": {
+"names": [
+"Kharkiya",
+"Khati",
+"Loharkhet"
+]
+},
+"stops": [
+{
+"names": [
+"Dwali",
+"Dhwali"
+],
+"ll": [
+30.17,
+79.99
+]
+},
+{
+"names": [
+"Kafni Glacier",
+"Kafni",
+"Zero Point",
+"Kafni Zero Point"
+],
+"ll": [
+30.21,
+80.05
+]
+}
+],
+"days": 6,
+"km": 70,
+"e": 3860,
+"dif": 2,
+"shape": "o",
+"st": "",
+"photo": "",
+"w": "",
+"old": 1
+},
+{
+"n": "Hemkund Sahib",
+"start": {
+"names": [
+"Govindghat",
+"Pulna"
+]
+},
+"stops": [
+{
+"names": [
+"Ghangaria",
+"Ghangharia"
+],
+"ll": [
+30.7,
+79.595
+]
+},
+{
+"names": [
+"Hemkund Sahib",
+"Gurudwara Hemkund Sahib",
+"Hemkund",
+"Gurudwara Shri Hemkund Sahib"
+],
+"ll": [
+30.6985,
+79.617
+]
+}
+],
+"days": 3,
+"km": 32,
+"e": 4633,
+"dif": 2,
+"shape": "o",
+"st": "",
+"photo": "",
+"w": "",
+"old": 1
+},
+{
+"n": "Dodital",
+"start": {
+"names": [
+"Sangamchatti",
+"Sangam Chatti",
+"Agoda"
+]
+},
+"stops": [
+{
+"names": [
+"Agoda"
+],
+"ll": [
+30.84,
+78.47
+]
+},
+{
+"names": [
+"Dodital",
+"Dodi Tal"
+],
+"ll": [
+30.875,
+78.52
+]
+}
+],
+"days": 4,
+"km": 44,
+"e": 4150,
+"dif": 2,
+"shape": "o",
+"st": "",
+"photo": "",
+"w": "",
+"old": 1
+},
+{
+"n": "Churdhar",
+"start": {
+"names": [
+"Nohradhar",
+"Nauradhar",
+"Naura Dhar"
+]
+},
+"stops": [
+{
+"names": [
+"Churdhar",
+"Churdhar Peak",
+"Shiva Statue",
+"Chur Peak"
+],
+"ll": [
+30.866,
+77.48
+]
+}
+],
+"days": 2,
+"km": 28,
+"e": 3647,
+"dif": 2,
+"shape": "o",
+"st": "",
+"photo": "",
+"w": "",
+"old": 1
+},
+{
+"n": "Kalindi Khal",
+"start": {
+"names": [
+"Gangotri"
+]
+},
+"stops": [
+{
+"names": [
+"Gaumukh",
+"Gomukh"
+],
+"ll": [
+30.926,
+79.081
+]
+},
+{
+"names": [
+"Nandanvan",
+"Nandanban"
+],
+"ll": [
+30.905,
+79.14
+]
+},
+{
+"names": [
+"Vasuki Tal",
+"Vasukital"
+],
+"ll": [
+30.88,
+79.17
+]
+},
+{
+"names": [
+"Kalindi Khal",
+"Kalindi Pass"
+],
+"ll": [
+30.91,
+79.29
+]
+},
+{
+"names": [
+"Ghastoli"
+],
+"ll": [
+30.91,
+79.45
+]
+},
+{
+"names": [
+"Mana"
+],
+"ll": [
+30.77,
+79.495
+]
+}
+],
+"days": 14,
+"km": 100,
+"e": 5950,
+"dif": 5,
+"shape": "t",
+"st": "",
+"photo": "",
+"w": "",
+"old": 1
+},
+{
+"n": "Phugtal Gompa",
+"start": {
+"names": [
+"Purne",
+"Cha",
+"Anmu"
+]
+},
+"stops": [
+{
+"names": [
+"Phugtal",
+"Phuktal",
+"Phugtal Gompa",
+"Phuktal Monastery",
+"Phugtal Monastery"
+],
+"ll": [
+33.268,
+77.179
+]
+}
+],
+"days": 3,
+"km": 30,
+"e": 3920,
+"dif": 2,
+"shape": "o",
+"st": "",
+"photo": "",
+"w": "",
+"old": 1
+},
+{
+"n": "Sar Pass",
+"start": {
+"names": [
+"Kasol",
+"Grahan"
+]
+},
+"stops": [
+{
+"names": [
+"Grahan"
+],
+"ll": [
+31.98,
+77.34
+]
+},
+{
+"names": [
+"Sar Pass",
+"Sar Pass Top",
+"Nagaru"
+],
+"ll": [
+32.0,
+77.42
+]
+},
+{
+"names": [
+"Barshaini",
+"Barsheni",
+"Pulga"
+],
+"ll": [
+32.0,
+77.45
+]
+}
+],
+"days": 5,
+"km": 48,
+"e": 4220,
+"dif": 3,
+"shape": "t",
+"st": "",
+"photo": "",
+"w": "",
+"old": 1
+},
+{
+"n": "Borasu Pass",
+"start": {
+"names": [
+"Sankri",
+"Taluka"
+]
+},
+"stops": [
+{
+"names": [
+"Osla"
+],
+"ll": [
+31.12,
+78.35
+]
+},
+{
+"names": [
+"Har Ki Dun",
+"Har ki Doon"
+],
+"ll": [
+31.15,
+78.43
+]
+},
+{
+"names": [
+"Borasu Pass",
+"Bara Su Pass"
+],
+"ll": [
+31.23,
+78.48
+]
+},
+{
+"names": [
+"Ranikanda",
+"Rani Kanda",
+"Zupika"
+],
+"ll": [
+31.3,
+78.5
+]
+},
+{
+"names": [
+"Chitkul"
+],
+"ll": [
+31.35,
+78.437
+]
+}
+],
+"days": 8,
+"km": 60,
+"e": 5450,
+"dif": 4,
+"shape": "t",
+"st": "",
+"photo": "",
+"w": "",
+"old": 1
+},
+{
+"n": "Ali–Bedni Bugyal",
+"start": {
+"names": [
+"Wan",
+"Didna",
+"Lohajung"
+]
+},
+"stops": [
+{
+"names": [
+"Bedni Bugyal",
+"Bedni",
+"Baidni Bugyal"
+],
+"ll": [
+30.21,
+79.67
+]
+},
+{
+"names": [
+"Ali Bugyal",
+"Aali Bugyal",
+"Auli Bugyal"
+],
+"ll": [
+30.19,
+79.66
+]
+}
+],
+"days": 5,
+"km": 30,
+"e": 3660,
+"dif": 2,
+"shape": "o",
+"st": "",
+"photo": "",
+"w": "",
+"old": 1
+},
+{
+"n": "Panwali Kantha",
+"start": {
+"names": [
+"Ghuttu"
+]
+},
+"stops": [
+{
+"names": [
+"Panwali Kantha",
+"Panwali Kantha Bugyal",
+"Panwali"
+],
+"ll": [
+30.6,
+78.87
+]
+}
+],
+"days": 5,
+"km": 40,
+"e": 3963,
+"dif": 2,
+"shape": "o",
+"st": "",
+"photo": "",
+"w": "",
+"old": 1
+},
+{
+"n": "Dzukou Valley",
+"start": {
+"names": [
+"Viswema",
+"Zakhama"
+]
+},
+"stops": [
+{
+"names": [
+"Dzukou Valley",
+"Dzukou Rest House",
+"Dzukou Camp",
+"Dzukou",
+"Dzukou Guest House"
+],
+"ll": [
+25.56,
+94.07
+]
+}
+],
+"days": 2,
+"km": 20,
+"e": 2450,
+"dif": 1,
+"shape": "o",
+"st": "",
+"photo": "",
+"w": "",
+"old": 1
+},
+{
+"n": "Kudremukh Peak Trek",
+"start": {
+"names": [
+"Mullodi",
+"Balegal",
+"Samse",
+"Mavinakere"
+]
+},
+"stops": [
+{
+"names": [
+"Kudremukh",
+"Kudremukh Peak",
+"Kudremukha"
+],
+"ll": [
+13.13,
+75.255
+]
+}
+],
+"days": 1,
+"km": 20,
+"e": 1894,
+"dif": 3,
+"shape": "o",
+"st": "",
+"photo": "",
+"w": "",
+"old": 1
+},
+{
+"n": "Mullayanagiri – Bababudangiri Ridge",
+"start": {
+"names": [
+"Sarpadari",
+"Mullayyanagiri",
+"Seethalayyanagiri"
+]
+},
+"stops": [
+{
+"names": [
+"Mullayanagiri",
+"Mullayyanagiri"
+],
+"ll": [
+13.391,
+75.721
+]
+},
+{
+"names": [
+"Baba Budangiri",
+"Bababudangiri",
+"Baba Budan Giri",
+"Dattatreya Peeta",
+"Datta Peeta"
+],
+"ll": [
+13.44,
+75.76
+]
+}
+],
+"days": 1,
+"km": 12,
+"e": 1925,
+"dif": 2,
+"shape": "t",
+"st": "",
+"photo": "",
+"w": "",
+"old": 1
+},
+{
+"n": "Kodachadri Trek",
+"start": {
+"names": [
+"Kollur",
+"Karekatte",
+"Nagodi"
+]
+},
+"stops": [
+{
+"names": [
+"Kodachadri",
+"Sarvajna Peetha",
+"Sarvajnapeetha"
+],
+"key": "ka59",
+"ll": [
+13.8608,
+74.8747
+],
+"src": "wiki"
+}
+],
+"days": 1,
+"km": 20,
+"e": 1343,
+"dif": 2,
+"shape": "o",
+"st": "",
+"photo": "",
+"w": "",
+"old": 1
+},
+{
+"n": "Chembra Peak Trek",
+"start": {
+"names": [
+"Erumakolly",
+"Meppadi",
+"Chembra Peak Trekking Point"
+]
+},
+"stops": [
+{
+"names": [
+"Hridayathadakam",
+"Heart Lake",
+"Hridaya Saras",
+"Hridhaya Thadakam"
+],
+"ll": [
+11.52,
+76.09
+]
+},
+{
+"names": [
+"Chembra Peak",
+"Chembra"
+],
+"ll": [
+11.512,
+76.087
+]
+}
+],
+"days": 1,
+"km": 10,
+"e": 2100,
+"dif": 2,
+"shape": "o",
+"st": "",
+"photo": "",
+"w": "",
+"old": 1
+},
+{
+"n": "Meesapulimala Trek",
+"start": {
+"names": [
+"Silent Valley",
+"Kolukkumalai",
+"Rhodo Valley",
+"Rhodo Mansion"
+]
+},
+"stops": [
+{
+"names": [
+"Meesapulimala",
+"Meeshapulimala"
+],
+"key": "kl146",
+"ll": [
+10.0974,
+77.2034
+],
+"src": "wiki"
+}
+],
+"days": 2,
+"km": 16,
+"e": 2640,
+"dif": 3,
+"shape": "o",
+"st": "",
+"photo": "",
+"w": "",
+"old": 1
+},
+{
+"n": "Agasthyarkoodam Trek",
+"start": {
+"names": [
+"Bonacaud",
+"Bonacaud Estate"
+]
+},
+"stops": [
+{
+"names": [
+"Athirumala",
+"Athirumala Camp"
+],
+"ll": [
+8.63,
+77.22
+]
+},
+{
+"names": [
+"Agasthyakoodam",
+"Agasthyarkoodam",
+"Agastya Mala",
+"Agasthyamalai",
+"Agastyamalai"
+],
+"ll": [
+8.6165,
+77.2455
+]
+}
+],
+"days": 3,
+"km": 40,
+"e": 1868,
+"dif": 4,
+"shape": "o",
+"st": "",
+"photo": "",
+"w": "",
+"old": 1
+},
+{
+"n": "Kalsubai Trek",
+"start": {
+"names": [
+"Bari"
+]
+},
+"stops": [
+{
+"names": [
+"Kalsubai",
+"Kalsubai Peak",
+"Kalasubai",
+"Kalsubai Temple"
+],
+"ll": [
+19.601,
+73.709
+]
+}
+],
+"days": 1,
+"km": 8,
+"e": 1646,
+"dif": 2,
+"shape": "o",
+"st": "",
+"photo": "",
+"w": "",
+"old": 1
+},
+{
+"n": "Nag Tibba",
+"start": {
+"names": [
+"Pantwari",
+"Panthwari"
+]
+},
+"stops": [
+{
+"names": [
+"Nag Tibba",
+"Nagtibba",
+"Nag Tibba Summit",
+"Jhandi"
+],
+"ll": [
+30.587,
+78.143
+]
+}
+],
+"days": 2,
+"km": 16,
+"e": 3022,
+"dif": 1,
+"shape": "o",
+"st": "",
+"photo": "",
+"w": "",
+"old": 1
+},
+{
+"n": "Prashar Lake",
+"start": {
+"names": [
+"Baggi",
+"Bagi"
+]
+},
+"stops": [
+{
+"names": [
+"Prashar Lake",
+"Parashar Lake"
+],
+"ll": [
+31.754,
+77.101
+]
+}
+],
+"days": 1,
+"km": 16,
+"e": 2730,
+"dif": 1,
+"shape": "o",
+"st": "",
+"photo": "",
+"w": "",
+"old": 1
+},
+{
+"n": "Adi Kailash & Om Parvat",
+"start": {
+"names": [
+"Gunji"
+]
+},
+"stops": [
+{
+"names": [
+"Nabi"
+],
+"ll": [
+30.19,
+80.84
+]
+},
+{
+"names": [
+"Kuti"
+],
+"ll": [
+30.31,
+80.75
+]
+},
+{
+"names": [
+"Jolingkong",
+"Jyolingkong",
+"Parvati Sarovar",
+"Adi Kailash"
+],
+"ll": [
+30.33,
+80.65
+]
+}
+],
+"days": 12,
+"km": 160,
+"e": 4600,
+"dif": 3,
+"shape": "o",
+"st": "",
+"photo": "",
+"w": "",
+"old": 1
 }
 ]
