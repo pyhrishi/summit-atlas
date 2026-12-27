@@ -1001,7 +1001,19 @@
 {
 "n": "Wicklow Way",
 "slug": "wicklow-way",
-"start": null,
+"fail": [],
+"skipped": [
+"Moyne"
+],
+"start": {
+"k": "wiki",
+"ll": [
+53.2747,
+-6.2672
+],
+"label": "Marlay Park",
+"off": 0
+},
 "stops": [
 {
 "sc": 1.007,
@@ -1064,28 +1076,23 @@
 "ele": null
 },
 {
-"sc": 0.989,
+"sc": 0.99,
 "sim": 0.98,
 "k": "historic",
 "ll": [
-52.7078,
--6.65309
+52.70781,
+-6.6476
 ],
 "label": "Clonegall",
-"off": 2.05,
+"off": 1.99,
 "ele": null
 }
 ],
-"skipped": [
-"Moyne"
-],
-"fail": [],
-"roadhead": 1,
-"on": 0.87,
+"on": 0.88,
 "pts": [
 [
-53.17242,
--6.22113
+53.2747,
+-6.2672
 ],
 [
 53.1808,
@@ -1108,38 +1115,38 @@
 -6.46356
 ],
 [
-52.7078,
--6.65309
+52.72966,
+-6.62583
 ]
 ],
-"s0": "Trailhead near Ballyreagh Bridge",
+"s0": "Marlay Park",
 "routed": "6/6",
-"km": 115.7,
+"km": 128.1,
 "exp": 130.0,
-"ratio": 0.89,
+"ratio": 0.99,
 "hi": 622,
 "e": 630,
 "ele": null,
-"gain": 2991,
-"loss": 3005,
+"gain": 3390,
+"loss": 3348,
 "gaps": [
-0.0,
-0.0,
-0.0,
-0.01,
-0.01,
+0.02,
 0.0,
 0.0,
 0.01,
 0.01,
+0.0,
+0.0,
 0.01,
 0.01,
-0.31
+0.01,
+0.01,
+0.0
 ],
-"foot": 71.2,
-"road": 44.1,
-"gap": 0,
-"size": 424632
+"foot": 84.6,
+"road": 43.2,
+"gap": 0.2,
+"size": 496034
 },
 {
 "n": "Great Glen Way",
@@ -2533,7 +2540,7 @@
 "slug": "cairn-gorm-and-ben-macdui",
 "fail": [],
 "start": {
-"sc": 0.978,
+"sc": 1.024,
 "sim": 1,
 "k": "place",
 "ll": [
@@ -2541,10 +2548,22 @@
 -3.65388
 ],
 "label": "Coire Cas",
-"off": 5.41,
+"off": 0.59,
 "ele": null
 },
 "stops": [
+{
+"sc": 1.049,
+"sim": 1,
+"k": "peak",
+"ll": [
+57.11677,
+-3.64449
+],
+"label": "Cairn Gorm",
+"off": 0.04,
+"ele": "1244"
+},
 {
 "sc": 1.049,
 "sim": 1,
@@ -2564,28 +2583,34 @@
 -3.65388
 ],
 [
+57.11677,
+-3.64449
+],
+[
 57.07039,
 -3.66913
 ]
 ],
 "s0": "Coire Cas",
-"routed": "1/1",
-"km": 7.0,
+"routed": "2/2",
+"km": 10.2,
 "exp": 9.0,
-"ratio": 0.78,
+"ratio": 1.13,
 "hi": 1305,
 "e": 1309,
 "ele": 1309,
-"gain": 397,
-"loss": 83,
+"gain": 638,
+"loss": 327,
 "gaps": [
 0.14,
+0.0,
+0.0,
 0.0
 ],
-"foot": 6.8,
+"foot": 10.0,
 "road": 0,
 "gap": 0,
-"size": 106884
+"size": 114526
 },
 {
 "n": "Falls of Glomach",
@@ -3000,20 +3025,15 @@
 {
 "n": "Coire Mhic Fhearchair, Beinn Eighe",
 "slug": "coire-mhic-fhearchair-beinn-eighe",
-"fail": [
-"distance 14.5 vs 7.5 expected"
-],
+"fail": [],
 "start": {
-"sc": 0.939,
-"sim": 1,
-"k": "place",
+"k": "wiki",
 "ll": [
-57.54459,
--5.51035
+57.5487,
+-5.4205
 ],
-"label": "Torridon",
-"off": 6.48,
-"ele": null
+"label": "Coire Dubh Mòr car park",
+"off": 0
 },
 "stops": [
 {
@@ -3031,94 +3051,32 @@
 ],
 "pts": [
 [
-57.5501,
--5.52034
+57.5487,
+-5.4205
 ],
 [
 57.5911,
 -5.445
 ]
 ],
-"s0": "Trailhead near Am ploc",
+"s0": "Coire Dubh Mòr car park",
 "routed": "1/1",
-"km": 14.5,
+"km": 8.8,
 "exp": 7.5,
-"ratio": 1.93,
+"ratio": 1.17,
 "hi": 592,
 "e": 600,
 "ele": null,
-"gain": 583,
-"loss": 12,
+"gain": 490,
+"loss": 14,
 "gaps": [
-0.0,
+0.17,
 0.11
 ],
-"foot": 12.6,
-"road": 1.8,
+"foot": 8.4,
+"road": 0.1,
 "gap": 0,
-"size": 191672,
-"second": {
-"n": "Coire Mhic Fhearchair, Beinn Eighe",
-"slug": "coire-mhic-fhearchair-beinn-eighe",
-"start": {
-"sc": 0.939,
-"sim": 1,
-"k": "place",
-"ll": [
-57.54459,
--5.51035
-],
-"label": "Torridon",
-"off": 6.48,
-"ele": null
-},
-"stops": [
-{
-"sc": 1.025,
-"sim": 1,
-"k": "lake",
-"ll": [
-57.5911,
--5.445
-],
-"label": "Loch Coire Mhic Fhearchair",
-"off": 1.26,
-"ele": null
-}
-],
-"fail": [
-"height 931 vs 600"
-],
-"roadhead": 1,
-"pts": [
-[
-57.56487,
--5.38319
-],
-[
-57.5911,
--5.445
-]
-],
-"s0": "Trailhead near Stuc Coire an Laoigh",
-"routed": "1/1",
-"km": 6.9,
-"exp": 7.5,
-"ratio": 0.92,
-"hi": 931,
-"e": 600,
-"ele": null,
-"gain": 929,
-"loss": 435,
-"gaps": [
-0.0,
-0.11
-],
-"foot": 6.8,
-"road": 0,
-"gap": 0,
-"size": 157777
-}
+"size": 165035
 },
 {
 "n": "Malvern Hills End to End",
@@ -3738,7 +3696,7 @@
 "slug": "snowdon-by-the-llanberis-path",
 "fail": [],
 "start": {
-"sc": 0.962,
+"sc": 0.971,
 "sim": 1,
 "k": "place",
 "ll": [
@@ -3746,22 +3704,10 @@
 -4.12775
 ],
 "label": "Llanberis",
-"off": 7.59,
+"off": 6.8,
 "ele": null
 },
 "stops": [
-{
-"sc": 0.866,
-"sim": 0.88,
-"k": "cliff",
-"ll": [
-53.05877,
--4.08207
-],
-"label": "Clogwyn Du",
-"off": 2.93,
-"ele": null
-},
 {
 "sc": 1.049,
 "sim": 1,
@@ -3781,34 +3727,28 @@
 -4.12529
 ],
 [
-53.05877,
--4.08207
-],
-[
 53.06849,
 -4.07623
 ]
 ],
 "s0": "Llanberis",
-"routed": "2/2",
-"km": 10.4,
+"routed": "1/1",
+"km": 7.7,
 "exp": 7.0,
-"ratio": 1.49,
-"hi": 1038,
+"ratio": 1.1,
+"hi": 1037,
 "e": 1085,
 "ele": 1085,
-"gain": 1166,
-"loss": 249,
+"gain": 912,
+"loss": 0,
 "gaps": [
 0.0,
-0.07,
-0.07,
 0.0
 ],
-"foot": 8.8,
+"foot": 6.2,
 "road": 1.5,
 "gap": 0,
-"size": 224337
+"size": 212615
 },
 {
 "n": "Carnedd Llewelyn",
@@ -7684,43 +7624,58 @@
 {
 "n": "Howth Cliff Walk",
 "slug": "howth-cliff-walk",
-"fail": [
-"no match: Baily Lighthouse"
+"fail": [],
+"start": {
+"sc": 1.003,
+"sim": 1,
+"k": "place",
+"ll": [
+53.38583,
+-6.06512
 ],
-"near": [
+"label": "Howth",
+"off": 2.81,
+"ele": null
+},
+"stops": [
+{
+"k": "wiki",
+"ll": [
+53.3617,
+-6.0527
+],
+"label": "Baily Lighthouse",
+"off": 0
+}
+],
+"pts": [
 [
-[
-0.3,
-"Webb's Castle Rock",
-"place"
+53.38267,
+-6.06544
 ],
 [
-0.6,
-"Lion's Head",
-"place"
-],
-[
-0.6,
-"Gaskin's Leap",
-"place"
-],
-[
-0.9,
-"Hidden Beach",
-"beach"
-],
-[
-1.0,
-"Highroom Bed",
-"place"
-],
-[
-1.0,
-"Round Tank (abandoned reservoir)",
-"historic"
+53.3617,
+-6.0527
 ]
-]
-]
+],
+"s0": "Howth",
+"routed": "1/1",
+"km": 2.9,
+"exp": 4.0,
+"ratio": 0.72,
+"hi": 135,
+"e": 130,
+"ele": null,
+"gain": 74,
+"loss": 117,
+"gaps": [
+0.0,
+0.03
+],
+"foot": 2.1,
+"road": 0.7,
+"gap": 0,
+"size": 82978
 },
 {
 "n": "The Quiraing",
@@ -9128,43 +9083,58 @@
 {
 "n": "Wistman's Wood",
 "slug": "wistman-s-wood",
-"fail": [
-"no match: Wistman's Wood"
+"fail": [],
+"start": {
+"sc": 1.007,
+"sim": 1,
+"k": "place",
+"ll": [
+50.55848,
+-3.96598
 ],
-"near": [
+"label": "Two Bridges",
+"off": 2.16,
+"ele": null
+},
+"stops": [
+{
+"k": "wiki",
+"ll": [
+50.5777,
+-3.9612
+],
+"label": "Wistman's Wood",
+"off": 0
+}
+],
+"pts": [
 [
-[
-0.3,
-"Littaford Tor",
-"peak"
+50.55848,
+-3.96598
 ],
 [
-0.4,
-"Little Bee Tor",
-"peak"
-],
-[
-0.8,
-"House ruins",
-"fort"
-],
-[
-0.9,
-"Dartmoor National Park",
-"attraction"
-],
-[
-0.9,
-"Longaford Tor",
-"peak"
-],
-[
-1.0,
-"Beardown Tors",
-"peak"
+50.5777,
+-3.9612
 ]
-]
-]
+],
+"s0": "Two Bridges",
+"routed": "1/1",
+"km": 2.4,
+"exp": 2.5,
+"ratio": 0.96,
+"hi": 411,
+"e": 400,
+"ele": null,
+"gain": 70,
+"loss": 0,
+"gaps": [
+0.01,
+0.05
+],
+"foot": 2.2,
+"road": 0.1,
+"gap": 0,
+"size": 76996
 },
 {
 "n": "Dunstanburgh Castle",
