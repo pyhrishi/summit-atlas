@@ -282,14 +282,14 @@
 ],
 "s0": "Palenica Białczańska",
 "routed": "3/3",
-"km": 20.0,
+"km": 13.4,
 "exp": 13.0,
-"ratio": 1.54,
+"ratio": 1.03,
 "hi": 2436,
 "e": 2499,
 "ele": 2503,
-"gain": 2103,
-"loss": 658,
+"gain": 1456,
+"loss": 13,
 "gaps": [
 0.01,
 0.21,
@@ -298,10 +298,10 @@
 0.22,
 0.0
 ],
-"foot": 17.6,
-"road": 1.4,
-"gap": 0.1,
-"size": 278866
+"foot": 12.5,
+"road": 0,
+"gap": 0,
+"size": 260904
 },
 {
 "n": "Rysy from Štrbské Pleso",
@@ -793,9 +793,6 @@
 "n": "Five Polish Ponds Valley",
 "slug": "five-polish-ponds-valley",
 "fail": [],
-"skipped": [
-"Wodogrzmoty Mickiewicza"
-],
 "start": {
 "k": "wiki",
 "ll": [
@@ -828,63 +825,27 @@
 ],
 "s0": "Palenica Białczańska",
 "routed": "1/1",
-"km": 12.3,
+"km": 7.5,
 "exp": 9.5,
-"ratio": 1.29,
-"hi": 2160,
-"e": 0,
+"ratio": 0.79,
+"hi": 1667,
+"e": 1671,
 "ele": null,
-"gain": 1266,
-"loss": 587,
+"gain": 670,
+"loss": 0,
 "gaps": [
 0.01,
 0.02
 ],
-"foot": 12.3,
-"road": 0.0,
+"foot": 7.4,
+"road": 0,
 "gap": 0,
-"size": 260034
+"size": 242742
 },
 {
 "n": "Śnieżka from Karpacz",
 "slug": "sniezka-from-karpacz",
-"fail": [
-"no match: Śnieżka"
-],
-"near": [
-[
-[
-0.0,
-"Kaplica pw. Świętego Wawrzyńca",
-"historic"
-],
-[
-0.0,
-"Dla Józefa Odrowąża-Pieniążka",
-"historic"
-],
-[
-0.0,
-"Śnieżka / Sněžka",
-"peak"
-],
-[
-0.0,
-"Adolf Klepš",
-"historic"
-],
-[
-0.0,
-"45 lat ludowego wojska polskiego",
-"historic"
-],
-[
-0.1,
-"Sněžka",
-"station"
-]
-]
-],
+"fail": [],
 "start": {
 "sc": 1.001,
 "sim": 1,
@@ -910,8 +871,50 @@
 "off": 0.29,
 "ele": "1195"
 },
-null
+{
+"k": "wiki",
+"ll": [
+50.736,
+15.7399
+],
+"label": "Śnieżka",
+"off": 0
+}
+],
+"pts": [
+[
+50.77475,
+15.7542
+],
+[
+50.74904,
+15.70261
+],
+[
+50.736,
+15.7399
 ]
+],
+"s0": "Karpacz",
+"routed": "2/2",
+"km": 10.2,
+"exp": 8.0,
+"ratio": 1.27,
+"hi": 1578,
+"e": 1603,
+"ele": null,
+"gain": 995,
+"loss": 53,
+"gaps": [
+0.02,
+0.02,
+0.02,
+0.01
+],
+"foot": 7.8,
+"road": 2.4,
+"gap": 0,
+"size": 222726
 },
 {
 "n": "Lysá Hora",
@@ -1230,43 +1233,7 @@ null
 {
 "n": "Sněžka from Pec",
 "slug": "snezka-from-pec",
-"fail": [
-"no match: Śnieżka"
-],
-"near": [
-[
-[
-0.0,
-"Kaplica pw. Świętego Wawrzyńca",
-"historic"
-],
-[
-0.0,
-"Dla Józefa Odrowąża-Pieniążka",
-"historic"
-],
-[
-0.0,
-"Śnieżka / Sněžka",
-"peak"
-],
-[
-0.0,
-"Adolf Klepš",
-"historic"
-],
-[
-0.0,
-"45 lat ludowego wojska polskiego",
-"historic"
-],
-[
-0.1,
-"Sněžka",
-"station"
-]
-]
-],
+"fail": [],
 "start": {
 "sc": 1.012,
 "sim": 1,
@@ -1292,8 +1259,50 @@ null
 "off": 2.4,
 "ele": null
 },
-null
+{
+"k": "wiki",
+"ll": [
+50.736,
+15.7399
+],
+"label": "Sněžka",
+"off": 0
+}
+],
+"pts": [
+[
+50.70517,
+15.73278
+],
+[
+50.73604,
+15.73775
+],
+[
+50.736,
+15.7399
 ]
+],
+"s0": "Pec pod Sněžkou",
+"routed": "2/2",
+"km": 6.2,
+"exp": 7.5,
+"ratio": 0.83,
+"hi": 1578,
+"e": 1603,
+"ele": null,
+"gain": 746,
+"loss": 25,
+"gaps": [
+0.0,
+0.04,
+0.04,
+0.01
+],
+"foot": 5.6,
+"road": 0.5,
+"gap": 0,
+"size": 126693
 },
 {
 "n": "Praděd by the Bílá Opava",
