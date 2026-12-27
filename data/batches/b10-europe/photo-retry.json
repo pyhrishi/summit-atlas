@@ -1,0 +1,707 @@
+{
+"Belle-Île Coast Path": [
+47.294,
+-3.0823,
+"Aiguilles de Port-Coton Belle-Île",
+"Pointe des Poulains"
+],
+"Héric Gorge": [
+43.59951,
+2.95549,
+"Gorges d'Héric",
+"Caroux gorges"
+],
+"GR 20": [
+41.7567,
+9.3071,
+"GR20 Corse randonnée",
+"GR 20 Corsica refuge"
+],
+"Way of the Gods": [
+43.7698,
+11.25564,
+"Via degli Dei Appennino",
+"Passo della Futa panorama"
+],
+"San Gimignano to Siena": [
+43.3285,
+11.3283,
+"Monteriggioni walls panorama",
+"San Gimignano panorama"
+],
+"Pollino: Serra di Crispo": [
+39.93563,
+16.21136,
+"Pino loricato Pollino",
+"Serra di Crispo"
+],
+"Pilato Lake": [
+42.82554,
+13.2646,
+"Lago di Pilato Sibillini"
+],
+"Zingaro Nature Reserve": [
+38.11094,
+12.78963,
+"Riserva dello Zingaro cala",
+"Tonnarella dell'Uzzo"
+],
+"Girolata": [
+42.34969,
+8.61245,
+"Girolata Corse golfe"
+],
+"Punta Campanella": [
+40.56937,
+14.32474,
+"Punta Campanella Capri torre"
+],
+"Cala Luna": [
+40.22635,
+9.6262,
+"Cala Luna Sardegna",
+"Cala Luna beach Sardinia"
+],
+"Spelunca Gorge": [
+42.25783,
+8.74506,
+"Gorges de Spelunca",
+"Pont de Zaglia Corse"
+],
+"Basque Coast to Saint-Jean-Pied-de-Port": [
+43.16241,
+-1.23405,
+"Ainhoa Pays Basque village",
+"Saint-Étienne-de-Baïgorry pont",
+"Iparla crête"
+],
+"Collioure to Cerbère": [
+42.4413,
+3.1647,
+"Cap Béar phare",
+"Banyuls-sur-Mer vignes côte Vermeille"
+],
+"Añisclo Canyon": [
+42.61015,
+0.0507,
+"Cañón de Añisclo",
+"Añisclo canyon Ordesa"
+],
+"Lac d'Oô and Lac d'Espingo": [
+42.72849,
+0.49575,
+"Lac d'Oô cascade",
+"Lac d'Espingo"
+],
+"Ibones de Anayet": [
+42.78129,
+-0.44251,
+"Ibón de Anayet Midi d'Ossau",
+"Ibones de Anayet"
+],
+"Port de Vénasque": [
+42.69282,
+0.64101,
+"Port de Vénasque Boums",
+"Hospice de France Luchon port de Vénasque"
+],
+"Ibón de Acherito": [
+42.87967,
+-0.70769,
+"Ibón de Acherito"
+],
+"Pic de Casamanya": [
+42.58459,
+1.56548,
+"Casamanya Andorra pic"
+],
+"Aigualluts Falls": [
+42.66831,
+0.66561,
+"Forau de Aigualluts",
+"Aigualluts cascada Aneto"
+],
+"Tristaina Lakes": [
+42.63736,
+1.49019,
+"Tristaina Andorra",
+"Estanys de Tristaina"
+],
+"Höhbalmen": [
+46.00665,
+7.71253,
+"Höhbalmen Matterhorn",
+"Trift Zermatt"
+],
+"Gemmi Pass": [
+46.37932,
+7.62674,
+"Daubensee Gemmi",
+"Gemmipass Leukerbad"
+],
+"Fenêtre d'Arpette": [
+46.05773,
+7.00135,
+"Fenêtre d'Arpette",
+"Val d'Arpette"
+],
+"Sentier des Chamois": [
+46.03292,
+7.30768,
+"Grand Combin Verbier Mont Fort",
+"Cabane de Louvie lac"
+],
+"Dix Hut": [
+46.01112,
+7.41758,
+"Cabane des Dix Cheilon",
+"Mont Blanc de Cheilon"
+],
+"Lac Bleu d'Arolla": [
+46.05071,
+7.48038,
+"Lac Bleu Arolla"
+],
+"Oberhornsee": [
+46.5036,
+7.87324,
+"Oberhornsee"
+],
+"Niesen": [
+46.645,
+7.651,
+"Niesen Thunersee",
+"Niesen mountain"
+],
+"Four Lakes Trail": [
+46.79407,
+8.39073,
+"Engstlensee",
+"Trübsee Engelberg"
+],
+"Via Spluga": [
+46.32007,
+9.40074,
+"Splügenpass",
+"Isola Splügen Via Spluga",
+"Cardinello"
+],
+"Verzasca Valley": [
+46.2592,
+8.83858,
+"Lavertezzo Ponte dei Salti",
+"Verzasca Lavertezzo"
+],
+"Five Lakes Walk, Pizol": [
+46.99458,
+9.40054,
+"Pizol Wildsee",
+"Pizol Schottensee",
+"5-Seen-Wanderung Pizol"
+],
+"Creux du Van": [
+46.93207,
+6.72968,
+"Creux du Van cirque",
+"Creux-du-Van panorama"
+],
+"Areuse Gorge": [
+46.94875,
+6.83587,
+"Gorges de l'Areuse"
+],
+"La Jonction": [
+45.87692,
+6.85791,
+"La Jonction Glacier des Bossons",
+"Glacier de Taconnaz Bossons"
+],
+"Lac d'Anterne": [
+45.99149,
+6.79743,
+"Lac d'Anterne",
+"Rochers des Fiz Anterne"
+],
+"Bout du Monde, Fer-à-Cheval": [
+46.10985,
+6.86373,
+"Cirque du Fer-à-Cheval",
+"Cirque du Fer à Cheval Sixt"
+],
+"Parmelan": [
+45.9482,
+6.23809,
+"Parmelan Annecy",
+"Montagne du Parmelan"
+],
+"Merlet Lakes": [
+45.35919,
+6.64627,
+"Lac Merlet Courchevel",
+"Lacs Merlet"
+],
+"Lac du Lauvitel": [
+44.97005,
+6.06456,
+"Lac Lauvitel",
+"Lauvitel Oisans"
+],
+"Lac de l'Eychauda": [
+44.93198,
+6.47748,
+"Lac de l'Eychauda",
+"Eychauda"
+],
+"La Pilatte Valley": [
+44.86997,
+6.33193,
+"Refuge de la Pilatte",
+"Vallon de la Pilatte Bérarde",
+"La Bérarde Vénéon"
+],
+"Lac Achard": [
+45.11397,
+5.9017,
+"Lac Achard Chamrousse"
+],
+"Lac du Crozet": [
+45.17096,
+5.93541,
+"Lac du Crozet Belledonne",
+"Lac Crozet"
+],
+"Sept Laux": [
+45.2508,
+6.07779,
+"Sept Laux lac",
+"Les Sept Laux Belledonne"
+],
+"Gran Lago, Mont Avic": [
+45.64165,
+7.55972,
+"Parco del Mont Avic lago",
+"Gran Lago Mont Avic"
+],
+"Alta Via 1 (Aosta Valley)": [
+45.78742,
+6.97306,
+"Rifugio Barmasse",
+"Rifugio Cuney",
+"Alta Via 1 Valle d'Aosta"
+],
+"Alpe Veglia": [
+46.27397,
+8.14538,
+"Alpe Veglia Monte Leone",
+"Alpe Veglia"
+],
+"Curò Hut and Barbellino Lakes": [
+46.068,
+10.1,
+"Lago Barbellino",
+"Rifugio Curò"
+],
+"Forni Glacier Trail": [
+46.41485,
+10.58398,
+"Ghiacciaio dei Forni",
+"Forni glacier Stelvio"
+],
+"Cares Gorge": [
+43.21326,
+-4.90511,
+"Ruta del Cares",
+"Garganta del Cares"
+],
+"Puertos de Áliva": [
+43.12776,
+-4.78695,
+"Puertos de Áliva",
+"Refugio de Áliva"
+],
+"Laguna Negra and Urbión": [
+42.01144,
+-2.87848,
+"Laguna Negra Urbión",
+"Laguna Negra Soria"
+],
+"El Torreón, Grazalema": [
+36.76567,
+-5.42251,
+"Sierra del Pinar Grazalema",
+"El Torreón Grazalema"
+],
+"Dry Stone Route, Mallorca": [
+39.87921,
+3.01571,
+"Ruta de pedra en sec",
+"Serra de Tramuntana Cúber",
+"Valldemossa Tramuntana"
+],
+"Talaia d'Alcúdia": [
+39.86607,
+3.17364,
+"Talaia d'Alcúdia",
+"Alcúdia peninsula Penya Roja"
+],
+"Camí de Cavalls": [
+39.82503,
+4.22479,
+"Camí de Cavalls Menorca",
+"Cala Pregonda"
+],
+"Roques de García": [
+28.22656,
+-16.63507,
+"Roques de García Teide",
+"Roque Cinchado"
+],
+"Anaga Lighthouse Loop": [
+28.5812,
+-16.1412,
+"Faro de Anaga",
+"Roque Bermejo Anaga"
+],
+"Paisaje Lunar": [
+28.19103,
+-16.60391,
+"Paisaje Lunar Vilaflor",
+"Paisaje Lunar Tenerife"
+],
+"Güi Güi Beach": [
+27.94461,
+-15.8279,
+"Playa de Güigüí",
+"Guguy Gran Canaria"
+],
+"Route of the Volcanoes, La Palma": [
+28.49248,
+-17.84414,
+"Cumbre Vieja volcán La Palma ruta",
+"Volcán Deseada",
+"Volcán Martín La Palma"
+],
+"Levada do Furado": [
+32.74733,
+-16.82566,
+"Levada do Furado",
+"Ribeiro Frio levada"
+],
+"Fajã da Caldeira de Santo Cristo": [
+38.64107,
+-27.96662,
+"Fajã da Caldeira de Santo Cristo",
+"Fajã dos Cubres"
+],
+"Fishermen's Trail": [
+37.43323,
+-8.7702,
+"Zambujeira do Mar costa",
+"Almograve praia",
+"Cabo Sardão"
+],
+"Seven Hanging Valleys": [
+37.09137,
+-8.45552,
+"Praia da Marinha Algarve",
+"Benagil Algarve cliffs"
+],
+"Paiva Walkways": [
+40.98827,
+-8.22229,
+"Passadiços do Paiva"
+],
+"Talasnal and the Schist Villages": [
+40.09173,
+-8.22593,
+"Talasnal",
+"Talasnal aldeia do xisto"
+],
+"Great Glen Way": [
+57.47901,
+-4.22574,
+"Loch Ness Urquhart",
+"Caledonian Canal Neptune's Staircase",
+"Loch Oich"
+],
+"Buachaille Etive Mòr": [
+56.64685,
+-4.89876,
+"Buachaille Etive Mor",
+"Stob Dearg Buachaille"
+],
+"Kinloch Hourn to Inverie": [
+57.03859,
+-5.68518,
+"Barrisdale Bay Knoydart",
+"Loch Hourn",
+"Inverie Knoydart"
+],
+"Loch Skeen": [
+55.4341,
+-3.31088,
+"Loch Skeen",
+"Grey Mare's Tail Moffat"
+],
+"Fife Coast: Elie to Crail": [
+56.26068,
+-2.62671,
+"Crail harbour",
+"Pittenweem harbour",
+"St Monans harbour"
+],
+"Helvellyn by Striding Edge": [
+54.53,
+-3.01587,
+"Striding Edge Helvellyn",
+"Red Tarn Helvellyn"
+],
+"Cumbria Way": [
+54.89485,
+-2.93623,
+"Stake Pass Langdale",
+"Derwentwater Borrowdale",
+"Skiddaw House"
+],
+"Box Hill": [
+51.24778,
+-0.31118,
+"Box Hill Surrey view",
+"Box Hill Dorking"
+],
+"St Davids Head": [
+51.90302,
+-5.31272,
+"St David's Head Pembrokeshire",
+"Whitesands Bay Carn Llidi"
+],
+"Holyhead Mountain": [
+53.31338,
+-4.67558,
+"Holyhead Mountain",
+"South Stack lighthouse Anglesey"
+],
+"Slieve Binnian": [
+54.14198,
+-5.98006,
+"Slieve Binnian Mourne",
+"Slieve Binnian"
+],
+"Croagh Patrick": [
+53.76003,
+-9.65925,
+"Croagh Patrick Mayo"
+],
+"Mullaghmore, the Burren": [
+53.00672,
+-9.00104,
+"Mullaghmore Burren",
+"Mullagh More Clare"
+],
+"Dronningstien": [
+60.32576,
+6.65908,
+"Lofthus Hardanger Sørfjorden",
+"Dronningstien",
+"Ullensvang fjord"
+],
+"Aurlandsdalen": [
+60.87438,
+7.33685,
+"Aurlandsdalen Østerbø",
+"Aurlandsdalen"
+],
+"Romsdalseggen": [
+62.567,
+7.688,
+"Romsdalseggen",
+"Rampestreken",
+"Romsdalen Trollveggen"
+],
+"Stórurð": [
+65.51,
+-13.99,
+"Stórurð",
+"Dyrfjöll"
+],
+"Seceda Ridge": [
+46.55903,
+11.71548,
+"Seceda Odle",
+"Seceda Geisler"
+],
+"Baita Segantini": [
+46.29858,
+11.80437,
+"Baita Segantini",
+"Cimon della Pala Rolle"
+],
+"Cima Carega": [
+45.72396,
+11.13009,
+"Cima Carega",
+"Rifugio Fraccaroli Carega"
+],
+"Rilke Trail and Val Rosandra": [
+45.61502,
+13.88412,
+"Val Rosandra",
+"Val Rosandra cascata"
+],
+"Fusine Lakes and Zacchi Hut": [
+46.45921,
+13.68428,
+"Laghi di Fusine",
+"Lago superiore di Fusine Mangart"
+],
+"Berliner Hütte and Schwarzsee": [
+47.04018,
+11.82976,
+"Berliner Hütte Zillertal",
+"Schwarzsee Berliner Hütte"
+],
+"Klafferkessel": [
+47.28647,
+13.76939,
+"Klafferkessel"
+],
+"Tscheppa Gorge": [
+46.48794,
+14.2637,
+"Tscheppaschlucht",
+"Tschaukofall"
+],
+"Kamnik Saddle": [
+46.35961,
+14.59799,
+"Kamniško sedlo",
+"Kamniško sedlo Brana Planjava"
+],
+"Snežnik": [
+45.58852,
+14.44754,
+"Veliki Snežnik",
+"Snežnik vrh gora"
+],
+"Trzy Korony": [
+49.41383,
+20.41422,
+"Trzy Korony Pieniny",
+"Pieniny Trzy Korony Dunajec"
+],
+"Tatranská Magistrála": [
+49.21013,
+20.22114,
+"Tatranská magistrála",
+"Vysoké Tatry Batizovské pleso",
+"Štrbské pleso Tatry"
+],
+"Lysá Hora": [
+49.54598,
+18.44727,
+"Lysá hora Beskydy vrchol",
+"Lysá hora Moravskoslezské Beskydy"
+],
+"Rám Gorge": [
+47.71995,
+18.89902,
+"Rám-szakadék"
+],
+"Klek": [
+45.258,
+15.142,
+"Klek Ogulin planina",
+"Klek mountain Croatia"
+],
+"Umoljani to Lukomir": [
+43.637,
+18.18,
+"Lukomir Bjelašnica",
+"Lukomir selo"
+],
+"Peaks of the Balkans": [
+42.52,
+19.84,
+"Valbona Accursed Mountains",
+"Prokletije Ropojana",
+"Doberdol"
+],
+"Enipeas Gorge": [
+40.084,
+22.407,
+"Enipeas gorge Olympus",
+"Enipeas Litochoro"
+],
+"Samaria Gorge": [
+35.23,
+23.96,
+"Samaria Gorge Crete iron gates",
+"Samaria gorge"
+],
+"Imbros Gorge": [
+35.21,
+24.17,
+"Imbros Gorge Crete",
+"Imbros gorge"
+],
+"Agia Roumeli to Loutro": [
+35.198,
+24.08,
+"Loutro Crete",
+"Agios Pavlos Agia Roumeli"
+],
+"Zakros Gorge": [
+35.098,
+26.26,
+"Gorge of the Dead Zakros",
+"Zakros gorge"
+],
+"Profitis Ilias, Taygetus": [
+36.953,
+22.354,
+"Taygetos Profitis Ilias",
+"Taygetus mountain Sparta"
+],
+"Jochberg": [
+47.625,
+11.375,
+"Jochberg Walchensee",
+"Jochberg Kochelsee"
+],
+"Rotwand": [
+47.65,
+11.935,
+"Rotwand Spitzingsee",
+"Rotwandhaus"
+],
+"Kuhstall Arch": [
+50.923,
+14.255,
+"Kuhstall Sächsische Schweiz",
+"Kuhstall Felsentor"
+],
+"Lilienstein": [
+50.935,
+14.095,
+"Lilienstein Elbe",
+"Lilienstein Königstein"
+],
+"Wutach Gorge": [
+47.845,
+8.42,
+"Wutachschlucht"
+],
+"Schluchtensteig": [
+47.63,
+7.905,
+"Schluchtensteig",
+"Haslachschlucht",
+"Wehratal"
+],
+"Lusen": [
+48.939,
+13.507,
+"Lusen Bayerischer Wald Gipfel",
+"Lusengipfel"
+]
+}
