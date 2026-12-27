@@ -1,0 +1,5558 @@
+[
+{
+"n": "Padjelanta Trail",
+"slug": "padjelanta-trail",
+"fail": [
+"no match: Änonjálmme"
+],
+"skipped": [
+"Njunjes",
+"Tarraluoppal",
+"Låddejåkk",
+"Kisuris"
+],
+"near": [
+[
+[
+3.1,
+"Guodekvárásj",
+"peak"
+],
+[
+5.4,
+"Guodekjávrre",
+"lake"
+],
+[
+5.6,
+"Akkajaure",
+"lake"
+],
+[
+5.8,
+"Campesite 1",
+"camp_site"
+],
+[
+6.4,
+"Ritsem",
+"place"
+],
+[
+6.6,
+"Lulebårre",
+"ridge"
+]
+]
+],
+"start": {
+"sc": 1.002,
+"sim": 1,
+"k": "place",
+"ll": [
+66.95211,
+17.72075
+],
+"label": "Kvikkjokk",
+"off": 60.18,
+"ele": null
+},
+"stops": [
+{
+"sc": 0.956,
+"sim": 1,
+"k": "place",
+"ll": [
+67.31915,
+16.6972
+],
+"label": "Stáloluokta",
+"off": 0.18,
+"ele": null
+},
+null
+]
+},
+{
+"n": "High Coast Trail",
+"slug": "high-coast-trail",
+"fail": [],
+"start": {
+"sc": 0.993,
+"sim": 1,
+"k": "peak",
+"ll": [
+62.80265,
+17.95969
+],
+"label": "Hornöberget",
+"off": 8.12,
+"ele": "123"
+},
+"stops": [
+{
+"sc": 0.857,
+"sim": 1,
+"k": "place",
+"ll": [
+62.83552,
+18.10237
+],
+"label": "Lappudden",
+"off": 4.17,
+"ele": null
+},
+{
+"sc": 0.938,
+"sim": 1,
+"k": "place",
+"ll": [
+63.01046,
+18.18447
+],
+"label": "Ullånger",
+"off": 1.08,
+"ele": null
+},
+{
+"sc": 1.04,
+"sim": 1,
+"k": "peak",
+"ll": [
+63.07558,
+18.35002
+],
+"label": "Skuleberget",
+"off": 0.49,
+"ele": "294.4"
+},
+{
+"sc": 0.934,
+"sim": 1,
+"k": "place",
+"ll": [
+63.16947,
+18.55462
+],
+"label": "Köpmanholmen",
+"off": 1.28,
+"ele": null
+},
+{
+"sc": 0.957,
+"sim": 1,
+"k": "place",
+"ll": [
+63.28886,
+18.71602
+],
+"label": "Örnsköldsvik",
+"off": 0.13,
+"ele": null
+}
+],
+"on": 0.88,
+"pts": [
+[
+62.80265,
+17.95969
+],
+[
+62.83552,
+18.10237
+],
+[
+63.01046,
+18.18447
+],
+[
+63.07558,
+18.35002
+],
+[
+63.16947,
+18.55462
+],
+[
+63.28886,
+18.71602
+]
+],
+"s0": "Hornöberget",
+"routed": "5/5",
+"km": 146.1,
+"exp": 130.0,
+"ratio": 1.12,
+"hi": 251,
+"e": 286,
+"ele": null,
+"gain": 2495,
+"loss": 2589,
+"gaps": [
+0.01,
+0.01,
+0.01,
+0.04,
+0.04,
+0.01,
+0.01,
+0.11,
+0.11,
+0.03
+],
+"foot": 79.8,
+"road": 65.8,
+"gap": 0.2,
+"size": 456197
+},
+{
+"n": "Jotunheimen Hut Circuit",
+"slug": "jotunheimen-hut-circuit",
+"fail": [],
+"start": {
+"sc": 1.04,
+"sim": 1,
+"k": "place",
+"ll": [
+61.49541,
+8.80956
+],
+"label": "Gjendesheim",
+"off": 9.42,
+"ele": null
+},
+"stops": [
+{
+"sc": 1.037,
+"sim": 1,
+"k": "camp_site",
+"ll": [
+61.48929,
+8.63261
+],
+"label": "Memurubu",
+"off": 0.67,
+"ele": null
+},
+{
+"sc": 0.999,
+"sim": 1,
+"k": "historic",
+"ll": [
+61.45159,
+8.48854
+],
+"label": "Gjendebu",
+"off": 2.55,
+"ele": null
+},
+{
+"sc": 0.996,
+"sim": 1,
+"k": "alpine_hut",
+"ll": [
+61.54856,
+8.2476
+],
+"label": "Leirvassbu",
+"off": 0.2,
+"ele": "1410"
+},
+{
+"sc": 1.046,
+"sim": 1,
+"k": "camp_site",
+"ll": [
+61.62561,
+8.402
+],
+"label": "Spiterstulen",
+"off": 0.19,
+"ele": null
+},
+{
+"sc": 0.957,
+"sim": 1,
+"k": "alpine_hut",
+"ll": [
+61.62263,
+8.63273
+],
+"label": "Glitterheim",
+"off": 2.14,
+"ele": "1390"
+}
+],
+"pts": [
+[
+61.49541,
+8.80956
+],
+[
+61.48929,
+8.63261
+],
+[
+61.45159,
+8.48854
+],
+[
+61.54856,
+8.2476
+],
+[
+61.62561,
+8.402
+],
+[
+61.62263,
+8.63273
+],
+[
+61.49541,
+8.80956
+]
+],
+"s0": "Gjendesheim",
+"routed": "6/6",
+"km": 91.5,
+"exp": 110.0,
+"ratio": 0.83,
+"hi": 2083,
+"e": 1900,
+"ele": 1390,
+"gain": 2784,
+"loss": 2780,
+"gaps": [
+0.0,
+0.01,
+0.01,
+0.01,
+0.01,
+0.02,
+0.02,
+0.02,
+0.02,
+0.01,
+0.01,
+0.0
+],
+"foot": 89.7,
+"road": 1.7,
+"gap": 0,
+"size": 649813
+},
+{
+"n": "Kungsleden: Abisko to Nikkaluokta",
+"slug": "kungsleden-abisko-to-nikkaluokta",
+"fail": [
+"trail stops 2.11 km short",
+"height 1744 vs 1140"
+],
+"skipped": [
+"Alesjaure",
+"Tjäktja",
+"Singi"
+],
+"start": {
+"sc": 1.04,
+"sim": 1,
+"k": "station",
+"ll": [
+68.35738,
+18.78247
+],
+"label": "Abisko Turiststation",
+"off": 9.76,
+"ele": null
+},
+"stops": [
+{
+"sc": 1.021,
+"sim": 1,
+"k": "lake",
+"ll": [
+68.29395,
+18.61826
+],
+"label": "Ábeskojávri",
+"off": 1.44,
+"ele": "487.5"
+},
+{
+"sc": 0.936,
+"sim": 1,
+"k": "peak",
+"ll": [
+67.93131,
+18.15436
+],
+"label": "Sälka",
+"off": 5.68,
+"ele": "1865"
+},
+{
+"sc": 0.955,
+"sim": 1,
+"k": "place",
+"ll": [
+67.86895,
+18.62027
+],
+"label": "Kebnekaise Fjällstation",
+"off": 0.24,
+"ele": null
+},
+{
+"sc": 0.955,
+"sim": 1,
+"k": "place",
+"ll": [
+67.85136,
+19.01542
+],
+"label": "Nikkaluokta",
+"off": 0.27,
+"ele": null
+}
+],
+"pts": [
+[
+68.35738,
+18.78247
+],
+[
+68.29395,
+18.61826
+],
+[
+67.93131,
+18.15436
+],
+[
+67.86895,
+18.62027
+],
+[
+67.85136,
+19.01542
+]
+],
+"s0": "Abisko Turiststation",
+"routed": "4/4",
+"km": 122.0,
+"exp": 105.0,
+"ratio": 1.16,
+"hi": 1744,
+"e": 1140,
+"ele": null,
+"gain": 2200,
+"loss": 2115,
+"gaps": [
+0.02,
+0.24,
+0.24,
+2.11,
+2.11,
+0.01,
+0.01,
+0.04
+],
+"foot": 117.0,
+"road": 0.2,
+"gap": 0,
+"size": 599362
+},
+{
+"n": "Karhunkierros",
+"slug": "karhunkierros",
+"fail": [],
+"skipped": [
+"Oulanka"
+],
+"start": {
+"sc": 1.035,
+"sim": 1,
+"k": "place",
+"ll": [
+66.51595,
+29.04378
+],
+"label": "Hautajärvi",
+"off": 10.92,
+"ele": null
+},
+"stops": [
+{
+"sc": 1.016,
+"sim": 1,
+"k": "lake",
+"ll": [
+66.4306,
+29.16554
+],
+"label": "Savilampi",
+"off": 0.69,
+"ele": "170.2"
+},
+{
+"sc": 0.959,
+"sim": 1,
+"k": "camp_site",
+"ll": [
+66.3029,
+29.51999
+],
+"label": "Jussinkämppä",
+"off": 4.54,
+"ele": null
+},
+{
+"sc": 0.921,
+"sim": 1,
+"k": "place",
+"ll": [
+66.27202,
+29.38807
+],
+"label": "Juuma",
+"off": 1.97,
+"ele": null
+},
+{
+"sc": 1.02,
+"sim": 1,
+"k": "peak",
+"ll": [
+66.16555,
+29.15149
+],
+"label": "Ruka",
+"off": 0.5,
+"ele": "500.4"
+}
+],
+"on": 0.95,
+"pts": [
+[
+66.51896,
+29.05494
+],
+[
+66.4306,
+29.16554
+],
+[
+66.3029,
+29.51999
+],
+[
+66.27202,
+29.38807
+],
+[
+66.16555,
+29.15149
+]
+],
+"s0": "Trailhead near Hautajärvi",
+"routed": "4/4",
+"km": 84.6,
+"exp": 82.0,
+"ratio": 1.03,
+"hi": 463,
+"e": 490,
+"ele": 500,
+"gain": 634,
+"loss": 409,
+"gaps": [
+0.0,
+0.22,
+0.22,
+0.04,
+0.04,
+0.11,
+0.11,
+0.02
+],
+"foot": 81.5,
+"road": 2.3,
+"gap": 0,
+"size": 372876
+},
+{
+"n": "Kungsleden: Saltoluokta to Kvikkjokk",
+"slug": "kungsleden-saltoluokta-to-kvikkjokk",
+"fail": [
+"not joined up on the map",
+"trail stops 9 km short",
+"height 1310 vs 940",
+"no trail on the map"
+],
+"skipped": [
+"Aktse",
+"Pårte"
+],
+"start": {
+"sc": 0.955,
+"sim": 1,
+"k": "alpine_hut",
+"ll": [
+67.394,
+18.52045
+],
+"label": "Saltoluokta Fjällstation",
+"off": 16.74,
+"ele": "400"
+},
+"stops": [
+{
+"sc": 0.948,
+"sim": 1,
+"k": "lake",
+"ll": [
+67.27489,
+18.28145
+],
+"label": "Sitojaure",
+"off": 5.12,
+"ele": "630"
+},
+{
+"sc": 0.954,
+"sim": 1,
+"k": "place",
+"ll": [
+66.95211,
+17.72075
+],
+"label": "Kvikkjokk",
+"off": 0.32,
+"ele": null
+}
+],
+"pts": [
+[
+67.394,
+18.52045
+],
+[
+67.27489,
+18.28145
+],
+[
+66.95211,
+17.72075
+]
+],
+"s0": "Saltoluokta Fjällstation",
+"routed": "0/2",
+"km": 60.1,
+"exp": 73.0,
+"ratio": 0.82,
+"hi": 1310,
+"e": 940,
+"ele": null,
+"gain": 2563,
+"loss": 2639,
+"gaps": [
+0.0,
+9,
+9,
+0.02
+],
+"foot": 0,
+"road": 0,
+"gap": 0,
+"size": 267801
+},
+{
+"n": "Rondane Hut Circuit",
+"slug": "rondane-hut-circuit",
+"fail": [
+"height 2039 vs 1500"
+],
+"start": {
+"sc": 1.041,
+"sim": 1,
+"k": "place",
+"ll": [
+61.83536,
+9.732
+],
+"label": "Spranget",
+"off": 6.04,
+"ele": null
+},
+"stops": [
+{
+"sc": 1.049,
+"sim": 1,
+"k": "camp_site",
+"ll": [
+61.88054,
+9.79586
+],
+"label": "Rondvassbu",
+"off": 0.07,
+"ele": null
+},
+{
+"sc": 0.914,
+"sim": 1,
+"k": "place",
+"ll": [
+61.99848,
+9.805
+],
+"label": "Dørålsæter",
+"off": 2.3,
+"ele": null
+},
+{
+"sc": 0.981,
+"sim": 1,
+"k": "camp_site",
+"ll": [
+61.88525,
+10.01199
+],
+"label": "Bjørnhollia",
+"off": 3.45,
+"ele": null
+}
+],
+"pts": [
+[
+61.83536,
+9.732
+],
+[
+61.88054,
+9.79586
+],
+[
+61.99848,
+9.805
+],
+[
+61.88525,
+10.01199
+],
+[
+61.83536,
+9.732
+]
+],
+"s0": "Spranget",
+"routed": "4/4",
+"km": 62.1,
+"exp": 72.0,
+"ratio": 0.86,
+"hi": 2039,
+"e": 1500,
+"ele": null,
+"gain": 2063,
+"loss": 2056,
+"gaps": [
+0.01,
+0.0,
+0.0,
+0.01,
+0.01,
+0.03,
+0.03,
+0.01
+],
+"foot": 60.4,
+"road": 1.6,
+"gap": 0,
+"size": 294092
+},
+{
+"n": "Trollheimen Triangle",
+"slug": "trollheimen-triangle",
+"fail": [
+"height 1312 vs 1600"
+],
+"start": {
+"sc": 0.964,
+"sim": 1,
+"k": "alpine_hut",
+"ll": [
+62.6985,
+9.41999
+],
+"label": "Gjevilvasshytta",
+"off": 18.77,
+"ele": "710"
+},
+"stops": [
+{
+"sc": 0.941,
+"sim": 1,
+"k": "alpine_hut",
+"ll": [
+62.86232,
+9.5089
+],
+"label": "Jøldalshytta",
+"off": 2.93,
+"ele": "740"
+},
+{
+"sc": 0.959,
+"sim": 1,
+"k": "alpine_hut",
+"ll": [
+62.829,
+9.23982
+],
+"label": "Trollheimshytta",
+"off": 2.07,
+"ele": "540"
+}
+],
+"pts": [
+[
+62.6985,
+9.41999
+],
+[
+62.86232,
+9.5089
+],
+[
+62.829,
+9.23982
+],
+[
+62.6985,
+9.41999
+]
+],
+"s0": "Gjevilvasshytta",
+"routed": "3/3",
+"km": 57.9,
+"exp": 57.0,
+"ratio": 1.02,
+"hi": 1312,
+"e": 1600,
+"ele": 540,
+"gain": 1458,
+"loss": 1467,
+"gaps": [
+0.01,
+0.02,
+0.02,
+0.01,
+0.01,
+0.01
+],
+"foot": 56.8,
+"road": 1.1,
+"gap": 0,
+"size": 300122
+},
+{
+"n": "Finse to Aurlandsdalen",
+"slug": "finse-to-aurlandsdalen",
+"fail": [
+"not joined up on the map",
+"no trail on the map"
+],
+"skipped": [
+"Geiterygghytta",
+"Steinbergdalshytta"
+],
+"start": {
+"sc": 1.0,
+"sim": 1,
+"k": "place",
+"ll": [
+60.60301,
+7.50202
+],
+"label": "Finse",
+"off": 25.09,
+"ele": null
+},
+"stops": [
+{
+"sc": 0.886,
+"sim": 1,
+"k": "place",
+"ll": [
+60.8286,
+7.50666
+],
+"label": "Østerbø",
+"off": 3.71,
+"ele": null
+},
+{
+"sc": 0.884,
+"sim": 1,
+"k": "place",
+"ll": [
+60.87438,
+7.33685
+],
+"label": "Vassbygdi",
+"off": 3.81,
+"ele": null
+}
+],
+"pts": [
+[
+60.60301,
+7.50202
+],
+[
+60.8286,
+7.50666
+],
+[
+60.87321,
+7.3437
+]
+],
+"s0": "Finse",
+"routed": "1/2",
+"km": 39.1,
+"exp": 55.0,
+"ratio": 0.71,
+"hi": 1637,
+"e": 1690,
+"ele": null,
+"gain": 1365,
+"loss": 2506,
+"gaps": [
+0.02,
+0.02,
+0.02,
+0.0
+],
+"foot": 13.8,
+"road": 0.2,
+"gap": 0,
+"size": 398980
+},
+{
+"n": "Hetta to Pallas",
+"slug": "hetta-to-pallas",
+"fail": [
+"no match: Pallas"
+],
+"skipped": [
+"Montelli"
+],
+"near": [
+[
+[
+0.5,
+"Pallas Lapp Hut",
+"wilderness_hut"
+],
+[
+0.5,
+"Pallaskota Rental Lapp Hut",
+"wilderness_hut"
+],
+[
+1.0,
+"Original Pallas Hotel ruins",
+"historic"
+],
+[
+1.4,
+"Palkaskero",
+"peak"
+],
+[
+1.6,
+"Vatikuru",
+"place"
+],
+[
+1.6,
+"Pallaskero",
+"peak"
+]
+]
+],
+"start": {
+"sc": 1.032,
+"sim": 1,
+"k": "place",
+"ll": [
+68.38565,
+23.61501
+],
+"label": "Hetta",
+"off": 9.26,
+"ele": null
+},
+"stops": [
+{
+"sc": 1.03,
+"sim": 1,
+"k": "peak",
+"ll": [
+68.32552,
+23.77106
+],
+"label": "Pyhäkero",
+"off": 1.0,
+"ele": "713"
+},
+{
+"sc": 0.901,
+"sim": 1,
+"k": "valley",
+"ll": [
+68.21817,
+23.95943
+],
+"label": "Hannukuru",
+"off": 4.95,
+"ele": null
+},
+null
+]
+},
+{
+"n": "Laugavegur",
+"slug": "laugavegur",
+"fail": [],
+"start": {
+"sc": 1.033,
+"sim": 1,
+"k": "place",
+"ll": [
+63.99051,
+-19.06049
+],
+"label": "Landmannalaugar",
+"off": 8.69,
+"ele": null
+},
+"stops": [
+{
+"sc": 1.037,
+"sim": 1,
+"k": "peak",
+"ll": [
+63.93298,
+-19.18084
+],
+"label": "Hrafntinnusker",
+"off": 0.63,
+"ele": "1141"
+},
+{
+"sc": 1.046,
+"sim": 1,
+"k": "camp_site",
+"ll": [
+63.85647,
+-19.22907
+],
+"label": "Álftavatn",
+"off": 0.2,
+"ele": null
+},
+{
+"sc": 1.049,
+"sim": 1,
+"k": "camp_site",
+"ll": [
+63.76651,
+-19.37325
+],
+"label": "Emstrur",
+"off": 0.07,
+"ele": null
+},
+{
+"sc": 0.99,
+"sim": 1,
+"k": "attraction",
+"ll": [
+63.69199,
+-19.50178
+],
+"label": "Þórsmörk",
+"off": 0.98,
+"ele": null
+}
+],
+"on": 0.95,
+"pts": [
+[
+63.99051,
+-19.06049
+],
+[
+63.93298,
+-19.18084
+],
+[
+63.85647,
+-19.22907
+],
+[
+63.76651,
+-19.37325
+],
+[
+63.69199,
+-19.50178
+]
+],
+"s0": "Landmannalaugar",
+"routed": "4/4",
+"km": 54.7,
+"exp": 54.0,
+"ratio": 1.01,
+"hi": 1112,
+"e": 1050,
+"ele": null,
+"gain": 1284,
+"loss": 1427,
+"gaps": [
+0.0,
+0.26,
+0.26,
+0.13,
+0.13,
+0.01,
+0.01,
+0.05
+],
+"foot": 51.3,
+"road": 2.5,
+"gap": 0,
+"size": 351352
+},
+{
+"n": "Jämtland Triangle",
+"slug": "jamtland-triangle",
+"fail": [],
+"start": {
+"sc": 0.966,
+"sim": 1,
+"k": "alpine_hut",
+"ll": [
+63.16932,
+12.36206
+],
+"label": "Storulvåns Fjällstation",
+"off": 14.77,
+"ele": null
+},
+"stops": [
+{
+"sc": 0.971,
+"sim": 1,
+"k": "alpine_hut",
+"ll": [
+63.04264,
+12.27356
+],
+"label": "Sylarnas Fjällstation",
+"off": 1.47,
+"ele": "1035"
+},
+{
+"sc": 0.982,
+"sim": 1,
+"k": "alpine_hut",
+"ll": [
+63.18568,
+12.17484
+],
+"label": "Blåhammarens Fjällstation",
+"off": 0.89,
+"ele": "1086"
+}
+],
+"pts": [
+[
+63.16932,
+12.36206
+],
+[
+63.04264,
+12.27356
+],
+[
+63.18568,
+12.17484
+],
+[
+63.16932,
+12.36206
+]
+],
+"s0": "Storulvåns Fjällstation",
+"routed": "3/3",
+"km": 44.3,
+"exp": 47.0,
+"ratio": 0.94,
+"hi": 1075,
+"e": 1086,
+"ele": 1086,
+"gain": 752,
+"loss": 745,
+"gaps": [
+0.01,
+0.02,
+0.02,
+0.01,
+0.01,
+0.01
+],
+"foot": 44.1,
+"road": 0.1,
+"gap": 0,
+"size": 258472
+},
+{
+"n": "Dettifoss to Ásbyrgi",
+"slug": "dettifoss-to-asbyrgi",
+"fail": [],
+"skipped": [
+"Hólmatungur",
+"Vesturdalur"
+],
+"start": {
+"sc": 0.93,
+"sim": 1,
+"k": "fall",
+"ll": [
+65.81435,
+-16.38449
+],
+"label": "Dettifoss",
+"off": 22.69,
+"ele": null
+},
+"stops": [
+{
+"sc": 1.043,
+"sim": 1,
+"k": "viewpoint",
+"ll": [
+66.01238,
+-16.50471
+],
+"label": "Asbyrgi Canyon",
+"off": 0.36,
+"ele": null
+}
+],
+"pts": [
+[
+65.81435,
+-16.38449
+],
+[
+66.01238,
+-16.50471
+]
+],
+"s0": "Dettifoss",
+"routed": "1/1",
+"km": 32.4,
+"exp": 34.0,
+"ratio": 0.95,
+"hi": 418,
+"e": 350,
+"ele": null,
+"gain": 78,
+"loss": 346,
+"gaps": [
+0.09,
+0.0
+],
+"foot": 16.4,
+"road": 15.9,
+"gap": 0.1,
+"size": 120636
+},
+{
+"n": "Helags Glacier",
+"slug": "helags-glacier",
+"start": {
+"sc": 0.901,
+"sim": 1,
+"k": "peak",
+"ll": [
+63.02144,
+12.27794
+],
+"label": "Kläppen",
+"off": 16.35,
+"ele": "1267"
+},
+"stops": [
+{
+"sc": 0.992,
+"sim": 1,
+"k": "alpine_hut",
+"ll": [
+62.91706,
+12.50594
+],
+"label": "Helags Fjällstation",
+"off": 0.39,
+"ele": null
+},
+{
+"sc": 1.036,
+"sim": 1,
+"k": "peak",
+"ll": [
+62.90417,
+12.45262
+],
+"label": "Helagsfjället",
+"off": 0.69,
+"ele": "1796"
+}
+],
+"fail": [],
+"roadhead": 1,
+"pts": [
+[
+62.89547,
+12.71006
+],
+[
+62.91706,
+12.50594
+],
+[
+62.90417,
+12.45262
+]
+],
+"s0": "Trailhead near Postvallen",
+"routed": "2/2",
+"km": 15.5,
+"exp": 16.0,
+"ratio": 0.97,
+"hi": 1759,
+"e": 1797,
+"ele": 1796,
+"gain": 977,
+"loss": 49,
+"gaps": [
+0.0,
+0.01,
+0.01,
+0.03
+],
+"foot": 15.5,
+"road": 0,
+"gap": 0,
+"size": 195713
+},
+{
+"n": "Trolltunga",
+"slug": "trolltunga",
+"fail": [],
+"start": {
+"sc": 0.997,
+"sim": 1,
+"k": "place",
+"ll": [
+60.13376,
+6.6122
+],
+"label": "Skjeggedal",
+"off": 7.85,
+"ele": null
+},
+"stops": [
+{
+"sc": 1.025,
+"sim": 1,
+"k": "cliff",
+"ll": [
+60.13296,
+6.754
+],
+"label": "Troll tongue",
+"off": 1.26,
+"ele": null
+}
+],
+"pts": [
+[
+60.13301,
+6.62413
+],
+[
+60.13296,
+6.754
+]
+],
+"s0": "Trailhead near Mogelii",
+"routed": "1/1",
+"km": 10.8,
+"exp": 14.0,
+"ratio": 0.77,
+"hi": 1212,
+"e": 1180,
+"ele": null,
+"gain": 983,
+"loss": 230,
+"gaps": [
+0.0,
+0.0
+],
+"foot": 10.8,
+"road": 0,
+"gap": 0,
+"size": 272697
+},
+{
+"n": "Fimmvörðuháls",
+"slug": "fimmvoruhals",
+"fail": [],
+"start": {
+"sc": 1.006,
+"sim": 1,
+"k": "place",
+"ll": [
+63.52695,
+-19.49443
+],
+"label": "Skógar",
+"off": 10.7,
+"ele": null
+},
+"stops": [
+{
+"sc": 1.021,
+"sim": 1,
+"k": "ridge",
+"ll": [
+63.62186,
+-19.45909
+],
+"label": "Fimmvörðuháls",
+"off": 0.45,
+"ele": null
+},
+{
+"sc": 1.048,
+"sim": 1,
+"k": "camp_site",
+"ll": [
+63.67764,
+-19.48128
+],
+"label": "Básar",
+"off": 0.11,
+"ele": null
+}
+],
+"pts": [
+[
+63.52987,
+-19.50275
+],
+[
+63.62186,
+-19.45909
+],
+[
+63.67764,
+-19.48128
+]
+],
+"s0": "Trailhead near Skógar",
+"routed": "2/2",
+"km": 23.8,
+"exp": 25.0,
+"ratio": 0.95,
+"hi": 1095,
+"e": 1070,
+"ele": null,
+"gain": 1170,
+"loss": 969,
+"gaps": [
+0.0,
+0.06,
+0.06,
+0.01
+],
+"foot": 23.7,
+"road": 0,
+"gap": 0,
+"size": 175843
+},
+{
+"n": "Rautulampi, Urho Kekkonen Park",
+"slug": "rautulampi-urho-kekkonen-park",
+"fail": [],
+"start": {
+"sc": 0.941,
+"sim": 1,
+"k": "peak",
+"ll": [
+68.34144,
+27.50253
+],
+"label": "Kiilopää",
+"off": 6.62,
+"ele": "546.4"
+},
+"stops": [
+{
+"sc": 0.984,
+"sim": 1,
+"k": "lake",
+"ll": [
+68.31229,
+27.64298
+],
+"label": "Rautulampi",
+"off": 3.3,
+"ele": "347.7"
+}
+],
+"pts": [
+[
+68.34144,
+27.50253
+],
+[
+68.31229,
+27.64298
+]
+],
+"s0": "Kiilopää",
+"routed": "1/1",
+"km": 8.4,
+"exp": 10.0,
+"ratio": 0.84,
+"hi": 563,
+"e": 540,
+"ele": 348,
+"gain": 62,
+"loss": 250,
+"gaps": [
+0.02,
+0.07
+],
+"foot": 8.3,
+"road": 0,
+"gap": 0,
+"size": 131085
+},
+{
+"n": "Aurlandsdalen",
+"slug": "aurlandsdalen",
+"fail": [],
+"start": {
+"sc": 1.015,
+"sim": 1,
+"k": "place",
+"ll": [
+60.8286,
+7.50666
+],
+"label": "Østerbø",
+"off": 6.69,
+"ele": null
+},
+"stops": [
+{
+"sc": 0.947,
+"sim": 1,
+"k": "place",
+"ll": [
+60.86438,
+7.40733
+],
+"label": "Sinjarheim",
+"off": 0.64,
+"ele": "586"
+},
+{
+"sc": 0.884,
+"sim": 1,
+"k": "place",
+"ll": [
+60.87438,
+7.33685
+],
+"label": "Vassbygdi",
+"off": 3.81,
+"ele": null
+}
+],
+"pts": [
+[
+60.8286,
+7.50666
+],
+[
+60.86438,
+7.40733
+],
+[
+60.87321,
+7.3437
+]
+],
+"s0": "Østerbø",
+"routed": "2/2",
+"km": 14.0,
+"exp": 19.0,
+"ratio": 0.74,
+"hi": 989,
+"e": 820,
+"ele": null,
+"gain": 253,
+"loss": 976,
+"gaps": [
+0.02,
+0.02,
+0.02,
+0.0
+],
+"foot": 13.8,
+"road": 0.2,
+"gap": 0,
+"size": 289780
+},
+{
+"n": "Knivskjellodden",
+"slug": "knivskjellodden",
+"start": {
+"sc": 0.957,
+"sim": 0.98,
+"k": "trail",
+"ll": [
+71.18115,
+25.67646
+],
+"label": "Knivskjelodden",
+"off": 0.29,
+"ele": null
+},
+"stops": [
+{
+"sc": 1.027,
+"sim": 0.98,
+"k": "viewpoint",
+"ll": [
+71.18375,
+25.67557
+],
+"label": "Knivskjelodden",
+"off": 0.14,
+"ele": null
+}
+],
+"fail": [],
+"roadhead": 1,
+"pts": [
+[
+71.12198,
+25.708
+],
+[
+71.18375,
+25.67557
+]
+],
+"s0": "Trailhead near Nordkapp Peninsula",
+"routed": "1/1",
+"km": 8.5,
+"exp": 9.0,
+"ratio": 0.94,
+"hi": 308,
+"e": 250,
+"ele": null,
+"gain": 0,
+"loss": 278,
+"gaps": [
+0.0,
+0.0
+],
+"foot": 8.5,
+"road": 0,
+"gap": 0,
+"size": 59301
+},
+{
+"n": "Kebnekaise",
+"slug": "kebnekaise",
+"fail": [],
+"start": {
+"sc": 0.996,
+"sim": 1,
+"k": "place",
+"ll": [
+67.86895,
+18.62027
+],
+"label": "Kebnekaise Fjällstation",
+"off": 5.59,
+"ele": null
+},
+"stops": [
+{
+"sc": 0.951,
+"sim": 0.94,
+"k": "peak",
+"ll": [
+67.90078,
+18.5169
+],
+"label": "Kebnekaise sydtoppen",
+"off": 0.02,
+"ele": "2088"
+}
+],
+"pts": [
+[
+67.86895,
+18.62027
+],
+[
+67.90078,
+18.5169
+]
+],
+"s0": "Kebnekaise Fjällstation",
+"routed": "1/1",
+"km": 6.9,
+"exp": 9.0,
+"ratio": 0.77,
+"hi": 2085,
+"e": 2096,
+"ele": 2088,
+"gain": 1388,
+"loss": 0,
+"gaps": [
+0.01,
+0.01
+],
+"foot": 6.9,
+"road": 0,
+"gap": 0,
+"size": 152336
+},
+{
+"n": "Kristínartindar",
+"slug": "kristinartindar",
+"fail": [],
+"start": {
+"sc": 1.029,
+"sim": 1,
+"k": "place",
+"ll": [
+64.01645,
+-16.96646
+],
+"label": "Skaftafell",
+"off": 2.12,
+"ele": null
+},
+"stops": [
+{
+"sc": 0.927,
+"sim": 1,
+"k": "place",
+"ll": [
+64.03044,
+-16.93679
+],
+"label": "Sjónarnípa",
+"off": 1.67,
+"ele": null
+},
+{
+"sc": 1.004,
+"sim": 1,
+"k": "peak",
+"ll": [
+64.06926,
+-16.92611
+],
+"label": "Kristínartindar",
+"off": 2.29,
+"ele": "1126"
+}
+],
+"pts": [
+[
+64.01645,
+-16.96646
+],
+[
+64.03044,
+-16.93679
+],
+[
+64.06926,
+-16.92611
+]
+],
+"s0": "Skaftafell",
+"routed": "2/2",
+"km": 8.3,
+"exp": 8.5,
+"ratio": 0.98,
+"hi": 1159,
+"e": 1126,
+"ele": 1126,
+"gain": 1036,
+"loss": 33,
+"gaps": [
+0.01,
+0.01,
+0.01,
+0.0
+],
+"foot": 8.3,
+"road": 0,
+"gap": 0,
+"size": 110837
+},
+{
+"n": "Dronningstien",
+"slug": "dronningstien",
+"fail": [],
+"start": {
+"sc": 1.012,
+"sim": 1,
+"k": "place",
+"ll": [
+60.37579,
+6.71965
+],
+"label": "Kinsarvik",
+"off": 6.23,
+"ele": null
+},
+"stops": [
+{
+"sc": 0.89,
+"sim": 1,
+"k": "place",
+"ll": [
+60.32118,
+6.69448
+],
+"label": "Nosi",
+"off": 3.5,
+"ele": null
+},
+{
+"sc": 0.959,
+"sim": 1,
+"k": "place",
+"ll": [
+60.32576,
+6.65908
+],
+"label": "Lofthus",
+"off": 0.06,
+"ele": null
+}
+],
+"pts": [
+[
+60.38116,
+6.69129
+],
+[
+60.32118,
+6.69448
+],
+[
+60.32603,
+6.66414
+]
+],
+"s0": "Trailhead near Messhaug",
+"routed": "2/2",
+"km": 14.9,
+"exp": 16.0,
+"ratio": 0.93,
+"hi": 1121,
+"e": 1100,
+"ele": null,
+"gain": 1012,
+"loss": 1099,
+"gaps": [
+0.0,
+0.01,
+0.01,
+0.0
+],
+"foot": 14.8,
+"road": 0.0,
+"gap": 0,
+"size": 201571
+},
+{
+"n": "Mount Skåla",
+"slug": "mount-skala",
+"fail": [],
+"start": {
+"sc": 0.99,
+"sim": 1,
+"k": "place",
+"ll": [
+61.87281,
+6.85802
+],
+"label": "Loen",
+"off": 5.68,
+"ele": null
+},
+"stops": [
+{
+"sc": 1.008,
+"sim": 1,
+"k": "peak",
+"ll": [
+61.86833,
+6.96596
+],
+"label": "Skåla",
+"off": 1.12,
+"ele": "1843"
+}
+],
+"pts": [
+[
+61.86842,
+6.89007
+],
+[
+61.86833,
+6.96596
+]
+],
+"s0": "Trailhead near Haugen",
+"routed": "1/1",
+"km": 7.0,
+"exp": 8.0,
+"ratio": 0.88,
+"hi": 1824,
+"e": 1848,
+"ele": 1843,
+"gain": 1719,
+"loss": 0,
+"gaps": [
+0.0,
+0.01
+],
+"foot": 7.0,
+"road": 0,
+"gap": 0,
+"size": 140181
+},
+{
+"n": "Vidden: Ulriken to Fløyen",
+"slug": "vidden-ulriken-to-flyen",
+"fail": [],
+"start": {
+"sc": 0.994,
+"sim": 1,
+"k": "peak",
+"ll": [
+60.3775,
+5.38692
+],
+"label": "Ulriken",
+"off": 0.96,
+"ele": "643"
+},
+"stops": [
+{
+"sc": 0.986,
+"sim": 1,
+"k": "fort",
+"ll": [
+60.37127,
+5.39895
+],
+"label": "Turnerhytten",
+"off": 3.2,
+"ele": null
+},
+{
+"sc": 1.049,
+"sim": 1,
+"k": "viewpoint",
+"ll": [
+60.39456,
+5.34285
+],
+"label": "Fløyen",
+"off": 0.06,
+"ele": null
+}
+],
+"pts": [
+[
+60.3775,
+5.38692
+],
+[
+60.37127,
+5.39895
+],
+[
+60.39456,
+5.34285
+]
+],
+"s0": "Ulriken",
+"routed": "2/2",
+"km": 7.2,
+"exp": 16.0,
+"ratio": 0.45,
+"hi": 632,
+"e": 643,
+"ele": null,
+"gain": 292,
+"loss": 621,
+"gaps": [
+0.01,
+0.01,
+0.01,
+0.0
+],
+"foot": 5.6,
+"road": 1.7,
+"gap": 0,
+"size": 450006
+},
+{
+"n": "Glittertind",
+"slug": "glittertind",
+"fail": [],
+"start": {
+"sc": 0.96,
+"sim": 1,
+"k": "place",
+"ll": [
+61.62585,
+8.40463
+],
+"label": "Spiterstulen",
+"off": 8.56,
+"ele": null
+},
+"stops": [
+{
+"sc": 1.049,
+"sim": 1,
+"k": "peak",
+"ll": [
+61.65128,
+8.55755
+],
+"label": "Glittertinden",
+"off": 0.04,
+"ele": "2452"
+}
+],
+"pts": [
+[
+61.62585,
+8.40463
+],
+[
+61.65128,
+8.55755
+]
+],
+"s0": "Spiterstulen",
+"routed": "1/1",
+"km": 9.7,
+"exp": 8.0,
+"ratio": 1.21,
+"hi": 2438,
+"e": 2460,
+"ele": 2452,
+"gain": 1338,
+"loss": 0,
+"gaps": [
+0.01,
+0.01
+],
+"foot": 8.8,
+"road": 0.9,
+"gap": 0,
+"size": 185268
+},
+{
+"n": "Hornbjarg, Hornstrandir",
+"slug": "hornbjarg-hornstrandir",
+"fail": [],
+"start": {
+"sc": 1.001,
+"sim": 1,
+"k": "place",
+"ll": [
+66.42503,
+-22.48966
+],
+"label": "Höfn",
+"off": 4.65,
+"ele": null
+},
+"stops": [
+{
+"sc": 1.014,
+"sim": 1,
+"k": "peak",
+"ll": [
+66.45453,
+-22.41555
+],
+"label": "Kálfatindar",
+"off": 0.79,
+"ele": "535"
+}
+],
+"pts": [
+[
+66.42503,
+-22.48966
+],
+[
+66.45453,
+-22.41555
+]
+],
+"s0": "Höfn",
+"routed": "1/1",
+"km": 6.8,
+"exp": 8.0,
+"ratio": 0.85,
+"hi": 426,
+"e": 534,
+"ele": 535,
+"gain": 519,
+"loss": 100,
+"gaps": [
+0.03,
+0.01
+],
+"foot": 6.8,
+"road": 0,
+"gap": 0,
+"size": 96895
+},
+{
+"n": "Stórurð",
+"slug": "storur",
+"fail": [
+"height 700 vs 450"
+],
+"start": {
+"sc": 0.994,
+"sim": 1,
+"k": "place",
+"ll": [
+65.562,
+-13.9909
+],
+"label": "Vatnsskarð",
+"off": 5.33,
+"ele": "435"
+},
+"stops": [
+{
+"sc": 1.041,
+"sim": 1,
+"k": "attraction",
+"ll": [
+65.51405,
+-13.98919
+],
+"label": "Stórurð",
+"off": 0.45,
+"ele": null
+}
+],
+"pts": [
+[
+65.562,
+-13.9909
+],
+[
+65.51405,
+-13.98919
+]
+],
+"s0": "Vatnsskarð",
+"routed": "1/1",
+"km": 6.7,
+"exp": 8.0,
+"ratio": 0.84,
+"hi": 700,
+"e": 450,
+"ele": null,
+"gain": 268,
+"loss": 240,
+"gaps": [
+0.0,
+0.03
+],
+"foot": 6.6,
+"road": 0.1,
+"gap": 0,
+"size": 78326,
+"second": {
+"n": "Stórurð",
+"slug": "storur",
+"start": {
+"sc": 0.994,
+"sim": 1,
+"k": "place",
+"ll": [
+65.562,
+-13.9909
+],
+"label": "Vatnsskarð",
+"off": 5.33,
+"ele": "435"
+},
+"stops": [
+{
+"sc": 1.041,
+"sim": 1,
+"k": "attraction",
+"ll": [
+65.51405,
+-13.98919
+],
+"label": "Stórurð",
+"off": 0.45,
+"ele": null
+}
+],
+"fail": [
+"height 611 vs 450"
+],
+"roadhead": 1,
+"pts": [
+[
+65.55192,
+-13.97085
+],
+[
+65.51405,
+-13.98919
+]
+],
+"s0": "Trailhead",
+"routed": "1/1",
+"km": 4.9,
+"exp": 8.0,
+"ratio": 0.61,
+"hi": 611,
+"e": 450,
+"ele": null,
+"gain": 317,
+"loss": 98,
+"gaps": [
+0.0,
+0.03
+],
+"foot": 4.9,
+"road": 0,
+"gap": 0,
+"size": 82422
+}
+},
+{
+"n": "Queen's Route, Vesterålen",
+"slug": "queen-s-route-vesteralen",
+"fail": [],
+"norel": 1,
+"start": {
+"sc": 1.021,
+"sim": 1,
+"k": "place",
+"ll": [
+69.01883,
+15.12397
+],
+"label": "Stø",
+"off": 4.57,
+"ele": null
+},
+"stops": [
+{
+"sc": 0.985,
+"sim": 1,
+"k": "peak",
+"ll": [
+68.98147,
+15.07627
+],
+"label": "Finngamheia",
+"off": 3.24,
+"ele": null
+},
+{
+"sc": 0.947,
+"sim": 1,
+"k": "place",
+"ll": [
+68.99576,
+15.01344
+],
+"label": "Nyksund",
+"off": 0.67,
+"ele": null
+}
+],
+"on": 0.0,
+"pts": [
+[
+69.01883,
+15.12397
+],
+[
+68.98147,
+15.07627
+],
+[
+68.99576,
+15.01344
+],
+[
+69.01883,
+15.12397
+]
+],
+"s0": "Stø",
+"routed": "3/3",
+"km": 16.8,
+"exp": 15.0,
+"ratio": 1.12,
+"hi": 452,
+"e": 517,
+"ele": null,
+"gain": 1090,
+"loss": 1087,
+"gaps": [
+0.02,
+0.0,
+0.0,
+0.01,
+0.01,
+0.02
+],
+"foot": 14.7,
+"road": 2.1,
+"gap": 0,
+"size": 98807
+},
+{
+"n": "Tromsdalstinden",
+"slug": "tromsdalstinden",
+"fail": [],
+"start": {
+"sc": 0.97,
+"sim": 1,
+"k": "place",
+"ll": [
+69.64533,
+18.99404
+],
+"label": "Tromsdalen - Romssavággi",
+"off": 7.25,
+"ele": null
+},
+"stops": [
+{
+"sc": 1.042,
+"sim": 1,
+"k": "peak",
+"ll": [
+69.60714,
+19.14581
+],
+"label": "Tromsdalstinden - Sálašoaivi",
+"off": 0.39,
+"ele": "1238"
+}
+],
+"pts": [
+[
+69.64169,
+19.00763
+],
+[
+69.60714,
+19.14581
+]
+],
+"s0": "Trailhead near Lilleaksla",
+"routed": "1/1",
+"km": 8.0,
+"exp": 7.5,
+"ratio": 1.07,
+"hi": 1226,
+"e": 1238,
+"ele": 1238,
+"gain": 1184,
+"loss": 37,
+"gaps": [
+0.0,
+0.0
+],
+"foot": 7.2,
+"road": 0.8,
+"gap": 0,
+"size": 174050
+},
+{
+"n": "Skierfe",
+"slug": "skierfe",
+"fail": [
+"no start: Aktse"
+],
+"start": null,
+"stops": [
+{
+"sc": 1.023,
+"sim": 1,
+"k": "peak",
+"ll": [
+67.16588,
+18.20904
+],
+"label": "Skierffe",
+"off": 1.36,
+"ele": "1179"
+}
+],
+"second": {
+"n": "Skierfe",
+"slug": "skierfe",
+"start": null,
+"stops": [
+{
+"sc": 1.023,
+"sim": 1,
+"k": "peak",
+"ll": [
+67.16588,
+18.20904
+],
+"label": "Skierffe",
+"off": 1.36,
+"ele": "1179"
+}
+],
+"fail": [
+"no roadhead"
+]
+}
+},
+{
+"n": "Besseggen",
+"slug": "besseggen",
+"fail": [],
+"start": {
+"sc": 1.032,
+"sim": 1,
+"k": "place",
+"ll": [
+61.49084,
+8.63107
+],
+"label": "Memurubu",
+"off": 2.65,
+"ele": null
+},
+"stops": [
+{
+"sc": 1.001,
+"sim": 0.96,
+"k": "lake",
+"ll": [
+61.50359,
+8.67336
+],
+"label": "Bjørnbøltjønne",
+"off": 0.45,
+"ele": "1474"
+},
+{
+"sc": 1.031,
+"sim": 1,
+"k": "peak",
+"ll": [
+61.50578,
+8.75284
+],
+"label": "Veslfjellet",
+"off": 0.95,
+"ele": "1743"
+},
+{
+"sc": 0.997,
+"sim": 1,
+"k": "alpine_hut",
+"ll": [
+61.49435,
+8.81264
+],
+"label": "Gjendesheim",
+"off": 0.16,
+"ele": "994"
+}
+],
+"pts": [
+[
+61.49084,
+8.63107
+],
+[
+61.50359,
+8.67336
+],
+[
+61.50578,
+8.75284
+],
+[
+61.49435,
+8.81264
+]
+],
+"s0": "Memurubu",
+"routed": "3/3",
+"km": 13.7,
+"exp": 14.0,
+"ratio": 0.98,
+"hi": 1741,
+"e": 1743,
+"ele": 994,
+"gain": 974,
+"loss": 984,
+"gaps": [
+0.02,
+0.19,
+0.19,
+0.0,
+0.0,
+0.01
+],
+"foot": 13.3,
+"road": 0.1,
+"gap": 0,
+"size": 248911
+},
+{
+"n": "Galdhøpiggen from Spiterstulen",
+"slug": "galdhpiggen-from-spiterstulen",
+"fail": [],
+"start": {
+"sc": 0.989,
+"sim": 1,
+"k": "place",
+"ll": [
+61.62585,
+8.40463
+],
+"label": "Spiterstulen",
+"off": 5.01,
+"ele": null
+},
+"stops": [
+{
+"sc": 1.049,
+"sim": 1,
+"k": "peak",
+"ll": [
+61.63647,
+8.31244
+],
+"label": "Galdhøpiggen",
+"off": 0.06,
+"ele": "2469"
+}
+],
+"pts": [
+[
+61.62585,
+8.40463
+],
+[
+61.63647,
+8.31244
+]
+],
+"s0": "Spiterstulen",
+"routed": "1/1",
+"km": 6.2,
+"exp": 6.5,
+"ratio": 0.95,
+"hi": 2448,
+"e": 2469,
+"ele": 2469,
+"gain": 1344,
+"loss": 0,
+"gaps": [
+0.01,
+0.0
+],
+"foot": 6.1,
+"road": 0.0,
+"gap": 0,
+"size": 159930
+},
+{
+"n": "Snøhetta",
+"slug": "snhetta",
+"fail": [],
+"start": {
+"sc": 0.937,
+"sim": 1,
+"k": "alpine_hut",
+"ll": [
+62.29424,
+9.35089
+],
+"label": "Snøheim",
+"off": 5.15,
+"ele": "1474"
+},
+"stops": [
+{
+"sc": 1.05,
+"sim": 1,
+"k": "peak",
+"ll": [
+62.31986,
+9.26783
+],
+"label": "Snøhetta",
+"off": 0.02,
+"ele": "2286"
+}
+],
+"pts": [
+[
+62.29424,
+9.35089
+],
+[
+62.31986,
+9.26783
+]
+],
+"s0": "Snøheim",
+"routed": "1/1",
+"km": 5.5,
+"exp": 6.5,
+"ratio": 0.85,
+"hi": 2272,
+"e": 2286,
+"ele": 2286,
+"gain": 791,
+"loss": 0,
+"gaps": [
+0.02,
+0.0
+],
+"foot": 5.5,
+"road": 0.0,
+"gap": 0,
+"size": 107378
+},
+{
+"n": "Rondvassbu",
+"slug": "rondvassbu",
+"fail": [],
+"start": {
+"sc": 0.976,
+"sim": 1,
+"k": "place",
+"ll": [
+61.83536,
+9.732
+],
+"label": "Spranget",
+"off": 6.04,
+"ele": null
+},
+"stops": [
+{
+"sc": 1.049,
+"sim": 1,
+"k": "camp_site",
+"ll": [
+61.88054,
+9.79586
+],
+"label": "Rondvassbu",
+"off": 0.07,
+"ele": null
+}
+],
+"pts": [
+[
+61.83536,
+9.732
+],
+[
+61.88054,
+9.79586
+]
+],
+"s0": "Spranget",
+"routed": "1/1",
+"km": 6.9,
+"exp": 6.5,
+"ratio": 1.06,
+"hi": 1182,
+"e": 1175,
+"ele": null,
+"gain": 98,
+"loss": 0,
+"gaps": [
+0.01,
+0.0
+],
+"foot": 6.4,
+"road": 0.5,
+"gap": 0,
+"size": 135479
+},
+{
+"n": "Little Bear's Ring",
+"slug": "little-bear-s-ring",
+"fail": [],
+"skipped": [
+"Myllykoski"
+],
+"start": {
+"sc": 1.029,
+"sim": 1,
+"k": "place",
+"ll": [
+66.27202,
+29.38807
+],
+"label": "Juuma",
+"off": 2.78,
+"ele": null
+},
+"stops": [
+{
+"sc": 1.013,
+"sim": 1,
+"k": "lake",
+"ll": [
+66.2548,
+29.43325
+],
+"label": "Jyrävä",
+"off": 1.85,
+"ele": null
+}
+],
+"on": 1.0,
+"pts": [
+[
+66.2703,
+29.40116
+],
+[
+66.2548,
+29.43325
+],
+[
+66.2703,
+29.40116
+]
+],
+"s0": "Trailhead near Retki Etappi",
+"routed": "2/2",
+"km": 6.7,
+"exp": 12.0,
+"ratio": 0.56,
+"hi": 245,
+"e": 300,
+"ele": null,
+"gain": 25,
+"loss": 25,
+"gaps": [
+0.0,
+0.03,
+0.03,
+0.0
+],
+"foot": 6.6,
+"road": 0,
+"gap": 0,
+"size": 97061
+},
+{
+"n": "Kjeragbolten",
+"slug": "kjeragbolten",
+"fail": [],
+"start": {
+"sc": 0.91,
+"sim": 0.91,
+"k": "place",
+"ll": [
+59.04573,
+6.65157
+],
+"label": "Øygardsstølen",
+"off": 3.62,
+"ele": null
+},
+"stops": [
+{
+"sc": 1.027,
+"sim": 1,
+"k": "viewpoint",
+"ll": [
+59.03515,
+6.59174
+],
+"label": "Kjerag",
+"off": 0.15,
+"ele": null
+}
+],
+"pts": [
+[
+59.04573,
+6.65157
+],
+[
+59.03515,
+6.59174
+]
+],
+"s0": "Øygardsstølen",
+"routed": "1/1",
+"km": 4.6,
+"exp": 5.5,
+"ratio": 0.84,
+"hi": 1019,
+"e": 1050,
+"ele": null,
+"gain": 537,
+"loss": 182,
+"gaps": [
+0.02,
+0.02
+],
+"foot": 4.6,
+"road": 0,
+"gap": 0,
+"size": 168174
+},
+{
+"n": "Skageflå Farm",
+"slug": "skagefla-farm",
+"fail": [],
+"start": {
+"sc": 0.984,
+"sim": 1,
+"k": "place",
+"ll": [
+62.10063,
+7.2059
+],
+"label": "Geiranger",
+"off": 4.55,
+"ele": null
+},
+"stops": [
+{
+"sc": 1.033,
+"sim": 1,
+"k": "viewpoint",
+"ll": [
+62.11049,
+7.12108
+],
+"label": "Skageflå",
+"off": 0.84,
+"ele": null
+}
+],
+"pts": [
+[
+62.10796,
+7.17893
+],
+[
+62.11049,
+7.12108
+]
+],
+"s0": "Trailhead near Homlung",
+"routed": "1/1",
+"km": 4.1,
+"exp": 5.0,
+"ratio": 0.82,
+"hi": 547,
+"e": 480,
+"ele": null,
+"gain": 504,
+"loss": 303,
+"gaps": [
+0.0,
+0.01
+],
+"foot": 4.0,
+"road": 0,
+"gap": 0,
+"size": 115962
+},
+{
+"n": "Romsdalseggen",
+"slug": "romsdalseggen",
+"fail": [
+"no start: Vengedalen"
+],
+"skipped": [
+"Mjølva"
+],
+"start": null,
+"stops": [
+{
+"sc": 1.037,
+"sim": 1,
+"k": "viewpoint",
+"ll": [
+62.56075,
+7.71242
+],
+"label": "Rampestreken",
+"off": 0.64,
+"ele": null
+},
+{
+"sc": 0.957,
+"sim": 1,
+"k": "place",
+"ll": [
+62.56817,
+7.68676
+],
+"label": "Åndalsnes",
+"off": 0.14,
+"ele": null
+}
+],
+"second": {
+"n": "Romsdalseggen",
+"slug": "romsdalseggen",
+"start": null,
+"stops": [
+{
+"sc": 1.037,
+"sim": 1,
+"k": "viewpoint",
+"ll": [
+62.56075,
+7.71242
+],
+"label": "Rampestreken",
+"off": 0.64,
+"ele": null
+},
+{
+"sc": 0.957,
+"sim": 1,
+"k": "place",
+"ll": [
+62.56817,
+7.68676
+],
+"label": "Åndalsnes",
+"off": 0.14,
+"ele": null
+}
+],
+"skipped": [
+"Mjølva"
+],
+"fail": [
+"height 532 vs 1216"
+],
+"roadhead": 1,
+"pts": [
+[
+62.56439,
+7.69279
+],
+[
+62.56075,
+7.71242
+],
+[
+62.56817,
+7.68676
+]
+],
+"s0": "Trailhead near Jernbanekaia",
+"routed": "2/2",
+"km": 3.8,
+"exp": 10.0,
+"ratio": 0.38,
+"hi": 532,
+"e": 1216,
+"ele": null,
+"gain": 486,
+"loss": 521,
+"gaps": [
+0.0,
+0.0,
+0.0,
+0.02
+],
+"foot": 3.3,
+"road": 0.5,
+"gap": 0,
+"size": 134001
+}
+},
+{
+"n": "Ryten and Kvalvika Beach",
+"slug": "ryten-and-kvalvika-beach",
+"fail": [],
+"start": {
+"sc": 1.021,
+"sim": 1,
+"k": "place",
+"ll": [
+68.08902,
+13.14105
+],
+"label": "Innersand",
+"off": 2.0,
+"ele": null
+},
+"stops": [
+{
+"sc": 1.042,
+"sim": 1,
+"k": "peak",
+"ll": [
+68.08933,
+13.0929
+],
+"label": "Ryten",
+"off": 0.39,
+"ele": "543"
+},
+{
+"sc": 0.99,
+"sim": 1,
+"k": "beach",
+"ll": [
+68.07703,
+13.09554
+],
+"label": "Kvalvika",
+"off": 0.49,
+"ele": null
+}
+],
+"pts": [
+[
+68.08902,
+13.14105
+],
+[
+68.08933,
+13.0929
+],
+[
+68.07703,
+13.09554
+]
+],
+"s0": "Innersand",
+"routed": "2/2",
+"km": 6.1,
+"exp": 5.0,
+"ratio": 1.22,
+"hi": 536,
+"e": 543,
+"ele": null,
+"gain": 528,
+"loss": 523,
+"gaps": [
+0.04,
+0.01,
+0.01,
+0.03
+],
+"foot": 5.9,
+"road": 0.1,
+"gap": 0,
+"size": 80414
+},
+{
+"n": "Haukland to Uttakleiv",
+"slug": "haukland-to-uttakleiv",
+"fail": [
+"mostly road"
+],
+"start": {
+"sc": 1.027,
+"sim": 1,
+"k": "place",
+"ll": [
+68.19986,
+13.53838
+],
+"label": "Haukland",
+"off": 1.56,
+"ele": null
+},
+"stops": [
+{
+"sc": 0.946,
+"sim": 1,
+"k": "place",
+"ll": [
+68.21227,
+13.52081
+],
+"label": "Uttakleiv",
+"off": 0.7,
+"ele": null
+}
+],
+"pts": [
+[
+68.19986,
+13.53838
+],
+[
+68.21227,
+13.52081
+]
+],
+"s0": "Haukland",
+"routed": "1/1",
+"km": 2.0,
+"exp": 5.0,
+"ratio": 0.4,
+"hi": 158,
+"e": 100,
+"ele": null,
+"gain": 138,
+"loss": 133,
+"gaps": [
+0.03,
+0.02
+],
+"foot": 0,
+"road": 1.9,
+"gap": 0,
+"size": 53687,
+"second": {
+"n": "Haukland to Uttakleiv",
+"slug": "haukland-to-uttakleiv",
+"start": {
+"sc": 1.027,
+"sim": 1,
+"k": "place",
+"ll": [
+68.19986,
+13.53838
+],
+"label": "Haukland",
+"off": 1.56,
+"ele": null
+},
+"stops": [
+{
+"sc": 0.946,
+"sim": 1,
+"k": "place",
+"ll": [
+68.21227,
+13.52081
+],
+"label": "Uttakleiv",
+"off": 0.7,
+"ele": null
+}
+],
+"fail": [
+"road goes to the top"
+],
+"roadhead": 1
+}
+},
+{
+"n": "Munkebu Hut",
+"slug": "munkebu-hut",
+"fail": [],
+"start": {
+"sc": 0.988,
+"sim": 1,
+"k": "place",
+"ll": [
+67.88963,
+13.01637
+],
+"label": "Sørvågen",
+"off": 4.25,
+"ele": null
+},
+"stops": [
+{
+"sc": 0.946,
+"sim": 1,
+"k": "wilderness_hut",
+"ll": [
+67.92753,
+13.0035
+],
+"label": "Munkebu",
+"off": 2.69,
+"ele": "410"
+}
+],
+"pts": [
+[
+67.88963,
+13.01637
+],
+[
+67.92753,
+13.0035
+]
+],
+"s0": "Sørvågen",
+"routed": "1/1",
+"km": 5.4,
+"exp": 5.0,
+"ratio": 1.08,
+"hi": 490,
+"e": 460,
+"ele": 410,
+"gain": 482,
+"loss": 77,
+"gaps": [
+0.01,
+0.01
+],
+"foot": 5.2,
+"road": 0.2,
+"gap": 0,
+"size": 113361
+},
+{
+"n": "Nuolja",
+"slug": "nuolja",
+"fail": [],
+"start": {
+"sc": 0.994,
+"sim": 1,
+"k": "station",
+"ll": [
+68.35738,
+18.78247
+],
+"label": "Abisko Turiststation",
+"off": 3.82,
+"ele": null
+},
+"stops": [
+{
+"sc": 1.031,
+"sim": 1,
+"k": "peak",
+"ll": [
+68.37256,
+18.69877
+],
+"label": "Nuolja",
+"off": 0.96,
+"ele": "1164"
+}
+],
+"pts": [
+[
+68.35738,
+18.78247
+],
+[
+68.37256,
+18.69877
+]
+],
+"s0": "Abisko Turiststation",
+"routed": "1/1",
+"km": 5.0,
+"exp": 5.0,
+"ratio": 1.0,
+"hi": 1159,
+"e": 1164,
+"ele": 1164,
+"gain": 769,
+"loss": 0,
+"gaps": [
+0.02,
+0.01
+],
+"foot": 4.5,
+"road": 0.5,
+"gap": 0,
+"size": 88134
+},
+{
+"n": "Repovesi: Olhava Cliff",
+"slug": "repovesi-olhava-cliff",
+"fail": [],
+"skipped": [
+"Ketunlossi"
+],
+"start": {
+"sc": 0.962,
+"sim": 1,
+"k": "camp_site",
+"ll": [
+61.16515,
+26.83679
+],
+"label": "Lapinsalmi",
+"off": 2.64,
+"ele": null
+},
+"stops": [
+{
+"sc": 0.962,
+"sim": 1,
+"k": "peak",
+"ll": [
+61.18877,
+26.84116
+],
+"label": "Olhavanvuori",
+"off": 4.4,
+"ele": "145"
+}
+],
+"pts": [
+[
+61.16515,
+26.83679
+],
+[
+61.18877,
+26.84116
+]
+],
+"s0": "Lapinsalmi",
+"routed": "1/1",
+"km": 5.6,
+"exp": 5.0,
+"ratio": 1.12,
+"hi": 165,
+"e": 130,
+"ele": 145,
+"gain": 68,
+"loss": 26,
+"gaps": [
+0.01,
+0.02
+],
+"foot": 5.0,
+"road": 0.7,
+"gap": 0,
+"size": 120258
+},
+{
+"n": "Slogen",
+"slug": "slogen",
+"fail": [],
+"start": {
+"sc": 1.02,
+"sim": 1,
+"k": "place",
+"ll": [
+62.19159,
+6.66191
+],
+"label": "Øye",
+"off": 1.93,
+"ele": null
+},
+"stops": [
+{
+"sc": 1.027,
+"sim": 1,
+"k": "peak",
+"ll": [
+62.20812,
+6.67296
+],
+"label": "Slogen",
+"off": 1.15,
+"ele": "1564"
+}
+],
+"pts": [
+[
+62.18721,
+6.67475
+],
+[
+62.20812,
+6.67296
+]
+],
+"s0": "Trailhead near Norang",
+"routed": "1/1",
+"km": 3.5,
+"exp": 4.5,
+"ratio": 0.78,
+"hi": 1525,
+"e": 1564,
+"ele": 1564,
+"gain": 1463,
+"loss": 0,
+"gaps": [
+0.0,
+0.0
+],
+"foot": 3.5,
+"road": 0,
+"gap": 0,
+"size": 111975
+},
+{
+"n": "Innerdalen",
+"slug": "innerdalen",
+"fail": [],
+"start": {
+"sc": 0.839,
+"sim": 0.88,
+"k": "valley",
+"ll": [
+62.71641,
+8.7786
+],
+"label": "Innerdalen",
+"off": 1.04,
+"ele": null
+},
+"stops": [
+{
+"sc": 0.96,
+"sim": 1,
+"k": "alpine_hut",
+"ll": [
+62.72366,
+8.76566
+],
+"label": "Renndølsetra",
+"off": 2.0,
+"ele": "400"
+}
+],
+"pts": [
+[
+62.71641,
+8.7786
+],
+[
+62.72366,
+8.76566
+]
+],
+"s0": "Innerdalen",
+"routed": "1/1",
+"km": 1.7,
+"exp": 4.5,
+"ratio": 0.38,
+"hi": 424,
+"e": 420,
+"ele": 400,
+"gain": 0,
+"loss": 12,
+"gaps": [
+0.2,
+0.01
+],
+"foot": 1.5,
+"road": 0,
+"gap": 0,
+"size": 88917
+},
+{
+"n": "Gaustatoppen",
+"slug": "gaustatoppen",
+"fail": [],
+"start": {
+"sc": 0.983,
+"sim": 1,
+"k": "place",
+"ll": [
+59.83371,
+8.7142
+],
+"label": "Stavsro",
+"off": 4.28,
+"ele": null
+},
+"stops": [
+{
+"sc": 1.049,
+"sim": 1,
+"k": "peak",
+"ll": [
+59.85421,
+8.64926
+],
+"label": "Gaustatoppen",
+"off": 0.07,
+"ele": "1883"
+}
+],
+"pts": [
+[
+59.83371,
+8.7142
+],
+[
+59.85421,
+8.64926
+]
+],
+"s0": "Stavsro",
+"routed": "1/1",
+"km": 5.2,
+"exp": 4.5,
+"ratio": 1.16,
+"hi": 1861,
+"e": 1883,
+"ele": 1883,
+"gain": 678,
+"loss": 0,
+"gaps": [
+0.01,
+0.0
+],
+"foot": 5.2,
+"road": 0.0,
+"gap": 0,
+"size": 142971
+},
+{
+"n": "Slåttdalsskrevan",
+"slug": "slattdalsskrevan",
+"fail": [],
+"start": {
+"sc": 0.959,
+"sim": 0.97,
+"k": "place",
+"ll": [
+63.08415,
+18.47873
+],
+"label": "Skuleskogen Entré Syd",
+"off": 2.91,
+"ele": null
+},
+"stops": [
+{
+"sc": 1.017,
+"sim": 1,
+"k": "attraction",
+"ll": [
+63.10821,
+18.5013
+],
+"label": "Slåttdalsskrevan",
+"off": 1.63,
+"ele": null
+}
+],
+"pts": [
+[
+63.08415,
+18.47873
+],
+[
+63.10821,
+18.5013
+]
+],
+"s0": "Skuleskogen Entré Syd",
+"routed": "1/1",
+"km": 4.0,
+"exp": 4.5,
+"ratio": 0.89,
+"hi": 283,
+"e": 280,
+"ele": null,
+"gain": 201,
+"loss": 26,
+"gaps": [
+0.0,
+0.04
+],
+"foot": 3.8,
+"road": 0.2,
+"gap": 0,
+"size": 82517
+},
+{
+"n": "Saana",
+"slug": "saana",
+"start": {
+"sc": 1.002,
+"sim": 1,
+"k": "place",
+"ll": [
+69.01655,
+20.87321
+],
+"label": "Kilpisjärvi",
+"off": 3.09,
+"ele": "490"
+},
+"stops": [
+{
+"sc": 1.047,
+"sim": 1,
+"k": "peak",
+"ll": [
+69.0437,
+20.85648
+],
+"label": "Saana fell",
+"off": 0.14,
+"ele": "1028.7"
+}
+],
+"fail": [],
+"roadhead": 1,
+"pts": [
+[
+69.04874,
+20.79979
+],
+[
+69.0437,
+20.85648
+]
+],
+"s0": "Trailhead",
+"routed": "1/1",
+"km": 3.7,
+"exp": 4.5,
+"ratio": 0.82,
+"hi": 1026,
+"e": 1029,
+"ele": 1029,
+"gain": 511,
+"loss": 0,
+"gaps": [
+0.0,
+0.01
+],
+"foot": 3.6,
+"road": 0,
+"gap": 0,
+"size": 90254
+},
+{
+"n": "Bláhnúkur and Brennisteinsalda",
+"slug": "blahnukur-and-brennisteinsalda",
+"fail": [],
+"start": {
+"sc": 1.035,
+"sim": 1,
+"k": "place",
+"ll": [
+63.99051,
+-19.06049
+],
+"label": "Landmannalaugar",
+"off": 1.59,
+"ele": null
+},
+"stops": [
+{
+"sc": 1.046,
+"sim": 1,
+"k": "peak",
+"ll": [
+63.97677,
+-19.06917
+],
+"label": "Bláhnúkur",
+"off": 0.21,
+"ele": "945"
+},
+{
+"sc": 1.045,
+"sim": 1,
+"k": "volcano",
+"ll": [
+63.98091,
+-19.09554
+],
+"label": "Brennisteinsalda",
+"off": 0.25,
+"ele": "881"
+}
+],
+"pts": [
+[
+63.99051,
+-19.06049
+],
+[
+63.97677,
+-19.06917
+],
+[
+63.98091,
+-19.09554
+],
+[
+63.99051,
+-19.06049
+]
+],
+"s0": "Landmannalaugar",
+"routed": "3/3",
+"km": 9.1,
+"exp": 9.0,
+"ratio": 1.01,
+"hi": 895,
+"e": 940,
+"ele": 881,
+"gain": 498,
+"loss": 490,
+"gaps": [
+0.0,
+0.0,
+0.0,
+0.01,
+0.01,
+0.0
+],
+"foot": 9.0,
+"road": 0,
+"gap": 0,
+"size": 117265
+},
+{
+"n": "Preikestolen",
+"slug": "preikestolen",
+"fail": [],
+"start": {
+"sc": 0.931,
+"sim": 1,
+"k": "alpine_hut",
+"ll": [
+58.99006,
+6.13775
+],
+"label": "Preikestolhytta",
+"off": 2.94,
+"ele": "270"
+},
+"stops": [
+{
+"sc": 1.048,
+"sim": 1,
+"k": "cliff",
+"ll": [
+58.98646,
+6.18866
+],
+"label": "Pulpit Rock",
+"off": 0.09,
+"ele": "604"
+}
+],
+"pts": [
+[
+58.99006,
+6.13775
+],
+[
+58.98646,
+6.18866
+]
+],
+"s0": "Preikestolhytta",
+"routed": "1/1",
+"km": 4.2,
+"exp": 4.0,
+"ratio": 1.05,
+"hi": 573,
+"e": 604,
+"ele": 604,
+"gain": 310,
+"loss": 99,
+"gaps": [
+0.01,
+0.01
+],
+"foot": 4.2,
+"road": 0,
+"gap": 0,
+"size": 152939
+},
+{
+"n": "Molden",
+"slug": "molden",
+"start": null,
+"stops": [
+{
+"sc": 1.005,
+"sim": 1,
+"k": "peak",
+"ll": [
+61.34515,
+7.31632
+],
+"label": "Molden",
+"off": 2.23,
+"ele": "1116"
+}
+],
+"fail": [],
+"roadhead": 1,
+"pts": [
+[
+61.3333,
+7.27368
+],
+[
+61.34515,
+7.31632
+]
+],
+"s0": "Trailhead near Tverbergstølen",
+"routed": "1/1",
+"km": 3.8,
+"exp": 4.0,
+"ratio": 0.95,
+"hi": 1109,
+"e": 1116,
+"ele": 1116,
+"gain": 603,
+"loss": 0,
+"gaps": [
+0.0,
+0.0
+],
+"foot": 3.8,
+"road": 0,
+"gap": 0,
+"size": 83553
+},
+{
+"n": "Husfjellet",
+"slug": "husfjellet",
+"fail": [],
+"start": {
+"sc": 1.0,
+"sim": 1,
+"k": "place",
+"ll": [
+69.4447,
+17.29838
+],
+"label": "Skaland",
+"off": 3.01,
+"ele": null
+},
+"stops": [
+{
+"sc": 0.994,
+"sim": 1,
+"k": "peak",
+"ll": [
+69.47024,
+17.27308
+],
+"label": "Husfjellet",
+"off": 2.79,
+"ele": "632"
+}
+],
+"pts": [
+[
+69.4447,
+17.29838
+],
+[
+69.47024,
+17.27308
+]
+],
+"s0": "Skaland",
+"routed": "1/1",
+"km": 3.6,
+"exp": 4.0,
+"ratio": 0.9,
+"hi": 618,
+"e": 632,
+"ele": 632,
+"gain": 602,
+"loss": 0,
+"gaps": [
+0.01,
+0.01
+],
+"foot": 3.5,
+"road": 0.1,
+"gap": 0,
+"size": 42516
+},
+{
+"n": "Koli: Ukko-Koli Ridge",
+"slug": "koli-ukko-koli-ridge",
+"fail": [],
+"start": {
+"sc": 1.002,
+"sim": 1,
+"k": "place",
+"ll": [
+63.11799,
+29.78407
+],
+"label": "Koli",
+"off": 2.9,
+"ele": null
+},
+"stops": [
+{
+"sc": 1.044,
+"sim": 1,
+"k": "peak",
+"ll": [
+63.09439,
+29.80886
+],
+"label": "Ukko-Koli",
+"off": 0.32,
+"ele": "347.2"
+},
+{
+"sc": 1.035,
+"sim": 1,
+"k": "peak",
+"ll": [
+63.07597,
+29.83976
+],
+"label": "Mäkrä",
+"off": 0.75,
+"ele": "313"
+}
+],
+"pts": [
+[
+63.11544,
+29.78783
+],
+[
+63.09439,
+29.80886
+],
+[
+63.07597,
+29.83976
+]
+],
+"s0": "Koli",
+"routed": "2/2",
+"km": 6.2,
+"exp": 4.0,
+"ratio": 1.55,
+"hi": 325,
+"e": 347,
+"ele": 313,
+"gain": 279,
+"loss": 121,
+"gaps": [
+0.0,
+0.0,
+0.0,
+0.02
+],
+"foot": 6.1,
+"road": 0.1,
+"gap": 0,
+"size": 100193
+},
+{
+"n": "Saksun to Tjørnuvík",
+"slug": "saksun-to-tjrnuvik",
+"fail": [],
+"start": {
+"sc": 0.996,
+"sim": 1,
+"k": "place",
+"ll": [
+62.24423,
+-7.17125
+],
+"label": "Saksun",
+"off": 5.16,
+"ele": null
+},
+"stops": [
+{
+"sc": 0.955,
+"sim": 1,
+"k": "place",
+"ll": [
+62.28951,
+-7.14917
+],
+"label": "Tjørnuvík",
+"off": 0.27,
+"ele": null
+}
+],
+"pts": [
+[
+62.24857,
+-7.18025
+],
+[
+62.28951,
+-7.14917
+]
+],
+"s0": "Trailhead near Saksun",
+"routed": "1/1",
+"km": 6.3,
+"exp": 8.0,
+"ratio": 0.79,
+"hi": 571,
+"e": 500,
+"ele": null,
+"gain": 449,
+"loss": 492,
+"gaps": [
+0.0,
+0.0
+],
+"foot": 6.2,
+"road": 0.0,
+"gap": 0,
+"size": 128127
+},
+{
+"n": "Kullaberg",
+"slug": "kullaberg",
+"fail": [
+"no match: Kullens fyr"
+],
+"near": [
+[
+[
+0.1,
+"Silverväggen",
+"cliff"
+],
+[
+0.1,
+"Primörännan",
+"cliff"
+],
+[
+0.2,
+"Silvergrottan",
+"cave"
+],
+[
+0.2,
+"Lahibiagrottan",
+"cave"
+],
+[
+0.2,
+"Stenstugorna",
+"cliff"
+],
+[
+0.2,
+"Palntatokes Skränt",
+"cliff"
+]
+]
+]
+},
+{
+"n": "Reykjadalur Hot River",
+"slug": "reykjadalur-hot-river",
+"start": {
+"sc": 0.945,
+"sim": 1,
+"k": "place",
+"ll": [
+63.99759,
+-21.18683
+],
+"label": "Hveragerði",
+"off": 5.87,
+"ele": null
+},
+"stops": [
+{
+"sc": 1.04,
+"sim": 1,
+"k": "lake",
+"ll": [
+64.04802,
+-21.22223
+],
+"label": "Reykjadalur",
+"off": 0.49,
+"ele": null
+}
+],
+"fail": [],
+"roadhead": 1,
+"pts": [
+[
+64.05935,
+-21.21295
+],
+[
+64.04802,
+-21.22223
+]
+],
+"s0": "Trailhead",
+"routed": "1/1",
+"km": 1.6,
+"exp": 3.5,
+"ratio": 0.46,
+"hi": 457,
+"e": 350,
+"ele": null,
+"gain": 0,
+"loss": 108,
+"gaps": [
+0.0,
+0.0
+],
+"foot": 1.6,
+"road": 0,
+"gap": 0,
+"size": 92658
+},
+{
+"n": "Glymur",
+"slug": "glymur",
+"fail": [],
+"start": {
+"sc": 0.998,
+"sim": 1,
+"k": "place",
+"ll": [
+64.38452,
+-21.30956
+],
+"label": "Botnsdalur",
+"off": 2.88,
+"ele": null
+},
+"stops": [
+{
+"sc": 1.049,
+"sim": 1,
+"k": "fall",
+"ll": [
+64.39081,
+-21.25146
+],
+"label": "Glymur",
+"off": 0.03,
+"ele": null
+}
+],
+"pts": [
+[
+64.38502,
+-21.29305
+],
+[
+64.39081,
+-21.25146
+]
+],
+"s0": "Trailhead near Botnsdalur",
+"routed": "1/1",
+"km": 2.8,
+"exp": 3.5,
+"ratio": 0.8,
+"hi": 401,
+"e": 350,
+"ele": null,
+"gain": 297,
+"loss": 27,
+"gaps": [
+0.0,
+0.03
+],
+"foot": 2.8,
+"road": 0,
+"gap": 0,
+"size": 100181
+},
+{
+"n": "Mount Esja",
+"slug": "mount-esja",
+"fail": [],
+"start": {
+"sc": 1.007,
+"sim": 1,
+"k": "place",
+"ll": [
+64.20926,
+-21.70686
+],
+"label": "Mógilsá",
+"off": 2.41,
+"ele": null
+},
+"stops": [
+{
+"sc": 0.948,
+"sim": 1,
+"k": "place",
+"ll": [
+64.23034,
+-21.7182
+],
+"label": "Steinn",
+"off": 0.6,
+"ele": null
+},
+{
+"sc": 1.043,
+"sim": 1,
+"k": "peak",
+"ll": [
+64.23301,
+-21.71115
+],
+"label": "Þverfellshorn",
+"off": 0.35,
+"ele": "840"
+}
+],
+"pts": [
+[
+64.20926,
+-21.70686
+],
+[
+64.23034,
+-21.7182
+],
+[
+64.23301,
+-21.71115
+]
+],
+"s0": "Mógilsá",
+"routed": "2/2",
+"km": 4.0,
+"exp": 3.5,
+"ratio": 1.14,
+"hi": 837,
+"e": 780,
+"ele": 840,
+"gain": 762,
+"loss": 0,
+"gaps": [
+0.04,
+0.0,
+0.0,
+0.01
+],
+"foot": 3.8,
+"road": 0.1,
+"gap": 0,
+"size": 91986
+},
+{
+"n": "Trælanípa and Bøsdalafossur",
+"slug": "trlanipa-and-bsdalafossur",
+"fail": [],
+"start": {
+"sc": 0.985,
+"sim": 1,
+"k": "place",
+"ll": [
+62.04795,
+-7.1922
+],
+"label": "Miðvágur",
+"off": 3.6,
+"ele": null
+},
+"stops": [
+{
+"sc": 1.008,
+"sim": 1,
+"k": "peak",
+"ll": [
+62.0209,
+-7.23009
+],
+"label": "Trælanípa",
+"off": 2.12,
+"ele": "142"
+},
+{
+"sc": 1.019,
+"sim": 1,
+"k": "fall",
+"ll": [
+62.02344,
+-7.24023
+],
+"label": "Bøsdalafossur",
+"off": 1.53,
+"ele": null
+}
+],
+"pts": [
+[
+62.04795,
+-7.1922
+],
+[
+62.0209,
+-7.23009
+],
+[
+62.02344,
+-7.24023
+]
+],
+"s0": "Miðvágur",
+"routed": "2/2",
+"km": 5.4,
+"exp": 3.5,
+"ratio": 1.54,
+"hi": 159,
+"e": 142,
+"ele": null,
+"gain": 89,
+"loss": 136,
+"gaps": [
+0.0,
+0.03,
+0.03,
+0.06
+],
+"foot": 4.3,
+"road": 1.0,
+"gap": 0,
+"size": 86943
+},
+{
+"n": "Buarbreen",
+"slug": "buarbreen",
+"fail": [
+"no match: Buarbreen"
+],
+"near": [
+[
+[
+1.3,
+"Øyjorda",
+"place"
+],
+[
+1.5,
+"Nedre Buarbreen",
+"glacier"
+],
+[
+1.6,
+"Reinanuten",
+"place"
+],
+[
+1.7,
+"Svartenut",
+"place"
+],
+[
+2.2,
+"Øvre Buarbreen",
+"glacier"
+],
+[
+2.6,
+"Folgefonna",
+"glacier"
+]
+]
+]
+},
+{
+"n": "Briksdal Glacier",
+"slug": "briksdal-glacier",
+"fail": [],
+"start": {
+"sc": 0.958,
+"sim": 1,
+"k": "alpine_hut",
+"ll": [
+61.66302,
+6.82233
+],
+"label": "Briksdalsbre Fjellstove",
+"off": 2.13,
+"ele": null
+},
+"stops": [
+{
+"sc": 1.04,
+"sim": 1,
+"k": "viewpoint",
+"ll": [
+61.66457,
+6.86254
+],
+"label": "Briksdalsbreen",
+"off": 0.52,
+"ele": null
+}
+],
+"pts": [
+[
+61.66302,
+6.82233
+],
+[
+61.66457,
+6.86254
+]
+],
+"s0": "Briksdalsbre Fjellstove",
+"routed": "1/1",
+"km": 2.5,
+"exp": 3.0,
+"ratio": 0.83,
+"hi": 355,
+"e": 350,
+"ele": null,
+"gain": 183,
+"loss": 0,
+"gaps": [
+0.02,
+0.0
+],
+"foot": 2.4,
+"road": 0.1,
+"gap": 0,
+"size": 115958
+},
+{
+"n": "Saksa",
+"slug": "saksa",
+"fail": [],
+"start": {
+"sc": 1.011,
+"sim": 1,
+"k": "place",
+"ll": [
+62.2127,
+6.56867
+],
+"label": "Urke",
+"off": 1.99,
+"ele": null
+},
+"stops": [
+{
+"sc": 0.999,
+"sim": 1,
+"k": "viewpoint",
+"ll": [
+62.22901,
+6.55278
+],
+"label": "Saksa",
+"off": 2.54,
+"ele": null
+}
+],
+"pts": [
+[
+62.2127,
+6.56867
+],
+[
+62.22901,
+6.55278
+]
+],
+"s0": "Urke",
+"routed": "1/1",
+"km": 3.2,
+"exp": 3.0,
+"ratio": 1.07,
+"hi": 1011,
+"e": 1073,
+"ele": null,
+"gain": 968,
+"loss": 0,
+"gaps": [
+0.02,
+0.01
+],
+"foot": 3.0,
+"road": 0.2,
+"gap": 0,
+"size": 84868
+},
+{
+"n": "Bunes Beach",
+"slug": "bunes-beach",
+"fail": [
+"no match: Bunessanden"
+],
+"near": [
+[
+[
+0.1,
+"Trolldalen",
+"place"
+],
+[
+0.2,
+"Reklidalen",
+"place"
+],
+[
+0.5,
+"Moan",
+"place"
+],
+[
+0.6,
+"Trollhovudet",
+"place"
+],
+[
+0.7,
+"Spisstinden",
+"peak"
+],
+[
+0.7,
+"Studalen",
+"place"
+]
+]
+]
+},
+{
+"n": "Keiservarden",
+"slug": "keiservarden",
+"fail": [],
+"start": {
+"sc": 0.934,
+"sim": 1,
+"k": "station",
+"ll": [
+67.28632,
+14.39082
+],
+"label": "Bodø - Bådåddjo",
+"off": 4.92,
+"ele": "4.10"
+},
+"stops": [
+{
+"sc": 1.035,
+"sim": 1,
+"k": "viewpoint",
+"ll": [
+67.3149,
+14.4783
+],
+"label": "Keiservarden",
+"off": 0.74,
+"ele": null
+}
+],
+"pts": [
+[
+67.28632,
+14.39082
+],
+[
+67.3149,
+14.4783
+]
+],
+"s0": "Bodø - Bådåddjo",
+"routed": "1/1",
+"km": 5.7,
+"exp": 3.0,
+"ratio": 1.9,
+"hi": 363,
+"e": 366,
+"ele": null,
+"gain": 353,
+"loss": 0,
+"gaps": [
+0.01,
+0.01
+],
+"foot": 3.6,
+"road": 2.0,
+"gap": 0.0,
+"size": 202972
+},
+{
+"n": "Svartifoss and Sjónarsker",
+"slug": "svartifoss-and-sjonarsker",
+"fail": [],
+"start": {
+"sc": 1.033,
+"sim": 1,
+"k": "place",
+"ll": [
+64.01645,
+-16.96646
+],
+"label": "Skaftafell",
+"off": 1.32,
+"ele": null
+},
+"stops": [
+{
+"sc": 1.049,
+"sim": 1,
+"k": "fall",
+"ll": [
+64.02772,
+-16.97529
+],
+"label": "Svartifoss",
+"off": 0.03,
+"ele": null
+},
+{
+"sc": 1.044,
+"sim": 1,
+"k": "viewpoint",
+"ll": [
+64.02779,
+-16.98238
+],
+"label": "Sjónarsker",
+"off": 0.28,
+"ele": null
+}
+],
+"pts": [
+[
+64.01645,
+-16.96646
+],
+[
+64.02772,
+-16.97529
+],
+[
+64.02779,
+-16.98238
+],
+[
+64.01645,
+-16.96646
+]
+],
+"s0": "Skaftafell",
+"routed": "3/3",
+"km": 4.7,
+"exp": 6.0,
+"ratio": 0.78,
+"hi": 345,
+"e": 310,
+"ele": null,
+"gain": 195,
+"loss": 184,
+"gaps": [
+0.01,
+0.04,
+0.04,
+0.0,
+0.0,
+0.01
+],
+"foot": 4.6,
+"road": 0,
+"gap": 0,
+"size": 78811
+},
+{
+"n": "Old Postman's Path to Gásadalur",
+"slug": "old-postman-s-path-to-gasadalur",
+"fail": [],
+"start": {
+"sc": 0.997,
+"sim": 1,
+"k": "place",
+"ll": [
+62.08798,
+-7.37145
+],
+"label": "Bøur",
+"off": 4.14,
+"ele": null
+},
+"stops": [
+{
+"sc": 0.955,
+"sim": 1,
+"k": "place",
+"ll": [
+62.10974,
+-7.43601
+],
+"label": "Gásadalur",
+"off": 0.26,
+"ele": null
+}
+],
+"pts": [
+[
+62.0935,
+-7.4001
+],
+[
+62.10974,
+-7.43601
+]
+],
+"s0": "Trailhead near Bøur",
+"routed": "1/1",
+"km": 4.6,
+"exp": 6.0,
+"ratio": 0.77,
+"hi": 488,
+"e": 430,
+"ele": null,
+"gain": 334,
+"loss": 373,
+"gaps": [
+0.0,
+0.03
+],
+"foot": 4.2,
+"road": 0.4,
+"gap": 0,
+"size": 100117
+},
+{
+"n": "Villingadalsfjall",
+"slug": "villingadalsfjall",
+"fail": [],
+"start": {
+"sc": 1.0,
+"sim": 1,
+"k": "place",
+"ll": [
+62.3602,
+-6.53546
+],
+"label": "Viðareiði",
+"off": 2.55,
+"ele": null
+},
+"stops": [
+{
+"sc": 1.039,
+"sim": 1,
+"k": "peak",
+"ll": [
+62.38103,
+-6.55615
+],
+"label": "Villingadalsfjall",
+"off": 0.54,
+"ele": "841"
+}
+],
+"pts": [
+[
+62.3602,
+-6.53546
+],
+[
+62.38103,
+-6.55615
+]
+],
+"s0": "Viðareiði",
+"routed": "1/1",
+"km": 3.0,
+"exp": 3.0,
+"ratio": 1.0,
+"hi": 886,
+"e": 841,
+"ele": 841,
+"gain": 788,
+"loss": 0,
+"gaps": [
+0.01,
+0.03
+],
+"foot": 2.4,
+"road": 0.5,
+"gap": 0,
+"size": 80872
+},
+{
+"n": "Segla",
+"slug": "segla",
+"fail": [],
+"start": {
+"sc": 1.024,
+"sim": 1,
+"k": "place",
+"ll": [
+69.50915,
+17.62833
+],
+"label": "Fjordgård",
+"off": 1.28,
+"ele": null
+},
+"stops": [
+{
+"sc": 1.02,
+"sim": 1,
+"k": "peak",
+"ll": [
+69.50737,
+17.59572
+],
+"label": "Segla",
+"off": 1.51,
+"ele": "639"
+}
+],
+"pts": [
+[
+69.50915,
+17.62833
+],
+[
+69.50737,
+17.59572
+]
+],
+"s0": "Fjordgård",
+"routed": "1/1",
+"km": 2.6,
+"exp": 2.5,
+"ratio": 1.04,
+"hi": 610,
+"e": 639,
+"ele": 639,
+"gain": 599,
+"loss": 0,
+"gaps": [
+0.01,
+0.01
+],
+"foot": 2.0,
+"road": 0.6,
+"gap": 0,
+"size": 59146
+},
+{
+"n": "Njupeskär",
+"slug": "njupeskar",
+"start": null,
+"stops": [
+{
+"sc": 1.045,
+"sim": 1,
+"k": "viewpoint",
+"ll": [
+61.63491,
+12.68563
+],
+"label": "Njupeskär",
+"off": 0.23,
+"ele": null
+}
+],
+"fail": [],
+"roadhead": 1,
+"pts": [
+[
+61.63633,
+12.71674
+],
+[
+61.63491,
+12.68563
+]
+],
+"s0": "Trailhead near Mörkret",
+"routed": "1/1",
+"km": 2.0,
+"exp": 2.5,
+"ratio": 0.8,
+"hi": 809,
+"e": 800,
+"ele": null,
+"gain": 96,
+"loss": 0,
+"gaps": [
+0.0,
+0.0
+],
+"foot": 2.0,
+"road": 0,
+"gap": 0,
+"size": 61153
+},
+{
+"n": "Hengifoss",
+"slug": "hengifoss",
+"fail": [],
+"start": {
+"sc": 0.954,
+"sim": 1,
+"k": "fall",
+"ll": [
+65.09518,
+-14.88955
+],
+"label": "Hengifoss",
+"off": 1.32,
+"ele": null
+},
+"stops": [
+{
+"sc": 1.035,
+"sim": 1,
+"k": "fall",
+"ll": [
+65.08364,
+-14.8831
+],
+"label": "Litlanesfoss",
+"off": 0.73,
+"ele": null
+},
+{
+"sc": 1.048,
+"sim": 1,
+"k": "fall",
+"ll": [
+65.09518,
+-14.88955
+],
+"label": "Hengifoss",
+"off": 0.09,
+"ele": null
+}
+],
+"pts": [
+[
+65.09518,
+-14.88955
+],
+[
+65.08364,
+-14.8831
+],
+[
+65.09518,
+-14.88955
+]
+],
+"s0": "Hengifoss",
+"routed": "2/2",
+"km": 3.1,
+"exp": 2.5,
+"ratio": 1.24,
+"hi": 404,
+"e": 500,
+"ele": null,
+"gain": 137,
+"loss": 137,
+"gaps": [
+0.44,
+0.02,
+0.02,
+0.44
+],
+"foot": 2.1,
+"road": 0,
+"gap": 0,
+"size": 65561
+},
+{
+"n": "Arnarstapi to Hellnar",
+"slug": "arnarstapi-to-hellnar",
+"fail": [],
+"start": {
+"sc": 1.011,
+"sim": 1,
+"k": "place",
+"ll": [
+64.76673,
+-23.62808
+],
+"label": "Arnarstapi",
+"off": 1.97,
+"ele": null
+},
+"stops": [
+{
+"sc": 0.957,
+"sim": 1,
+"k": "place",
+"ll": [
+64.75091,
+-23.64692
+],
+"label": "Hellnar",
+"off": 0.14,
+"ele": null
+}
+],
+"pts": [
+[
+64.76673,
+-23.62808
+],
+[
+64.75091,
+-23.64692
+]
+],
+"s0": "Arnarstapi",
+"routed": "1/1",
+"km": 2.4,
+"exp": 2.5,
+"ratio": 0.96,
+"hi": 99,
+"e": 30,
+"ele": null,
+"gain": 12,
+"loss": 12,
+"gaps": [
+0.03,
+0.02
+],
+"foot": 2.1,
+"road": 0.2,
+"gap": 0,
+"size": 59052
+},
+{
+"n": "Kallur Lighthouse",
+"slug": "kallur-lighthouse",
+"fail": [],
+"start": {
+"sc": 1.013,
+"sim": 1,
+"k": "place",
+"ll": [
+62.36129,
+-6.78747
+],
+"label": "Trøllanes",
+"off": 1.83,
+"ele": null
+},
+"stops": [
+{
+"sc": 0.931,
+"sim": 1,
+"k": "place",
+"ll": [
+62.37179,
+-6.8148
+],
+"label": "Kallur",
+"off": 1.46,
+"ele": null
+}
+],
+"pts": [
+[
+62.36129,
+-6.78747
+],
+[
+62.37179,
+-6.8148
+]
+],
+"s0": "Trøllanes",
+"routed": "1/1",
+"km": 2.3,
+"exp": 2.5,
+"ratio": 0.92,
+"hi": 175,
+"e": 200,
+"ele": null,
+"gain": 116,
+"loss": 168,
+"gaps": [
+0.0,
+0.15
+],
+"foot": 1.9,
+"road": 0.2,
+"gap": 0,
+"size": 56516
+},
+{
+"n": "Reinebringen",
+"slug": "reinebringen",
+"fail": [
+"distance 5.0 vs 2.0 expected"
+],
+"start": {
+"sc": 1.032,
+"sim": 1,
+"k": "place",
+"ll": [
+67.93247,
+13.08877
+],
+"label": "Reine",
+"off": 0.89,
+"ele": null
+},
+"stops": [
+{
+"sc": 1.046,
+"sim": 1,
+"k": "peak",
+"ll": [
+67.92784,
+13.0714
+],
+"label": "Reinebringen",
+"off": 0.18,
+"ele": "484"
+}
+],
+"pts": [
+[
+67.91211,
+13.0738
+],
+[
+67.92784,
+13.0714
+]
+],
+"s0": "Trailhead near Djupfjordbøan",
+"routed": "1/1",
+"km": 5.0,
+"exp": 2.0,
+"ratio": 2.5,
+"hi": 642,
+"e": 448,
+"ele": 484,
+"gain": 631,
+"loss": 193,
+"gaps": [
+0.0,
+0.0
+],
+"foot": 5.0,
+"road": 0,
+"gap": 0,
+"size": 58795,
+"second": {
+"n": "Reinebringen",
+"slug": "reinebringen",
+"start": {
+"sc": 1.032,
+"sim": 1,
+"k": "place",
+"ll": [
+67.93247,
+13.08877
+],
+"label": "Reine",
+"off": 0.89,
+"ele": null
+},
+"stops": [
+{
+"sc": 1.046,
+"sim": 1,
+"k": "peak",
+"ll": [
+67.92784,
+13.0714
+],
+"label": "Reinebringen",
+"off": 0.18,
+"ele": "484"
+}
+],
+"fail": [
+"no roadhead"
+]
+}
+},
+{
+"n": "Festvågtind",
+"slug": "festvagtind",
+"fail": [],
+"start": {
+"sc": 1.034,
+"sim": 1,
+"k": "place",
+"ll": [
+68.17002,
+14.21294
+],
+"label": "Festvåg",
+"off": 0.82,
+"ele": null
+},
+"stops": [
+{
+"sc": 1.042,
+"sim": 1,
+"k": "lake",
+"ll": [
+68.17309,
+14.23089
+],
+"label": "Heiavatnet",
+"off": 0.42,
+"ele": "189"
+},
+{
+"sc": 1.039,
+"sim": 1,
+"k": "peak",
+"ll": [
+68.17806,
+14.22527
+],
+"label": "Festvågtinden",
+"off": 0.53,
+"ele": "541"
+}
+],
+"pts": [
+[
+68.17002,
+14.21294
+],
+[
+68.17309,
+14.23089
+],
+[
+68.17806,
+14.22527
+]
+],
+"s0": "Festvåg",
+"routed": "2/2",
+"km": 2.1,
+"exp": 2.0,
+"ratio": 1.05,
+"hi": 514,
+"e": 541,
+"ele": 541,
+"gain": 500,
+"loss": 0,
+"gaps": [
+0.02,
+0.06,
+0.06,
+0.0
+],
+"foot": 1.6,
+"road": 0.4,
+"gap": 0,
+"size": 41897
+},
+{
+"n": "Offersøykammen",
+"slug": "offersykammen",
+"fail": [],
+"start": {
+"sc": 0.96,
+"sim": 0.93,
+"k": "place",
+"ll": [
+68.1565,
+13.52722
+],
+"label": "Offersøya",
+"off": 1.17,
+"ele": null
+},
+"stops": [
+{
+"sc": 0.993,
+"sim": 1,
+"k": "peak",
+"ll": [
+68.16126,
+13.5019
+],
+"label": "Offersøykammen",
+"off": 2.85,
+"ele": "436"
+}
+],
+"pts": [
+[
+68.15377,
+13.51463
+],
+[
+68.16126,
+13.5019
+]
+],
+"s0": "Trailhead near Offersøya",
+"routed": "1/1",
+"km": 1.2,
+"exp": 2.0,
+"ratio": 0.6,
+"hi": 419,
+"e": 436,
+"ele": 436,
+"gain": 410,
+"loss": 0,
+"gaps": [
+0.0,
+0.0
+],
+"foot": 1.2,
+"road": 0.0,
+"gap": 0,
+"size": 46041
+},
+{
+"n": "Nuuksio: Haukkalampi",
+"slug": "nuuksio-haukkalampi",
+"fail": [],
+"start": {
+"sc": 0.989,
+"sim": 1,
+"k": "lake",
+"ll": [
+60.30946,
+24.50656
+],
+"label": "Haukkalampi",
+"off": 0.55,
+"ele": "60.3"
+},
+"stops": [
+{
+"sc": 1.037,
+"sim": 1,
+"k": "lake",
+"ll": [
+60.305,
+24.51072
+],
+"label": "Mustalampi",
+"off": 0.64,
+"ele": "73.6"
+}
+],
+"pts": [
+[
+60.30946,
+24.50656
+],
+[
+60.305,
+24.51072
+]
+],
+"s0": "Haukkalampi",
+"routed": "1/1",
+"km": 0.8,
+"exp": 2.0,
+"ratio": 0.4,
+"hi": 103,
+"e": 110,
+"ele": 74,
+"gain": 0,
+"loss": 0,
+"gaps": [
+0.0,
+0.09
+],
+"foot": 0.7,
+"road": 0,
+"gap": 0,
+"size": 102507
+},
+{
+"n": "Valahnúkur, Þórsmörk",
+"slug": "valahnukur-orsmork",
+"fail": [],
+"start": {
+"sc": 1.033,
+"sim": 1,
+"k": "place",
+"ll": [
+63.68517,
+-19.51451
+],
+"label": "Langidalur",
+"off": 0.85,
+"ele": null
+},
+"stops": [
+{
+"sc": 1.046,
+"sim": 1,
+"k": "peak",
+"ll": [
+63.68328,
+-19.53114
+],
+"label": "Valahnúkur",
+"off": 0.2,
+"ele": "465"
+}
+],
+"pts": [
+[
+63.68517,
+-19.51451
+],
+[
+63.68328,
+-19.53114
+]
+],
+"s0": "Langidalur",
+"routed": "1/1",
+"km": 1.1,
+"exp": 2.0,
+"ratio": 0.55,
+"hi": 502,
+"e": 458,
+"ele": 465,
+"gain": 199,
+"loss": 0,
+"gaps": [
+0.05,
+0.0
+],
+"foot": 1.1,
+"road": 0,
+"gap": 0,
+"size": 93342
+},
+{
+"n": "Slættaratindur",
+"slug": "slttaratindur",
+"fail": [],
+"start": {
+"sc": 1.005,
+"sim": 0.98,
+"k": "place",
+"ll": [
+62.2859,
+-7.00672
+],
+"label": "Eiðis skarð",
+"off": 1.25,
+"ele": null
+},
+"stops": [
+{
+"sc": 1.035,
+"sim": 1,
+"k": "peak",
+"ll": [
+62.29672,
+-7.0132
+],
+"label": "Slættaratindur",
+"off": 0.75,
+"ele": "880"
+}
+],
+"pts": [
+[
+62.2859,
+-7.00672
+],
+[
+62.29672,
+-7.0132
+]
+],
+"s0": "Eiðis skarð",
+"routed": "1/1",
+"km": 1.8,
+"exp": 2.0,
+"ratio": 0.9,
+"hi": 905,
+"e": 880,
+"ele": 880,
+"gain": 449,
+"loss": 46,
+"gaps": [
+0.0,
+0.01
+],
+"foot": 1.8,
+"road": 0,
+"gap": 0,
+"size": 89712
+}
+]
