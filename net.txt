@@ -1,0 +1,32 @@
+https://download.geofabrik.de/asia/india-latest.osm.pbf
+HTTP/1.1 301 Moved Permanently
+Location: https://download.geofabrik.de/asia/india/india-latest.osm.pbf
+HTTP/1.1 307 Temporary Redirect
+Location: https://download.geofabrik.de/asia/india/india-261226.osm.pbf
+HTTP/1.1 200 OK
+Last-Modified: Sun, 27 Dec 2026 00:07:40 GMT
+Content-Length: 1726286222
+code 200 bytes 25443862 speed 1017745
+https://download.geofabrik.de/asia/india/western-zone-latest.osm.pbf
+HTTP/1.1 301 Moved Permanently
+Location: https://download.geofabrik.de/asia/india/western-zone/western-zone-latest.osm.pbf
+HTTP/1.1 307 Temporary Redirect
+Location: https://download.geofabrik.de/asia/india/western-zone/western-zone-261226.osm.pbf
+HTTP/1.1 200 OK
+Last-Modified: Sun, 27 Dec 2026 00:07:08 GMT
+Content-Length: 225982948
+code 200 bytes 8171012 speed 326838
+https://download.openstreetmap.fr/extracts/asia/india-latest.osm.pbf
+HTTP/2 200 
+content-length: 1992450804
+last-modified: Sun, 27 Dec 2026 00:21:01 GMT
+code 200 bytes 676440022 speed 27057229
+https://download.openstreetmap.fr/extracts/asia/india/maharashtra-latest.osm.pbf
+HTTP/2 200 
+content-length: 169431320
+last-modified: Sun, 27 Dec 2026 00:33:52 GMT
+code 200 bytes 169431320 speed 24544538
+https://download.bbbike.org/osm/bbbike/
+HTTP/1.1 200 OK
+Content-Length: 47281
+code 200 bytes 45875 speed 51962
