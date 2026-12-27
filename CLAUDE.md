@@ -17,6 +17,7 @@ Live site: GitHub Pages from `main` (index.html is the whole app).
 - On a branch, write `data/batches/<name>/treks.json` (format in `tools/batch.py`) and push `go.json` with a new `at` time.
   The "Trek batch" job route-checks every trek on OpenStreetMap and gathers Wikipedia text and photo candidates.
 - Only treks whose `fail` list is empty in `report.json` go in. Look at the photo candidates before choosing any.
+  A pass is not enough: check that the start and the end are the right places. A review file can skip, correct or rename treks at merge.
 - Back on `main`: `tools/merge_batch.py`, then `tools/publish_data.py <version>`, then `tools/rebuild_html.py`, then bump `SHELL`.
 - Keep batch folders off `main`: they hold hundreds of candidate photos and GitHub Pages stops at 1 GB.
 - Offline trail maps are lossless WebP in whole metres (`tools/shrink_dem.py`); never write PNG ones again.

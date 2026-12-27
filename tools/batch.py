@@ -377,6 +377,8 @@ def solve(t, r, h, pts, one_way, roadhead=False):
         F.append(f"distance {r['km']} vs {r['exp']} expected")
     if d.get('hi') is None or not any(q and abs(d['hi'] - q) <= 130 + .06 * q for q in (e, ele)):
         F.append(f"height {d.get('hi')} vs {t['e']}")
+    if foot + road < .4 * r['km']:  # drawn as a straight line, not along a trail
+        F.append('no trail on the map')
     if road > .7 * (road + foot + gap):
         F.append('mostly road')
 
