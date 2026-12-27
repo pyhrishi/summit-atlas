@@ -3560,43 +3560,58 @@
 {
 "n": "Mount Zas",
 "slug": "mount-zas",
-"fail": [
-"no match: Ζας (ή Ζεύς)"
+"fail": [],
+"start": {
+"sc": 1.009,
+"sim": 1,
+"k": "place",
+"ll": [
+37.05136,
+25.49835
 ],
-"near": [
+"label": "Φιλότι",
+"off": 2.28,
+"ele": null
+},
+"stops": [
+{
+"k": "wiki",
+"ll": [
+37.0311,
+25.5025
+],
+"label": "Mount Zas",
+"off": 0
+}
+],
+"pts": [
 [
-[
-0.1,
-"Ζας (ή Ζεύς)",
-"peak"
+37.05136,
+25.49835
 ],
 [
-0.1,
-"Θέα στα νησιά",
-"viewpoint"
-],
-[
-0.6,
-"Zas Cave",
-"cave"
-],
-[
-1.0,
-"Source Aria",
-"spring"
-],
-[
-1.1,
-"Levgassa Spring",
-"spring"
-],
-[
-2.3,
-"Φιλότι",
-"place"
+37.0311,
+25.5025
 ]
-]
-]
+],
+"s0": "Φιλότι",
+"routed": "1/1",
+"km": 4.5,
+"exp": 3.5,
+"ratio": 1.29,
+"hi": 961,
+"e": 1004,
+"ele": null,
+"gain": 584,
+"loss": 0,
+"gaps": [
+0.0,
+0.01
+],
+"foot": 3.9,
+"road": 0.6,
+"gap": 0,
+"size": 75652
 },
 {
 "n": "Gjipe Beach",
