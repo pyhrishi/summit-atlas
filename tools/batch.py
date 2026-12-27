@@ -215,6 +215,7 @@ def index(h):
     for f in h.feats:
         tg = f['tags']
         ns = {x.strip() for k in ('name:en', 'name', 'alt_name', 'int_name', 'official_name', 'old_name', 'loc_name', 'short_name', 'name:de', 'name:fr', 'name:it', 'name:es', 'name:ca', 'name:gd', 'name:cy', 'name:sl', 'name:sr-Latn', 'name:no') if tg.get(k) for x in tg[k].split(';')}
+        ns |= {p for x in ns for p in re.split(r'\s*[/()]\s*|\s+[-–]\s+', x) if len(p) > 3}  # 'Śnieżka / Sněžka', 'Hut (Naturfreundehaus)'
         ns = {nn(x) for x in ns} - {''}
         k = kind(tg)
         if ns and k not in ('other', 'river'):
