@@ -1,0 +1,3637 @@
+[
+{
+"n": "Peaks of the Balkans",
+"slug": "peaks-of-the-balkans",
+"fail": [],
+"start": {
+"sc": 1.043,
+"sim": 1,
+"k": "place",
+"ll": [
+42.39466,
+19.77506
+],
+"label": "Theth",
+"off": 11.67,
+"ele": "850"
+},
+"stops": [
+{
+"sc": 0.953,
+"sim": 1,
+"k": "place",
+"ll": [
+42.45314,
+19.89318
+],
+"label": "Valbonë",
+"off": 0.33,
+"ele": null
+},
+{
+"sc": 0.915,
+"sim": 1,
+"k": "place",
+"ll": [
+42.49535,
+19.96166
+],
+"label": "Çerem",
+"off": 2.27,
+"ele": null
+},
+{
+"sc": 0.959,
+"sim": 0.96,
+"k": "saddle",
+"ll": [
+42.53023,
+20.08846
+],
+"label": "Doberdol Pass",
+"off": 2.57,
+"ele": "2203"
+},
+{
+"sc": 0.92,
+"sim": 1,
+"k": "place",
+"ll": [
+42.64016,
+20.14986
+],
+"label": "Milishevc",
+"off": 1.98,
+"ele": null
+},
+{
+"sc": 0.94,
+"sim": 0.93,
+"k": "camp_site",
+"ll": [
+42.60893,
+20.06116
+],
+"label": "Near Babino polje - Wildcamp Katun Canovića",
+"off": 2.0,
+"ele": null
+},
+{
+"sc": 0.973,
+"sim": 0.96,
+"k": "viewpoint",
+"ll": [
+42.61118,
+19.95653
+],
+"label": "view of Plav",
+"off": 1.84,
+"ele": null
+},
+{
+"sc": 0.942,
+"sim": 1,
+"k": "place",
+"ll": [
+42.52663,
+19.84597
+],
+"label": "Vusanje",
+"off": 0.88,
+"ele": null
+}
+],
+"on": 0.92,
+"pts": [
+[
+42.39761,
+19.77201
+],
+[
+42.45314,
+19.89318
+],
+[
+42.49535,
+19.96166
+],
+[
+42.53023,
+20.08846
+],
+[
+42.64016,
+20.14986
+],
+[
+42.60893,
+20.06116
+],
+[
+42.61118,
+19.95653
+],
+[
+42.52663,
+19.84597
+],
+[
+42.39761,
+19.77201
+]
+],
+"s0": "Theth",
+"routed": "8/8",
+"km": 150.3,
+"exp": 192.0,
+"ratio": 0.78,
+"hi": 2245,
+"e": 2300,
+"ele": null,
+"gain": 7716,
+"loss": 7712,
+"gaps": [
+0.0,
+0.0,
+0.0,
+0.04,
+0.04,
+0.0,
+0.0,
+0.01,
+0.01,
+0.05,
+0.05,
+0.01,
+0.01,
+0.01,
+0.01,
+0.0
+],
+"foot": 119.8,
+"road": 30.2,
+"gap": 0,
+"size": 711104
+},
+{
+"n": "Premužić Trail",
+"slug": "premuzic-trail",
+"start": null,
+"stops": [
+{
+"sc": 0.99,
+"sim": 1,
+"k": "wilderness_hut",
+"ll": [
+44.766,
+14.98713
+],
+"label": "Rossijeva koliba",
+"off": 0.48,
+"ele": "1580"
+},
+{
+"sc": 0.947,
+"sim": 1,
+"k": "alpine_hut",
+"ll": [
+44.72138,
+14.96919
+],
+"label": "Planinarska kuća Alan",
+"off": 1.63,
+"ele": "1340"
+},
+{
+"sc": 0.876,
+"sim": 1,
+"k": "place",
+"ll": [
+44.59205,
+15.05348
+],
+"label": "Skorpovac",
+"off": 4.19,
+"ele": null
+},
+{
+"sc": 0.956,
+"sim": 1,
+"k": "place",
+"ll": [
+44.52694,
+15.17603
+],
+"label": "Baške Oštarije",
+"off": 0.2,
+"ele": null
+}
+],
+"fail": [],
+"roadhead": 1,
+"on": 0.93,
+"pts": [
+[
+44.72129,
+14.96913
+],
+[
+44.766,
+14.98713
+],
+[
+44.72138,
+14.96919
+],
+[
+44.59205,
+15.05348
+],
+[
+44.52694,
+15.17603
+]
+],
+"s0": "Trailhead near Kosica",
+"routed": "4/4",
+"km": 49.6,
+"exp": 55.0,
+"ratio": 0.9,
+"hi": 1617,
+"e": 1630,
+"ele": null,
+"gain": 832,
+"loss": 1263,
+"gaps": [
+0.0,
+0.0,
+0.0,
+0.01,
+0.01,
+0.02,
+0.02,
+0.02
+],
+"foot": 47.6,
+"road": 1.6,
+"gap": 0.3,
+"size": 257114
+},
+{
+"n": "Menalon Trail",
+"slug": "menalon-trail",
+"fail": [],
+"start": {
+"sc": 1.037,
+"sim": 1,
+"k": "place",
+"ll": [
+37.55609,
+22.08312
+],
+"label": "Stemnitsa",
+"off": 5.84,
+"ele": "946"
+},
+"stops": [
+{
+"sc": 0.958,
+"sim": 1,
+"k": "place",
+"ll": [
+37.59562,
+22.03947
+],
+"label": "Dimitsana",
+"off": 0.08,
+"ele": "997"
+},
+{
+"sc": 0.9,
+"sim": 0.98,
+"k": "place",
+"ll": [
+37.58759,
+22.06867
+],
+"label": "Zigovisti",
+"off": 1.99,
+"ele": "1043"
+},
+{
+"sc": 0.926,
+"sim": 1,
+"k": "place",
+"ll": [
+37.62682,
+22.1491
+],
+"label": "Elati",
+"off": 1.69,
+"ele": "1200"
+},
+{
+"sc": 0.951,
+"sim": 1,
+"k": "place",
+"ll": [
+37.67041,
+22.18266
+],
+"label": "Vytina",
+"off": 0.43,
+"ele": "1033"
+}
+],
+"on": 0.96,
+"pts": [
+[
+37.55609,
+22.08312
+],
+[
+37.59562,
+22.03947
+],
+[
+37.58759,
+22.06867
+],
+[
+37.62682,
+22.1491
+],
+[
+37.66417,
+22.17712
+]
+],
+"s0": "Stemnitsa",
+"routed": "4/4",
+"km": 40.2,
+"exp": 50.0,
+"ratio": 0.8,
+"hi": 1557,
+"e": 1500,
+"ele": 1033,
+"gain": 1528,
+"loss": 1608,
+"gaps": [
+0.0,
+0.01,
+0.01,
+0.02,
+0.02,
+0.02,
+0.02,
+0.0
+],
+"foot": 33.2,
+"road": 6.9,
+"gap": 0,
+"size": 300827
+},
+{
+"n": "Titov Vrv",
+"slug": "titov-vrv",
+"fail": [],
+"start": {
+"sc": 0.99,
+"sim": 1,
+"k": "place",
+"ll": [
+42.01333,
+20.888
+],
+"label": "Popova Shapka",
+"off": 7.79,
+"ele": null
+},
+"stops": [
+{
+"sc": 1.026,
+"sim": 1,
+"k": "peak",
+"ll": [
+41.99201,
+20.79824
+],
+"label": "Титов Врв",
+"off": 0.22,
+"ele": "2747"
+}
+],
+"pts": [
+[
+42.01711,
+20.88083
+],
+[
+41.99201,
+20.79824
+]
+],
+"s0": "Trailhead near Popova Shapka",
+"routed": "1/1",
+"km": 10.8,
+"exp": 12.0,
+"ratio": 0.9,
+"hi": 2715,
+"e": 2748,
+"ele": 2747,
+"gain": 1012,
+"loss": 65,
+"gaps": [
+0.0,
+0.0
+],
+"foot": 10.8,
+"road": 0,
+"gap": 0,
+"size": 180690
+},
+{
+"n": "Botev Peak",
+"slug": "botev-peak",
+"fail": [],
+"skipped": [
+"Rai Hut"
+],
+"start": {
+"sc": 0.934,
+"sim": 1,
+"k": "place",
+"ll": [
+42.61227,
+24.97379
+],
+"label": "Kalofer",
+"off": 12.52,
+"ele": null
+},
+"stops": [
+{
+"sc": 1.049,
+"sim": 1,
+"k": "peak",
+"ll": [
+42.71687,
+24.91728
+],
+"label": "Botev Peak",
+"off": 0.03,
+"ele": "2376"
+}
+],
+"pts": [
+[
+42.61785,
+24.96476
+],
+[
+42.71687,
+24.91728
+]
+],
+"s0": "Trailhead near Kalofer",
+"routed": "1/1",
+"km": 17.6,
+"exp": 12.0,
+"ratio": 1.47,
+"hi": 2369,
+"e": 2376,
+"ele": 2376,
+"gain": 1872,
+"loss": 152,
+"gaps": [
+0.0,
+0.03
+],
+"foot": 17.6,
+"road": 0,
+"gap": 0,
+"size": 186559
+},
+{
+"n": "Mount Olympus",
+"slug": "mount-olympus",
+"fail": [],
+"start": {
+"sc": 1.024,
+"sim": 1,
+"k": "place",
+"ll": [
+40.08364,
+22.40697
+],
+"label": "Πριόνια",
+"off": 2.92,
+"ele": "1080"
+},
+"stops": [
+{
+"sc": 0.924,
+"sim": 0.93,
+"k": "alpine_hut",
+"ll": [
+40.08002,
+22.37296
+],
+"label": "Refuge A \"Spilios Agapitos\"",
+"off": 0.28,
+"ele": "2100"
+},
+{
+"sc": 1.043,
+"sim": 1,
+"k": "peak",
+"ll": [
+40.08297,
+22.35711
+],
+"label": "Skala",
+"off": 0.35,
+"ele": "2882"
+},
+{
+"sc": 1.049,
+"sim": 1,
+"k": "peak",
+"ll": [
+40.08624,
+22.35855
+],
+"label": "Mytikas",
+"off": 0.05,
+"ele": "2917.7"
+}
+],
+"pts": [
+[
+40.08364,
+22.40697
+],
+[
+40.08002,
+22.37296
+],
+[
+40.08297,
+22.35711
+],
+[
+40.08624,
+22.35855
+]
+],
+"s0": "Πριόνια",
+"routed": "3/3",
+"km": 7.9,
+"exp": 10.0,
+"ratio": 0.79,
+"hi": 2828,
+"e": 2918,
+"ele": 2918,
+"gain": 1933,
+"loss": 205,
+"gaps": [
+0.01,
+0.01,
+0.01,
+0.0,
+0.0,
+0.0
+],
+"foot": 7.8,
+"road": 0.0,
+"gap": 0,
+"size": 180459
+},
+{
+"n": "Mount Korab",
+"slug": "mount-korab",
+"fail": [],
+"start": {
+"sc": 0.996,
+"sim": 1,
+"k": "place",
+"ll": [
+41.81568,
+20.48504
+],
+"label": "Radomirë",
+"off": 5.85,
+"ele": null
+},
+"stops": [
+{
+"sc": 0.969,
+"sim": 0.96,
+"k": "peak",
+"ll": [
+41.79034,
+20.54686
+],
+"label": "Mount Korab",
+"off": 0.07,
+"ele": "2764"
+}
+],
+"pts": [
+[
+41.81407,
+20.48876
+],
+[
+41.79034,
+20.54686
+]
+],
+"s0": "Radomirë",
+"routed": "1/1",
+"km": 8.1,
+"exp": 9.5,
+"ratio": 0.85,
+"hi": 2714,
+"e": 2764,
+"ele": 2764,
+"gain": 1438,
+"loss": 0,
+"gaps": [
+0.0,
+0.0
+],
+"foot": 8.1,
+"road": 0,
+"gap": 0,
+"size": 161345
+},
+{
+"n": "Dinara",
+"slug": "dinara",
+"fail": [],
+"start": {
+"sc": 0.987,
+"sim": 1,
+"k": "place",
+"ll": [
+44.00954,
+16.4181
+],
+"label": "Glavaš",
+"off": 6.52,
+"ele": null
+},
+"stops": [
+{
+"sc": 1.049,
+"sim": 1,
+"k": "peak",
+"ll": [
+44.06248,
+16.38291
+],
+"label": "Dinara",
+"off": 0.05,
+"ele": "1831"
+}
+],
+"pts": [
+[
+44.00954,
+16.4181
+],
+[
+44.06248,
+16.38291
+]
+],
+"s0": "Glavaš",
+"routed": "1/1",
+"km": 7.7,
+"exp": 9.0,
+"ratio": 0.86,
+"hi": 1810,
+"e": 1831,
+"ele": 1831,
+"gain": 1244,
+"loss": 0,
+"gaps": [
+0.04,
+0.0
+],
+"foot": 7.6,
+"road": 0.0,
+"gap": 0,
+"size": 92846
+},
+{
+"n": "Risnjak",
+"slug": "risnjak",
+"fail": [],
+"start": {
+"sc": 0.987,
+"sim": 1,
+"k": "place",
+"ll": [
+45.41852,
+14.70481
+],
+"label": "Crni Lug",
+"off": 6.58,
+"ele": null
+},
+"stops": [
+{
+"sc": 0.959,
+"sim": 1,
+"k": "alpine_hut",
+"ll": [
+45.42944,
+14.62193
+],
+"label": "Schlosserov dom",
+"off": 0.06,
+"ele": "1418"
+},
+{
+"sc": 1.046,
+"sim": 1,
+"k": "peak",
+"ll": [
+45.43153,
+14.62139
+],
+"label": "Veliki Risnjak",
+"off": 0.2,
+"ele": "1528"
+}
+],
+"pts": [
+[
+45.4183,
+14.68635
+],
+[
+45.42944,
+14.62193
+],
+[
+45.43153,
+14.62139
+]
+],
+"s0": "Trailhead near Bela Vodica",
+"routed": "2/2",
+"km": 8.4,
+"exp": 9.0,
+"ratio": 0.93,
+"hi": 1489,
+"e": 1528,
+"ele": 1528,
+"gain": 836,
+"loss": 39,
+"gaps": [
+0.0,
+0.01,
+0.01,
+0.01
+],
+"foot": 8.3,
+"road": 0.0,
+"gap": 0,
+"size": 105673
+},
+{
+"n": "Hajdučka Vrata, Čvrsnica",
+"slug": "hajducka-vrata-cvrsnica",
+"fail": [
+"no match: Hajdučka vrata"
+],
+"near": [
+[
+[
+0.5,
+"Veliki Jelinjak",
+"peak"
+],
+[
+0.8,
+"Kota",
+"peak"
+],
+[
+1.0,
+"Kota",
+"peak"
+],
+[
+1.1,
+"Kota",
+"peak"
+],
+[
+1.3,
+"Kapci",
+"peak"
+],
+[
+1.5,
+"Grgin stog",
+"peak"
+]
+]
+]
+},
+{
+"n": "Dragon Lake of Tymfi",
+"slug": "dragon-lake-of-tymfi",
+"fail": [],
+"start": {
+"sc": 0.972,
+"sim": 0.96,
+"k": "place",
+"ll": [
+39.96837,
+20.72907
+],
+"label": "Μικρό Πάπιγκο",
+"off": 3.58,
+"ele": null
+},
+"stops": [
+{
+"sc": 0.901,
+"sim": 0.93,
+"k": "alpine_hut",
+"ll": [
+39.97887,
+20.76873
+],
+"label": "Astraka Mountain Hut",
+"off": 0.45,
+"ele": "1910"
+},
+{
+"sc": 1.041,
+"sim": 1,
+"k": "viewpoint",
+"ll": [
+39.9939,
+20.78593
+],
+"label": "Δρακόλιμνη",
+"off": 0.44,
+"ele": null
+}
+],
+"pts": [
+[
+39.96837,
+20.72907
+],
+[
+39.97887,
+20.76873
+],
+[
+39.9939,
+20.78593
+]
+],
+"s0": "Μικρό Πάπιγκο",
+"routed": "2/2",
+"km": 8.4,
+"exp": 9.0,
+"ratio": 0.93,
+"hi": 2002,
+"e": 2050,
+"ele": null,
+"gain": 1158,
+"loss": 142,
+"gaps": [
+0.02,
+0.01,
+0.01,
+0.01
+],
+"foot": 8.2,
+"road": 0.2,
+"gap": 0,
+"size": 135076
+},
+{
+"n": "Psiloritis",
+"slug": "psiloritis",
+"fail": [],
+"start": {
+"sc": 0.965,
+"sim": 1,
+"k": "place",
+"ll": [
+35.20657,
+24.84131
+],
+"label": "Nida' mountain plateau",
+"off": 6.77,
+"ele": "1450"
+},
+"stops": [
+{
+"sc": 1.048,
+"sim": 1,
+"k": "peak",
+"ll": [
+35.22631,
+24.7708
+],
+"label": "Psiloritis",
+"off": 0.08,
+"ele": "2456"
+}
+],
+"pts": [
+[
+35.20657,
+24.84131
+],
+[
+35.22631,
+24.7708
+]
+],
+"s0": "Nida' mountain plateau",
+"routed": "1/1",
+"km": 9.2,
+"exp": 9.0,
+"ratio": 1.02,
+"hi": 2435,
+"e": 2456,
+"ele": 2456,
+"gain": 1141,
+"loss": 57,
+"gaps": [
+0.13,
+0.01
+],
+"foot": 8.7,
+"road": 0.4,
+"gap": 0,
+"size": 101664
+},
+{
+"n": "Theth to Valbona",
+"slug": "theth-to-valbona",
+"fail": [],
+"start": {
+"sc": 1.03,
+"sim": 1,
+"k": "place",
+"ll": [
+42.39466,
+19.77506
+],
+"label": "Theth",
+"off": 3.52,
+"ele": "850"
+},
+"stops": [
+{
+"sc": 1.041,
+"sim": 1,
+"k": "saddle",
+"ll": [
+42.40569,
+19.8152
+],
+"label": "Valbona pass",
+"off": 0.43,
+"ele": "1795"
+},
+{
+"sc": 0.919,
+"sim": 1,
+"k": "place",
+"ll": [
+42.41166,
+19.84031
+],
+"label": "Rragam",
+"off": 2.04,
+"ele": null
+},
+{
+"sc": 0.953,
+"sim": 1,
+"k": "place",
+"ll": [
+42.45314,
+19.89318
+],
+"label": "Valbonë",
+"off": 0.33,
+"ele": null
+}
+],
+"pts": [
+[
+42.39761,
+19.77201
+],
+[
+42.40569,
+19.8152
+],
+[
+42.41166,
+19.84031
+],
+[
+42.45199,
+19.8887
+]
+],
+"s0": "Theth",
+"routed": "3/3",
+"km": 18.0,
+"exp": 17.0,
+"ratio": 1.06,
+"hi": 1795,
+"e": 1795,
+"ele": null,
+"gain": 1091,
+"loss": 918,
+"gaps": [
+0.0,
+0.0,
+0.0,
+0.03,
+0.03,
+0.0
+],
+"foot": 17.1,
+"road": 0.8,
+"gap": 0,
+"size": 336956
+},
+{
+"n": "Midžor",
+"slug": "midzor",
+"fail": [],
+"start": {
+"sc": 0.934,
+"sim": 1,
+"k": "peak",
+"ll": [
+43.36943,
+22.609
+],
+"label": "Babin Zub",
+"off": 6.25,
+"ele": "1758"
+},
+"stops": [
+{
+"sc": 1.045,
+"sim": 1,
+"k": "viewpoint",
+"ll": [
+43.3945,
+22.67823
+],
+"label": "Midzor",
+"off": 0.23,
+"ele": null
+}
+],
+"pts": [
+[
+43.36943,
+22.609
+],
+[
+43.3945,
+22.67823
+]
+],
+"s0": "Babin Zub",
+"routed": "1/1",
+"km": 8.3,
+"exp": 8.0,
+"ratio": 1.04,
+"hi": 2137,
+"e": 2169,
+"ele": null,
+"gain": 588,
+"loss": 205,
+"gaps": [
+0.01,
+0.02
+],
+"foot": 8.3,
+"road": 0,
+"gap": 0,
+"size": 121970
+},
+{
+"n": "Samaria Gorge",
+"slug": "samaria-gorge",
+"fail": [],
+"start": {
+"sc": 0.984,
+"sim": 1,
+"k": "place",
+"ll": [
+35.34388,
+23.90453
+],
+"label": "Omalos",
+"off": 7.62,
+"ele": null
+},
+"stops": [
+{
+"sc": 0.952,
+"sim": 1,
+"k": "place",
+"ll": [
+35.2915,
+23.95867
+],
+"label": "Samaria",
+"off": 0.41,
+"ele": null
+},
+{
+"sc": 0.973,
+"sim": 0.93,
+"k": "camp_site",
+"ll": [
+35.22918,
+23.96395
+],
+"label": "Camping Agia Roumeli",
+"off": 0.37,
+"ele": null
+}
+],
+"pts": [
+[
+35.34388,
+23.90453
+],
+[
+35.2915,
+23.95867
+],
+[
+35.22918,
+23.96395
+]
+],
+"s0": "Omalos",
+"routed": "2/2",
+"km": 19.5,
+"exp": 16.0,
+"ratio": 1.22,
+"hi": 1234,
+"e": 1230,
+"ele": null,
+"gain": 575,
+"loss": 1612,
+"gaps": [
+0.03,
+0.02,
+0.02,
+0.03
+],
+"foot": 16.3,
+"road": 3.0,
+"gap": 0,
+"size": 175813
+},
+{
+"n": "Amorgos: Chora to Aegiali",
+"slug": "amorgos-chora-to-aegiali",
+"fail": [],
+"skipped": [
+"Asfontylitis"
+],
+"start": {
+"sc": 1.044,
+"sim": 1,
+"k": "place",
+"ll": [
+36.83172,
+25.89816
+],
+"label": "Amorgos",
+"off": 1.06,
+"ele": null
+},
+"stops": [
+{
+"sc": 0.98,
+"sim": 0.98,
+"k": "temple",
+"ll": [
+36.83471,
+25.9095
+],
+"label": "Chozoviotissa Monastry",
+"off": 0.31,
+"ele": null
+},
+{
+"sc": 0.774,
+"sim": 0.88,
+"k": "place",
+"ll": [
+36.90067,
+25.9769
+],
+"label": "Ormos Egialis",
+"off": 0.31,
+"ele": null
+}
+],
+"pts": [
+[
+36.83172,
+25.89816
+],
+[
+36.83471,
+25.9095
+],
+[
+36.8976,
+25.97843
+]
+],
+"s0": "Amorgos",
+"routed": "2/2",
+"km": 13.0,
+"exp": 16.0,
+"ratio": 0.81,
+"hi": 418,
+"e": 500,
+"ele": null,
+"gain": 436,
+"loss": 665,
+"gaps": [
+0.02,
+0.02,
+0.02,
+0.0
+],
+"foot": 12.0,
+"road": 0.9,
+"gap": 0,
+"size": 84829
+},
+{
+"n": "Vikos Gorge",
+"slug": "vikos-gorge",
+"fail": [],
+"start": {
+"sc": 1.002,
+"sim": 1,
+"k": "place",
+"ll": [
+39.88291,
+20.74678
+],
+"label": "Μονοδένδρι",
+"off": 7.45,
+"ele": null
+},
+"stops": [
+{
+"sc": 0.986,
+"sim": 1,
+"k": "spring",
+"ll": [
+39.94547,
+20.71556
+],
+"label": "Πηγές Βοϊδομάτη",
+"off": 0.69,
+"ele": "493"
+},
+{
+"sc": 0.915,
+"sim": 0.96,
+"k": "place",
+"ll": [
+39.96837,
+20.72907
+],
+"label": "Μικρό Πάπιγκο",
+"off": 0.1,
+"ele": null
+}
+],
+"pts": [
+[
+39.88291,
+20.74678
+],
+[
+39.94547,
+20.71556
+],
+[
+39.96837,
+20.72907
+]
+],
+"s0": "Μονοδένδρι",
+"routed": "2/2",
+"km": 15.6,
+"exp": 15.0,
+"ratio": 1.04,
+"hi": 1073,
+"e": 1060,
+"ele": null,
+"gain": 1024,
+"loss": 1121,
+"gaps": [
+0.03,
+0.01,
+0.01,
+0.02
+],
+"foot": 14.8,
+"road": 0.8,
+"gap": 0,
+"size": 195034
+},
+{
+"n": "Umoljani to Lukomir",
+"slug": "umoljani-to-lukomir",
+"fail": [],
+"start": {
+"sc": 0.991,
+"sim": 1,
+"k": "place",
+"ll": [
+43.67021,
+18.22786
+],
+"label": "Umoljani",
+"off": 5.13,
+"ele": null
+},
+"stops": [
+{
+"sc": 0.955,
+"sim": 1,
+"k": "place",
+"ll": [
+43.63732,
+18.18313
+],
+"label": "Lukomir",
+"off": 0.25,
+"ele": "1495"
+}
+],
+"pts": [
+[
+43.66622,
+18.22802
+],
+[
+43.63732,
+18.18313
+]
+],
+"s0": "Umoljani",
+"routed": "1/1",
+"km": 6.8,
+"exp": 7.0,
+"ratio": 0.97,
+"hi": 1458,
+"e": 1500,
+"ele": 1495,
+"gain": 290,
+"loss": 122,
+"gaps": [
+0.0,
+0.01
+],
+"foot": 6.7,
+"road": 0.1,
+"gap": 0,
+"size": 108332
+},
+{
+"n": "Durmitor Ice Cave",
+"slug": "durmitor-ice-cave",
+"fail": [],
+"start": {
+"sc": 0.961,
+"sim": 1,
+"k": "lake",
+"ll": [
+43.1451,
+19.0899
+],
+"label": "Black lake",
+"off": 3.32,
+"ele": null
+},
+"stops": [
+{
+"sc": 1.04,
+"sim": 1,
+"k": "cave",
+"ll": [
+43.13961,
+19.04965
+],
+"label": "Ice cave",
+"off": 0.48,
+"ele": "2180"
+}
+],
+"pts": [
+[
+43.1451,
+19.0899
+],
+[
+43.13961,
+19.04965
+]
+],
+"s0": "Black lake",
+"routed": "1/1",
+"km": 5.8,
+"exp": 7.0,
+"ratio": 0.83,
+"hi": 2163,
+"e": 2160,
+"ele": 2180,
+"gain": 732,
+"loss": 0,
+"gaps": [
+0.02,
+0.01
+],
+"foot": 5.8,
+"road": 0,
+"gap": 0,
+"size": 125054
+},
+{
+"n": "Ljuboten",
+"slug": "ljuboten",
+"start": {
+"sc": 0.972,
+"sim": 1,
+"k": "place",
+"ll": [
+42.26633,
+21.13566
+],
+"label": "Brod",
+"off": 6.75,
+"ele": null
+},
+"stops": [
+{
+"sc": 1.032,
+"sim": 1,
+"k": "peak",
+"ll": [
+42.20684,
+21.1191
+],
+"label": "Ljuboten",
+"off": 0.9,
+"ele": "2498"
+}
+],
+"fail": [],
+"roadhead": 1,
+"pts": [
+[
+42.21834,
+21.18778
+],
+[
+42.20684,
+21.1191
+]
+],
+"s0": "Trailhead",
+"routed": "1/1",
+"km": 8.3,
+"exp": 7.0,
+"ratio": 1.19,
+"hi": 2449,
+"e": 2498,
+"ele": 2498,
+"gain": 1366,
+"loss": 12,
+"gaps": [
+0.0,
+0.0
+],
+"foot": 8.3,
+"road": 0,
+"gap": 0,
+"size": 92455
+},
+{
+"n": "Malyovitsa",
+"slug": "malyovitsa",
+"fail": [],
+"start": {
+"sc": 0.978,
+"sim": 1,
+"k": "peak",
+"ll": [
+42.17382,
+23.36302
+],
+"label": "Malyovitsa",
+"off": 1.9,
+"ele": "2729.3"
+},
+"stops": [
+{
+"sc": 0.99,
+"sim": 1,
+"k": "alpine_hut",
+"ll": [
+42.18876,
+23.37425
+],
+"label": "Malyovitsa Hut",
+"off": 0.52,
+"ele": "1960"
+},
+{
+"sc": 1.048,
+"sim": 1,
+"k": "peak",
+"ll": [
+42.17382,
+23.36302
+],
+"label": "Malyovitsa",
+"off": 0.09,
+"ele": "2729.3"
+}
+],
+"pts": [
+[
+42.17382,
+23.36302
+],
+[
+42.18876,
+23.37425
+],
+[
+42.17382,
+23.36302
+]
+],
+"s0": "Malyovitsa",
+"routed": "2/2",
+"km": 5.7,
+"exp": 7.0,
+"ratio": 0.81,
+"hi": 2670,
+"e": 2729,
+"ele": 2729,
+"gain": 666,
+"loss": 673,
+"gaps": [
+0.0,
+0.01,
+0.01,
+0.0
+],
+"foot": 5.6,
+"road": 0,
+"gap": 0,
+"size": 103369
+},
+{
+"n": "Agia Roumeli to Loutro",
+"slug": "agia-roumeli-to-loutro",
+"fail": [],
+"start": {
+"sc": 1.025,
+"sim": 1,
+"k": "place",
+"ll": [
+35.23029,
+23.96085
+],
+"label": "Agia Roumeli",
+"off": 3.69,
+"ele": null
+},
+"stops": [
+{
+"sc": 1.048,
+"sim": 1,
+"k": "historic",
+"ll": [
+35.22283,
+24.00045
+],
+"label": "Agios Pavlos",
+"off": 0.1,
+"ele": null
+},
+{
+"sc": 0.955,
+"sim": 1,
+"k": "beach",
+"ll": [
+35.19657,
+24.0581
+],
+"label": "Marmara Beach",
+"off": 1.25,
+"ele": null
+},
+{
+"sc": 0.956,
+"sim": 1,
+"k": "place",
+"ll": [
+35.19919,
+24.07828
+],
+"label": "Loutro",
+"off": 0.2,
+"ele": null
+}
+],
+"pts": [
+[
+35.23029,
+23.96085
+],
+[
+35.22283,
+24.00045
+],
+[
+35.19657,
+24.0581
+],
+[
+35.19919,
+24.07828
+]
+],
+"s0": "Agia Roumeli",
+"routed": "3/3",
+"km": 14.3,
+"exp": 14.0,
+"ratio": 1.02,
+"hi": 113,
+"e": 150,
+"ele": null,
+"gain": 283,
+"loss": 276,
+"gaps": [
+0.01,
+0.04,
+0.04,
+0.01,
+0.01,
+0.02
+],
+"foot": 13.7,
+"road": 0.5,
+"gap": 0,
+"size": 141918
+},
+{
+"n": "Velika Paklenica Canyon",
+"slug": "velika-paklenica-canyon",
+"fail": [],
+"start": {
+"sc": 0.97,
+"sim": 1,
+"k": "place",
+"ll": [
+44.29505,
+15.43984
+],
+"label": "Starigrad",
+"off": 6.59,
+"ele": null
+},
+"stops": [
+{
+"sc": 0.954,
+"sim": 1,
+"k": "alpine_hut",
+"ll": [
+44.3458,
+15.48264
+],
+"label": "Planinarski dom Paklenica",
+"off": 2.32,
+"ele": "480"
+}
+],
+"pts": [
+[
+44.29505,
+15.43984
+],
+[
+44.3458,
+15.48264
+]
+],
+"s0": "Starigrad",
+"routed": "1/1",
+"km": 9.2,
+"exp": 6.5,
+"ratio": 1.42,
+"hi": 721,
+"e": 0,
+"ele": 480,
+"gain": 825,
+"loss": 344,
+"gaps": [
+0.02,
+0.01
+],
+"foot": 8.9,
+"road": 0.3,
+"gap": 0,
+"size": 135888
+},
+{
+"n": "Musala",
+"slug": "musala",
+"fail": [],
+"start": {
+"sc": 0.961,
+"sim": 1,
+"k": "peak",
+"ll": [
+42.22663,
+23.58062
+],
+"label": "Yastrebets",
+"off": 3.21,
+"ele": "2369"
+},
+"stops": [
+{
+"sc": 0.994,
+"sim": 1,
+"k": "alpine_hut",
+"ll": [
+42.19817,
+23.58745
+],
+"label": "Musala hut",
+"off": 0.29,
+"ele": "2380"
+},
+{
+"sc": 1.029,
+"sim": 1,
+"k": "peak",
+"ll": [
+42.17919,
+23.58528
+],
+"label": "Musala",
+"off": 0.03,
+"ele": "2926"
+}
+],
+"pts": [
+[
+42.22663,
+23.58062
+],
+[
+42.19817,
+23.58745
+],
+[
+42.17919,
+23.58528
+]
+],
+"s0": "Yastrebets",
+"routed": "2/2",
+"km": 6.6,
+"exp": 6.5,
+"ratio": 1.02,
+"hi": 2903,
+"e": 2925,
+"ele": 2926,
+"gain": 565,
+"loss": 13,
+"gaps": [
+0.03,
+0.02,
+0.02,
+0.01
+],
+"foot": 6.6,
+"road": 0,
+"gap": 0,
+"size": 112539
+},
+{
+"n": "Profitis Ilias, Taygetus",
+"slug": "profitis-ilias-taygetus",
+"start": null,
+"stops": [
+{
+"sc": 1.043,
+"sim": 1,
+"k": "peak",
+"ll": [
+36.95306,
+22.35034
+],
+"label": "Profitis Ilias",
+"off": 0.33,
+"ele": "2405"
+}
+],
+"skipped": [
+"EOS Spartis Refuge"
+],
+"fail": [],
+"roadhead": 1,
+"pts": [
+[
+36.91945,
+22.35553
+],
+[
+36.95306,
+22.35034
+]
+],
+"s0": "Trailhead",
+"routed": "1/1",
+"km": 5.0,
+"exp": 6.5,
+"ratio": 0.77,
+"hi": 2361,
+"e": 2407,
+"ele": 2405,
+"gain": 826,
+"loss": 0,
+"gaps": [
+0.0,
+0.04
+],
+"foot": 5.0,
+"road": 0,
+"gap": 0,
+"size": 81824
+},
+{
+"n": "Sljeme from Zagreb",
+"slug": "sljeme-from-zagreb",
+"fail": [],
+"start": {
+"sc": 0.966,
+"sim": 1,
+"k": "place",
+"ll": [
+45.85868,
+15.97317
+],
+"label": "Gračani",
+"off": 4.94,
+"ele": null
+},
+"stops": [
+{
+"sc": 1.049,
+"sim": 1,
+"k": "peak",
+"ll": [
+45.8993,
+15.94738
+],
+"label": "Sljeme",
+"off": 0.06,
+"ele": "1033"
+}
+],
+"pts": [
+[
+45.86177,
+15.97179
+],
+[
+45.8993,
+15.94738
+]
+],
+"s0": "Gračani",
+"routed": "1/1",
+"km": 5.3,
+"exp": 6.0,
+"ratio": 0.88,
+"hi": 1030,
+"e": 1033,
+"ele": 1033,
+"gain": 711,
+"loss": 0,
+"gaps": [
+0.0,
+0.0
+],
+"foot": 5.1,
+"road": 0.2,
+"gap": 0,
+"size": 166328
+},
+{
+"n": "Bobotov Kuk",
+"slug": "bobotov-kuk",
+"fail": [],
+"start": {
+"sc": 1.005,
+"sim": 1,
+"k": "place",
+"ll": [
+43.09887,
+19.05138
+],
+"label": "Sedlo",
+"off": 3.52,
+"ele": null
+},
+"stops": [
+{
+"sc": 1.049,
+"sim": 1,
+"k": "peak",
+"ll": [
+43.12812,
+19.03466
+],
+"label": "Bobotov Kuk",
+"off": 0.05,
+"ele": "2523"
+}
+],
+"pts": [
+[
+43.09887,
+19.05138
+],
+[
+43.12812,
+19.03466
+]
+],
+"s0": "Sedlo",
+"routed": "1/1",
+"km": 4.7,
+"exp": 6.0,
+"ratio": 0.78,
+"hi": 2422,
+"e": 2523,
+"ele": 2523,
+"gain": 666,
+"loss": 170,
+"gaps": [
+0.04,
+0.0
+],
+"foot": 4.7,
+"road": 0,
+"gap": 0,
+"size": 113018
+},
+{
+"n": "Grebaje Ridge: Volušnica",
+"slug": "grebaje-ridge-volusnica",
+"fail": [
+"no match: Talijanka"
+],
+"near": [
+[
+[
+0.6,
+"Forca (Fortit)",
+"peak"
+],
+[
+0.6,
+"Južni Vrh",
+"peak"
+],
+[
+0.6,
+"Xhevahirit",
+"peak"
+],
+[
+0.7,
+"Ropojanska vrata",
+"saddle"
+],
+[
+1.0,
+"Veliki vrh",
+"peak"
+],
+[
+1.0,
+"Vojušit(Edhave)",
+"peak"
+]
+]
+],
+"start": null,
+"stops": [
+{
+"sc": 1.008,
+"sim": 1,
+"k": "peak",
+"ll": [
+42.51743,
+19.7757
+],
+"label": "Volušnica",
+"off": 2.1,
+"ele": "1879"
+},
+{
+"sc": 0.989,
+"sim": 1,
+"k": "peak",
+"ll": [
+42.52024,
+19.7598
+],
+"label": "Popadija/Maja e Popadijes",
+"off": 3.05,
+"ele": "2030"
+},
+null
+]
+},
+{
+"n": "Ladder of Kotor",
+"slug": "ladder-of-kotor",
+"fail": [],
+"start": {
+"sc": 1.02,
+"sim": 1,
+"k": "place",
+"ll": [
+42.42492,
+18.77133
+],
+"label": "Kotor",
+"off": 2.35,
+"ele": null
+},
+"stops": [
+{
+"sc": 0.992,
+"sim": 1,
+"k": "saddle",
+"ll": [
+42.42485,
+18.79999
+],
+"label": "Krstac",
+"off": 2.88,
+"ele": "937"
+}
+],
+"pts": [
+[
+42.42492,
+18.77133
+],
+[
+42.42485,
+18.79999
+]
+],
+"s0": "Kotor",
+"routed": "1/1",
+"km": 5.1,
+"exp": 6.0,
+"ratio": 0.85,
+"hi": 1027,
+"e": 940,
+"ele": 937,
+"gain": 1025,
+"loss": 100,
+"gaps": [
+0.01,
+0.0
+],
+"foot": 3.9,
+"road": 1.2,
+"gap": 0.0,
+"size": 118636
+},
+{
+"n": "Maja e Çikës",
+"slug": "maja-e-cikes",
+"fail": [],
+"start": {
+"sc": 0.928,
+"sim": 1,
+"k": "saddle",
+"ll": [
+40.19819,
+19.59241
+],
+"label": "Llogara Pass",
+"off": 4.02,
+"ele": "1027"
+},
+"stops": [
+{
+"sc": 1.046,
+"sim": 1,
+"k": "peak",
+"ll": [
+40.19815,
+19.63973
+],
+"label": "Maja Çikës",
+"off": 0.21,
+"ele": "2045"
+}
+],
+"pts": [
+[
+40.1969,
+19.59694
+],
+[
+40.19815,
+19.63973
+]
+],
+"s0": "Llogara Pass",
+"routed": "1/1",
+"km": 7.1,
+"exp": 6.0,
+"ratio": 1.18,
+"hi": 2007,
+"e": 2044,
+"ele": 2045,
+"gain": 1085,
+"loss": 124,
+"gaps": [
+0.0,
+0.02
+],
+"foot": 7.1,
+"road": 0,
+"gap": 0,
+"size": 75427
+},
+{
+"n": "Gjeravica",
+"slug": "gjeravica",
+"fail": [],
+"start": {
+"sc": 1.018,
+"sim": 1,
+"k": "place",
+"ll": [
+42.5192,
+20.16494
+],
+"label": "Gropa e Erenikut",
+"off": 2.52,
+"ele": "1710"
+},
+"stops": [
+{
+"sc": 1.048,
+"sim": 1,
+"k": "peak",
+"ll": [
+42.53294,
+20.14056
+],
+"label": "Gjeravica",
+"off": 0.11,
+"ele": "2656"
+}
+],
+"pts": [
+[
+42.5192,
+20.16494
+],
+[
+42.53294,
+20.14056
+]
+],
+"s0": "Gropa e Erenikut",
+"routed": "1/1",
+"km": 4.3,
+"exp": 6.0,
+"ratio": 0.72,
+"hi": 2614,
+"e": 2656,
+"ele": 2656,
+"gain": 914,
+"loss": 0,
+"gaps": [
+0.03,
+0.01
+],
+"foot": 3.0,
+"road": 1.2,
+"gap": 0,
+"size": 94199
+},
+{
+"n": "Banjska Stena, Tara",
+"slug": "banjska-stena-tara",
+"fail": [],
+"start": {
+"sc": 1.001,
+"sim": 1,
+"k": "place",
+"ll": [
+43.92221,
+19.42433
+],
+"label": "Mitrovac",
+"off": 3.77,
+"ele": null
+},
+"stops": [
+{
+"sc": 1.047,
+"sim": 1,
+"k": "viewpoint",
+"ll": [
+43.95144,
+19.40044
+],
+"label": "Banjska stena",
+"off": 0.16,
+"ele": "1065"
+}
+],
+"pts": [
+[
+43.92221,
+19.42433
+],
+[
+43.95144,
+19.40044
+]
+],
+"s0": "Mitrovac",
+"routed": "1/1",
+"km": 5.4,
+"exp": 6.0,
+"ratio": 0.9,
+"hi": 1095,
+"e": 1065,
+"ele": 1065,
+"gain": 132,
+"loss": 183,
+"gaps": [
+0.01,
+0.0
+],
+"foot": 5.4,
+"road": 0.0,
+"gap": 0,
+"size": 97064
+},
+{
+"n": "Rtanj",
+"slug": "rtanj",
+"fail": [],
+"start": {
+"sc": 1.008,
+"sim": 1,
+"k": "place",
+"ll": [
+43.77019,
+21.93346
+],
+"label": "Rtanj",
+"off": 3.28,
+"ele": null
+},
+"stops": [
+{
+"sc": 1.049,
+"sim": 1,
+"k": "peak",
+"ll": [
+43.77616,
+21.89341
+],
+"label": "Šiljak",
+"off": 0.04,
+"ele": "1560"
+}
+],
+"pts": [
+[
+43.77019,
+21.93346
+],
+[
+43.77616,
+21.89341
+]
+],
+"s0": "Rtanj",
+"routed": "1/1",
+"km": 4.2,
+"exp": 6.0,
+"ratio": 0.7,
+"hi": 1540,
+"e": 1565,
+"ele": 1560,
+"gain": 940,
+"loss": 0,
+"gaps": [
+0.06,
+0.01
+],
+"foot": 4.0,
+"road": 0.1,
+"gap": 0,
+"size": 68515
+},
+{
+"n": "Enipeas Gorge",
+"slug": "enipeas-gorge",
+"fail": [],
+"start": {
+"sc": 1.005,
+"sim": 1,
+"k": "place",
+"ll": [
+40.10245,
+22.50182
+],
+"label": "Litochoro",
+"off": 5.5,
+"ele": null
+},
+"stops": [
+{
+"sc": 0.974,
+"sim": 0.96,
+"k": "cave",
+"ll": [
+40.09396,
+22.43812
+],
+"label": "Agios Dionisios cave",
+"off": 0.82,
+"ele": null
+},
+{
+"sc": 0.959,
+"sim": 1,
+"k": "place",
+"ll": [
+40.08364,
+22.40697
+],
+"label": "Πριόνια",
+"off": 0.04,
+"ele": "1080"
+}
+],
+"pts": [
+[
+40.10422,
+22.49529
+],
+[
+40.09396,
+22.43812
+],
+[
+40.08364,
+22.40697
+]
+],
+"s0": "Trailhead near Litochoro",
+"routed": "2/2",
+"km": 10.3,
+"exp": 11.0,
+"ratio": 0.94,
+"hi": 1091,
+"e": 1100,
+"ele": 1080,
+"gain": 931,
+"loss": 163,
+"gaps": [
+0.0,
+0.03,
+0.03,
+0.01
+],
+"foot": 10.1,
+"road": 0.1,
+"gap": 0.0,
+"size": 232224
+},
+{
+"n": "Biokovo: Vošac",
+"slug": "biokovo-vosac",
+"fail": [],
+"start": {
+"sc": 1.024,
+"sim": 1,
+"k": "place",
+"ll": [
+43.30056,
+17.02904
+],
+"label": "Makar",
+"off": 1.8,
+"ele": null
+},
+"stops": [
+{
+"sc": 1.039,
+"sim": 1,
+"k": "peak",
+"ll": [
+43.31079,
+17.04623
+],
+"label": "Vošac",
+"off": 0.56,
+"ele": "1421"
+}
+],
+"pts": [
+[
+43.30056,
+17.02904
+],
+[
+43.31079,
+17.04623
+]
+],
+"s0": "Makar",
+"routed": "1/1",
+"km": 5.2,
+"exp": 5.0,
+"ratio": 1.04,
+"hi": 1363,
+"e": 1422,
+"ele": 1421,
+"gain": 1140,
+"loss": 25,
+"gaps": [
+0.0,
+0.01
+],
+"foot": 5.2,
+"road": 0.0,
+"gap": 0,
+"size": 97532
+},
+{
+"n": "Vidova Gora",
+"slug": "vidova-gora",
+"fail": [],
+"start": {
+"sc": 1.001,
+"sim": 1,
+"k": "place",
+"ll": [
+43.26052,
+16.65202
+],
+"label": "Bol",
+"off": 3.37,
+"ele": null
+},
+"stops": [
+{
+"sc": 1.047,
+"sim": 1,
+"k": "peak",
+"ll": [
+43.27966,
+16.61978
+],
+"label": "Vidova gora",
+"off": 0.15,
+"ele": "780"
+}
+],
+"pts": [
+[
+43.26651,
+16.64818
+],
+[
+43.27966,
+16.61978
+]
+],
+"s0": "Trailhead near Bol",
+"routed": "1/1",
+"km": 5.0,
+"exp": 5.0,
+"ratio": 1.0,
+"hi": 775,
+"e": 780,
+"ele": 780,
+"gain": 679,
+"loss": 0,
+"gaps": [
+0.0,
+0.01
+],
+"foot": 4.9,
+"road": 0.1,
+"gap": 0,
+"size": 64835
+},
+{
+"n": "Leqinat Lake",
+"slug": "leqinat-lake",
+"fail": [],
+"start": {
+"sc": 1.005,
+"sim": 1,
+"k": "place",
+"ll": [
+42.69446,
+20.07671
+],
+"label": "Kuqishtë",
+"off": 3.12,
+"ele": null
+},
+"stops": [
+{
+"sc": 1.02,
+"sim": 1,
+"k": "lake",
+"ll": [
+42.66849,
+20.09113
+],
+"label": "Lake Leqinat",
+"off": 1.5,
+"ele": null
+}
+],
+"pts": [
+[
+42.6913,
+20.07345
+],
+[
+42.66849,
+20.09113
+]
+],
+"s0": "Kuqishtë",
+"routed": "1/1",
+"km": 6.2,
+"exp": 5.0,
+"ratio": 1.24,
+"hi": 1864,
+"e": 1970,
+"ele": null,
+"gain": 717,
+"loss": 58,
+"gaps": [
+0.0,
+0.07
+],
+"foot": 6.0,
+"road": 0.1,
+"gap": 0,
+"size": 104731
+},
+{
+"n": "Matka Canyon",
+"slug": "matka-canyon",
+"start": {
+"sc": 0.947,
+"sim": 0.96,
+"k": "lake",
+"ll": [
+41.93758,
+21.29638
+],
+"label": "Lake of Matka",
+"off": 0.89,
+"ele": null
+},
+"stops": [
+{
+"sc": 0.988,
+"sim": 0.96,
+"k": "cave",
+"ll": [
+41.93016,
+21.29227
+],
+"label": "Vrelo Cave",
+"off": 1.11,
+"ele": null
+}
+],
+"fail": [],
+"roadhead": 1,
+"pts": [
+[
+41.95298,
+21.29703
+],
+[
+41.93016,
+21.29227
+]
+],
+"s0": "Trailhead near Dolna Matka",
+"routed": "1/1",
+"km": 3.7,
+"exp": 5.0,
+"ratio": 0.74,
+"hi": 371,
+"e": 450,
+"ele": null,
+"gain": 50,
+"loss": 37,
+"gaps": [
+0.0,
+0.0
+],
+"foot": 3.7,
+"road": 0,
+"gap": 0.0,
+"size": 72618
+},
+{
+"n": "Seven Rila Lakes",
+"slug": "seven-rila-lakes",
+"fail": [
+"no match: Salzata"
+],
+"skipped": [
+"Babreka",
+"Okoto"
+],
+"near": [
+[
+[
+0.2,
+"Views of the 7 lakes (all along the ridge)",
+"viewpoint"
+],
+[
+0.4,
+"Ezeren Peak",
+"peak"
+],
+[
+0.4,
+"Seven Rila Lakes View",
+"viewpoint"
+],
+[
+0.7,
+"Razdela",
+"saddle"
+],
+[
+1.0,
+"Seven Rila Lakes",
+"attraction"
+],
+[
+1.1,
+"Haramiyata",
+"peak"
+]
+]
+]
+},
+{
+"n": "Fira to Oia",
+"slug": "fira-to-oia",
+"fail": [],
+"start": {
+"sc": 1.037,
+"sim": 1,
+"k": "place",
+"ll": [
+36.41492,
+25.43245
+],
+"label": "Fira",
+"off": 1.44,
+"ele": null
+},
+"stops": [
+{
+"sc": 0.959,
+"sim": 1,
+"k": "place",
+"ll": [
+36.4274,
+25.42828
+],
+"label": "Firostefani",
+"off": 0.05,
+"ele": null
+},
+{
+"sc": 0.955,
+"sim": 1,
+"k": "place",
+"ll": [
+36.43256,
+25.42283
+],
+"label": "Imerovigli",
+"off": 0.26,
+"ele": null
+},
+{
+"sc": 0.959,
+"sim": 1,
+"k": "place",
+"ll": [
+36.46221,
+25.37573
+],
+"label": "Oia",
+"off": 0.03,
+"ele": null
+}
+],
+"pts": [
+[
+36.41492,
+25.43245
+],
+[
+36.4274,
+25.42828
+],
+[
+36.43256,
+25.42283
+],
+[
+36.46221,
+25.37573
+]
+],
+"s0": "Fira",
+"routed": "3/3",
+"km": 10.8,
+"exp": 10.0,
+"ratio": 1.08,
+"hi": 335,
+"e": 360,
+"ele": null,
+"gain": 303,
+"loss": 383,
+"gaps": [
+0.01,
+0.01,
+0.01,
+0.04,
+0.04,
+0.02
+],
+"foot": 8.5,
+"road": 2.2,
+"gap": 0,
+"size": 145849
+},
+{
+"n": "Blue Eye of Theth",
+"slug": "blue-eye-of-theth",
+"fail": [],
+"start": {
+"sc": 0.994,
+"sim": 1,
+"k": "place",
+"ll": [
+42.35452,
+19.77075
+],
+"label": "Nderliza",
+"off": 2.29,
+"ele": null
+},
+"stops": [
+{
+"sc": 0.959,
+"sim": 1,
+"k": "lake",
+"ll": [
+42.36438,
+19.74629
+],
+"label": "Blue Eye",
+"off": 4.56,
+"ele": null
+}
+],
+"pts": [
+[
+42.35572,
+19.77278
+],
+[
+42.36438,
+19.74629
+]
+],
+"s0": "Nderliza",
+"routed": "1/1",
+"km": 2.8,
+"exp": 4.5,
+"ratio": 0.62,
+"hi": 658,
+"e": 800,
+"ele": null,
+"gain": 152,
+"loss": 38,
+"gaps": [
+0.0,
+0.0
+],
+"foot": 2.8,
+"road": 0,
+"gap": 0,
+"size": 102016
+},
+{
+"n": "Cherni Vrah",
+"slug": "cherni-vrah",
+"fail": [],
+"start": {
+"sc": 0.943,
+"sim": 1,
+"k": "alpine_hut",
+"ll": [
+42.5826,
+23.29212
+],
+"label": "Aleko hut",
+"off": 2.41,
+"ele": "1810"
+},
+"stops": [
+{
+"sc": 1.048,
+"sim": 1,
+"k": "peak",
+"ll": [
+42.56309,
+23.27934
+],
+"label": "Cherni vrah",
+"off": 0.11,
+"ele": "2290"
+}
+],
+"pts": [
+[
+42.5826,
+23.29212
+],
+[
+42.56309,
+23.27934
+]
+],
+"s0": "Aleko hut",
+"routed": "1/1",
+"km": 2.6,
+"exp": 4.5,
+"ratio": 0.58,
+"hi": 2277,
+"e": 2290,
+"ele": 2290,
+"gain": 460,
+"loss": 0,
+"gaps": [
+0.01,
+0.0
+],
+"foot": 2.6,
+"road": 0,
+"gap": 0,
+"size": 94256
+},
+{
+"n": "Maglić",
+"slug": "maglic",
+"fail": [],
+"start": {
+"sc": 1.021,
+"sim": 1,
+"k": "place",
+"ll": [
+43.28859,
+18.71414
+],
+"label": "Prijevor",
+"off": 1.76,
+"ele": null
+},
+"stops": [
+{
+"sc": 1.05,
+"sim": 1,
+"k": "peak",
+"ll": [
+43.28098,
+18.73315
+],
+"label": "Maglić",
+"off": 0.01,
+"ele": "2386"
+}
+],
+"pts": [
+[
+43.28859,
+18.71414
+],
+[
+43.28098,
+18.73315
+]
+],
+"s0": "Prijevor",
+"routed": "1/1",
+"km": 2.2,
+"exp": 4.0,
+"ratio": 0.55,
+"hi": 2344,
+"e": 2386,
+"ele": 2386,
+"gain": 699,
+"loss": 0,
+"gaps": [
+0.03,
+0.01
+],
+"foot": 2.2,
+"road": 0.0,
+"gap": 0,
+"size": 73063
+},
+{
+"n": "Kom Vasojevićki",
+"slug": "kom-vasojevicki",
+"fail": [],
+"start": {
+"sc": 0.951,
+"sim": 1,
+"k": "ridge",
+"ll": [
+42.71202,
+19.68218
+],
+"label": "Štavna",
+"off": 2.93,
+"ele": null
+},
+"stops": [
+{
+"sc": 0.972,
+"sim": 0.93,
+"k": "peak",
+"ll": [
+42.68797,
+19.66753
+],
+"label": "Kom vasojevićki (Božićki Kom)",
+"off": 0.39,
+"ele": "2461"
+}
+],
+"pts": [
+[
+42.71202,
+19.68218
+],
+[
+42.68797,
+19.66753
+]
+],
+"s0": "Štavna",
+"routed": "1/1",
+"km": 3.9,
+"exp": 4.0,
+"ratio": 0.97,
+"hi": 2426,
+"e": 2461,
+"ele": 2461,
+"gain": 708,
+"loss": 40,
+"gaps": [
+0.01,
+0.0
+],
+"foot": 3.9,
+"road": 0,
+"gap": 0,
+"size": 96377
+},
+{
+"n": "Imbros Gorge",
+"slug": "imbros-gorge",
+"fail": [],
+"start": {
+"sc": 0.996,
+"sim": 1,
+"k": "place",
+"ll": [
+35.25415,
+24.17041
+],
+"label": "Imbros",
+"off": 5.08,
+"ele": null
+},
+"stops": [
+{
+"sc": 0.955,
+"sim": 1,
+"k": "place",
+"ll": [
+35.20849,
+24.16771
+],
+"label": "Komitades",
+"off": 0.27,
+"ele": "172"
+}
+],
+"pts": [
+[
+35.24835,
+24.16902
+],
+[
+35.20849,
+24.16771
+]
+],
+"s0": "Trailhead near Imbros",
+"routed": "1/1",
+"km": 5.8,
+"exp": 8.0,
+"ratio": 0.72,
+"hi": 752,
+"e": 780,
+"ele": 172,
+"gain": 13,
+"loss": 576,
+"gaps": [
+0.0,
+0.05
+],
+"foot": 5.5,
+"road": 0.2,
+"gap": 0,
+"size": 70987
+},
+{
+"n": "Gingilos",
+"slug": "gingilos",
+"start": {
+"sc": 0.944,
+"sim": 1,
+"k": "place",
+"ll": [
+35.34388,
+23.90453
+],
+"label": "Omalos",
+"off": 5.16,
+"ele": null
+},
+"stops": [
+{
+"sc": 0.989,
+"sim": 1,
+"k": "spring",
+"ll": [
+35.29775,
+23.91048
+],
+"label": "Λινοσέλι",
+"off": 0.56,
+"ele": "1477"
+},
+{
+"sc": 1.029,
+"sim": 1,
+"k": "peak",
+"ll": [
+35.29625,
+23.9186
+],
+"label": "Gingilos",
+"off": 1.03,
+"ele": "1974"
+}
+],
+"fail": [],
+"roadhead": 1,
+"pts": [
+[
+35.30777,
+23.91763
+],
+[
+35.29775,
+23.91048
+],
+[
+35.29625,
+23.9186
+]
+],
+"s0": "Trailhead near Samaria Gorge - Entrance",
+"routed": "2/2",
+"km": 4.3,
+"exp": 4.0,
+"ratio": 1.07,
+"hi": 1983,
+"e": 2080,
+"ele": 1974,
+"gain": 806,
+"loss": 69,
+"gaps": [
+0.0,
+0.0,
+0.0,
+0.0
+],
+"foot": 4.3,
+"road": 0,
+"gap": 0,
+"size": 83642
+},
+{
+"n": "Zakros Gorge",
+"slug": "zakros-gorge",
+"fail": [],
+"start": {
+"sc": 1.005,
+"sim": 1,
+"k": "place",
+"ll": [
+35.11312,
+26.218
+],
+"label": "Zakros",
+"off": 4.25,
+"ele": null
+},
+"stops": [
+{
+"sc": 0.996,
+"sim": 0.95,
+"k": "fort",
+"ll": [
+35.09795,
+26.26088
+],
+"label": "Minoan Palace of Kato Zakro",
+"off": 0.08,
+"ele": null
+}
+],
+"pts": [
+[
+35.11312,
+26.218
+],
+[
+35.09795,
+26.26088
+]
+],
+"s0": "Zakros",
+"routed": "1/1",
+"km": 6.0,
+"exp": 8.0,
+"ratio": 0.75,
+"hi": 228,
+"e": 200,
+"ele": null,
+"gain": 85,
+"loss": 311,
+"gaps": [
+0.02,
+0.02
+],
+"foot": 4.3,
+"road": 1.6,
+"gap": 0,
+"size": 72328
+},
+{
+"n": "Aphrodite Trail",
+"slug": "aphrodite-trail",
+"fail": [],
+"start": {
+"sc": 0.979,
+"sim": 1,
+"k": "fall",
+"ll": [
+35.05636,
+32.34385
+],
+"label": "Baths of Aphrodite",
+"off": 2.0,
+"ele": null
+},
+"stops": [
+{
+"sc": 1.047,
+"sim": 1,
+"k": "peak",
+"ll": [
+35.064,
+32.32399
+],
+"label": "Moutti tis Sotiras",
+"off": 0.14,
+"ele": "370"
+}
+],
+"pts": [
+[
+35.05636,
+32.34385
+],
+[
+35.064,
+32.32399
+],
+[
+35.05636,
+32.34385
+]
+],
+"s0": "Baths of Aphrodite",
+"routed": "2/2",
+"km": 6.2,
+"exp": 8.0,
+"ratio": 0.78,
+"hi": 354,
+"e": 370,
+"ele": 370,
+"gain": 291,
+"loss": 301,
+"gaps": [
+0.0,
+0.04,
+0.04,
+0.0
+],
+"foot": 6.1,
+"road": 0,
+"gap": 0,
+"size": 49368
+},
+{
+"n": "Učka: Vojak",
+"slug": "ucka-vojak",
+"fail": [],
+"start": {
+"sc": 1.0,
+"sim": 1,
+"k": "place",
+"ll": [
+45.30807,
+14.21567
+],
+"label": "Poklon",
+"off": 2.79,
+"ele": null
+},
+"stops": [
+{
+"sc": 1.048,
+"sim": 1,
+"k": "peak",
+"ll": [
+45.28495,
+14.20196
+],
+"label": "Vojak",
+"off": 0.12,
+"ele": "1401"
+}
+],
+"pts": [
+[
+45.30807,
+14.21567
+],
+[
+45.28495,
+14.20196
+]
+],
+"s0": "Poklon",
+"routed": "1/1",
+"km": 3.4,
+"exp": 3.5,
+"ratio": 0.97,
+"hi": 1380,
+"e": 1401,
+"ele": 1401,
+"gain": 450,
+"loss": 13,
+"gaps": [
+0.0,
+0.0
+],
+"foot": 3.2,
+"road": 0.2,
+"gap": 0,
+"size": 118969
+},
+{
+"n": "Klek",
+"slug": "klek",
+"fail": [],
+"start": {
+"sc": 1.018,
+"sim": 1,
+"k": "place",
+"ll": [
+45.24165,
+15.14882
+],
+"label": "Bjelsko",
+"off": 1.77,
+"ele": "620"
+},
+"stops": [
+{
+"sc": 0.992,
+"sim": 1,
+"k": "alpine_hut",
+"ll": [
+45.25723,
+15.1443
+],
+"label": "Mountain hut Klek",
+"off": 0.42,
+"ele": "1000"
+},
+{
+"sc": 1.042,
+"sim": 1,
+"k": "peak",
+"ll": [
+45.26036,
+15.1455
+],
+"label": "Klek",
+"off": 0.38,
+"ele": "1181"
+}
+],
+"pts": [
+[
+45.24165,
+15.14882
+],
+[
+45.25723,
+15.1443
+],
+[
+45.26036,
+15.1455
+]
+],
+"s0": "Bjelsko",
+"routed": "2/2",
+"km": 2.8,
+"exp": 3.5,
+"ratio": 0.8,
+"hi": 1119,
+"e": 1181,
+"ele": 1181,
+"gain": 494,
+"loss": 39,
+"gaps": [
+0.0,
+0.01,
+0.01,
+0.0
+],
+"foot": 2.8,
+"road": 0,
+"gap": 0,
+"size": 60069
+},
+{
+"n": "Vihren",
+"slug": "vihren",
+"fail": [],
+"start": {
+"sc": 0.966,
+"sim": 1,
+"k": "alpine_hut",
+"ll": [
+41.75664,
+23.41667
+],
+"label": "Vihren Hut",
+"off": 1.9,
+"ele": "1950"
+},
+"stops": [
+{
+"sc": 1.049,
+"sim": 1,
+"k": "peak",
+"ll": [
+41.76733,
+23.39884
+],
+"label": "Vihren",
+"off": 0.04,
+"ele": "2914"
+}
+],
+"pts": [
+[
+41.75664,
+23.41667
+],
+[
+41.76733,
+23.39884
+]
+],
+"s0": "Vihren Hut",
+"routed": "1/1",
+"km": 3.4,
+"exp": 3.5,
+"ratio": 0.97,
+"hi": 2889,
+"e": 2914,
+"ele": 2914,
+"gain": 908,
+"loss": 0,
+"gaps": [
+0.02,
+0.0
+],
+"foot": 3.4,
+"road": 0.0,
+"gap": 0,
+"size": 98710
+},
+{
+"n": "Mount Zas",
+"slug": "mount-zas",
+"fail": [
+"no match: Zas"
+],
+"near": [
+[
+[
+0.1,
+"Ζας (ή Ζεύς)",
+"peak"
+],
+[
+0.1,
+"Θέα στα νησιά",
+"viewpoint"
+],
+[
+0.6,
+"Zas Cave",
+"cave"
+],
+[
+1.0,
+"Source Aria",
+"spring"
+],
+[
+1.1,
+"Levgassa Spring",
+"spring"
+],
+[
+2.3,
+"Φιλότι",
+"place"
+]
+]
+]
+},
+{
+"n": "Gjipe Beach",
+"slug": "gjipe-beach",
+"start": {
+"sc": 0.994,
+"sim": 1,
+"k": "place",
+"ll": [
+40.14266,
+19.67113
+],
+"label": "Ilias",
+"off": 1.78,
+"ele": null
+},
+"stops": [
+{
+"sc": 0.912,
+"sim": 0.96,
+"k": "beach",
+"ll": [
+40.12661,
+19.67073
+],
+"label": "Plazhi i Gjipes",
+"off": 0.42,
+"ele": null
+}
+],
+"fail": [],
+"roadhead": 1,
+"pts": [
+[
+40.13267,
+19.6723
+],
+[
+40.12661,
+19.67073
+]
+],
+"s0": "Trailhead near Ilias",
+"routed": "1/1",
+"km": 1.2,
+"exp": 2.5,
+"ratio": 0.48,
+"hi": 202,
+"e": 100,
+"ele": null,
+"gain": 0,
+"loss": 187,
+"gaps": [
+0.0,
+0.03
+],
+"foot": 1.2,
+"road": 0,
+"gap": 0,
+"size": 37820
+}
+]
