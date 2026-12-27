@@ -18,8 +18,8 @@ import trails as T
 hav = T.hav
 WORK = os.environ.get('WORK', '/tmp/work')
 HW = {'path', 'footway', 'track', 'bridleway', 'steps', 'unclassified', 'tertiary', 'secondary', 'primary', 'trunk',
-      'residential', 'service', 'living_street', 'road'}
-ONFOOT = {'path', 'footway', 'track', 'bridleway', 'steps'}
+      'residential', 'service', 'living_street', 'pedestrian', 'road'}
+ONFOOT = {'path', 'footway', 'track', 'bridleway', 'steps', 'pedestrian'}
 
 
 def area(t):

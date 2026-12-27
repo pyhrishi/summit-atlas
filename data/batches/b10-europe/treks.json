@@ -26175,15 +26175,6 @@
 "stops": [
 {
 "names": [
-"Wodogrzmoty Mickiewicza"
-],
-"ll": [
-49.235,
-20.09
-]
-},
-{
-"names": [
 "Schronisko w Dolinie Pięciu Stawów"
 ],
 "ll": [
@@ -26195,7 +26186,7 @@
 ],
 "days": 1,
 "km": 19.0,
-"e": 0,
+"e": 1671,
 "dif": 3,
 "m": "Jun–Oct",
 "shape": "o",
@@ -26589,13 +26580,13 @@
 },
 {
 "names": [
-"Śnieżka",
-"Sněžka"
+"Śnieżka"
 ],
 "ll": [
 50.736,
-15.74
-]
+15.7399
+],
+"src": "fix"
 }
 ],
 "days": 1,
@@ -27262,7 +27253,7 @@
 }
 ],
 "days": 1,
-"km": 5.0,
+"km": 2.0,
 "e": 650,
 "dif": 2,
 "m": "Mar–Nov",
@@ -27384,13 +27375,13 @@
 },
 {
 "names": [
-"Śnieżka",
 "Sněžka"
 ],
 "ll": [
 50.736,
-15.74
-]
+15.7399
+],
+"src": "fix"
 }
 ],
 "days": 1,

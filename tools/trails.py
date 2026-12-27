@@ -365,7 +365,7 @@ def build(t, IT):
     res = {'n': name, 'slug': sl, 'bbox': [round(s, 4), round(w, 4), round(n, 4), round(e, 4)], 'src': 'OpenStreetMap contributors; AWS Terrain Tiles', 'at': time.strftime('%Y-%m-%d')}
 
     # 1) network + named features
-    hw = '^(path|footway|track|bridleway|steps|unclassified|tertiary|secondary|primary|trunk|residential|service|living_street|road)$'
+    hw = '^(path|footway|track|bridleway|steps|unclassified|tertiary|secondary|primary|trunk|residential|service|living_street|pedestrian|road)$'
     if huge:
         q = f'[out:json][timeout:240];('
         for p in pts:
