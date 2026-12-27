@@ -26230,5 +26230,9857 @@
 "d": "From a church beside a tidal lagoon over the pass to a beach facing the Giant and the Witch.",
 "st": "Faroe Islands",
 "near": 1.5
+},
+{
+"grp": "carp",
+"n": "Morskie Oko and Rysy",
+"start": {
+"names": [
+"Palenica Białczańska"
+]
+},
+"stops": [
+{
+"names": [
+"Morskie Oko",
+"Schronisko PTTK Morskie Oko"
+],
+"ll": [
+49.198,
+20.07
+]
+},
+{
+"names": [
+"Czarny Staw pod Rysami"
+],
+"ll": [
+49.188,
+20.077
+]
+},
+{
+"names": [
+"Rysy"
+],
+"ll": [
+49.179,
+20.088
+]
+}
+],
+"days": 1,
+"km": 26.0,
+"e": 2499,
+"dif": 5,
+"m": "Jul–Sep",
+"shape": "o",
+"c": "Poland",
+"r": "Tatras & Carpathians",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Rysy",
+"d": "From Poland's most loved lake up long chains to its highest summit. A serious, exposed day.",
+"st": "Poland",
+"near": 1.5
+},
+{
+"grp": "carp",
+"n": "Five Polish Ponds Valley",
+"start": {
+"names": [
+"Palenica Białczańska"
+]
+},
+"stops": [
+{
+"names": [
+"Wodogrzmoty Mickiewicza"
+],
+"ll": [
+49.235,
+20.09
+]
+},
+{
+"names": [
+"Schronisko PTTK w Dolinie Pięciu Stawów Polskich",
+"Przedni Staw Polski"
+],
+"ll": [
+49.213,
+20.048
+]
+},
+{
+"names": [
+"Morskie Oko",
+"Schronisko PTTK Morskie Oko"
+],
+"ll": [
+49.2,
+20.07
+]
+}
+],
+"days": 1,
+"km": 16.0,
+"e": 1890,
+"dif": 3,
+"m": "Jun–Oct",
+"shape": "t",
+"c": "Poland",
+"r": "Tatras & Carpathians",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Valley of the Five Polish Lakes",
+"d": "Beside Poland's biggest waterfall to a high valley of lakes, then over to Morskie Oko.",
+"st": "Poland",
+"near": 1.5
+},
+{
+"grp": "carp",
+"n": "Giewont",
+"start": {
+"names": [
+"Kuźnice"
+]
+},
+"stops": [
+{
+"names": [
+"Schronisko PTTK na Hali Kondratowej",
+"Hala Kondratowa"
+],
+"ll": [
+49.25,
+19.952
+]
+},
+{
+"names": [
+"Giewont",
+"Wielki Giewont"
+],
+"ll": [
+49.251,
+19.934
+]
+}
+],
+"days": 1,
+"km": 13.0,
+"e": 1895,
+"dif": 4,
+"m": "Jun–Oct",
+"shape": "o",
+"c": "Poland",
+"r": "Tatras & Carpathians",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Giewont",
+"d": "The sleeping knight above Zakopane, with chains to a steel cross. Never go near it in a storm.",
+"st": "Poland",
+"near": 1.5
+},
+{
+"grp": "carp",
+"n": "Red Peaks Traverse",
+"start": {
+"names": [
+"Kasprowy Wierch"
+]
+},
+"stops": [
+{
+"names": [
+"Kopa Kondracka"
+],
+"ll": [
+49.236,
+19.932
+]
+},
+{
+"names": [
+"Małołączniak"
+],
+"ll": [
+49.236,
+19.918
+]
+},
+{
+"names": [
+"Ciemniak"
+],
+"ll": [
+49.232,
+19.903
+]
+},
+{
+"names": [
+"Kiry"
+],
+"ll": [
+49.275,
+19.868
+]
+}
+],
+"days": 1,
+"km": 17.0,
+"e": 2122,
+"dif": 3,
+"m": "Jun–Oct",
+"shape": "t",
+"c": "Poland",
+"r": "Tatras & Carpathians",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Czerwone Wierchy",
+"d": "Four rounded summits that turn rust-red in autumn, on the Polish–Slovak border.",
+"st": "Poland",
+"near": 1.5
+},
+{
+"grp": "carp",
+"n": "Hala Gąsienicowa and Czarny Staw",
+"start": {
+"names": [
+"Kuźnice"
+]
+},
+"stops": [
+{
+"names": [
+"Schronisko PTTK Murowaniec",
+"Murowaniec"
+],
+"ll": [
+49.243,
+20.007
+]
+},
+{
+"names": [
+"Czarny Staw Gąsienicowy"
+],
+"ll": [
+49.231,
+20.018
+]
+}
+],
+"days": 1,
+"km": 15.0,
+"e": 1624,
+"dif": 2,
+"m": "May–Oct",
+"shape": "o",
+"c": "Poland",
+"r": "Tatras & Carpathians",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Hala Gąsienicowa",
+"d": "Over a panoramic ridge to a timber shelter and the dark lake below the Orla Perć.",
+"st": "Poland",
+"near": 1.5
+},
+{
+"grp": "carp",
+"n": "Kościeliska Valley",
+"start": {
+"names": [
+"Kiry"
+]
+},
+"stops": [
+{
+"names": [
+"Schronisko PTTK na Hali Ornak",
+"Hala Ornak"
+],
+"ll": [
+49.23,
+19.859
+]
+},
+{
+"names": [
+"Smreczyński Staw"
+],
+"ll": [
+49.222,
+19.865
+]
+}
+],
+"days": 1,
+"km": 14.0,
+"e": 1226,
+"dif": 1,
+"m": "All year",
+"shape": "o",
+"c": "Poland",
+"r": "Tatras & Carpathians",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Kościeliska Valley",
+"d": "Limestone gates, caves and spring crocuses on the gentlest walk in the Tatras.",
+"st": "Poland",
+"near": 1.5
+},
+{
+"grp": "carp",
+"n": "Trzy Korony",
+"start": {
+"names": [
+"Sromowce Niżne",
+"Krościenko nad Dunajcem"
+]
+},
+"stops": [
+{
+"names": [
+"Trzy Korony",
+"Okrąglica"
+],
+"ll": [
+49.414,
+20.414
+]
+}
+],
+"days": 1,
+"km": 8.0,
+"e": 982,
+"dif": 2,
+"m": "Apr–Nov",
+"shape": "o",
+"c": "Poland",
+"r": "Tatras & Carpathians",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Three Crowns",
+"d": "A railed platform 500 m above the rafts on the bends of the Dunajec.",
+"st": "Poland",
+"near": 1.5
+},
+{
+"grp": "carp",
+"n": "Babia Góra",
+"start": {
+"names": [
+"Przełęcz Krowiarki",
+"Krowiarki"
+]
+},
+"stops": [
+{
+"names": [
+"Sokolica"
+],
+"ll": [
+49.583,
+19.558
+]
+},
+{
+"names": [
+"Babia Góra",
+"Diablak"
+],
+"ll": [
+49.573,
+19.53
+]
+}
+],
+"days": 1,
+"km": 10.0,
+"e": 1725,
+"dif": 3,
+"m": "May–Oct",
+"shape": "o",
+"c": "Poland",
+"r": "Tatras & Carpathians",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Babia Góra",
+"d": "The Witches' Mountain, moody and windy, with a sunrise people climb through the night for.",
+"st": "Poland",
+"near": 1.5
+},
+{
+"grp": "carp",
+"n": "Połonina Wetlińska",
+"start": {
+"names": [
+"Przełęcz Wyżna"
+]
+},
+"stops": [
+{
+"names": [
+"Chatka Puchatka",
+"Schronisko Chatka Puchatka"
+],
+"ll": [
+49.15,
+22.555
+]
+},
+{
+"names": [
+"Smerek"
+],
+"ll": [
+49.175,
+22.465
+]
+}
+],
+"days": 1,
+"km": 13.0,
+"e": 1255,
+"dif": 2,
+"m": "May–Oct",
+"shape": "o",
+"c": "Poland",
+"r": "Tatras & Carpathians",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Połonina Wetlińska",
+"d": "Waving grass above the tree line in the emptiest corner of Poland.",
+"st": "Poland",
+"near": 1.5
+},
+{
+"grp": "carp",
+"n": "Tarnica",
+"start": {
+"names": [
+"Wołosate"
+]
+},
+"stops": [
+{
+"names": [
+"Tarnica"
+],
+"ll": [
+49.075,
+22.726
+]
+}
+],
+"days": 1,
+"km": 9.0,
+"e": 1346,
+"dif": 2,
+"m": "May–Oct",
+"shape": "o",
+"c": "Poland",
+"r": "Tatras & Carpathians",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Tarnica",
+"d": "The highest summit of the Polish Bieszczady, a wild borderland of wolves and bison.",
+"st": "Poland",
+"near": 1.5
+},
+{
+"grp": "carp",
+"n": "Śnieżka from Karpacz",
+"start": {
+"names": [
+"Karpacz"
+]
+},
+"stops": [
+{
+"names": [
+"Schronisko Samotnia",
+"Samotnia"
+],
+"ll": [
+50.747,
+15.7
+]
+},
+{
+"names": [
+"Śnieżka"
+],
+"ll": [
+50.736,
+15.74
+]
+}
+],
+"days": 1,
+"km": 16.0,
+"e": 1603,
+"dif": 3,
+"m": "May–Oct",
+"shape": "o",
+"c": "Poland",
+"r": "Tatras & Carpathians",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Sněžka",
+"d": "Past a hut by a glacial lake to the flying-saucer weather station on the Czech border.",
+"st": "Poland",
+"near": 1.5
+},
+{
+"grp": "carp",
+"n": "Szczeliniec Wielki",
+"start": {
+"names": [
+"Karłów"
+]
+},
+"stops": [
+{
+"names": [
+"Szczeliniec Wielki"
+],
+"ll": [
+50.484,
+16.343
+]
+}
+],
+"days": 1,
+"km": 4.0,
+"e": 919,
+"dif": 1,
+"m": "Apr–Nov",
+"shape": "o",
+"c": "Poland",
+"r": "Tatras & Carpathians",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Szczeliniec Wielki",
+"d": "Hundreds of steps to a maze of animal-shaped rocks on a sandstone table.",
+"st": "Poland",
+"near": 1.5
+},
+{
+"grp": "carp",
+"n": "Śnieżnik",
+"start": {
+"names": [
+"Międzygórze"
+]
+},
+"stops": [
+{
+"names": [
+"Schronisko na Śnieżniku",
+"Schronisko PTTK Na Śnieżniku"
+],
+"ll": [
+50.21,
+16.835
+]
+},
+{
+"names": [
+"Śnieżnik",
+"Králický Sněžník"
+],
+"ll": [
+50.207,
+16.847
+]
+}
+],
+"days": 1,
+"km": 18.0,
+"e": 1426,
+"dif": 2,
+"m": "May–Oct",
+"shape": "o",
+"c": "Poland",
+"r": "Tatras & Carpathians",
+"g": "Rest of Europe",
+"t": 2,
+"w": "Králický Sněžník",
+"d": "From a village like a slice of the Tyrol to a new steel tower on a bare summit.",
+"st": "Poland",
+"near": 1.5
+},
+{
+"grp": "carp",
+"n": "Łysica",
+"start": {
+"names": [
+"Święta Katarzyna"
+]
+},
+"stops": [
+{
+"names": [
+"Łysica"
+],
+"ll": [
+50.889,
+20.9
+]
+}
+],
+"days": 1,
+"km": 5.0,
+"e": 614,
+"dif": 1,
+"m": "All year",
+"shape": "o",
+"c": "Poland",
+"r": "Tatras & Carpathians",
+"g": "Rest of Europe",
+"t": 2,
+"w": "Łysica",
+"d": "Quartzite boulder fields where witches were said to meet, in Poland's oldest mountains.",
+"st": "Poland",
+"near": 1.5
+},
+{
+"grp": "carp",
+"n": "Rysy from Štrbské Pleso",
+"start": {
+"names": [
+"Popradské Pleso",
+"Štrbské Pleso"
+]
+},
+"stops": [
+{
+"names": [
+"Popradské pleso",
+"Chata pri Popradskom plese"
+],
+"ll": [
+49.153,
+20.08
+]
+},
+{
+"names": [
+"Chata pod Rysmi"
+],
+"ll": [
+49.175,
+20.086
+]
+},
+{
+"names": [
+"Rysy"
+],
+"ll": [
+49.179,
+20.088
+]
+}
+],
+"days": 1,
+"km": 20.0,
+"e": 2499,
+"dif": 4,
+"m": "Jul–Oct",
+"shape": "o",
+"c": "Slovakia",
+"r": "Tatras & Carpathians",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Rysy",
+"d": "The friendlier side of Rysy, past the highest hut in the Tatras, where porters still carry the beer.",
+"st": "Slovakia",
+"near": 1.5
+},
+{
+"grp": "carp",
+"n": "Kriváň",
+"start": {
+"names": [
+"Tri studničky",
+"Štrbské Pleso"
+]
+},
+"stops": [
+{
+"names": [
+"Kriváň"
+],
+"ll": [
+49.163,
+19.999
+]
+}
+],
+"days": 1,
+"km": 14.0,
+"e": 2494,
+"dif": 4,
+"m": "Jul–Oct",
+"shape": "o",
+"c": "Slovakia",
+"r": "Tatras & Carpathians",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Kriváň (peak)",
+"d": "The bent peak that Slovaks chose as their national mountain.",
+"st": "Slovakia",
+"near": 1.5
+},
+{
+"grp": "carp",
+"n": "Popradské Pleso and Ostrva",
+"start": {
+"names": [
+"Štrbské Pleso"
+]
+},
+"stops": [
+{
+"names": [
+"Popradské pleso"
+],
+"ll": [
+49.153,
+20.08
+]
+},
+{
+"names": [
+"Sedlo pod Ostrvou"
+],
+"ll": [
+49.145,
+20.087
+]
+}
+],
+"days": 1,
+"km": 13.0,
+"e": 1966,
+"dif": 3,
+"m": "Jun–Oct",
+"shape": "o",
+"c": "Slovakia",
+"r": "Tatras & Carpathians",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Popradské pleso",
+"d": "A forest lake, a chapel for lost climbers, then zigzags to a balcony over both.",
+"st": "Slovakia",
+"near": 1.5
+},
+{
+"grp": "carp",
+"n": "Téry Hut",
+"start": {
+"names": [
+"Hrebienok"
+]
+},
+"stops": [
+{
+"names": [
+"Zamkovského chata"
+],
+"ll": [
+49.173,
+20.22
+]
+},
+{
+"names": [
+"Téryho chata"
+],
+"ll": [
+49.19,
+20.199
+]
+}
+],
+"days": 1,
+"km": 13.0,
+"e": 2015,
+"dif": 3,
+"m": "Jun–Oct",
+"shape": "o",
+"c": "Slovakia",
+"r": "Tatras & Carpathians",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Téry Chalet",
+"d": "Past the falls of the Studený potok to a stone hut among five tarns.",
+"st": "Slovakia",
+"near": 1.5
+},
+{
+"grp": "carp",
+"n": "Zelené Pleso",
+"start": {
+"names": [
+"Kežmarská Biela voda",
+"Biela voda"
+]
+},
+"stops": [
+{
+"names": [
+"Chata pri Zelenom plese"
+],
+"ll": [
+49.21,
+20.221
+]
+}
+],
+"days": 1,
+"km": 17.0,
+"e": 1551,
+"dif": 2,
+"m": "May–Oct",
+"shape": "o",
+"c": "Slovakia",
+"r": "Tatras & Carpathians",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Zelené pleso (Kežmarok)",
+"d": "A green lake under the highest wall in the High Tatras.",
+"st": "Slovakia",
+"near": 1.5
+},
+{
+"grp": "carp",
+"n": "Tatranská Magistrála",
+"start": {
+"names": [
+"Podbanské"
+]
+},
+"stops": [
+{
+"names": [
+"Štrbské Pleso"
+],
+"ll": [
+49.12,
+20.06
+]
+},
+{
+"names": [
+"Sliezsky dom"
+],
+"ll": [
+49.157,
+20.158
+]
+},
+{
+"names": [
+"Hrebienok"
+],
+"ll": [
+49.158,
+20.217
+]
+},
+{
+"names": [
+"Skalnaté pleso"
+],
+"ll": [
+49.189,
+20.234
+]
+},
+{
+"names": [
+"Chata pri Zelenom plese"
+],
+"ll": [
+49.21,
+20.221
+]
+}
+],
+"days": 4,
+"km": 50.0,
+"e": 2037,
+"dif": 3,
+"m": "Jun–Oct",
+"shape": "t",
+"c": "Slovakia",
+"r": "Tatras & Carpathians",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Tatranská magistrála",
+"d": "The long balcony path under all the big faces of the High Tatras, from hut to hut.",
+"st": "Slovakia",
+"near": 0.9,
+"rel": [
+"Tatranská magistrála"
+]
+},
+{
+"grp": "carp",
+"n": "Slavkovský Štít",
+"start": {
+"names": [
+"Hrebienok",
+"Starý Smokovec"
+]
+},
+"stops": [
+{
+"names": [
+"Slavkovský štít"
+],
+"ll": [
+49.166,
+20.185
+]
+}
+],
+"days": 1,
+"km": 14.0,
+"e": 2452,
+"dif": 4,
+"m": "Jul–Oct",
+"shape": "o",
+"c": "Slovakia",
+"r": "Tatras & Carpathians",
+"g": "Rest of Europe",
+"t": 2,
+"w": "Slavkovský štít",
+"d": "A long, dry climb to a 2,400 m summit with no chains and a huge view of the Spiš.",
+"st": "Slovakia",
+"near": 1.5
+},
+{
+"grp": "carp",
+"n": "Chopok to Ďumbier",
+"start": {
+"names": [
+"Chopok"
+]
+},
+"stops": [
+{
+"names": [
+"Kamenná chata",
+"Kamenná chata pod Chopkom"
+],
+"ll": [
+48.943,
+19.592
+]
+},
+{
+"names": [
+"Ďumbier"
+],
+"ll": [
+48.937,
+19.64
+]
+},
+{
+"names": [
+"Chata generála M. R. Štefánika",
+"Chata M. R. Štefánika",
+"Štefánikova chata"
+],
+"ll": [
+48.928,
+19.655
+]
+}
+],
+"days": 1,
+"km": 12.0,
+"e": 2043,
+"dif": 2,
+"m": "Jun–Oct",
+"shape": "o",
+"c": "Slovakia",
+"r": "Tatras & Carpathians",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Ďumbier",
+"d": "Along the open crest of the Low Tatras from a cable car station to the highest summit.",
+"st": "Slovakia",
+"near": 1.5
+},
+{
+"grp": "carp",
+"n": "Suchá Belá, Slovak Paradise",
+"start": {
+"names": [
+"Podlesok"
+]
+},
+"stops": [
+{
+"names": [
+"Suchá Belá",
+"Suchá Belá záver"
+],
+"ll": [
+48.95,
+20.375
+]
+},
+{
+"names": [
+"Kláštorisko"
+],
+"ll": [
+48.95,
+20.41
+]
+},
+{
+"names": [
+"Hrdlo Hornádu",
+"Letanovský mlyn",
+"Letanovský Mlyn"
+],
+"ll": [
+48.96,
+20.43
+]
+}
+],
+"days": 1,
+"km": 15.0,
+"e": 960,
+"dif": 3,
+"m": "May–Oct",
+"shape": "l",
+"c": "Slovakia",
+"r": "Tatras & Carpathians",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Slovak Paradise National Park",
+"d": "Up the bed of a stream on ladders past waterfall after waterfall. The gorges are one-way.",
+"st": "Slovakia",
+"near": 1.5
+},
+{
+"grp": "carp",
+"n": "Veľký Rozsutec and Jánošík's Holes",
+"start": {
+"names": [
+"Biely Potok",
+"Štefanová"
+]
+},
+"stops": [
+{
+"names": [
+"Dolné diery",
+"Nové diery"
+],
+"ll": [
+49.24,
+19.075
+]
+},
+{
+"names": [
+"Horné diery",
+"Podžiar"
+],
+"ll": [
+49.235,
+19.085
+]
+},
+{
+"names": [
+"Veľký Rozsutec"
+],
+"ll": [
+49.232,
+19.099
+]
+}
+],
+"days": 1,
+"km": 15.0,
+"e": 1609,
+"dif": 4,
+"m": "May–Oct",
+"shape": "o",
+"c": "Slovakia",
+"r": "Tatras & Carpathians",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Veľký Rozsutec",
+"d": "A gorge of ladders and falls, then a rock crown that is the emblem of Malá Fatra.",
+"st": "Slovakia",
+"near": 1.5
+},
+{
+"grp": "carp",
+"n": "Veľký Kriváň",
+"start": {
+"names": [
+"Vrátna",
+"Chata Vrátna"
+]
+},
+"stops": [
+{
+"names": [
+"Snilovské sedlo"
+],
+"ll": [
+49.187,
+19.04
+]
+},
+{
+"names": [
+"Veľký Kriváň"
+],
+"ll": [
+49.187,
+19.031
+]
+}
+],
+"days": 1,
+"km": 9.0,
+"e": 1709,
+"dif": 2,
+"m": "May–Oct",
+"shape": "o",
+"c": "Slovakia",
+"r": "Tatras & Carpathians",
+"g": "Rest of Europe",
+"t": 2,
+"w": "Veľký Kriváň",
+"d": "The highest summit of Malá Fatra, over a saddle that a gondola also reaches.",
+"st": "Slovakia",
+"near": 1.5
+},
+{
+"grp": "carp",
+"n": "Súľov Rocks",
+"start": {
+"names": [
+"Súľov"
+]
+},
+"stops": [
+{
+"names": [
+"Gotická brána"
+],
+"ll": [
+49.17,
+18.59
+]
+},
+{
+"names": [
+"Súľovský hrad"
+],
+"ll": [
+49.172,
+18.592
+]
+}
+],
+"days": 1,
+"km": 7.0,
+"e": 650,
+"dif": 2,
+"m": "Mar–Nov",
+"shape": "l",
+"c": "Slovakia",
+"r": "Tatras & Carpathians",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Súľov Rocks",
+"d": "Conglomerate towers, a natural gothic gate and a castle hidden among them.",
+"st": "Slovakia",
+"near": 1.5
+},
+{
+"grp": "carp",
+"n": "Veľký Choč",
+"start": {
+"names": [
+"Valaská Dubová"
+]
+},
+"stops": [
+{
+"names": [
+"Stredná Poľana",
+"Poľana"
+],
+"ll": [
+49.15,
+19.33
+]
+},
+{
+"names": [
+"Veľký Choč"
+],
+"ll": [
+49.152,
+19.343
+]
+}
+],
+"days": 1,
+"km": 11.0,
+"e": 1608,
+"dif": 3,
+"m": "Apr–Nov",
+"shape": "o",
+"c": "Slovakia",
+"r": "Tatras & Carpathians",
+"g": "Rest of Europe",
+"t": 2,
+"w": "Veľký Choč",
+"d": "A lone peak with a full circle of Slovakia's mountain ranges.",
+"st": "Slovakia",
+"near": 1.5
+},
+{
+"grp": "carp",
+"n": "Pravčická Brána",
+"start": {
+"names": [
+"Hřensko",
+"Tři prameny"
+]
+},
+"stops": [
+{
+"names": [
+"Pravčická brána"
+],
+"ll": [
+50.884,
+14.281
+]
+},
+{
+"names": [
+"Mezní Louka"
+],
+"ll": [
+50.875,
+14.315
+]
+}
+],
+"days": 1,
+"km": 12.0,
+"e": 440,
+"dif": 2,
+"m": "Apr–Oct",
+"shape": "t",
+"c": "Czechia",
+"r": "Bohemia & Moravia",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Pravčická brána",
+"d": "The largest natural sandstone arch in Europe, in Bohemian Switzerland. Some paths stay shut after the 2022 fire.",
+"st": "Czechia",
+"near": 1.5
+},
+{
+"grp": "carp",
+"n": "Sněžka from Pec",
+"start": {
+"names": [
+"Pec pod Sněžkou"
+]
+},
+"stops": [
+{
+"names": [
+"Obří důl",
+"Bouda pod Sněžkou"
+],
+"ll": [
+50.715,
+15.73
+]
+},
+{
+"names": [
+"Slezský dům",
+"Schronisko Dom Śląski"
+],
+"ll": [
+50.739,
+15.73
+]
+},
+{
+"names": [
+"Sněžka"
+],
+"ll": [
+50.736,
+15.74
+]
+}
+],
+"days": 1,
+"km": 15.0,
+"e": 1603,
+"dif": 3,
+"m": "May–Oct",
+"shape": "o",
+"c": "Czechia",
+"r": "Bohemia & Moravia",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Sněžka",
+"d": "Up the Giant's Mine valley, carved by a glacier, to the highest point of Czechia.",
+"st": "Czechia",
+"near": 1.5
+},
+{
+"grp": "carp",
+"n": "Adršpach to Teplice Rocks",
+"start": {
+"names": [
+"Adršpach"
+]
+},
+"stops": [
+{
+"names": [
+"Adršpašské skály",
+"Velký vodopád",
+"Starozámecká vyhlídka"
+],
+"ll": [
+50.607,
+16.115
+]
+},
+{
+"names": [
+"Teplice nad Metují",
+"Teplické skály"
+],
+"ll": [
+50.595,
+16.15
+]
+}
+],
+"days": 1,
+"km": 11.0,
+"e": 680,
+"dif": 2,
+"m": "Apr–Oct",
+"shape": "t",
+"c": "Czechia",
+"r": "Bohemia & Moravia",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Adršpach-Teplice Rocks",
+"d": "The biggest rock city in Central Europe, with a mirror lake and the Sugar Loaf upside down.",
+"st": "Czechia",
+"near": 1.5
+},
+{
+"grp": "carp",
+"n": "Praděd by the Bílá Opava",
+"start": {
+"names": [
+"Karlova Studánka"
+]
+},
+"stops": [
+{
+"names": [
+"Barborka"
+],
+"ll": [
+50.077,
+17.24
+]
+},
+{
+"names": [
+"Praděd"
+],
+"ll": [
+50.083,
+17.231
+]
+}
+],
+"days": 1,
+"km": 15.0,
+"e": 1491,
+"dif": 3,
+"m": "May–Oct",
+"shape": "o",
+"c": "Czechia",
+"r": "Bohemia & Moravia",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Praděd",
+"d": "Wooden bridges over a string of falls, then the TV tower on the roof of Moravia.",
+"st": "Czechia",
+"near": 1.5
+},
+{
+"grp": "carp",
+"n": "Lysá Hora",
+"start": {
+"names": [
+"Ostravice"
+]
+},
+"stops": [
+{
+"names": [
+"Lysá hora"
+],
+"ll": [
+49.546,
+18.447
+]
+}
+],
+"days": 1,
+"km": 16.0,
+"e": 1323,
+"dif": 3,
+"m": "All year",
+"shape": "o",
+"c": "Czechia",
+"r": "Bohemia & Moravia",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Lysá hora (Moravian-Silesian Beskids)",
+"d": "The most climbed mountain in Czechia, by day, by night and in any weather.",
+"st": "Czechia",
+"near": 1.5
+},
+{
+"grp": "carp",
+"n": "Prachov Rocks to Trosky",
+"start": {
+"names": [
+"Hrubá Skála",
+"Turnov"
+]
+},
+"stops": [
+{
+"names": [
+"Hrubá Skála"
+],
+"ll": [
+50.545,
+15.195
+]
+},
+{
+"names": [
+"Trosky"
+],
+"ll": [
+50.516,
+15.231
+]
+}
+],
+"days": 1,
+"km": 11.0,
+"e": 488,
+"dif": 2,
+"m": "Apr–Nov",
+"shape": "t",
+"c": "Czechia",
+"r": "Bohemia & Moravia",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Bohemian Paradise",
+"d": "Sandstone towers, ponds and a castle balanced on two volcanic horns.",
+"st": "Czechia",
+"near": 1.5
+},
+{
+"grp": "carp",
+"n": "Macocha Abyss",
+"start": {
+"names": [
+"Skalní mlýn",
+"Skalní Mlýn"
+]
+},
+"stops": [
+{
+"names": [
+"Propast Macocha",
+"Macocha"
+],
+"ll": [
+49.373,
+16.73
+]
+}
+],
+"days": 1,
+"km": 6.0,
+"e": 490,
+"dif": 1,
+"m": "Mar–Nov",
+"shape": "o",
+"c": "Czechia",
+"r": "Bohemia & Moravia",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Macocha Gorge",
+"d": "A 138 m deep hole in the Moravian Karst with an underground river at the bottom.",
+"st": "Czechia",
+"near": 1.5
+},
+{
+"grp": "carp",
+"n": "Pálava Hills",
+"start": {
+"names": [
+"Dolní Věstonice"
+]
+},
+"stops": [
+{
+"names": [
+"Děvičky",
+"Dívčí hrady"
+],
+"ll": [
+48.878,
+16.655
+]
+},
+{
+"names": [
+"Děvín"
+],
+"ll": [
+48.87,
+16.65
+]
+},
+{
+"names": [
+"Mikulov"
+],
+"ll": [
+48.806,
+16.638
+]
+}
+],
+"days": 1,
+"km": 14.0,
+"e": 549,
+"dif": 2,
+"m": "Mar–Nov",
+"shape": "t",
+"c": "Czechia",
+"r": "Bohemia & Moravia",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Pálava Protected Landscape Area",
+"d": "White cliffs over wine cellars, where a 29,000-year-old clay Venus was found.",
+"st": "Czechia",
+"near": 1.5
+},
+{
+"grp": "carp",
+"n": "Rám Gorge",
+"start": {
+"names": [
+"Dömös"
+]
+},
+"stops": [
+{
+"names": [
+"Rám-szakadék"
+],
+"ll": [
+47.745,
+18.905
+]
+},
+{
+"names": [
+"Dobogókő"
+],
+"ll": [
+47.72,
+18.9
+]
+}
+],
+"days": 1,
+"km": 10.0,
+"e": 700,
+"dif": 2,
+"m": "Apr–Oct",
+"shape": "t",
+"c": "Hungary",
+"r": "Tatras & Carpathians",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Rám-szakadék",
+"d": "Ladders and stepping stones in a narrow volcanic gorge above the Danube Bend.",
+"st": "Hungary",
+"near": 1.5
+},
+{
+"grp": "carp",
+"n": "Badacsony",
+"start": {
+"names": [
+"Badacsony"
+]
+},
+"stops": [
+{
+"names": [
+"Kisfaludy-kilátó",
+"Kisfaludy kilátó"
+],
+"ll": [
+46.805,
+17.495
+]
+}
+],
+"days": 1,
+"km": 8.0,
+"e": 437,
+"dif": 2,
+"m": "Mar–Nov",
+"shape": "o",
+"c": "Hungary",
+"r": "Tatras & Carpathians",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Badacsony (mountain)",
+"d": "A wine-growing volcano with basalt organ pipes above Lake Balaton.",
+"st": "Hungary",
+"near": 1.5
+},
+{
+"grp": "carp",
+"n": "Moldoveanu Peak",
+"start": {
+"names": [
+"Cabana Podragu",
+"Victoria"
+]
+},
+"stops": [
+{
+"names": [
+"Cabana Podragu",
+"Podragu"
+],
+"ll": [
+45.613,
+24.69
+]
+},
+{
+"names": [
+"Vârful Viștea Mare",
+"Viștea Mare"
+],
+"ll": [
+45.603,
+24.737
+]
+},
+{
+"names": [
+"Vârful Moldoveanu",
+"Moldoveanu"
+],
+"ll": [
+45.6,
+24.736
+]
+}
+],
+"days": 2,
+"km": 40.0,
+"e": 2544,
+"dif": 5,
+"m": "Jul–Sep",
+"shape": "o",
+"c": "Romania",
+"r": "Southern & Eastern Carpathians",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Moldoveanu Peak",
+"d": "Romania's highest summit, a long and lonely crossing of the Făgăraș.",
+"st": "Romania",
+"near": 1.5
+},
+{
+"grp": "carp",
+"n": "Capra Lake from Bâlea",
+"start": {
+"names": [
+"Bâlea Lac"
+]
+},
+"stops": [
+{
+"names": [
+"Șaua Capra"
+],
+"ll": [
+45.6,
+24.625
+]
+},
+{
+"names": [
+"Lacul Capra"
+],
+"ll": [
+45.598,
+24.628
+]
+},
+{
+"names": [
+"Vânătoarea lui Buteanu",
+"Vârful Vânătoarea lui Buteanu"
+],
+"ll": [
+45.595,
+24.64
+]
+}
+],
+"days": 1,
+"km": 6.0,
+"e": 2507,
+"dif": 3,
+"m": "Jul–Sep",
+"shape": "o",
+"c": "Romania",
+"r": "Southern & Eastern Carpathians",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Bâlea Lake",
+"d": "From the top of the Transfăgărășan road to a second lake and a peak above 2,500 m.",
+"st": "Romania",
+"near": 1.5
+},
+{
+"grp": "carp",
+"n": "Bucegi Plateau: Babele to Omu",
+"start": {
+"names": [
+"Babele",
+"Cabana Babele"
+]
+},
+"stops": [
+{
+"names": [
+"Vârful Omu",
+"Omu"
+],
+"ll": [
+45.446,
+25.457
+]
+}
+],
+"days": 1,
+"km": 14.0,
+"e": 2505,
+"dif": 2,
+"m": "Jun–Oct",
+"shape": "o",
+"c": "Romania",
+"r": "Southern & Eastern Carpathians",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Bucegi Mountains",
+"d": "Past the wind-carved Sphinx to the highest hut in Romania.",
+"st": "Romania",
+"near": 1.5
+},
+{
+"grp": "carp",
+"n": "Jepii Mici and Caraiman",
+"start": {
+"names": [
+"Bușteni"
+]
+},
+"stops": [
+{
+"names": [
+"Cabana Caraiman"
+],
+"ll": [
+45.41,
+25.49
+]
+},
+{
+"names": [
+"Cabana Babele",
+"Babele"
+],
+"ll": [
+45.405,
+25.473
+]
+}
+],
+"days": 1,
+"km": 9.0,
+"e": 2200,
+"dif": 4,
+"m": "Jun–Oct",
+"shape": "t",
+"c": "Romania",
+"r": "Southern & Eastern Carpathians",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Caraiman Peak",
+"d": "A cabled path up a sheer valley wall to a plateau and a giant war memorial cross.",
+"st": "Romania",
+"near": 1.5
+},
+{
+"grp": "carp",
+"n": "Curmătura Hut, Piatra Craiului",
+"start": {
+"names": [
+"Zărnești",
+"Fântâna lui Botorog"
+]
+},
+"stops": [
+{
+"names": [
+"Prăpăstiile Zărneștilor"
+],
+"ll": [
+45.535,
+25.28
+]
+},
+{
+"names": [
+"Cabana Curmătura"
+],
+"ll": [
+45.545,
+25.255
+]
+}
+],
+"days": 1,
+"km": 14.0,
+"e": 1470,
+"dif": 2,
+"m": "Apr–Nov",
+"shape": "o",
+"c": "Romania",
+"r": "Southern & Eastern Carpathians",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Piatra Craiului Mountains",
+"d": "Through a slot gorge to a hut beneath the white wall of the King's Stone.",
+"st": "Romania",
+"near": 1.5
+},
+{
+"grp": "carp",
+"n": "Bucura Lake and Peleaga",
+"start": {
+"names": [
+"Poiana Pelegii",
+"Cârnic"
+]
+},
+"stops": [
+{
+"names": [
+"Lacul Bucura",
+"Bucura"
+],
+"ll": [
+45.36,
+22.875
+]
+},
+{
+"names": [
+"Vârful Peleaga",
+"Peleaga"
+],
+"ll": [
+45.366,
+22.893
+]
+}
+],
+"days": 2,
+"km": 20.0,
+"e": 2509,
+"dif": 4,
+"m": "Jul–Sep",
+"shape": "o",
+"c": "Romania",
+"r": "Southern & Eastern Carpathians",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Retezat National Park",
+"d": "Romania's largest glacial lake and the top of the Retezat, a range with over eighty tarns.",
+"st": "Romania",
+"near": 1.5
+},
+{
+"grp": "carp",
+"n": "Ceahlău: Toaca",
+"start": {
+"names": [
+"Durău"
+]
+},
+"stops": [
+{
+"names": [
+"Cabana Fântânele",
+"Fântânele"
+],
+"ll": [
+46.985,
+25.935
+]
+},
+{
+"names": [
+"Vârful Toaca",
+"Toaca"
+],
+"ll": [
+46.977,
+25.95
+]
+},
+{
+"names": [
+"Cabana Dochia"
+],
+"ll": [
+46.957,
+25.95
+]
+}
+],
+"days": 1,
+"km": 14.0,
+"e": 1904,
+"dif": 3,
+"m": "May–Oct",
+"shape": "o",
+"c": "Romania",
+"r": "Southern & Eastern Carpathians",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Ceahlău Massif",
+"d": "The Olympus of Moldavia, with rock pillars named after a shepherdess turned to stone.",
+"st": "Romania",
+"near": 1.5
+},
+{
+"grp": "carp",
+"n": "Pietrosul Rodnei",
+"start": {
+"names": [
+"Borșa"
+]
+},
+"stops": [
+{
+"names": [
+"Lacul Iezer",
+"Iezer"
+],
+"ll": [
+47.603,
+24.645
+]
+},
+{
+"names": [
+"Vârful Pietrosul Rodnei",
+"Pietrosul Rodnei",
+"Vârful Pietrosu"
+],
+"ll": [
+47.595,
+24.635
+]
+}
+],
+"days": 1,
+"km": 20.0,
+"e": 2303,
+"dif": 4,
+"m": "Jun–Oct",
+"shape": "o",
+"c": "Romania",
+"r": "Southern & Eastern Carpathians",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Pietrosul Rodnei",
+"d": "The highest point of the Eastern Carpathians in Romania, straight above Maramureș.",
+"st": "Romania",
+"near": 1.5
+},
+{
+"grp": "carp",
+"n": "Turda Gorge",
+"start": {
+"names": [
+"Cabana Cheile Turzii",
+"Cheile Turzii"
+]
+},
+"stops": [
+{
+"names": [
+"Cheile Turzii"
+],
+"ll": [
+46.563,
+23.68
+]
+},
+{
+"names": [
+"Petreștii de Jos"
+],
+"ll": [
+46.57,
+23.65
+]
+}
+],
+"days": 1,
+"km": 7.0,
+"e": 550,
+"dif": 1,
+"m": "Mar–Nov",
+"shape": "o",
+"c": "Romania",
+"r": "Southern & Eastern Carpathians",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Turda Gorge",
+"d": "Limestone walls 300 m high, caves and eagles close to Cluj.",
+"st": "Romania",
+"near": 1.5
+},
+{
+"grp": "carp",
+"n": "Ciucaș Peak",
+"start": {
+"names": [
+"Cheia",
+"Muntele Roșu"
+]
+},
+"stops": [
+{
+"names": [
+"Cabana Ciucaș"
+],
+"ll": [
+45.51,
+25.93
+]
+},
+{
+"names": [
+"Vârful Ciucaș",
+"Ciucaș"
+],
+"ll": [
+45.521,
+25.925
+]
+}
+],
+"days": 1,
+"km": 14.0,
+"e": 1954,
+"dif": 3,
+"m": "May–Oct",
+"shape": "o",
+"c": "Romania",
+"r": "Southern & Eastern Carpathians",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Ciucaș Mountains",
+"d": "Mushroom-shaped rocks and slopes pink with rhododendron in June.",
+"st": "Romania",
+"near": 1.5
+},
+{
+"grp": "carp",
+"n": "Postăvarul",
+"start": {
+"names": [
+"Poiana Brașov"
+]
+},
+"stops": [
+{
+"names": [
+"Cabana Postăvaru",
+"Cabana Postăvarul"
+],
+"ll": [
+45.572,
+25.567
+]
+},
+{
+"names": [
+"Vârful Postăvaru",
+"Vârful Postăvarul",
+"Postăvaru"
+],
+"ll": [
+45.567,
+25.567
+]
+}
+],
+"days": 1,
+"km": 10.0,
+"e": 1799,
+"dif": 2,
+"m": "May–Oct",
+"shape": "o",
+"c": "Romania",
+"r": "Southern & Eastern Carpathians",
+"g": "Rest of Europe",
+"t": 2,
+"w": "Postăvarul Massif",
+"d": "The summit above Brașov's ski slopes with the Bucegi and Piatra Craiului in line.",
+"st": "Romania",
+"near": 1.5
+},
+{
+"grp": "balkan",
+"n": "Premužić Trail",
+"start": {
+"names": [
+"Zavižan"
+]
+},
+"stops": [
+{
+"names": [
+"Rossijeva koliba",
+"Rossijevo sklonište",
+"Rossi"
+],
+"ll": [
+44.762,
+14.985
+]
+},
+{
+"names": [
+"Alan",
+"Planinarska kuća Alan"
+],
+"ll": [
+44.712,
+14.985
+]
+},
+{
+"names": [
+"Skorpovac"
+],
+"ll": [
+44.61,
+15.1
+]
+},
+{
+"names": [
+"Baške Oštarije"
+],
+"ll": [
+44.528,
+15.178
+]
+}
+],
+"days": 3,
+"km": 55.0,
+"e": 1630,
+"dif": 2,
+"m": "May–Oct",
+"shape": "t",
+"c": "Croatia",
+"r": "Dinaric Alps & Adriatic",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Premužić Trail",
+"d": "A dry-stone masterpiece from the 1930s that keeps level through the wildest rock of Velebit.",
+"st": "Croatia",
+"near": 0.9,
+"rel": [
+"Premužićeva staza"
+]
+},
+{
+"grp": "balkan",
+"n": "Velika Paklenica Canyon",
+"start": {
+"names": [
+"Starigrad Paklenica",
+"Starigrad-Paklenica"
+]
+},
+"stops": [
+{
+"names": [
+"Planinarski dom Paklenica"
+],
+"ll": [
+44.325,
+15.485
+]
+}
+],
+"days": 1,
+"km": 13.0,
+"e": 0,
+"dif": 2,
+"m": "Mar–Nov",
+"shape": "o",
+"c": "Croatia",
+"r": "Dinaric Alps & Adriatic",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Paklenica National Park",
+"d": "From the sea into a canyon of climbers' walls, then beech woods and a mountain hut.",
+"st": "Croatia",
+"near": 1.5
+},
+{
+"grp": "balkan",
+"n": "Biokovo: Vošac",
+"start": {
+"names": [
+"Makar"
+]
+},
+"stops": [
+{
+"names": [
+"Vošac"
+],
+"ll": [
+43.315,
+17.05
+]
+}
+],
+"days": 1,
+"km": 10.0,
+"e": 1422,
+"dif": 4,
+"m": "Apr–Nov",
+"shape": "o",
+"c": "Croatia",
+"r": "Dinaric Alps & Adriatic",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Biokovo",
+"d": "Fourteen hundred metres straight up from the Makarska Riviera to a skywalk of a ridge.",
+"st": "Croatia",
+"near": 1.5
+},
+{
+"grp": "balkan",
+"n": "Dinara",
+"start": {
+"names": [
+"Glavaš",
+"Brezovac"
+]
+},
+"stops": [
+{
+"names": [
+"Dinara",
+"Sinjal",
+"Vrh Dinare"
+],
+"ll": [
+44.062,
+16.383
+]
+}
+],
+"days": 1,
+"km": 18.0,
+"e": 1831,
+"dif": 4,
+"m": "Apr–Nov",
+"shape": "o",
+"c": "Croatia",
+"r": "Dinaric Alps & Adriatic",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Dinara",
+"d": "Croatia's highest summit, on the range that gave the Dinaric Alps their name.",
+"st": "Croatia",
+"near": 1.5
+},
+{
+"grp": "balkan",
+"n": "Vidova Gora",
+"start": {
+"names": [
+"Bol"
+]
+},
+"stops": [
+{
+"names": [
+"Vidova gora"
+],
+"ll": [
+43.28,
+16.618
+]
+}
+],
+"days": 1,
+"km": 10.0,
+"e": 780,
+"dif": 3,
+"m": "Mar–Nov",
+"shape": "o",
+"c": "Croatia",
+"r": "Dinaric Alps & Adriatic",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Vidova Gora",
+"d": "From the beach to the highest point of all the Adriatic islands, above the Golden Horn.",
+"st": "Croatia",
+"near": 1.5
+},
+{
+"grp": "balkan",
+"n": "Učka: Vojak",
+"start": {
+"names": [
+"Poklon"
+]
+},
+"stops": [
+{
+"names": [
+"Vojak"
+],
+"ll": [
+45.286,
+14.202
+]
+}
+],
+"days": 1,
+"km": 7.0,
+"e": 1401,
+"dif": 2,
+"m": "Mar–Dec",
+"shape": "o",
+"c": "Croatia",
+"r": "Dinaric Alps & Adriatic",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Učka",
+"d": "A stone tower over Istria and the Kvarner islands, with Venice on the clearest days.",
+"st": "Croatia",
+"near": 1.5
+},
+{
+"grp": "balkan",
+"n": "Risnjak",
+"start": {
+"names": [
+"Crni Lug"
+]
+},
+"stops": [
+{
+"names": [
+"Planinarski dom Šloserov dom",
+"Šloserov dom",
+"Schlosserov dom"
+],
+"ll": [
+45.43,
+14.622
+]
+},
+{
+"names": [
+"Veliki Risnjak"
+],
+"ll": [
+45.43,
+14.62
+]
+}
+],
+"days": 1,
+"km": 18.0,
+"e": 1528,
+"dif": 3,
+"m": "May–Oct",
+"shape": "o",
+"c": "Croatia",
+"r": "Dinaric Alps & Adriatic",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Risnjak",
+"d": "Lynx country, where the Alps hand over to the Dinaric mountains.",
+"st": "Croatia",
+"near": 1.5
+},
+{
+"grp": "balkan",
+"n": "Klek",
+"start": {
+"names": [
+"Bjelsko",
+"Ogulin"
+]
+},
+"stops": [
+{
+"names": [
+"Planinarski dom Klek"
+],
+"ll": [
+45.26,
+15.148
+]
+},
+{
+"names": [
+"Klek"
+],
+"ll": [
+45.258,
+15.142
+]
+}
+],
+"days": 1,
+"km": 7.0,
+"e": 1181,
+"dif": 2,
+"m": "Apr–Nov",
+"shape": "o",
+"c": "Croatia",
+"r": "Dinaric Alps & Adriatic",
+"g": "Rest of Europe",
+"t": 2,
+"w": "Klek (mountain)",
+"d": "A sleeping giant of rock where Croatian mountaineering began, and witches held their dances.",
+"st": "Croatia",
+"near": 1.5
+},
+{
+"grp": "balkan",
+"n": "Sljeme from Zagreb",
+"start": {
+"names": [
+"Bliznec",
+"Gračani"
+]
+},
+"stops": [
+{
+"names": [
+"Sljeme"
+],
+"ll": [
+45.899,
+15.948
+]
+}
+],
+"days": 1,
+"km": 12.0,
+"e": 1033,
+"dif": 2,
+"m": "All year",
+"shape": "o",
+"c": "Croatia",
+"r": "Dinaric Alps & Adriatic",
+"g": "Rest of Europe",
+"t": 2,
+"w": "Medvednica",
+"d": "The city's own mountain, with a hut serving bean stew on almost every path.",
+"st": "Croatia",
+"near": 1.5
+},
+{
+"grp": "balkan",
+"n": "Maglić",
+"start": {
+"names": [
+"Prijevor"
+]
+},
+"stops": [
+{
+"names": [
+"Maglić"
+],
+"ll": [
+43.281,
+18.733
+]
+}
+],
+"days": 1,
+"km": 8.0,
+"e": 2386,
+"dif": 4,
+"m": "Jun–Oct",
+"shape": "o",
+"c": "Bosnia and Herzegovina",
+"r": "Dinaric Alps & Adriatic",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Maglić",
+"d": "The highest mountain in Bosnia, over grass and short cables above the Perućica rainforest.",
+"st": "Bosnia and Herzegovina",
+"near": 1.5
+},
+{
+"grp": "balkan",
+"n": "Umoljani to Lukomir",
+"start": {
+"names": [
+"Umoljani"
+]
+},
+"stops": [
+{
+"names": [
+"Lukomir"
+],
+"ll": [
+43.637,
+18.18
+]
+}
+],
+"days": 1,
+"km": 14.0,
+"e": 1500,
+"dif": 2,
+"m": "May–Oct",
+"shape": "o",
+"c": "Bosnia and Herzegovina",
+"r": "Dinaric Alps & Adriatic",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Lukomir",
+"d": "Past medieval tombstones to the last traditional highland village of Bosnia.",
+"st": "Bosnia and Herzegovina",
+"near": 1.5
+},
+{
+"grp": "balkan",
+"n": "Hajdučka Vrata, Čvrsnica",
+"start": {
+"names": [
+"Masna Luka",
+"Blidinje"
+]
+},
+"stops": [
+{
+"names": [
+"Hajdučka vrata"
+],
+"ll": [
+43.59,
+17.59
+]
+}
+],
+"days": 1,
+"km": 18.0,
+"e": 2000,
+"dif": 3,
+"m": "Jun–Oct",
+"shape": "o",
+"c": "Bosnia and Herzegovina",
+"r": "Dinaric Alps & Adriatic",
+"g": "Rest of Europe",
+"t": 2,
+"w": "Čvrsnica",
+"d": "A natural stone ring on a high karst plateau, with the canyon of Diva Grabovica below.",
+"st": "Bosnia and Herzegovina",
+"near": 1.5
+},
+{
+"grp": "balkan",
+"n": "Bobotov Kuk",
+"start": {
+"names": [
+"Sedlo"
+]
+},
+"stops": [
+{
+"names": [
+"Bobotov Kuk",
+"Bobotov kuk"
+],
+"ll": [
+43.128,
+19.034
+]
+}
+],
+"days": 1,
+"km": 12.0,
+"e": 2523,
+"dif": 4,
+"m": "Jun–Oct",
+"shape": "o",
+"c": "Montenegro",
+"r": "Dinaric Alps & Adriatic",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Bobotov Kuk",
+"d": "The best-known summit of Durmitor, a rock tooth over folded limestone and lakes.",
+"st": "Montenegro",
+"near": 1.5
+},
+{
+"grp": "balkan",
+"n": "Durmitor Ice Cave",
+"start": {
+"names": [
+"Crno jezero",
+"Žabljak"
+]
+},
+"stops": [
+{
+"names": [
+"Ledena pećina"
+],
+"ll": [
+43.137,
+19.045
+]
+}
+],
+"days": 1,
+"km": 14.0,
+"e": 2160,
+"dif": 3,
+"m": "Jun–Oct",
+"shape": "o",
+"c": "Montenegro",
+"r": "Dinaric Alps & Adriatic",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Durmitor",
+"d": "From the Black Lake to a cave of ice pillars under Obla Glava.",
+"st": "Montenegro",
+"near": 1.5
+},
+{
+"grp": "balkan",
+"n": "Grebaje Ridge: Volušnica",
+"start": {
+"names": [
+"Grebaje",
+"Grbaja",
+"Eko katun Grbaja",
+"Eko Katun Grebaje"
+]
+},
+"stops": [
+{
+"names": [
+"Volušnica"
+],
+"ll": [
+42.505,
+19.795
+]
+},
+{
+"names": [
+"Popadija"
+],
+"ll": [
+42.5,
+19.785
+]
+},
+{
+"names": [
+"Talijanka"
+],
+"ll": [
+42.495,
+19.775
+]
+}
+],
+"days": 1,
+"km": 12.0,
+"e": 2057,
+"dif": 3,
+"m": "Jun–Oct",
+"shape": "o",
+"c": "Montenegro",
+"r": "Dinaric Alps & Adriatic",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Prokletije",
+"d": "A grass ridge facing the sawblade of the Karanfili, in the Accursed Mountains.",
+"st": "Montenegro",
+"near": 1.5
+},
+{
+"grp": "balkan",
+"n": "Ladder of Kotor",
+"start": {
+"names": [
+"Kotor"
+]
+},
+"stops": [
+{
+"names": [
+"Krstac"
+],
+"ll": [
+42.4,
+18.79
+]
+}
+],
+"days": 1,
+"km": 12.0,
+"e": 940,
+"dif": 3,
+"m": "All year",
+"shape": "o",
+"c": "Montenegro",
+"r": "Dinaric Alps & Adriatic",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Kotor",
+"d": "Seventy-odd switchbacks of an old caravan road, right up out of the fjord-like bay.",
+"st": "Montenegro",
+"near": 1.5
+},
+{
+"grp": "balkan",
+"n": "Kom Vasojevićki",
+"start": {
+"names": [
+"Štavna",
+"Eko katun Štavna"
+]
+},
+"stops": [
+{
+"names": [
+"Kom Vasojevićki"
+],
+"ll": [
+42.685,
+19.665
+]
+}
+],
+"days": 1,
+"km": 8.0,
+"e": 2461,
+"dif": 4,
+"m": "Jun–Oct",
+"shape": "o",
+"c": "Montenegro",
+"r": "Dinaric Alps & Adriatic",
+"g": "Rest of Europe",
+"t": 2,
+"w": "Komovi",
+"d": "A steep grassy pyramid above summer dairies in the east of Montenegro.",
+"st": "Montenegro",
+"near": 1.5
+},
+{
+"grp": "balkan",
+"n": "Theth to Valbona",
+"start": {
+"names": [
+"Theth"
+]
+},
+"stops": [
+{
+"names": [
+"Qafa e Valbonës",
+"Valbona Pass",
+"Qafa e Valbonës (Valbona Pass)"
+],
+"ll": [
+42.405,
+19.81
+]
+},
+{
+"names": [
+"Rragam"
+],
+"ll": [
+42.43,
+19.84
+]
+},
+{
+"names": [
+"Valbona",
+"Valbonë"
+],
+"ll": [
+42.455,
+19.89
+]
+}
+],
+"days": 1,
+"km": 17.0,
+"e": 1795,
+"dif": 3,
+"m": "Jun–Oct",
+"shape": "t",
+"c": "Albania",
+"r": "Dinaric Alps & Adriatic",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Valbonë Valley National Park",
+"d": "The mule path between two valleys of the Accursed Mountains, with a café or two on the way.",
+"st": "Albania",
+"near": 1.5
+},
+{
+"grp": "balkan",
+"n": "Blue Eye of Theth",
+"start": {
+"names": [
+"Nderlysa",
+"Nderlysaj"
+]
+},
+"stops": [
+{
+"names": [
+"Syri i Kaltër",
+"Blue Eye",
+"Syri i Kaltër Theth"
+],
+"ll": [
+42.335,
+19.785
+]
+}
+],
+"days": 1,
+"km": 9.0,
+"e": 800,
+"dif": 2,
+"m": "May–Oct",
+"shape": "o",
+"c": "Albania",
+"r": "Dinaric Alps & Adriatic",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Theth",
+"d": "Past pools carved like marble to an icy turquoise spring in Kaprre.",
+"st": "Albania",
+"near": 1.5
+},
+{
+"grp": "balkan",
+"n": "Peaks of the Balkans",
+"start": {
+"names": [
+"Theth"
+]
+},
+"stops": [
+{
+"names": [
+"Valbona",
+"Valbonë"
+],
+"ll": [
+42.455,
+19.89
+]
+},
+{
+"names": [
+"Çerem",
+"Ҫerem"
+],
+"ll": [
+42.48,
+19.98
+]
+},
+{
+"names": [
+"Doberdol"
+],
+"ll": [
+42.54,
+20.06
+]
+},
+{
+"names": [
+"Milishevc",
+"Reka e Allagës"
+],
+"ll": [
+42.65,
+20.17
+]
+},
+{
+"names": [
+"Babino Polje",
+"Babino polje"
+],
+"ll": [
+42.6,
+20.04
+]
+},
+{
+"names": [
+"Plav"
+],
+"ll": [
+42.597,
+19.945
+]
+},
+{
+"names": [
+"Vusanje"
+],
+"ll": [
+42.52,
+19.84
+]
+}
+],
+"days": 10,
+"km": 192.0,
+"e": 2300,
+"dif": 4,
+"m": "Jun–Sep",
+"shape": "l",
+"c": "Albania",
+"r": "Dinaric Alps & Adriatic",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Peaks of the Balkans Trail",
+"d": "A loop through three countries whose villages were closed to each other for half a century.",
+"st": "Albania",
+"near": 0.9,
+"rel": [
+"Peaks of the Balkans"
+]
+},
+{
+"grp": "balkan",
+"n": "Maja e Çikës",
+"start": {
+"names": [
+"Llogara",
+"Llogara Pass"
+]
+},
+"stops": [
+{
+"names": [
+"Maja e Çikës"
+],
+"ll": [
+40.2,
+19.64
+]
+}
+],
+"days": 1,
+"km": 12.0,
+"e": 2044,
+"dif": 4,
+"m": "May–Oct",
+"shape": "o",
+"c": "Albania",
+"r": "Dinaric Alps & Adriatic",
+"g": "Rest of Europe",
+"t": 2,
+"w": "Ceraunian Mountains",
+"d": "A bare crest with the Ionian Sea two kilometres straight down.",
+"st": "Albania",
+"near": 1.5
+},
+{
+"grp": "balkan",
+"n": "Gjipe Beach",
+"start": {
+"names": [
+"Dhërmi",
+"Ilias"
+]
+},
+"stops": [
+{
+"names": [
+"Gjipe",
+"Gjipe Beach",
+"Plazhi i Gjipesë"
+],
+"ll": [
+40.13,
+19.673
+]
+}
+],
+"days": 1,
+"km": 5.0,
+"e": 100,
+"dif": 1,
+"m": "Apr–Oct",
+"shape": "o",
+"c": "Albania",
+"r": "Dinaric Alps & Adriatic",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Dhërmi",
+"d": "A canyon that opens onto one of the last quiet beaches of the Albanian Riviera.",
+"st": "Albania",
+"near": 1.5
+},
+{
+"grp": "balkan",
+"n": "Gjeravica",
+"start": {
+"names": [
+"Gropa e Erenikut",
+"Erenik"
+]
+},
+"stops": [
+{
+"names": [
+"Gjeravica",
+"Đeravica",
+"Gjeravicë"
+],
+"ll": [
+42.532,
+20.14
+]
+}
+],
+"days": 1,
+"km": 12.0,
+"e": 2656,
+"dif": 4,
+"m": "Jun–Oct",
+"shape": "o",
+"c": "Kosovo",
+"r": "Dinaric Alps & Adriatic",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Gjeravica",
+"d": "The highest mountain fully inside Kosovo, over a small heart-shaped lake.",
+"st": "Kosovo",
+"near": 1.5
+},
+{
+"grp": "balkan",
+"n": "Leqinat Lake",
+"start": {
+"names": [
+"Kuqishtë"
+]
+},
+"stops": [
+{
+"names": [
+"Liqeni i Leqinatit",
+"Liqeni i Kuqishtës",
+"Leqinat"
+],
+"ll": [
+42.655,
+20.09
+]
+}
+],
+"days": 1,
+"km": 10.0,
+"e": 1970,
+"dif": 2,
+"m": "May–Oct",
+"shape": "o",
+"c": "Kosovo",
+"r": "Dinaric Alps & Adriatic",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Rugova Canyon",
+"d": "From the Rugova valley to a pine-fringed lake under jagged Guri i Kuq.",
+"st": "Kosovo",
+"near": 1.5
+},
+{
+"grp": "balkan",
+"n": "Ljuboten",
+"start": {
+"names": [
+"Brod",
+"Prevallë",
+"Bitusha"
+]
+},
+"stops": [
+{
+"names": [
+"Ljuboten",
+"Luboten"
+],
+"ll": [
+42.2,
+21.125
+]
+}
+],
+"days": 1,
+"km": 14.0,
+"e": 2498,
+"dif": 4,
+"m": "May–Oct",
+"shape": "o",
+"c": "Kosovo",
+"r": "Dinaric Alps & Adriatic",
+"g": "Rest of Europe",
+"t": 2,
+"w": "Ljuboten",
+"d": "The perfect pyramid at the end of the Šar range, on the border with North Macedonia.",
+"st": "Kosovo",
+"near": 1.5
+},
+{
+"grp": "balkan",
+"n": "Titov Vrv",
+"start": {
+"names": [
+"Popova Šapka",
+"Popova Shapka"
+]
+},
+"stops": [
+{
+"names": [
+"Titov Vrv",
+"Titov Vrh"
+],
+"ll": [
+41.994,
+20.798
+]
+}
+],
+"days": 1,
+"km": 24.0,
+"e": 2748,
+"dif": 4,
+"m": "Jun–Oct",
+"shape": "o",
+"c": "North Macedonia",
+"r": "Dinaric Alps & Adriatic",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Titov Vrv",
+"d": "A long grassy day to the top of the Šar Mountains, horses and sheepdogs included.",
+"st": "North Macedonia",
+"near": 1.5
+},
+{
+"grp": "balkan",
+"n": "Matka Canyon",
+"start": {
+"names": [
+"Matka"
+]
+},
+"stops": [
+{
+"names": [
+"Vrelo",
+"Cave Vrelo",
+"Manastir Sveti Nikola",
+"St. Nikola Shishovski"
+],
+"ll": [
+41.94,
+21.29
+]
+}
+],
+"days": 1,
+"km": 10.0,
+"e": 450,
+"dif": 1,
+"m": "Mar–Nov",
+"shape": "o",
+"c": "North Macedonia",
+"r": "Dinaric Alps & Adriatic",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Matka Canyon",
+"d": "A cliff path beside a drowned gorge full of tiny monasteries, near Skopje.",
+"st": "North Macedonia",
+"near": 1.5
+},
+{
+"grp": "balkan",
+"n": "Mount Korab",
+"start": {
+"names": [
+"Radomirë",
+"Strezimir"
+]
+},
+"stops": [
+{
+"names": [
+"Maja e Korabit",
+"Golem Korab",
+"Korab"
+],
+"ll": [
+41.791,
+20.547
+]
+}
+],
+"days": 1,
+"km": 19.0,
+"e": 2764,
+"dif": 4,
+"m": "Jun–Sep",
+"shape": "o",
+"c": "North Macedonia",
+"r": "Dinaric Alps & Adriatic",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Mount Korab",
+"d": "One summit that is the highest point of two countries at once.",
+"st": "North Macedonia",
+"near": 1.5
+},
+{
+"grp": "balkan",
+"n": "Banjska Stena, Tara",
+"start": {
+"names": [
+"Mitrovac"
+]
+},
+"stops": [
+{
+"names": [
+"Banjska stena"
+],
+"ll": [
+43.95,
+19.4
+]
+}
+],
+"days": 1,
+"km": 12.0,
+"e": 1065,
+"dif": 1,
+"m": "Apr–Nov",
+"shape": "o",
+"c": "Serbia",
+"r": "Dinaric Alps & Adriatic",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Tara National Park (Serbia)",
+"d": "A level forest walk to a rock above the bend of the Drina and Lake Perućac.",
+"st": "Serbia",
+"near": 1.5
+},
+{
+"grp": "balkan",
+"n": "Midžor",
+"start": {
+"names": [
+"Babin zub",
+"Babin Zub"
+]
+},
+"stops": [
+{
+"names": [
+"Midžor"
+],
+"ll": [
+43.395,
+22.681
+]
+}
+],
+"days": 1,
+"km": 16.0,
+"e": 2169,
+"dif": 3,
+"m": "May–Oct",
+"shape": "o",
+"c": "Serbia",
+"r": "Dinaric Alps & Adriatic",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Midžor",
+"d": "Over windy blueberry heath to the highest point of the Balkan Mountains' western half.",
+"st": "Serbia",
+"near": 1.5
+},
+{
+"grp": "balkan",
+"n": "Rtanj",
+"start": {
+"names": [
+"Rtanj"
+]
+},
+"stops": [
+{
+"names": [
+"Šiljak",
+"Rtanj"
+],
+"ll": [
+43.776,
+21.893
+]
+}
+],
+"days": 1,
+"km": 12.0,
+"e": 1565,
+"dif": 3,
+"m": "Apr–Nov",
+"shape": "o",
+"c": "Serbia",
+"r": "Dinaric Alps & Adriatic",
+"g": "Rest of Europe",
+"t": 2,
+"w": "Rtanj",
+"d": "A pyramid so regular that people argue about aliens; the mountain tea is real.",
+"st": "Serbia",
+"near": 1.5
+},
+{
+"grp": "balkan",
+"n": "Seven Rila Lakes",
+"start": {
+"names": [
+"Рилски езера",
+"Rila Lakes Hut",
+"hizha Rilski ezera",
+"Rilski Ezera",
+"Pionerska"
+]
+},
+"stops": [
+{
+"names": [
+"Babreka",
+"Kidney Lake",
+"The Kidney",
+"Bubreka"
+],
+"ll": [
+42.203,
+23.313
+]
+},
+{
+"names": [
+"Okoto",
+"The Eye",
+"Eye Lake"
+],
+"ll": [
+42.198,
+23.306
+]
+},
+{
+"names": [
+"Salzata",
+"Sulzata",
+"The Tear",
+"Tear Lake"
+],
+"ll": [
+42.195,
+23.31
+]
+}
+],
+"days": 1,
+"km": 10.0,
+"e": 2535,
+"dif": 2,
+"m": "Jun–Oct",
+"shape": "o",
+"c": "Bulgaria",
+"r": "Rila, Pirin & Balkan Mountains",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Seven Rila Lakes",
+"d": "Stairs of lakes named for their shapes: the Tear, the Eye, the Kidney.",
+"st": "Bulgaria",
+"near": 1.5
+},
+{
+"grp": "balkan",
+"n": "Musala",
+"start": {
+"names": [
+"Yastrebets",
+"Borovets"
+]
+},
+"stops": [
+{
+"names": [
+"Musala Hut",
+"hizha Musala",
+"Musala"
+],
+"ll": [
+42.2,
+23.585
+]
+},
+{
+"names": [
+"Musala Peak",
+"Musala",
+"vrah Musala"
+],
+"ll": [
+42.179,
+23.585
+]
+}
+],
+"days": 1,
+"km": 13.0,
+"e": 2925,
+"dif": 3,
+"m": "Jun–Oct",
+"shape": "o",
+"c": "Bulgaria",
+"r": "Rila, Pirin & Balkan Mountains",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Musala",
+"d": "The highest summit between the Alps and the Caucasus, past a chain of lakes.",
+"st": "Bulgaria",
+"near": 1.5
+},
+{
+"grp": "balkan",
+"n": "Malyovitsa",
+"start": {
+"names": [
+"Malyovitsa",
+"Maliovitsa",
+"Centralna planinska shkola Malyovitsa"
+]
+},
+"stops": [
+{
+"names": [
+"Malyovitsa Hut",
+"hizha Malyovitsa",
+"Maliovitsa"
+],
+"ll": [
+42.188,
+23.368
+]
+},
+{
+"names": [
+"Malyovitsa",
+"Maliovitsa",
+"vrah Malyovitsa"
+],
+"ll": [
+42.173,
+23.363
+]
+}
+],
+"days": 1,
+"km": 14.0,
+"e": 2729,
+"dif": 4,
+"m": "Jun–Oct",
+"shape": "o",
+"c": "Bulgaria",
+"r": "Rila, Pirin & Balkan Mountains",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Malyovitsa",
+"d": "The cradle of Bulgarian climbing, above the forests that hide Rila Monastery.",
+"st": "Bulgaria",
+"near": 1.5
+},
+{
+"grp": "balkan",
+"n": "Vihren",
+"start": {
+"names": [
+"Vihren Hut",
+"hizha Vihren",
+"Vihren"
+]
+},
+"stops": [
+{
+"names": [
+"Vihren",
+"vrah Vihren"
+],
+"ll": [
+41.767,
+23.399
+]
+}
+],
+"days": 1,
+"km": 7.0,
+"e": 2914,
+"dif": 4,
+"m": "Jun–Oct",
+"shape": "o",
+"c": "Bulgaria",
+"r": "Rila, Pirin & Balkan Mountains",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Vihren",
+"d": "A steep marble pyramid, the top of the Pirin.",
+"st": "Bulgaria",
+"near": 1.5
+},
+{
+"grp": "balkan",
+"n": "Botev Peak",
+"start": {
+"names": [
+"Panitsite",
+"Kalofer"
+]
+},
+"stops": [
+{
+"names": [
+"Rai Hut",
+"hizha Rai",
+"Raj"
+],
+"ll": [
+42.708,
+24.925
+]
+},
+{
+"names": [
+"Botev Peak",
+"Botev",
+"vrah Botev"
+],
+"ll": [
+42.717,
+24.917
+]
+}
+],
+"days": 2,
+"km": 24.0,
+"e": 2376,
+"dif": 4,
+"m": "May–Oct",
+"shape": "o",
+"c": "Bulgaria",
+"r": "Rila, Pirin & Balkan Mountains",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Botev Peak",
+"d": "To the crown of the Balkan range past the country's highest waterfall.",
+"st": "Bulgaria",
+"near": 1.5
+},
+{
+"grp": "balkan",
+"n": "Cherni Vrah",
+"start": {
+"names": [
+"Aleko",
+"Aleko Hut",
+"hizha Aleko"
+]
+},
+"stops": [
+{
+"names": [
+"Cherni Vrah",
+"Cherni Vrach",
+"Cherni vrah"
+],
+"ll": [
+42.563,
+23.278
+]
+}
+],
+"days": 1,
+"km": 9.0,
+"e": 2290,
+"dif": 2,
+"m": "May–Nov",
+"shape": "o",
+"c": "Bulgaria",
+"r": "Rila, Pirin & Balkan Mountains",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Cherni Vrah",
+"d": "Sofia's summit, over stone rivers of giant round boulders.",
+"st": "Bulgaria",
+"near": 1.5
+},
+{
+"grp": "balkan",
+"n": "Mount Olympus",
+"start": {
+"names": [
+"Prionia"
+]
+},
+"stops": [
+{
+"names": [
+"Spilios Agapitos",
+"Refuge A",
+"Spilios Agapitos Refuge",
+"Refuge Spilios Agapitos"
+],
+"ll": [
+40.082,
+22.375
+]
+},
+{
+"names": [
+"Skala"
+],
+"ll": [
+40.083,
+22.353
+]
+},
+{
+"names": [
+"Mytikas"
+],
+"ll": [
+40.086,
+22.359
+]
+}
+],
+"days": 2,
+"km": 20.0,
+"e": 2918,
+"dif": 5,
+"m": "Jun–Oct",
+"shape": "o",
+"c": "Greece",
+"r": "Greece",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Mount Olympus",
+"d": "To the seat of the gods. Most hikers stop at Skala; the last ridge to Mytikas is a scramble.",
+"st": "Greece",
+"near": 1.5
+},
+{
+"grp": "balkan",
+"n": "Enipeas Gorge",
+"start": {
+"names": [
+"Litochoro"
+]
+},
+"stops": [
+{
+"names": [
+"Monastery of Agios Dionysios",
+"Agios Dionysios",
+"Agios Dionysios Monastery"
+],
+"ll": [
+40.09,
+22.43
+]
+},
+{
+"names": [
+"Prionia"
+],
+"ll": [
+40.084,
+22.407
+]
+}
+],
+"days": 1,
+"km": 11.0,
+"e": 1100,
+"dif": 3,
+"m": "Apr–Nov",
+"shape": "t",
+"c": "Greece",
+"r": "Greece",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Mount Olympus",
+"d": "Seven wooden bridges and green pools on the way in to Olympus.",
+"st": "Greece",
+"near": 1.5
+},
+{
+"grp": "balkan",
+"n": "Vikos Gorge",
+"start": {
+"names": [
+"Monodendri"
+]
+},
+"stops": [
+{
+"names": [
+"Voidomatis Springs",
+"Voidomatis springs",
+"Vikos"
+],
+"ll": [
+39.95,
+20.71
+]
+},
+{
+"names": [
+"Mikro Papigo",
+"Papigo",
+"Megalo Papigo"
+],
+"ll": [
+39.968,
+20.728
+]
+}
+],
+"days": 1,
+"km": 15.0,
+"e": 1060,
+"dif": 3,
+"m": "May–Oct",
+"shape": "t",
+"c": "Greece",
+"r": "Greece",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Vikos Gorge",
+"d": "A crack in Epirus so deep for its width that it entered the record books.",
+"st": "Greece",
+"near": 1.5
+},
+{
+"grp": "balkan",
+"n": "Dragon Lake of Tymfi",
+"start": {
+"names": [
+"Mikro Papigo"
+]
+},
+"stops": [
+{
+"names": [
+"Astraka Refuge",
+"Astraka Hut",
+"Refuge Astraka"
+],
+"ll": [
+39.976,
+20.765
+]
+},
+{
+"names": [
+"Drakolimni",
+"Drakolimni of Tymfi",
+"Dragon Lake"
+],
+"ll": [
+39.99,
+20.785
+]
+}
+],
+"days": 1,
+"km": 18.0,
+"e": 2050,
+"dif": 3,
+"m": "May–Oct",
+"shape": "o",
+"c": "Greece",
+"r": "Greece",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Tymfi",
+"d": "To an alpine lake full of newts, which legend made into dragons.",
+"st": "Greece",
+"near": 1.5
+},
+{
+"grp": "balkan",
+"n": "Samaria Gorge",
+"start": {
+"names": [
+"Xyloskalo",
+"Omalos"
+]
+},
+"stops": [
+{
+"names": [
+"Samaria"
+],
+"ll": [
+35.288,
+23.96
+]
+},
+{
+"names": [
+"Agia Roumeli"
+],
+"ll": [
+35.23,
+23.96
+]
+}
+],
+"days": 1,
+"km": 16.0,
+"e": 1230,
+"dif": 3,
+"m": "May–Oct",
+"shape": "t",
+"c": "Greece",
+"r": "Greece",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Samaria Gorge",
+"d": "Down through Crete from cypress forest to the Libyan Sea, by walls three metres apart.",
+"st": "Greece",
+"near": 1.5
+},
+{
+"grp": "balkan",
+"n": "Imbros Gorge",
+"start": {
+"names": [
+"Imbros",
+"Imvros"
+]
+},
+"stops": [
+{
+"names": [
+"Komitades"
+],
+"ll": [
+35.21,
+24.17
+]
+}
+],
+"days": 1,
+"km": 8.0,
+"e": 780,
+"dif": 1,
+"m": "Apr–Nov",
+"shape": "t",
+"c": "Greece",
+"r": "Greece",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Imbros Gorge",
+"d": "A quieter, easier Cretan gorge that soldiers used to escape in 1941.",
+"st": "Greece",
+"near": 1.5
+},
+{
+"grp": "balkan",
+"n": "Agia Roumeli to Loutro",
+"start": {
+"names": [
+"Agia Roumeli"
+]
+},
+"stops": [
+{
+"names": [
+"Agios Pavlos"
+],
+"ll": [
+35.222,
+24.0
+]
+},
+{
+"names": [
+"Marmara",
+"Marmara Beach"
+],
+"ll": [
+35.2,
+24.045
+]
+},
+{
+"names": [
+"Loutro"
+],
+"ll": [
+35.198,
+24.08
+]
+}
+],
+"days": 1,
+"km": 14.0,
+"e": 150,
+"dif": 3,
+"m": "Mar–Jun, Sep–Nov",
+"shape": "t",
+"c": "Greece",
+"r": "Greece",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Loutro, Crete",
+"d": "Along the roadless south coast of Crete past a Byzantine chapel on the beach.",
+"st": "Greece",
+"near": 1.5
+},
+{
+"grp": "balkan",
+"n": "Psiloritis",
+"start": {
+"names": [
+"Nida",
+"Nida Plateau",
+"Ideon Andron"
+]
+},
+"stops": [
+{
+"names": [
+"Psiloritis",
+"Timios Stavros",
+"Idi"
+],
+"ll": [
+35.227,
+24.771
+]
+}
+],
+"days": 1,
+"km": 18.0,
+"e": 2456,
+"dif": 4,
+"m": "May–Oct",
+"shape": "o",
+"c": "Greece",
+"r": "Greece",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Mount Ida (Crete)",
+"d": "The highest point of Crete, with a dry-stone chapel, above the cave where Zeus grew up.",
+"st": "Greece",
+"near": 1.5
+},
+{
+"grp": "balkan",
+"n": "Gingilos",
+"start": {
+"names": [
+"Xyloskalo",
+"Omalos"
+]
+},
+"stops": [
+{
+"names": [
+"Linoseli",
+"Linoseli Spring"
+],
+"ll": [
+35.3,
+23.905
+]
+},
+{
+"names": [
+"Gingilos"
+],
+"ll": [
+35.293,
+23.908
+]
+}
+],
+"days": 1,
+"km": 8.0,
+"e": 2080,
+"dif": 3,
+"m": "May–Oct",
+"shape": "o",
+"c": "Greece",
+"r": "Greece",
+"g": "Rest of Europe",
+"t": 2,
+"w": "Lefka Ori",
+"d": "Rock arches and a spring on the way to a throne above the Samaria Gorge.",
+"st": "Greece",
+"near": 1.5
+},
+{
+"grp": "balkan",
+"n": "Zakros Gorge",
+"start": {
+"names": [
+"Zakros",
+"Ano Zakros"
+]
+},
+"stops": [
+{
+"names": [
+"Kato Zakros"
+],
+"ll": [
+35.098,
+26.26
+]
+}
+],
+"days": 1,
+"km": 8.0,
+"e": 200,
+"dif": 1,
+"m": "All year",
+"shape": "t",
+"c": "Greece",
+"r": "Greece",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Zakros",
+"d": "The Gorge of the Dead, with Minoan tombs in its caves and a palace at the end.",
+"st": "Greece",
+"near": 1.5
+},
+{
+"grp": "balkan",
+"n": "Fira to Oia",
+"start": {
+"names": [
+"Fira",
+"Thira"
+]
+},
+"stops": [
+{
+"names": [
+"Firostefani"
+],
+"ll": [
+36.427,
+25.428
+]
+},
+{
+"names": [
+"Imerovigli"
+],
+"ll": [
+36.433,
+25.42
+]
+},
+{
+"names": [
+"Oia"
+],
+"ll": [
+36.462,
+25.376
+]
+}
+],
+"days": 1,
+"km": 10.0,
+"e": 360,
+"dif": 2,
+"m": "Mar–Jun, Sep–Nov",
+"shape": "t",
+"c": "Greece",
+"r": "Greece",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Santorini caldera",
+"d": "On the rim of a drowned volcano, white villages and blue domes all the way.",
+"st": "Greece",
+"near": 1.5
+},
+{
+"grp": "balkan",
+"n": "Mount Zas",
+"start": {
+"names": [
+"Filoti",
+"Aria",
+"Agia Marina"
+]
+},
+"stops": [
+{
+"names": [
+"Zas",
+"Mount Zas",
+"Zeus"
+],
+"ll": [
+37.031,
+25.503
+]
+}
+],
+"days": 1,
+"km": 7.0,
+"e": 1004,
+"dif": 2,
+"m": "Mar–Jun, Sep–Nov",
+"shape": "o",
+"c": "Greece",
+"r": "Greece",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Mount Zas",
+"d": "The highest summit of the Cyclades, past a cave and marble shepherds' marks.",
+"st": "Greece",
+"near": 1.5
+},
+{
+"grp": "balkan",
+"n": "Amorgos: Chora to Aegiali",
+"start": {
+"names": [
+"Chora",
+"Amorgos"
+]
+},
+"stops": [
+{
+"names": [
+"Panagia Hozoviotissa",
+"Hozoviotissa",
+"Chozoviotissa Monastery"
+],
+"ll": [
+36.832,
+25.91
+]
+},
+{
+"names": [
+"Asfontylitis"
+],
+"ll": [
+36.88,
+25.945
+]
+},
+{
+"names": [
+"Potamos",
+"Aegiali",
+"Aigiali",
+"Ormos Aigialis"
+],
+"ll": [
+36.903,
+25.975
+]
+}
+],
+"days": 1,
+"km": 16.0,
+"e": 500,
+"dif": 3,
+"m": "Mar–Jun, Sep–Nov",
+"shape": "t",
+"c": "Greece",
+"r": "Greece",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Amorgos",
+"d": "The Blue Paths, by a white monastery stuck to a sea cliff.",
+"st": "Greece",
+"near": 1.5
+},
+{
+"grp": "balkan",
+"n": "Menalon Trail",
+"start": {
+"names": [
+"Stemnitsa"
+]
+},
+"stops": [
+{
+"names": [
+"Dimitsana"
+],
+"ll": [
+37.595,
+22.04
+]
+},
+{
+"names": [
+"Zygovisti"
+],
+"ll": [
+37.6,
+22.085
+]
+},
+{
+"names": [
+"Elati"
+],
+"ll": [
+37.625,
+22.13
+]
+},
+{
+"names": [
+"Vytina"
+],
+"ll": [
+37.667,
+22.185
+]
+}
+],
+"days": 4,
+"km": 50.0,
+"e": 1500,
+"dif": 3,
+"m": "Apr–Jun, Sep–Nov",
+"shape": "t",
+"c": "Greece",
+"r": "Greece",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Menalon Trail",
+"d": "Stone villages, a gorge of monasteries and fir forest in the middle of the Peloponnese.",
+"st": "Greece",
+"near": 0.9,
+"rel": [
+"Menalon Trail"
+]
+},
+{
+"grp": "balkan",
+"n": "Profitis Ilias, Taygetus",
+"start": {
+"names": [
+"Manganiari",
+"Maganiari"
+]
+},
+"stops": [
+{
+"names": [
+"EOS Spartis Refuge",
+"Taygetos Refuge",
+"Katafigio Taygetou",
+"Refuge of Taygetos"
+],
+"ll": [
+36.95,
+22.37
+]
+},
+{
+"names": [
+"Profitis Ilias"
+],
+"ll": [
+36.953,
+22.354
+]
+}
+],
+"days": 1,
+"km": 13.0,
+"e": 2407,
+"dif": 4,
+"m": "May–Oct",
+"shape": "o",
+"c": "Greece",
+"r": "Greece",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Taygetus",
+"d": "A natural pyramid whose shadow at sunrise reaches across the Mani.",
+"st": "Greece",
+"near": 1.5
+},
+{
+"grp": "balkan",
+"n": "Aphrodite Trail",
+"start": {
+"names": [
+"Baths of Aphrodite"
+]
+},
+"stops": [
+{
+"names": [
+"Moutti tis Sotiras",
+"Moutti tis Sotiros"
+],
+"ll": [
+35.065,
+32.325
+]
+}
+],
+"days": 1,
+"km": 8.0,
+"e": 370,
+"dif": 2,
+"m": "Oct–May",
+"shape": "l",
+"c": "Cyprus",
+"r": "Greece",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Akamas",
+"d": "From the goddess's bathing pool to a wild cape in the west of Cyprus.",
+"st": "Cyprus",
+"near": 1.5
+},
+{
+"grp": "italy",
+"n": "Cinque Terre: Monterosso to Corniglia",
+"start": {
+"names": [
+"Monterosso al Mare",
+"Monterosso"
+]
+},
+"stops": [
+{
+"names": [
+"Vernazza"
+],
+"ll": [
+44.135,
+9.684
+]
+},
+{
+"names": [
+"Corniglia"
+],
+"ll": [
+44.12,
+9.709
+]
+}
+],
+"days": 1,
+"km": 7.0,
+"e": 210,
+"dif": 2,
+"m": "Mar–Nov",
+"shape": "t",
+"c": "Italy",
+"r": "Liguria & Apennines",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Cinque Terre",
+"d": "The classic coast path between terraced villages stacked over the Ligurian Sea.",
+"st": "Italy",
+"near": 1.5
+},
+{
+"grp": "italy",
+"n": "Levanto to Portovenere",
+"start": {
+"names": [
+"Levanto"
+]
+},
+"stops": [
+{
+"names": [
+"Monterosso al Mare",
+"Monterosso"
+],
+"ll": [
+44.146,
+9.654
+]
+},
+{
+"names": [
+"Vernazza"
+],
+"ll": [
+44.135,
+9.684
+]
+},
+{
+"names": [
+"Volastra"
+],
+"ll": [
+44.115,
+9.72
+]
+},
+{
+"names": [
+"Campiglia"
+],
+"ll": [
+44.07,
+9.8
+]
+},
+{
+"names": [
+"Portovenere",
+"Porto Venere"
+],
+"ll": [
+44.05,
+9.835
+]
+}
+],
+"days": 3,
+"km": 40.0,
+"e": 700,
+"dif": 3,
+"m": "Mar–Jun, Sep–Nov",
+"shape": "t",
+"c": "Italy",
+"r": "Liguria & Apennines",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Cinque Terre",
+"d": "The whole of the Cinque Terre from end to end, finishing at a church on a sea rock.",
+"st": "Italy",
+"near": 0.9
+},
+{
+"grp": "italy",
+"n": "Camogli to Portofino",
+"start": {
+"names": [
+"San Rocco",
+"Camogli"
+]
+},
+"stops": [
+{
+"names": [
+"San Fruttuoso"
+],
+"ll": [
+44.316,
+9.175
+]
+},
+{
+"names": [
+"Portofino"
+],
+"ll": [
+44.303,
+9.21
+]
+}
+],
+"days": 1,
+"km": 11.0,
+"e": 280,
+"dif": 2,
+"m": "Mar–Nov",
+"shape": "t",
+"c": "Italy",
+"r": "Liguria & Apennines",
+"g": "Rest of Europe",
+"t": 1,
+"w": "San Fruttuoso, Italy",
+"d": "Over the headland to an abbey on a tiny beach, then to the famous harbour.",
+"st": "Italy",
+"near": 1.5
+},
+{
+"grp": "italy",
+"n": "Pania della Croce",
+"start": {
+"names": [
+"Piglionico"
+]
+},
+"stops": [
+{
+"names": [
+"Rifugio Rossi",
+"Rifugio Enrico Rossi alla Pania"
+],
+"ll": [
+44.04,
+10.335
+]
+},
+{
+"names": [
+"Pania della Croce"
+],
+"ll": [
+44.034,
+10.322
+]
+}
+],
+"days": 1,
+"km": 11.0,
+"e": 1858,
+"dif": 3,
+"m": "Apr–Nov",
+"shape": "o",
+"c": "Italy",
+"r": "Liguria & Apennines",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Pania della Croce",
+"d": "The queen of the Apuan Alps, marble mountains that look out over the Tuscan beaches.",
+"st": "Italy",
+"near": 1.5
+},
+{
+"grp": "italy",
+"n": "Monte Forato",
+"start": {
+"names": [
+"Fornovolasco",
+"Stazzema"
+]
+},
+"stops": [
+{
+"names": [
+"Monte Forato"
+],
+"ll": [
+44.025,
+10.333
+]
+}
+],
+"days": 1,
+"km": 10.0,
+"e": 1230,
+"dif": 3,
+"m": "Apr–Nov",
+"shape": "o",
+"c": "Italy",
+"r": "Liguria & Apennines",
+"g": "Rest of Europe",
+"t": 2,
+"w": "Monte Forato",
+"d": "A mountain with a natural arch so big that the sun sets through it twice a year.",
+"st": "Italy",
+"near": 1.5
+},
+{
+"grp": "italy",
+"n": "Monte Cimone",
+"start": {
+"names": [
+"Passo della Croce Arcana",
+"Pian Cavallaro",
+"Lago della Ninfa"
+]
+},
+"stops": [
+{
+"names": [
+"Monte Cimone"
+],
+"ll": [
+44.194,
+10.7
+]
+}
+],
+"days": 1,
+"km": 10.0,
+"e": 2165,
+"dif": 2,
+"m": "May–Nov",
+"shape": "o",
+"c": "Italy",
+"r": "Liguria & Apennines",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Monte Cimone",
+"d": "The highest summit of the northern Apennines, with a view that can reach both seas.",
+"st": "Italy",
+"near": 1.5
+},
+{
+"grp": "italy",
+"n": "Lago Santo Parmense and Monte Marmagna",
+"start": {
+"names": [
+"Lagdei"
+]
+},
+"stops": [
+{
+"names": [
+"Lago Santo Parmense",
+"Lago Santo"
+],
+"ll": [
+44.402,
+10.01
+]
+},
+{
+"names": [
+"Monte Marmagna"
+],
+"ll": [
+44.395,
+9.995
+]
+}
+],
+"days": 1,
+"km": 11.0,
+"e": 1852,
+"dif": 2,
+"m": "May–Nov",
+"shape": "o",
+"c": "Italy",
+"r": "Liguria & Apennines",
+"g": "Rest of Europe",
+"t": 2,
+"w": "Lago Santo parmense",
+"d": "Beech forest, the largest natural lake in Emilia and an airy ridge.",
+"st": "Italy",
+"near": 1.5
+},
+{
+"grp": "italy",
+"n": "Way of the Gods",
+"start": {
+"names": [
+"Bologna"
+]
+},
+"stops": [
+{
+"names": [
+"Sasso Marconi"
+],
+"ll": [
+44.397,
+11.25
+]
+},
+{
+"names": [
+"Monzuno"
+],
+"ll": [
+44.279,
+11.266
+]
+},
+{
+"names": [
+"Madonna dei Fornelli"
+],
+"ll": [
+44.186,
+11.257
+]
+},
+{
+"names": [
+"Passo della Futa"
+],
+"ll": [
+44.093,
+11.279
+]
+},
+{
+"names": [
+"San Piero a Sieve"
+],
+"ll": [
+43.963,
+11.323
+]
+},
+{
+"names": [
+"Fiesole"
+],
+"ll": [
+43.807,
+11.293
+]
+},
+{
+"names": [
+"Firenze",
+"Florence"
+],
+"ll": [
+43.77,
+11.255
+]
+}
+],
+"days": 6,
+"km": 130.0,
+"e": 1200,
+"dif": 3,
+"m": "Apr–Oct",
+"shape": "t",
+"c": "Italy",
+"r": "Liguria & Apennines",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Via degli Dei",
+"d": "Bologna to Florence over the Apennines, in places on the paving of a 2,000-year-old Roman road.",
+"st": "Italy",
+"near": 0.9,
+"rel": [
+"Via degli Dei"
+]
+},
+{
+"grp": "italy",
+"n": "La Verna and Monte Penna",
+"start": {
+"names": [
+"La Verna",
+"Chiusi della Verna"
+]
+},
+"stops": [
+{
+"names": [
+"Monte Penna",
+"La Penna"
+],
+"ll": [
+43.713,
+11.937
+]
+}
+],
+"days": 1,
+"km": 6.0,
+"e": 1283,
+"dif": 1,
+"m": "Apr–Nov",
+"shape": "o",
+"c": "Italy",
+"r": "Liguria & Apennines",
+"g": "Rest of Europe",
+"t": 2,
+"w": "La Verna",
+"d": "A sacred forest and cliff-edge sanctuary where Saint Francis received the stigmata.",
+"st": "Italy",
+"near": 1.5
+},
+{
+"grp": "italy",
+"n": "Acquacheta Falls",
+"start": {
+"names": [
+"San Benedetto in Alpe"
+]
+},
+"stops": [
+{
+"names": [
+"Cascata dell'Acquacheta",
+"Acquacheta"
+],
+"ll": [
+43.99,
+11.64
+]
+}
+],
+"days": 1,
+"km": 9.0,
+"e": 720,
+"dif": 2,
+"m": "Mar–Nov",
+"shape": "o",
+"c": "Italy",
+"r": "Liguria & Apennines",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Acquacheta",
+"d": "The waterfall Dante compared to the roar of a river in Hell.",
+"st": "Italy",
+"near": 1.5
+},
+{
+"grp": "italy",
+"n": "San Gimignano to Siena",
+"start": {
+"names": [
+"San Gimignano"
+]
+},
+"stops": [
+{
+"names": [
+"Colle di Val d'Elsa"
+],
+"ll": [
+43.42,
+11.127
+]
+},
+{
+"names": [
+"Monteriggioni"
+],
+"ll": [
+43.39,
+11.223
+]
+},
+{
+"names": [
+"Siena"
+],
+"ll": [
+43.318,
+11.33
+]
+}
+],
+"days": 3,
+"km": 53.0,
+"e": 0,
+"dif": 2,
+"m": "Mar–Jun, Sep–Nov",
+"shape": "t",
+"c": "Italy",
+"r": "Liguria & Apennines",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Via Francigena",
+"d": "Three days of the medieval road to Rome past towers, walls and white gravel lanes.",
+"st": "Italy",
+"near": 0.9,
+"rel": [
+"Via Francigena"
+]
+},
+{
+"grp": "italy",
+"n": "Pilato Lake",
+"start": {
+"names": [
+"Foce",
+"Foce di Montemonaco"
+]
+},
+"stops": [
+{
+"names": [
+"Lago di Pilato",
+"Laghi di Pilato"
+],
+"ll": [
+42.826,
+13.266
+]
+}
+],
+"days": 1,
+"km": 14.0,
+"e": 1949,
+"dif": 3,
+"m": "Jun–Oct",
+"shape": "o",
+"c": "Italy",
+"r": "Liguria & Apennines",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Lago di Pilato",
+"d": "A pair of spectacles-shaped lakes home to a red shrimp found nowhere else on Earth.",
+"st": "Italy",
+"near": 1.5
+},
+{
+"grp": "italy",
+"n": "Monte Vettore",
+"start": {
+"names": [
+"Forca di Presta"
+]
+},
+"stops": [
+{
+"names": [
+"Rifugio Tito Zilioli",
+"Rifugio Zilioli"
+],
+"ll": [
+42.818,
+13.265
+]
+},
+{
+"names": [
+"Monte Vettore"
+],
+"ll": [
+42.824,
+13.275
+]
+}
+],
+"days": 1,
+"km": 10.0,
+"e": 2476,
+"dif": 3,
+"m": "May–Oct",
+"shape": "o",
+"c": "Italy",
+"r": "Liguria & Apennines",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Monte Vettore",
+"d": "The top of the Sibillini, over the plain of Castelluccio and its June flowers.",
+"st": "Italy",
+"near": 1.5
+},
+{
+"grp": "italy",
+"n": "Corno Grande",
+"start": {
+"names": [
+"Campo Imperatore",
+"Ostello di Campo Imperatore"
+]
+},
+"stops": [
+{
+"names": [
+"Sella di Monte Aquila"
+],
+"ll": [
+42.455,
+13.563
+]
+},
+{
+"names": [
+"Corno Grande",
+"Corno Grande - Vetta Occidentale"
+],
+"ll": [
+42.469,
+13.566
+]
+}
+],
+"days": 1,
+"km": 10.0,
+"e": 2912,
+"dif": 4,
+"m": "Jun–Oct",
+"shape": "o",
+"c": "Italy",
+"r": "Liguria & Apennines",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Corno Grande",
+"d": "The highest point of the Apennines, above the southernmost glacier remains in Europe.",
+"st": "Italy",
+"near": 1.5
+},
+{
+"grp": "italy",
+"n": "Monte Amaro",
+"start": {
+"names": [
+"Fonte Vetica",
+"Blockhaus",
+"Fara San Martino"
+]
+},
+"stops": [
+{
+"names": [
+"Monte Amaro",
+"Bivacco Pelino"
+],
+"ll": [
+42.086,
+14.085
+]
+}
+],
+"days": 1,
+"km": 22.0,
+"e": 2793,
+"dif": 5,
+"m": "Jun–Oct",
+"shape": "o",
+"c": "Italy",
+"r": "Liguria & Apennines",
+"g": "Rest of Europe",
+"t": 2,
+"w": "Monte Amaro (Abruzzo)",
+"d": "A red tin dome on a stone desert, the second highest summit of the Apennines.",
+"st": "Italy",
+"near": 1.5
+},
+{
+"grp": "italy",
+"n": "Orfento Valley",
+"start": {
+"names": [
+"Caramanico Terme"
+]
+},
+"stops": [
+{
+"names": [
+"Ponte San Benedetto",
+"Valle dell'Orfento",
+"San Benedetto"
+],
+"ll": [
+42.155,
+14.02
+]
+}
+],
+"days": 1,
+"km": 9.0,
+"e": 0,
+"dif": 2,
+"m": "Apr–Nov",
+"shape": "o",
+"c": "Italy",
+"r": "Liguria & Apennines",
+"g": "Rest of Europe",
+"t": 2,
+"w": "Maiella National Park",
+"d": "Wooden bridges and dripping forest in a canyon where hermits and otters lived.",
+"st": "Italy",
+"near": 1.5
+},
+{
+"grp": "italy",
+"n": "Val di Rose and Passo Cavuto",
+"start": {
+"names": [
+"Civitella Alfedena"
+]
+},
+"stops": [
+{
+"names": [
+"Passo Cavuto"
+],
+"ll": [
+41.745,
+13.915
+]
+},
+{
+"names": [
+"Rifugio di Forca Resuni",
+"Forca Resuni"
+],
+"ll": [
+41.74,
+13.9
+]
+}
+],
+"days": 1,
+"km": 15.0,
+"e": 1952,
+"dif": 3,
+"m": "Jun–Nov",
+"shape": "o",
+"c": "Italy",
+"r": "Liguria & Apennines",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Abruzzo, Lazio and Molise National Park",
+"d": "The surest place to see the Abruzzo chamois. Numbers are limited in high summer.",
+"st": "Italy",
+"near": 1.5
+},
+{
+"grp": "italy",
+"n": "Monte Subasio",
+"start": {
+"names": [
+"Assisi"
+]
+},
+"stops": [
+{
+"names": [
+"Eremo delle Carceri"
+],
+"ll": [
+43.063,
+12.655
+]
+},
+{
+"names": [
+"Monte Subasio"
+],
+"ll": [
+43.058,
+12.68
+]
+}
+],
+"days": 1,
+"km": 15.0,
+"e": 1290,
+"dif": 2,
+"m": "Mar–Nov",
+"shape": "o",
+"c": "Italy",
+"r": "Liguria & Apennines",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Monte Subasio",
+"d": "From Assisi past the forest hermitage of Saint Francis to a bald, grassy dome.",
+"st": "Italy",
+"near": 1.5
+},
+{
+"grp": "italy",
+"n": "Monte Soratte",
+"start": {
+"names": [
+"Sant'Oreste"
+]
+},
+"stops": [
+{
+"names": [
+"Monte Soratte",
+"Eremo di San Silvestro",
+"San Silvestro"
+],
+"ll": [
+42.245,
+12.502
+]
+}
+],
+"days": 1,
+"km": 5.0,
+"e": 691,
+"dif": 2,
+"m": "All year",
+"shape": "o",
+"c": "Italy",
+"r": "Liguria & Apennines",
+"g": "Rest of Europe",
+"t": 3,
+"w": "Monte Soratte",
+"d": "A lone ridge north of Rome that Horace wrote about, with hermitages and a wartime bunker.",
+"st": "Italy",
+"near": 1.5
+},
+{
+"grp": "italy",
+"n": "Path of the Gods",
+"start": {
+"names": [
+"Bomerano",
+"Agerola"
+]
+},
+"stops": [
+{
+"names": [
+"Colle La Serra"
+],
+"ll": [
+40.63,
+14.52
+]
+},
+{
+"names": [
+"Nocelle"
+],
+"ll": [
+40.632,
+14.505
+]
+}
+],
+"days": 1,
+"km": 7.0,
+"e": 650,
+"dif": 2,
+"m": "Mar–Nov",
+"shape": "t",
+"c": "Italy",
+"r": "Liguria & Apennines",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Amalfi Coast",
+"d": "High above the Amalfi Coast from Agerola to Nocelle, with Positano and Capri ahead of you.",
+"st": "Italy",
+"near": 1.5
+},
+{
+"grp": "italy",
+"n": "Valle delle Ferriere",
+"start": {
+"names": [
+"Pontone",
+"Amalfi"
+]
+},
+"stops": [
+{
+"names": [
+"Riserva Statale Valle delle Ferriere",
+"Valle delle Ferriere"
+],
+"ll": [
+40.65,
+14.59
+]
+}
+],
+"days": 1,
+"km": 8.0,
+"e": 350,
+"dif": 2,
+"m": "Mar–Nov",
+"shape": "o",
+"c": "Italy",
+"r": "Liguria & Apennines",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Amalfi",
+"d": "Lemon terraces, ruined paper mills and a fern that has grown here since before the Ice Age.",
+"st": "Italy",
+"near": 1.5
+},
+{
+"grp": "italy",
+"n": "Monte Solaro, Capri",
+"start": {
+"names": [
+"Anacapri"
+]
+},
+"stops": [
+{
+"names": [
+"Eremo di Santa Maria a Cetrella",
+"Cetrella"
+],
+"ll": [
+40.548,
+14.23
+]
+},
+{
+"names": [
+"Monte Solaro"
+],
+"ll": [
+40.545,
+14.223
+]
+}
+],
+"days": 1,
+"km": 6.0,
+"e": 589,
+"dif": 2,
+"m": "Mar–Nov",
+"shape": "o",
+"c": "Italy",
+"r": "Liguria & Apennines",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Monte Solaro",
+"d": "The top of Capri, straight above the Faraglioni.",
+"st": "Italy",
+"near": 1.5
+},
+{
+"grp": "italy",
+"n": "Punta Campanella",
+"start": {
+"names": [
+"Termini"
+]
+},
+"stops": [
+{
+"names": [
+"Punta Campanella"
+],
+"ll": [
+40.569,
+14.325
+]
+}
+],
+"days": 1,
+"km": 8.0,
+"e": 400,
+"dif": 2,
+"m": "Mar–Nov",
+"shape": "o",
+"c": "Italy",
+"r": "Liguria & Apennines",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Punta Campanella",
+"d": "A Roman road to the cape where a temple of Athena once faced Capri.",
+"st": "Italy",
+"near": 1.5
+},
+{
+"grp": "italy",
+"n": "Monte Epomeo, Ischia",
+"start": {
+"names": [
+"Fontana"
+]
+},
+"stops": [
+{
+"names": [
+"Monte Epomeo"
+],
+"ll": [
+40.73,
+13.894
+]
+}
+],
+"days": 1,
+"km": 5.0,
+"e": 789,
+"dif": 2,
+"m": "Feb–Dec",
+"shape": "o",
+"c": "Italy",
+"r": "Liguria & Apennines",
+"g": "Rest of Europe",
+"t": 2,
+"w": "Monte Epomeo",
+"d": "A summit of soft green tuff with a chapel cut into it, over the whole island.",
+"st": "Italy",
+"near": 1.5
+},
+{
+"grp": "italy",
+"n": "Pollino: Serra di Crispo",
+"start": {
+"names": [
+"Colle Impiso"
+]
+},
+"stops": [
+{
+"names": [
+"Piano di Pollino",
+"Piani di Pollino"
+],
+"ll": [
+39.915,
+16.2
+]
+},
+{
+"names": [
+"Serra di Crispo"
+],
+"ll": [
+39.92,
+16.22
+]
+}
+],
+"days": 1,
+"km": 17.0,
+"e": 2053,
+"dif": 3,
+"m": "May–Nov",
+"shape": "o",
+"c": "Italy",
+"r": "Liguria & Apennines",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Pollino National Park",
+"d": "To the Garden of the Gods and its thousand-year-old Bosnian pines.",
+"st": "Italy",
+"near": 1.5
+},
+{
+"grp": "italy",
+"n": "Etna: Torre del Filosofo",
+"start": {
+"names": [
+"Rifugio Sapienza"
+]
+},
+"stops": [
+{
+"names": [
+"Torre del Filosofo"
+],
+"ll": [
+37.737,
+15.0
+]
+}
+],
+"days": 1,
+"km": 13.0,
+"e": 2920,
+"dif": 4,
+"m": "May–Oct",
+"shape": "o",
+"c": "Italy",
+"r": "Sicily & Sardinia",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Mount Etna",
+"d": "Over fresh black lava to the limit of the summit zone. Going higher needs a licensed guide, and rules change with the volcano.",
+"st": "Italy",
+"near": 1.5
+},
+{
+"grp": "italy",
+"n": "Etna: Schiena dell'Asino",
+"start": {
+"names": [
+"Rifugio Sapienza",
+"Schiena dell'Asino"
+]
+},
+"stops": [
+{
+"names": [
+"Schiena dell'Asino",
+"Schiena dell'asino"
+],
+"ll": [
+37.7,
+15.02
+]
+}
+],
+"days": 1,
+"km": 6.0,
+"e": 2050,
+"dif": 2,
+"m": "Apr–Nov",
+"shape": "o",
+"c": "Italy",
+"r": "Sicily & Sardinia",
+"g": "Rest of Europe",
+"t": 2,
+"w": "Mount Etna",
+"d": "To the rim of the Valle del Bove, the great scar that swallows most of Etna's lava.",
+"st": "Italy",
+"near": 1.5
+},
+{
+"grp": "italy",
+"n": "Zingaro Nature Reserve",
+"start": {
+"names": [
+"Riserva dello Zingaro",
+"Scopello"
+]
+},
+"stops": [
+{
+"names": [
+"Cala dell'Uzzo",
+"Tonnarella dell'Uzzo"
+],
+"ll": [
+38.11,
+12.79
+]
+}
+],
+"days": 1,
+"km": 14.0,
+"e": 100,
+"dif": 1,
+"m": "Feb–Jun, Sep–Dec",
+"shape": "o",
+"c": "Italy",
+"r": "Sicily & Sardinia",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Zingaro Nature Reserve",
+"d": "Seven small coves along a coast that local protest saved from a road in 1980.",
+"st": "Italy",
+"near": 1.5
+},
+{
+"grp": "italy",
+"n": "Stromboli Lookout",
+"start": {
+"names": [
+"Stromboli",
+"San Vincenzo"
+]
+},
+"stops": [
+{
+"names": [
+"Osservatorio",
+"L'Osservatorio",
+"Punta Labronzo"
+],
+"ll": [
+38.807,
+15.205
+]
+}
+],
+"days": 1,
+"km": 7.0,
+"e": 290,
+"dif": 2,
+"m": "Apr–Oct",
+"shape": "o",
+"c": "Italy",
+"r": "Sicily & Sardinia",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Stromboli",
+"d": "To a view of the Sciara del Fuoco, where the lighthouse of the Mediterranean throws sparks at dusk.",
+"st": "Italy",
+"near": 1.5
+},
+{
+"grp": "italy",
+"n": "Gran Cratere, Vulcano",
+"start": {
+"names": [
+"Vulcano Porto",
+"Porto di Levante"
+]
+},
+"stops": [
+{
+"names": [
+"Gran Cratere",
+"Gran Cratere della Fossa",
+"La Fossa"
+],
+"ll": [
+38.404,
+14.963
+]
+}
+],
+"days": 1,
+"km": 6.0,
+"e": 391,
+"dif": 2,
+"m": "Mar–Nov",
+"shape": "o",
+"c": "Italy",
+"r": "Sicily & Sardinia",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Vulcano (Italy)",
+"d": "Round the smoking rim of the island that gave every volcano its name. Closed when gas levels rise.",
+"st": "Italy",
+"near": 1.5
+},
+{
+"grp": "italy",
+"n": "Monte Fossa delle Felci",
+"start": {
+"names": [
+"Valdichiesa",
+"Santa Marina Salina"
+]
+},
+"stops": [
+{
+"names": [
+"Monte Fossa delle Felci"
+],
+"ll": [
+38.56,
+14.855
+]
+}
+],
+"days": 1,
+"km": 9.0,
+"e": 962,
+"dif": 3,
+"m": "Mar–Nov",
+"shape": "o",
+"c": "Italy",
+"r": "Sicily & Sardinia",
+"g": "Rest of Europe",
+"t": 2,
+"w": "Salina, Sicily",
+"d": "Through chestnut and fern to the highest point of the Aeolian Islands.",
+"st": "Italy",
+"near": 1.5
+},
+{
+"grp": "italy",
+"n": "Pizzo Carbonara",
+"start": {
+"names": [
+"Piano Battaglia"
+]
+},
+"stops": [
+{
+"names": [
+"Pizzo Carbonara"
+],
+"ll": [
+37.893,
+14.025
+]
+}
+],
+"days": 1,
+"km": 8.0,
+"e": 1979,
+"dif": 2,
+"m": "Apr–Nov",
+"shape": "o",
+"c": "Italy",
+"r": "Sicily & Sardinia",
+"g": "Rest of Europe",
+"t": 2,
+"w": "Pizzo Carbonara",
+"d": "Sicily's highest mountain after Etna, among limestone sinkholes and old beeches.",
+"st": "Italy",
+"near": 1.5
+},
+{
+"grp": "italy",
+"n": "Pantalica",
+"start": {
+"names": [
+"Ferla",
+"Sella di Filiporto"
+]
+},
+"stops": [
+{
+"names": [
+"Pantalica",
+"Necropoli di Pantalica",
+"Anaktoron"
+],
+"ll": [
+37.14,
+15.03
+]
+}
+],
+"days": 1,
+"km": 9.0,
+"e": 400,
+"dif": 2,
+"m": "Mar–Jun, Sep–Nov",
+"shape": "o",
+"c": "Italy",
+"r": "Sicily & Sardinia",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Necropolis of Pantalica",
+"d": "More than four thousand tombs cut like honeycomb into the walls of two river gorges.",
+"st": "Italy",
+"near": 1.5
+},
+{
+"grp": "italy",
+"n": "Cala Goloritzé",
+"start": {
+"names": [
+"Golgo",
+"Su Porteddu"
+]
+},
+"stops": [
+{
+"names": [
+"Cala Goloritzé",
+"Cala Goloritze"
+],
+"ll": [
+40.11,
+9.69
+]
+}
+],
+"days": 1,
+"km": 7.0,
+"e": 480,
+"dif": 2,
+"m": "Apr–Oct",
+"shape": "o",
+"c": "Italy",
+"r": "Sicily & Sardinia",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Cala Goloritzé",
+"d": "Under holm oaks and past shepherds' huts to a white cove with a 143 m needle. Book ahead.",
+"st": "Italy",
+"near": 1.5
+},
+{
+"grp": "italy",
+"n": "Cala Luna",
+"start": {
+"names": [
+"Cala Fuili"
+]
+},
+"stops": [
+{
+"names": [
+"Cala Luna",
+"Cala di Luna"
+],
+"ll": [
+40.226,
+9.625
+]
+}
+],
+"days": 1,
+"km": 8.0,
+"e": 120,
+"dif": 2,
+"m": "Mar–Nov",
+"shape": "o",
+"c": "Italy",
+"r": "Sicily & Sardinia",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Cala Luna",
+"d": "A cliff path to a beach with six caves, set between sea and oleander stream.",
+"st": "Italy",
+"near": 1.5
+},
+{
+"grp": "italy",
+"n": "Gorropu Gorge",
+"start": {
+"names": [
+"Genna Silana",
+"Genna 'e Silana"
+]
+},
+"stops": [
+{
+"names": [
+"Gola di Gorropu",
+"Gorropu",
+"Gola di Gorroppu"
+],
+"ll": [
+40.185,
+9.5
+]
+}
+],
+"days": 1,
+"km": 11.0,
+"e": 1010,
+"dif": 3,
+"m": "Mar–Nov",
+"shape": "o",
+"c": "Italy",
+"r": "Sicily & Sardinia",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Gola su Gorropu",
+"d": "A long way down to a canyon with walls up to 500 m high. Remember the climb back.",
+"st": "Italy",
+"near": 1.5
+},
+{
+"grp": "italy",
+"n": "Tiscali",
+"start": {
+"names": [
+"Dorgali",
+"Ponte Sa Barva"
+]
+},
+"stops": [
+{
+"names": [
+"Tiscali",
+"Villaggio di Tiscali",
+"Villaggio nuragico di Tiscali"
+],
+"ll": [
+40.242,
+9.492
+]
+}
+],
+"days": 1,
+"km": 10.0,
+"e": 450,
+"dif": 3,
+"m": "Mar–Nov",
+"shape": "o",
+"c": "Italy",
+"r": "Sicily & Sardinia",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Tiscali",
+"d": "A ruined village hidden inside a collapsed mountain top, unknown to outsiders for centuries.",
+"st": "Italy",
+"near": 1.5
+},
+{
+"grp": "italy",
+"n": "Punta La Marmora",
+"start": {
+"names": [
+"Bruncu Spina",
+"S'Arena"
+]
+},
+"stops": [
+{
+"names": [
+"Punta La Marmora"
+],
+"ll": [
+39.988,
+9.325
+]
+}
+],
+"days": 1,
+"km": 11.0,
+"e": 1834,
+"dif": 2,
+"m": "Apr–Nov",
+"shape": "o",
+"c": "Italy",
+"r": "Sicily & Sardinia",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Punta La Marmora",
+"d": "The roof of Sardinia, soft and stony, with sea on every horizon.",
+"st": "Italy",
+"near": 1.5
+},
+{
+"grp": "italy",
+"n": "GR 20",
+"start": {
+"names": [
+"Calenzana"
+]
+},
+"stops": [
+{
+"names": [
+"Refuge d'Ortu di u Piobbu",
+"Ortu di u Piobbu"
+],
+"ll": [
+42.455,
+8.9
+]
+},
+{
+"names": [
+"Haut Asco"
+],
+"ll": [
+42.403,
+8.922
+]
+},
+{
+"names": [
+"Refuge de Ciottulu di i Mori",
+"Ciottulu di i Mori"
+],
+"ll": [
+42.31,
+8.87
+]
+},
+{
+"names": [
+"Refuge de Manganu",
+"Manganu"
+],
+"ll": [
+42.225,
+8.98
+]
+},
+{
+"names": [
+"Vizzavona"
+],
+"ll": [
+42.128,
+9.133
+]
+},
+{
+"names": [
+"Refuge d'Usciolu",
+"Usciolu"
+],
+"ll": [
+41.91,
+9.21
+]
+},
+{
+"names": [
+"Col de Bavella",
+"Bavella"
+],
+"ll": [
+41.795,
+9.225
+]
+},
+{
+"names": [
+"Conca"
+],
+"ll": [
+41.735,
+9.335
+]
+}
+],
+"days": 15,
+"km": 180.0,
+"e": 2600,
+"dif": 5,
+"m": "Jun–Sep",
+"shape": "t",
+"c": "France",
+"r": "Corsica",
+"g": "Rest of Europe",
+"t": 1,
+"w": "GR 20",
+"d": "Corsica from end to end along its spine, often called the toughest waymarked trail in Europe.",
+"st": "France",
+"near": 0.9,
+"rel": [
+"GR 20"
+]
+},
+{
+"grp": "italy",
+"n": "Melu and Capitellu Lakes",
+"start": {
+"names": [
+"Bergeries de Grotelle",
+"Bergeries de Grotelles"
+]
+},
+"stops": [
+{
+"names": [
+"Lac de Melu",
+"Lavu di Melu",
+"Lac de Melo"
+],
+"ll": [
+42.213,
+9.025
+]
+},
+{
+"names": [
+"Lac de Capitellu",
+"Lavu di Capitellu",
+"Lac de Capitello"
+],
+"ll": [
+42.21,
+9.017
+]
+}
+],
+"days": 1,
+"km": 7.0,
+"e": 1930,
+"dif": 3,
+"m": "May–Oct",
+"shape": "o",
+"c": "France",
+"r": "Corsica",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Lac de Melo",
+"d": "Up slabs, chains and ladders above Corte to two lakes in the Restonica cirque.",
+"st": "France",
+"near": 1.5
+},
+{
+"grp": "italy",
+"n": "Lake Nino",
+"start": {
+"names": [
+"Poppaghia",
+"Poppaghja"
+]
+},
+"stops": [
+{
+"names": [
+"Lac de Nino",
+"Lavu di Ninu"
+],
+"ll": [
+42.255,
+8.94
+]
+}
+],
+"days": 1,
+"km": 11.0,
+"e": 1762,
+"dif": 2,
+"m": "May–Oct",
+"shape": "o",
+"c": "France",
+"r": "Corsica",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Lac de Nino",
+"d": "Green lawns cut by streams, the summer home of half-wild horses.",
+"st": "France",
+"near": 1.5
+},
+{
+"grp": "italy",
+"n": "Monte Cinto",
+"start": {
+"names": [
+"Haut Asco"
+]
+},
+"stops": [
+{
+"names": [
+"Monte Cinto",
+"Monte Cintu"
+],
+"ll": [
+42.38,
+8.946
+]
+}
+],
+"days": 1,
+"km": 13.0,
+"e": 2706,
+"dif": 5,
+"m": "Jun–Sep",
+"shape": "o",
+"c": "France",
+"r": "Corsica",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Monte Cinto",
+"d": "The highest mountain in Corsica, a hard and pathless day over rock and scree.",
+"st": "France",
+"near": 1.5
+},
+{
+"grp": "italy",
+"n": "Girolata",
+"start": {
+"names": [
+"Col de la Croix",
+"Bocca a Croce",
+"Bocca di a Croce"
+]
+},
+"stops": [
+{
+"names": [
+"Plage de Tuara",
+"Tuara"
+],
+"ll": [
+42.34,
+8.63
+]
+},
+{
+"names": [
+"Girolata",
+"Ghjirulatu"
+],
+"ll": [
+42.349,
+8.613
+]
+}
+],
+"days": 1,
+"km": 12.0,
+"e": 270,
+"dif": 2,
+"m": "Mar–Nov",
+"shape": "o",
+"c": "France",
+"r": "Corsica",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Girolata",
+"d": "Down to a red-rock bay with a Genoese fort and no road, on the edge of Scandola.",
+"st": "France",
+"near": 1.5
+},
+{
+"grp": "italy",
+"n": "Capu Rossu",
+"start": {
+"names": [
+"Piana",
+"Capu Rossu"
+]
+},
+"stops": [
+{
+"names": [
+"Tour de Turghiu",
+"Tour de Turghju",
+"Tour de Turghio",
+"Capu Rossu"
+],
+"ll": [
+42.236,
+8.555
+]
+}
+],
+"days": 1,
+"km": 8.0,
+"e": 331,
+"dif": 2,
+"m": "Mar–Nov",
+"shape": "o",
+"c": "France",
+"r": "Corsica",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Calanques de Piana",
+"d": "To a watchtower on a 300 m cliff, the best sunset seat in Corsica.",
+"st": "France",
+"near": 1.5
+},
+{
+"grp": "italy",
+"n": "Cap Corse Customs Path",
+"start": {
+"names": [
+"Macinaggio",
+"Macinaghju"
+]
+},
+"stops": [
+{
+"names": [
+"Barcaggio",
+"Barcaghju"
+],
+"ll": [
+43.004,
+9.403
+]
+},
+{
+"names": [
+"Tollare"
+],
+"ll": [
+43.008,
+9.385
+]
+},
+{
+"names": [
+"Centuri",
+"Port de Centuri"
+],
+"ll": [
+42.967,
+9.35
+]
+}
+],
+"days": 2,
+"km": 25.0,
+"e": 160,
+"dif": 2,
+"m": "Mar–Nov",
+"shape": "t",
+"c": "France",
+"r": "Corsica",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Cap Corse",
+"d": "Round the wild tip of the island's finger past a tower split by Nelson's guns.",
+"st": "France",
+"near": 1.5,
+"rel": [
+"Sentier des douaniers",
+"Sentier des Douaniers"
+]
+},
+{
+"grp": "italy",
+"n": "Spelunca Gorge",
+"start": {
+"names": [
+"Evisa"
+]
+},
+"stops": [
+{
+"names": [
+"Pont de Zaglia",
+"Ponte Vecchju"
+],
+"ll": [
+42.253,
+8.785
+]
+},
+{
+"names": [
+"Ota"
+],
+"ll": [
+42.258,
+8.742
+]
+}
+],
+"days": 1,
+"km": 8.0,
+"e": 0,
+"dif": 2,
+"m": "Mar–Nov",
+"shape": "t",
+"c": "France",
+"r": "Corsica",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Gorges de Spelunca",
+"d": "An old mule track between two villages, over humpback Genoese bridges.",
+"st": "France",
+"near": 1.5
+},
+{
+"grp": "italy",
+"n": "Bonifacio Cliffs",
+"start": {
+"names": [
+"Bonifacio"
+]
+},
+"stops": [
+{
+"names": [
+"Phare de Pertusato",
+"Capu Pertusatu"
+],
+"ll": [
+41.367,
+9.185
+]
+}
+],
+"days": 1,
+"km": 8.0,
+"e": 85,
+"dif": 1,
+"m": "All year",
+"shape": "o",
+"c": "France",
+"r": "Corsica",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Bonifacio, Corse-du-Sud",
+"d": "White cliffs with a town hanging over the edge, and Sardinia across the strait.",
+"st": "France",
+"near": 1.5
+},
+{
+"grp": "italy",
+"n": "Trou de la Bombe",
+"start": {
+"names": [
+"Col de Bavella",
+"Bavella"
+]
+},
+"stops": [
+{
+"names": [
+"U Cumpuleddu",
+"Trou de la Bombe",
+"Tafunu di u Cumpuleddu"
+],
+"ll": [
+41.79,
+9.24
+]
+}
+],
+"days": 1,
+"km": 8.0,
+"e": 1300,
+"dif": 2,
+"m": "Apr–Nov",
+"shape": "o",
+"c": "France",
+"r": "Corsica",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Aiguilles de Bavella",
+"d": "Through wind-bent pines to a round window in the red needles of Bavella.",
+"st": "France",
+"near": 1.5
+},
+{
+"grp": "italy",
+"n": "Monte San Petrone",
+"start": {
+"names": [
+"Col de Prato",
+"Bocca di u Pratu"
+]
+},
+"stops": [
+{
+"names": [
+"Monte San Petrone",
+"San Petrone",
+"Monte San Petrone (San Petrone)"
+],
+"ll": [
+42.39,
+9.33
+]
+}
+],
+"days": 1,
+"km": 12.0,
+"e": 1767,
+"dif": 2,
+"m": "Apr–Nov",
+"shape": "o",
+"c": "France",
+"r": "Corsica",
+"g": "Rest of Europe",
+"t": 2,
+"w": "Monte San Petrone",
+"d": "Beech woods and a view over chestnut villages to Tuscany's islands.",
+"st": "France",
+"near": 1.5
+},
+{
+"grp": "germany",
+"n": "Zugspitze through the Reintal",
+"start": {
+"names": [
+"Garmisch-Partenkirchen",
+"Olympia-Skistadion",
+"Partnachklamm"
+]
+},
+"stops": [
+{
+"names": [
+"Bockhütte"
+],
+"ll": [
+47.42,
+11.09
+]
+},
+{
+"names": [
+"Reintalangerhütte"
+],
+"ll": [
+47.405,
+11.045
+]
+},
+{
+"names": [
+"Knorrhütte"
+],
+"ll": [
+47.412,
+11.02
+]
+},
+{
+"names": [
+"Zugspitze"
+],
+"ll": [
+47.421,
+10.985
+]
+}
+],
+"days": 2,
+"km": 21.0,
+"e": 2962,
+"dif": 4,
+"m": "Jul–Sep",
+"shape": "t",
+"c": "Germany",
+"r": "Bavarian Alps",
+"g": "Alps & Dolomites",
+"t": 1,
+"w": "Zugspitze",
+"d": "The longest and gentlest route to Germany's highest point, following the Partnach to its spring.",
+"st": "Germany",
+"near": 1.5
+},
+{
+"grp": "germany",
+"n": "Partnach Gorge and Eckbauer",
+"start": {
+"names": [
+"Olympia-Skistadion",
+"Partnachklamm",
+"Skistadion"
+]
+},
+"stops": [
+{
+"names": [
+"Partnachklamm"
+],
+"ll": [
+47.468,
+11.12
+]
+},
+{
+"names": [
+"Eckbauer"
+],
+"ll": [
+47.462,
+11.138
+]
+}
+],
+"days": 1,
+"km": 11.0,
+"e": 1237,
+"dif": 2,
+"m": "May–Oct",
+"shape": "o",
+"c": "Germany",
+"r": "Bavarian Alps",
+"g": "Alps & Dolomites",
+"t": 1,
+"w": "Partnach Gorge",
+"d": "A dripping slot 80 m deep behind the ski-jump stadium, then a quiet meadow top.",
+"st": "Germany",
+"near": 1.5
+},
+{
+"grp": "germany",
+"n": "Höllental",
+"start": {
+"names": [
+"Hammersbach"
+]
+},
+"stops": [
+{
+"names": [
+"Höllentaleingangshütte"
+],
+"ll": [
+47.455,
+11.035
+]
+},
+{
+"names": [
+"Höllentalangerhütte"
+],
+"ll": [
+47.437,
+11.025
+]
+}
+],
+"days": 1,
+"km": 12.0,
+"e": 1387,
+"dif": 3,
+"m": "May–Oct",
+"shape": "o",
+"c": "Germany",
+"r": "Bavarian Alps",
+"g": "Alps & Dolomites",
+"t": 1,
+"w": "Höllentalklamm",
+"d": "Tunnels and catwalks through Hell Valley to a hut below the Zugspitze's north side.",
+"st": "Germany",
+"near": 1.5
+},
+{
+"grp": "germany",
+"n": "Schachen and the King's House",
+"start": {
+"names": [
+"Elmau",
+"Schloss Elmau"
+]
+},
+"stops": [
+{
+"names": [
+"Königshaus am Schachen",
+"Schachenhaus"
+],
+"ll": [
+47.42,
+11.113
+]
+}
+],
+"days": 1,
+"km": 20.0,
+"e": 1866,
+"dif": 2,
+"m": "Jun–Oct",
+"shape": "o",
+"c": "Germany",
+"r": "Bavarian Alps",
+"g": "Alps & Dolomites",
+"t": 1,
+"w": "King's House on Schachen",
+"d": "A wooden chalet with a Turkish hall inside, where Ludwig II spent his birthdays.",
+"st": "Germany",
+"near": 1.5
+},
+{
+"grp": "germany",
+"n": "Watzmannhaus",
+"start": {
+"names": [
+"Wimbachbrücke"
+]
+},
+"stops": [
+{
+"names": [
+"Mitterkaseralm"
+],
+"ll": [
+47.585,
+12.94
+]
+},
+{
+"names": [
+"Watzmannhaus"
+],
+"ll": [
+47.571,
+12.932
+]
+}
+],
+"days": 1,
+"km": 14.0,
+"e": 1930,
+"dif": 3,
+"m": "Jun–Oct",
+"shape": "o",
+"c": "Germany",
+"r": "Bavarian Alps",
+"g": "Alps & Dolomites",
+"t": 1,
+"w": "Watzmann",
+"d": "To the hut on the shoulder of the mountain said to be a cruel king turned to stone.",
+"st": "Germany",
+"near": 1.5
+},
+{
+"grp": "germany",
+"n": "Wimbach Valley",
+"start": {
+"names": [
+"Wimbachbrücke"
+]
+},
+"stops": [
+{
+"names": [
+"Wimbachschloss"
+],
+"ll": [
+47.575,
+12.915
+]
+},
+{
+"names": [
+"Wimbachgrieshütte"
+],
+"ll": [
+47.548,
+12.89
+]
+}
+],
+"days": 1,
+"km": 17.0,
+"e": 1327,
+"dif": 1,
+"m": "May–Oct",
+"shape": "o",
+"c": "Germany",
+"r": "Bavarian Alps",
+"g": "Alps & Dolomites",
+"t": 1,
+"w": "Wimbachtal",
+"d": "A narrow gorge, then a slow river of gravel between Watzmann and Hochkalter.",
+"st": "Germany",
+"near": 1.5
+},
+{
+"grp": "germany",
+"n": "Röthbach Falls and Obersee",
+"start": {
+"names": [
+"Salet"
+]
+},
+"stops": [
+{
+"names": [
+"Fischunkelalm"
+],
+"ll": [
+47.515,
+12.99
+]
+},
+{
+"names": [
+"Röthbachfall"
+],
+"ll": [
+47.503,
+12.995
+]
+}
+],
+"days": 1,
+"km": 7.0,
+"e": 640,
+"dif": 1,
+"m": "May–Oct",
+"shape": "o",
+"c": "Germany",
+"r": "Bavarian Alps",
+"g": "Alps & Dolomites",
+"t": 1,
+"w": "Obersee (Königssee)",
+"d": "By boat across the Königssee, then to a second lake and Germany's highest waterfall.",
+"st": "Germany",
+"near": 1.5
+},
+{
+"grp": "germany",
+"n": "Blaueis Hut",
+"start": {
+"names": [
+"Hintersee"
+]
+},
+"stops": [
+{
+"names": [
+"Schärtenalm"
+],
+"ll": [
+47.595,
+12.865
+]
+},
+{
+"names": [
+"Blaueishütte"
+],
+"ll": [
+47.585,
+12.868
+]
+}
+],
+"days": 1,
+"km": 10.0,
+"e": 1680,
+"dif": 2,
+"m": "May–Oct",
+"shape": "o",
+"c": "Germany",
+"r": "Bavarian Alps",
+"g": "Alps & Dolomites",
+"t": 2,
+"w": "Blaueis",
+"d": "To a hut near the northernmost glacier of the Alps, now almost gone.",
+"st": "Germany",
+"near": 1.5
+},
+{
+"grp": "germany",
+"n": "Schneibstein",
+"start": {
+"names": [
+"Hinterbrand"
+]
+},
+"stops": [
+{
+"names": [
+"Carl-von-Stahl-Haus",
+"Stahlhaus"
+],
+"ll": [
+47.578,
+13.035
+]
+},
+{
+"names": [
+"Schneibstein"
+],
+"ll": [
+47.562,
+13.05
+]
+}
+],
+"days": 1,
+"km": 17.0,
+"e": 2276,
+"dif": 3,
+"m": "Jun–Oct",
+"shape": "o",
+"c": "Germany",
+"r": "Bavarian Alps",
+"g": "Alps & Dolomites",
+"t": 1,
+"w": "Schneibstein",
+"d": "The easiest 2,000 m summit around Berchtesgaden, with ibex on the plateau.",
+"st": "Germany",
+"near": 1.5
+},
+{
+"grp": "germany",
+"n": "Neuschwanstein and Tegelberg",
+"start": {
+"names": [
+"Hohenschwangau"
+]
+},
+"stops": [
+{
+"names": [
+"Marienbrücke"
+],
+"ll": [
+47.555,
+10.747
+]
+},
+{
+"names": [
+"Tegelberg",
+"Tegelberghaus"
+],
+"ll": [
+47.562,
+10.777
+]
+}
+],
+"days": 1,
+"km": 12.0,
+"e": 1720,
+"dif": 3,
+"m": "May–Oct",
+"shape": "o",
+"c": "Germany",
+"r": "Bavarian Alps",
+"g": "Alps & Dolomites",
+"t": 1,
+"w": "Tegelberg",
+"d": "From the bridge behind the fairy-tale castle up the ridge that looks down on it.",
+"st": "Germany",
+"near": 1.5
+},
+{
+"grp": "germany",
+"n": "Säuling",
+"start": {
+"names": [
+"Hohenschwangau",
+"Pflach"
+]
+},
+"stops": [
+{
+"names": [
+"Säulinghaus"
+],
+"ll": [
+47.53,
+10.75
+]
+},
+{
+"names": [
+"Säuling"
+],
+"ll": [
+47.535,
+10.755
+]
+}
+],
+"days": 1,
+"km": 10.0,
+"e": 2047,
+"dif": 4,
+"m": "Jun–Oct",
+"shape": "o",
+"c": "Germany",
+"r": "Bavarian Alps",
+"g": "Alps & Dolomites",
+"t": 2,
+"w": "Säuling",
+"d": "The solitary peak above the royal castles, with chains near its twin summits.",
+"st": "Germany",
+"near": 1.5
+},
+{
+"grp": "germany",
+"n": "Herzogstand to Heimgarten",
+"start": {
+"names": [
+"Herzogstandbahn",
+"Herzogstandhaus",
+"Walchensee"
+]
+},
+"stops": [
+{
+"names": [
+"Herzogstand"
+],
+"ll": [
+47.613,
+11.312
+]
+},
+{
+"names": [
+"Heimgarten"
+],
+"ll": [
+47.61,
+11.275
+]
+}
+],
+"days": 1,
+"km": 13.0,
+"e": 1791,
+"dif": 3,
+"m": "May–Oct",
+"shape": "o",
+"c": "Germany",
+"r": "Bavarian Alps",
+"g": "Alps & Dolomites",
+"t": 1,
+"w": "Herzogstand",
+"d": "An airy ridge between two summits, the Walchensee on one side and Munich's plains on the other.",
+"st": "Germany",
+"near": 1.5
+},
+{
+"grp": "germany",
+"n": "Jochberg",
+"start": {
+"names": [
+"Urfeld",
+"Kesselberg"
+]
+},
+"stops": [
+{
+"names": [
+"Jochberg"
+],
+"ll": [
+47.625,
+11.375
+]
+}
+],
+"days": 1,
+"km": 8.0,
+"e": 1565,
+"dif": 2,
+"m": "Apr–Nov",
+"shape": "o",
+"c": "Germany",
+"r": "Bavarian Alps",
+"g": "Alps & Dolomites",
+"t": 2,
+"w": "Jochberg (Bavarian Prealps)",
+"d": "A favourite of Munich walkers, with two lakes at two different heights below.",
+"st": "Germany",
+"near": 1.5
+},
+{
+"grp": "germany",
+"n": "Benediktenwand",
+"start": {
+"names": [
+"Benediktbeuern"
+]
+},
+"stops": [
+{
+"names": [
+"Tutzinger Hütte"
+],
+"ll": [
+47.66,
+11.468
+]
+},
+{
+"names": [
+"Benediktenwand"
+],
+"ll": [
+47.653,
+11.465
+]
+}
+],
+"days": 1,
+"km": 21.0,
+"e": 1801,
+"dif": 3,
+"m": "May–Oct",
+"shape": "o",
+"c": "Germany",
+"r": "Bavarian Alps",
+"g": "Alps & Dolomites",
+"t": 1,
+"w": "Benediktenwand",
+"d": "A long limestone wall with the biggest herd of ibex in the Bavarian foothills.",
+"st": "Germany",
+"near": 1.5
+},
+{
+"grp": "germany",
+"n": "Rotwand",
+"start": {
+"names": [
+"Spitzingsee"
+]
+},
+"stops": [
+{
+"names": [
+"Rotwandhaus"
+],
+"ll": [
+47.647,
+11.935
+]
+},
+{
+"names": [
+"Rotwand"
+],
+"ll": [
+47.65,
+11.935
+]
+}
+],
+"days": 1,
+"km": 14.0,
+"e": 1884,
+"dif": 2,
+"m": "May–Oct",
+"shape": "o",
+"c": "Germany",
+"r": "Bavarian Alps",
+"g": "Alps & Dolomites",
+"t": 1,
+"w": "Rotwand (Mangfall Mountains)",
+"d": "Munich's classic hut walk, from a mountain lake to a wide summit.",
+"st": "Germany",
+"near": 1.5
+},
+{
+"grp": "germany",
+"n": "Wendelstein",
+"start": {
+"names": [
+"Bayrischzell",
+"Osterhofen"
+]
+},
+"stops": [
+{
+"names": [
+"Wendelsteinhaus"
+],
+"ll": [
+47.702,
+12.013
+]
+},
+{
+"names": [
+"Wendelstein"
+],
+"ll": [
+47.703,
+12.012
+]
+}
+],
+"days": 1,
+"km": 14.0,
+"e": 1838,
+"dif": 3,
+"m": "May–Oct",
+"shape": "o",
+"c": "Germany",
+"r": "Bavarian Alps",
+"g": "Alps & Dolomites",
+"t": 1,
+"w": "Wendelstein",
+"d": "A summit with Germany's highest church and its oldest rack railway.",
+"st": "Germany",
+"near": 1.5
+},
+{
+"grp": "germany",
+"n": "Kampenwand",
+"start": {
+"names": [
+"Hohenaschau",
+"Aschau im Chiemgau"
+]
+},
+"stops": [
+{
+"names": [
+"Steinlingalm"
+],
+"ll": [
+47.757,
+12.363
+]
+},
+{
+"names": [
+"Kampenwand"
+],
+"ll": [
+47.755,
+12.367
+]
+}
+],
+"days": 1,
+"km": 14.0,
+"e": 1669,
+"dif": 3,
+"m": "May–Oct",
+"shape": "o",
+"c": "Germany",
+"r": "Bavarian Alps",
+"g": "Alps & Dolomites",
+"t": 1,
+"w": "Kampenwand",
+"d": "A cock's comb of rock over the Chiemsee, the Bavarian Sea.",
+"st": "Germany",
+"near": 1.5
+},
+{
+"grp": "germany",
+"n": "Schrecksee",
+"start": {
+"names": [
+"Hinterstein"
+]
+},
+"stops": [
+{
+"names": [
+"Schrecksee"
+],
+"ll": [
+47.45,
+10.49
+]
+}
+],
+"days": 1,
+"km": 18.0,
+"e": 1813,
+"dif": 3,
+"m": "Jun–Oct",
+"shape": "o",
+"c": "Germany",
+"r": "Bavarian Alps",
+"g": "Alps & Dolomites",
+"t": 1,
+"w": "Schrecksee",
+"d": "A steep path to a high lake with an island, the best known in the Allgäu.",
+"st": "Germany",
+"near": 1.5
+},
+{
+"grp": "germany",
+"n": "Heilbronn High Trail",
+"start": {
+"names": [
+"Birgsau",
+"Einödsbach"
+]
+},
+"stops": [
+{
+"names": [
+"Enzianhütte"
+],
+"ll": [
+47.29,
+10.245
+]
+},
+{
+"names": [
+"Rappenseehütte"
+],
+"ll": [
+47.283,
+10.26
+]
+},
+{
+"names": [
+"Kemptner Hütte"
+],
+"ll": [
+47.302,
+10.33
+]
+},
+{
+"names": [
+"Spielmannsau"
+],
+"ll": [
+47.335,
+10.335
+]
+}
+],
+"days": 3,
+"km": 30.0,
+"e": 2615,
+"dif": 4,
+"m": "Jul–Sep",
+"shape": "t",
+"c": "Germany",
+"r": "Bavarian Alps",
+"g": "Alps & Dolomites",
+"t": 1,
+"w": "Allgäu Alps",
+"d": "A ladder, a gate of rock and one of the oldest high trails in the Alps, above Oberstdorf.",
+"st": "Germany",
+"near": 0.9
+},
+{
+"grp": "germany",
+"n": "Hoher Ifen",
+"start": {
+"names": [
+"Auenhütte",
+"Ifenhütte"
+]
+},
+"stops": [
+{
+"names": [
+"Ifenhütte"
+],
+"ll": [
+47.35,
+10.13
+]
+},
+{
+"names": [
+"Hoher Ifen"
+],
+"ll": [
+47.355,
+10.1
+]
+}
+],
+"days": 1,
+"km": 10.0,
+"e": 2230,
+"dif": 3,
+"m": "Jun–Oct",
+"shape": "o",
+"c": "Germany",
+"r": "Bavarian Alps",
+"g": "Alps & Dolomites",
+"t": 1,
+"w": "Hoher Ifen",
+"d": "A tilted table ringed by a cliff, over a sea of bare karst.",
+"st": "Germany",
+"near": 1.5
+},
+{
+"grp": "germany",
+"n": "Grünten",
+"start": {
+"names": [
+"Burgberg",
+"Burgberg im Allgäu"
+]
+},
+"stops": [
+{
+"names": [
+"Grüntenhaus"
+],
+"ll": [
+47.555,
+10.32
+]
+},
+{
+"names": [
+"Grünten",
+"Übelhorn"
+],
+"ll": [
+47.553,
+10.325
+]
+}
+],
+"days": 1,
+"km": 10.0,
+"e": 1738,
+"dif": 2,
+"m": "Apr–Nov",
+"shape": "o",
+"c": "Germany",
+"r": "Bavarian Alps",
+"g": "Alps & Dolomites",
+"t": 2,
+"w": "Grünten",
+"d": "The Guardian of the Allgäu, first of the Alps when you come from the north.",
+"st": "Germany",
+"near": 1.5
+},
+{
+"grp": "germany",
+"n": "Malerweg",
+"start": {
+"names": [
+"Pirna",
+"Liebethal",
+"Pirna-Liebethal"
+]
+},
+"stops": [
+{
+"names": [
+"Stadt Wehlen"
+],
+"ll": [
+50.957,
+14.03
+]
+},
+{
+"names": [
+"Bastei",
+"Basteibrücke"
+],
+"ll": [
+50.962,
+14.073
+]
+},
+{
+"names": [
+"Hohnstein"
+],
+"ll": [
+50.98,
+14.11
+]
+},
+{
+"names": [
+"Altendorf"
+],
+"ll": [
+50.93,
+14.19
+]
+},
+{
+"names": [
+"Neumannmühle"
+],
+"ll": [
+50.924,
+14.285
+]
+},
+{
+"names": [
+"Schmilka"
+],
+"ll": [
+50.89,
+14.23
+]
+},
+{
+"names": [
+"Gohrisch"
+],
+"ll": [
+50.91,
+14.11
+]
+},
+{
+"names": [
+"Königstein"
+],
+"ll": [
+50.919,
+14.07
+]
+},
+{
+"names": [
+"Pirna"
+],
+"ll": [
+50.962,
+13.94
+]
+}
+],
+"days": 8,
+"km": 112.0,
+"e": 560,
+"dif": 2,
+"m": "Apr–Oct",
+"shape": "l",
+"c": "Germany",
+"r": "German Uplands & Coast",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Malerweg",
+"d": "The Painters' Way that Caspar David Friedrich's generation walked through Saxon Switzerland.",
+"st": "Germany",
+"near": 0.9,
+"rel": [
+"Malerweg"
+]
+},
+{
+"grp": "germany",
+"n": "Bastei Bridge",
+"start": {
+"names": [
+"Kurort Rathen",
+"Rathen"
+]
+},
+"stops": [
+{
+"names": [
+"Basteibrücke",
+"Bastei"
+],
+"ll": [
+50.962,
+14.073
+]
+},
+{
+"names": [
+"Amselfall"
+],
+"ll": [
+50.97,
+14.085
+]
+}
+],
+"days": 1,
+"km": 7.0,
+"e": 305,
+"dif": 1,
+"m": "All year",
+"shape": "o",
+"c": "Germany",
+"r": "German Uplands & Coast",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Bastei",
+"d": "A stone bridge between sandstone towers nearly 200 m above the Elbe.",
+"st": "Germany",
+"near": 1.5
+},
+{
+"grp": "germany",
+"n": "Schrammsteine",
+"start": {
+"names": [
+"Ostrau",
+"Bad Schandau",
+"Postelwitz"
+]
+},
+"stops": [
+{
+"names": [
+"Schrammsteinaussicht"
+],
+"ll": [
+50.913,
+14.205
+]
+},
+{
+"names": [
+"Schmilka"
+],
+"ll": [
+50.89,
+14.23
+]
+}
+],
+"days": 1,
+"km": 10.0,
+"e": 417,
+"dif": 3,
+"m": "Mar–Nov",
+"shape": "t",
+"c": "Germany",
+"r": "German Uplands & Coast",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Schrammsteine",
+"d": "Iron ladders to a ridge among the wildest rocks of the Elbe Sandstone Mountains.",
+"st": "Germany",
+"near": 1.5
+},
+{
+"grp": "germany",
+"n": "Kuhstall Arch",
+"start": {
+"names": [
+"Lichtenhainer Wasserfall"
+]
+},
+"stops": [
+{
+"names": [
+"Kuhstall"
+],
+"ll": [
+50.923,
+14.255
+]
+}
+],
+"days": 1,
+"km": 6.0,
+"e": 337,
+"dif": 1,
+"m": "All year",
+"shape": "o",
+"c": "Germany",
+"r": "German Uplands & Coast",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Kuhstall",
+"d": "A rock arch where villagers hid their cattle, with a stair as narrow as your shoulders.",
+"st": "Germany",
+"near": 1.5
+},
+{
+"grp": "germany",
+"n": "Lilienstein",
+"start": {
+"names": [
+"Ebenheit",
+"Königstein"
+]
+},
+"stops": [
+{
+"names": [
+"Lilienstein"
+],
+"ll": [
+50.935,
+14.095
+]
+}
+],
+"days": 1,
+"km": 5.0,
+"e": 415,
+"dif": 2,
+"m": "All year",
+"shape": "o",
+"c": "Germany",
+"r": "German Uplands & Coast",
+"g": "Rest of Europe",
+"t": 2,
+"w": "Lilienstein",
+"d": "The table mountain on the emblem of Saxon Switzerland National Park.",
+"st": "Germany",
+"near": 1.5
+},
+{
+"grp": "germany",
+"n": "Brocken by the Goethe Trail",
+"start": {
+"names": [
+"Torfhaus"
+]
+},
+"stops": [
+{
+"names": [
+"Brocken"
+],
+"ll": [
+51.799,
+10.616
+]
+}
+],
+"days": 1,
+"km": 16.0,
+"e": 1141,
+"dif": 2,
+"m": "Apr–Nov",
+"shape": "o",
+"c": "Germany",
+"r": "German Uplands & Coast",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Brocken",
+"d": "The way Goethe took in 1777 to the mountain where witches dance on Walpurgis Night.",
+"st": "Germany",
+"near": 1.5
+},
+{
+"grp": "germany",
+"n": "Bode Gorge",
+"start": {
+"names": [
+"Thale"
+]
+},
+"stops": [
+{
+"names": [
+"Königsruhe"
+],
+"ll": [
+51.735,
+11.025
+]
+},
+{
+"names": [
+"Treseburg"
+],
+"ll": [
+51.721,
+10.972
+]
+}
+],
+"days": 1,
+"km": 10.0,
+"e": 0,
+"dif": 1,
+"m": "Mar–Nov",
+"shape": "t",
+"c": "Germany",
+"r": "German Uplands & Coast",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Bode Gorge",
+"d": "The deepest river gorge north of the Alps, between a witches' stage and a giant's hoofprint.",
+"st": "Germany",
+"near": 1.5
+},
+{
+"grp": "germany",
+"n": "Harz Witches' Trail",
+"start": {
+"names": [
+"Osterode am Harz",
+"Osterode"
+]
+},
+"stops": [
+{
+"names": [
+"Altenau"
+],
+"ll": [
+51.803,
+10.445
+]
+},
+{
+"names": [
+"Torfhaus"
+],
+"ll": [
+51.802,
+10.537
+]
+},
+{
+"names": [
+"Brocken"
+],
+"ll": [
+51.799,
+10.616
+]
+},
+{
+"names": [
+"Königshütte"
+],
+"ll": [
+51.738,
+10.76
+]
+},
+{
+"names": [
+"Rübeland"
+],
+"ll": [
+51.755,
+10.845
+]
+},
+{
+"names": [
+"Treseburg"
+],
+"ll": [
+51.721,
+10.972
+]
+},
+{
+"names": [
+"Thale"
+],
+"ll": [
+51.75,
+11.04
+]
+}
+],
+"days": 6,
+"km": 97.0,
+"e": 1141,
+"dif": 2,
+"m": "Apr–Oct",
+"shape": "t",
+"c": "Germany",
+"r": "German Uplands & Coast",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Harzer-Hexen-Stieg",
+"d": "Across the whole Harz with its old mining ditches, steam trains and folklore.",
+"st": "Germany",
+"near": 0.9,
+"rel": [
+"Harzer-Hexen-Stieg",
+"Harzer Hexenstieg",
+"Hexenstieg"
+]
+},
+{
+"grp": "germany",
+"n": "Feldberg Loop",
+"start": {
+"names": [
+"Feldberg",
+"Feldberger Hof"
+]
+},
+"stops": [
+{
+"names": [
+"Feldberg"
+],
+"ll": [
+47.874,
+8.004
+]
+},
+{
+"names": [
+"Zastler Hütte"
+],
+"ll": [
+47.88,
+8.0
+]
+},
+{
+"names": [
+"Rinken"
+],
+"ll": [
+47.888,
+8.018
+]
+},
+{
+"names": [
+"Feldsee"
+],
+"ll": [
+47.872,
+8.033
+]
+}
+],
+"days": 1,
+"km": 13.0,
+"e": 1493,
+"dif": 2,
+"m": "May–Nov",
+"shape": "l",
+"c": "Germany",
+"r": "German Uplands & Coast",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Feldberg (Black Forest)",
+"d": "The highest point of the Black Forest, dairy huts and a round lake in a cirque.",
+"st": "Germany",
+"near": 1.5
+},
+{
+"grp": "germany",
+"n": "Wutach Gorge",
+"start": {
+"names": [
+"Schattenmühle"
+]
+},
+"stops": [
+{
+"names": [
+"Bad Boll"
+],
+"ll": [
+47.84,
+8.345
+]
+},
+{
+"names": [
+"Wutachmühle"
+],
+"ll": [
+47.845,
+8.42
+]
+}
+],
+"days": 1,
+"km": 13.0,
+"e": 0,
+"dif": 2,
+"m": "Apr–Oct",
+"shape": "t",
+"c": "Germany",
+"r": "German Uplands & Coast",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Wutach Gorge",
+"d": "Germany's last wild canyon in the uplands, where the river changed direction and dug in.",
+"st": "Germany",
+"near": 1.5
+},
+{
+"grp": "germany",
+"n": "Belchen",
+"start": {
+"names": [
+"Multen",
+"Schönenberg"
+]
+},
+"stops": [
+{
+"names": [
+"Belchen"
+],
+"ll": [
+47.823,
+7.833
+]
+}
+],
+"days": 1,
+"km": 7.0,
+"e": 1414,
+"dif": 2,
+"m": "Apr–Nov",
+"shape": "o",
+"c": "Germany",
+"r": "German Uplands & Coast",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Belchen (Black Forest)",
+"d": "A bald summit that the Celts may have used as a solar calendar, with the Alps on the skyline.",
+"st": "Germany",
+"near": 1.5
+},
+{
+"grp": "germany",
+"n": "Schluchtensteig",
+"start": {
+"names": [
+"Stühlingen"
+]
+},
+"stops": [
+{
+"names": [
+"Blumberg"
+],
+"ll": [
+47.84,
+8.535
+]
+},
+{
+"names": [
+"Schattenmühle"
+],
+"ll": [
+47.845,
+8.31
+]
+},
+{
+"names": [
+"Lenzkirch"
+],
+"ll": [
+47.868,
+8.203
+]
+},
+{
+"names": [
+"Schluchsee"
+],
+"ll": [
+47.818,
+8.178
+]
+},
+{
+"names": [
+"Sankt Blasien",
+"St. Blasien"
+],
+"ll": [
+47.76,
+8.128
+]
+},
+{
+"names": [
+"Todtmoos"
+],
+"ll": [
+47.74,
+8.0
+]
+},
+{
+"names": [
+"Wehr"
+],
+"ll": [
+47.63,
+7.905
+]
+}
+],
+"days": 6,
+"km": 118.0,
+"e": 1200,
+"dif": 3,
+"m": "Apr–Oct",
+"shape": "t",
+"c": "Germany",
+"r": "German Uplands & Coast",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Schluchtensteig",
+"d": "Gorge after gorge across the southern Black Forest to the upper Rhine.",
+"st": "Germany",
+"near": 0.9,
+"rel": [
+"Schluchtensteig"
+]
+},
+{
+"grp": "germany",
+"n": "Karlsruher Grat",
+"start": {
+"names": [
+"Ottenhöfen im Schwarzwald",
+"Ottenhöfen"
+]
+},
+"stops": [
+{
+"names": [
+"Edelfrauengrab-Wasserfälle",
+"Edelfrauengrab"
+],
+"ll": [
+48.555,
+8.165
+]
+},
+{
+"names": [
+"Karlsruher Grat"
+],
+"ll": [
+48.562,
+8.185
+]
+}
+],
+"days": 1,
+"km": 12.0,
+"e": 750,
+"dif": 3,
+"m": "Apr–Nov",
+"shape": "o",
+"c": "Germany",
+"r": "German Uplands & Coast",
+"g": "Rest of Europe",
+"t": 2,
+"w": "Ottenhöfen im Schwarzwald",
+"d": "A small rock ridge you can scramble over, and a waterfall with a grim old legend.",
+"st": "Germany",
+"near": 1.5
+},
+{
+"grp": "germany",
+"n": "Bad Urach Falls",
+"start": {
+"names": [
+"Bad Urach"
+]
+},
+"stops": [
+{
+"names": [
+"Uracher Wasserfall"
+],
+"ll": [
+48.485,
+9.37
+]
+},
+{
+"names": [
+"Ruine Hohenurach",
+"Hohenurach"
+],
+"ll": [
+48.492,
+9.382
+]
+}
+],
+"days": 1,
+"km": 9.0,
+"e": 690,
+"dif": 2,
+"m": "Mar–Nov",
+"shape": "o",
+"c": "Germany",
+"r": "German Uplands & Coast",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Uracher Wasserfall",
+"d": "Water that builds its own rock, and a castle ruin on the Swabian Jura.",
+"st": "Germany",
+"near": 1.5
+},
+{
+"grp": "germany",
+"n": "Loreley: Kaub to St. Goarshausen",
+"start": {
+"names": [
+"Kaub"
+]
+},
+"stops": [
+{
+"names": [
+"Loreley"
+],
+"ll": [
+50.139,
+7.729
+]
+},
+{
+"names": [
+"Sankt Goarshausen",
+"St. Goarshausen"
+],
+"ll": [
+50.157,
+7.713
+]
+}
+],
+"days": 1,
+"km": 18.0,
+"e": 300,
+"dif": 3,
+"m": "Mar–Nov",
+"shape": "t",
+"c": "Germany",
+"r": "German Uplands & Coast",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Lorelei",
+"d": "Vineyards, castles and the rock whose singer sank ships on the Rhine.",
+"st": "Germany",
+"near": 1.5,
+"rel": [
+"Rheinsteig"
+]
+},
+{
+"grp": "germany",
+"n": "Burg Eltz from Moselkern",
+"start": {
+"names": [
+"Moselkern"
+]
+},
+"stops": [
+{
+"names": [
+"Burg Eltz"
+],
+"ll": [
+50.205,
+7.337
+]
+}
+],
+"days": 1,
+"km": 10.0,
+"e": 250,
+"dif": 1,
+"m": "Mar–Nov",
+"shape": "o",
+"c": "Germany",
+"r": "German Uplands & Coast",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Eltz Castle",
+"d": "Up a wooded side valley of the Moselle to a castle owned by one family for over 850 years.",
+"st": "Germany",
+"near": 1.5
+},
+{
+"grp": "germany",
+"n": "Geierlay Suspension Bridge",
+"start": {
+"names": [
+"Mörsdorf"
+]
+},
+"stops": [
+{
+"names": [
+"Hängeseilbrücke Geierlay",
+"Geierlay"
+],
+"ll": [
+50.087,
+7.34
+]
+},
+{
+"names": [
+"Sosberg"
+],
+"ll": [
+50.09,
+7.36
+]
+}
+],
+"days": 1,
+"km": 8.0,
+"e": 420,
+"dif": 1,
+"m": "All year",
+"shape": "o",
+"c": "Germany",
+"r": "German Uplands & Coast",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Geierlay Suspension Bridge",
+"d": "A 360 m footbridge in the Hunsrück, 100 m above the stream.",
+"st": "Germany",
+"near": 1.5
+},
+{
+"grp": "germany",
+"n": "Saar Loop: Cloef",
+"start": {
+"names": [
+"Orscholz",
+"Mettlach"
+]
+},
+"stops": [
+{
+"names": [
+"Cloef",
+"Baumwipfelpfad Saarschleife"
+],
+"ll": [
+49.503,
+6.548
+]
+}
+],
+"days": 1,
+"km": 11.0,
+"e": 350,
+"dif": 2,
+"m": "Mar–Nov",
+"shape": "o",
+"c": "Germany",
+"r": "German Uplands & Coast",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Saar (river)",
+"d": "A river that turns back on itself around a wooded ridge with a ruined castle.",
+"st": "Germany",
+"near": 1.5
+},
+{
+"grp": "germany",
+"n": "Dragon Gorge and Wartburg",
+"start": {
+"names": [
+"Eisenach"
+]
+},
+"stops": [
+{
+"names": [
+"Drachenschlucht"
+],
+"ll": [
+50.94,
+10.305
+]
+},
+{
+"names": [
+"Hohe Sonne"
+],
+"ll": [
+50.932,
+10.31
+]
+},
+{
+"names": [
+"Wartburg"
+],
+"ll": [
+50.966,
+10.306
+]
+}
+],
+"days": 1,
+"km": 14.0,
+"e": 430,
+"dif": 2,
+"m": "Apr–Nov",
+"shape": "l",
+"c": "Germany",
+"r": "German Uplands & Coast",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Drachenschlucht",
+"d": "A cleft only 70 cm wide, then the castle where Luther translated the New Testament.",
+"st": "Germany",
+"near": 1.5
+},
+{
+"grp": "germany",
+"n": "Rügen Chalk Cliffs",
+"start": {
+"names": [
+"Sassnitz"
+]
+},
+"stops": [
+{
+"names": [
+"Wissower Klinken",
+"Victoria-Sicht"
+],
+"ll": [
+54.535,
+13.675
+]
+},
+{
+"names": [
+"Königsstuhl"
+],
+"ll": [
+54.573,
+13.663
+]
+}
+],
+"days": 1,
+"km": 16.0,
+"e": 161,
+"dif": 2,
+"m": "Apr–Oct",
+"shape": "o",
+"c": "Germany",
+"r": "German Uplands & Coast",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Jasmund National Park",
+"d": "Beech forest that ends in white cliffs over the Baltic, as Friedrich painted them.",
+"st": "Germany",
+"near": 1.5
+},
+{
+"grp": "germany",
+"n": "Lüneburg Heath: Wilseder Berg",
+"start": {
+"names": [
+"Undeloh"
+]
+},
+"stops": [
+{
+"names": [
+"Wilsede"
+],
+"ll": [
+53.166,
+9.957
+]
+},
+{
+"names": [
+"Wilseder Berg"
+],
+"ll": [
+53.168,
+9.94
+]
+}
+],
+"days": 1,
+"km": 13.0,
+"e": 169,
+"dif": 1,
+"m": "Jul–Oct",
+"shape": "o",
+"c": "Germany",
+"r": "German Uplands & Coast",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Wilseder Berg",
+"d": "Purple heather, juniper and curly-horned sheep around a village without cars.",
+"st": "Germany",
+"near": 1.5
+},
+{
+"grp": "germany",
+"n": "Großer Arber",
+"start": {
+"names": [
+"Bodenmais",
+"Brennes"
+]
+},
+"stops": [
+{
+"names": [
+"Rißlochfälle",
+"Rieslochfälle",
+"Rißloch"
+],
+"ll": [
+49.095,
+13.11
+]
+},
+{
+"names": [
+"Großer Arber"
+],
+"ll": [
+49.112,
+13.136
+]
+}
+],
+"days": 1,
+"km": 14.0,
+"e": 1456,
+"dif": 3,
+"m": "May–Nov",
+"shape": "o",
+"c": "Germany",
+"r": "German Uplands & Coast",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Großer Arber",
+"d": "Past Bavaria's highest forest waterfall to the King of the Bavarian Forest.",
+"st": "Germany",
+"near": 1.5
+},
+{
+"grp": "germany",
+"n": "Lusen",
+"start": {
+"names": [
+"Waldhäuser"
+]
+},
+"stops": [
+{
+"names": [
+"Lusen"
+],
+"ll": [
+48.939,
+13.507
+]
+}
+],
+"days": 1,
+"km": 8.0,
+"e": 1373,
+"dif": 2,
+"m": "May–Nov",
+"shape": "o",
+"c": "Germany",
+"r": "German Uplands & Coast",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Lusen",
+"d": "A gold-green heap of granite blocks where the devil is said to have buried his treasure.",
+"st": "Germany",
+"near": 1.5
+},
+{
+"grp": "germany",
+"n": "Mullerthal Trail",
+"start": {
+"names": [
+"Echternach"
+]
+},
+"stops": [
+{
+"names": [
+"Moersdorf"
+],
+"ll": [
+49.75,
+6.49
+]
+},
+{
+"names": [
+"Rosport"
+],
+"ll": [
+49.807,
+6.503
+]
+},
+{
+"names": [
+"Berdorf"
+],
+"ll": [
+49.82,
+6.35
+]
+},
+{
+"names": [
+"Müllerthal",
+"Mullerthal"
+],
+"ll": [
+49.79,
+6.305
+]
+},
+{
+"names": [
+"Larochette"
+],
+"ll": [
+49.784,
+6.219
+]
+},
+{
+"names": [
+"Consdorf"
+],
+"ll": [
+49.778,
+6.338
+]
+}
+],
+"days": 6,
+"km": 112.0,
+"e": 410,
+"dif": 2,
+"m": "Mar–Nov",
+"shape": "l",
+"c": "Luxembourg",
+"r": "Luxembourg & Belgium",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Mullerthal",
+"d": "Three loops through the rock labyrinths of Luxembourg's Little Switzerland.",
+"st": "Luxembourg",
+"near": 0.9,
+"rel": [
+"Mullerthal Trail"
+]
+},
+{
+"grp": "germany",
+"n": "Echternach to Berdorf",
+"start": {
+"names": [
+"Echternach"
+]
+},
+"stops": [
+{
+"names": [
+"Wollefsschlucht",
+"Gorge du Loup"
+],
+"ll": [
+49.813,
+6.4
+]
+},
+{
+"names": [
+"Berdorf"
+],
+"ll": [
+49.82,
+6.35
+]
+}
+],
+"days": 1,
+"km": 8.0,
+"e": 370,
+"dif": 1,
+"m": "All year",
+"shape": "t",
+"c": "Luxembourg",
+"r": "Luxembourg & Belgium",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Mullerthal",
+"d": "Through the Wolf's Gorge and a rock amphitheatre to a village on a plateau.",
+"st": "Luxembourg",
+"near": 1.5
+},
+{
+"grp": "germany",
+"n": "Ninglinspo",
+"start": {
+"names": [
+"Nonceveux",
+"Sedoz"
+]
+},
+"stops": [
+{
+"names": [
+"Bain de Diane",
+"Chaudière",
+"Bain de Vénus"
+],
+"ll": [
+50.463,
+5.748
+]
+}
+],
+"days": 1,
+"km": 6.0,
+"e": 330,
+"dif": 2,
+"m": "All year",
+"shape": "o",
+"c": "Belgium",
+"r": "Luxembourg & Belgium",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Ninglinspo",
+"d": "The only mountain-style stream in Belgium, with potholes named after goddesses.",
+"st": "Belgium",
+"near": 1.5
+},
+{
+"grp": "germany",
+"n": "High Fens: Botrange",
+"start": {
+"names": [
+"Baraque Michel"
+]
+},
+"stops": [
+{
+"names": [
+"Signal de Botrange"
+],
+"ll": [
+50.502,
+6.093
+]
+}
+],
+"days": 1,
+"km": 11.0,
+"e": 694,
+"dif": 1,
+"m": "All year",
+"shape": "o",
+"c": "Belgium",
+"r": "Luxembourg & Belgium",
+"g": "Rest of Europe",
+"t": 1,
+"w": "High Fens",
+"d": "Boardwalks over a foggy peat bog to the highest ground in Belgium.",
+"st": "Belgium",
+"near": 1.5
+},
+{
+"grp": "france",
+"n": "Sentier des Roches",
+"start": {
+"names": [
+"Col de la Schlucht"
+]
+},
+"stops": [
+{
+"names": [
+"Refuge du Frankenthal",
+"Ferme-auberge du Frankenthal",
+"Frankenthal"
+],
+"ll": [
+48.05,
+7.025
+]
+},
+{
+"names": [
+"Le Hohneck",
+"Hohneck"
+],
+"ll": [
+48.037,
+7.017
+]
+}
+],
+"days": 1,
+"km": 11.0,
+"e": 1363,
+"dif": 3,
+"m": "Jun–Oct",
+"shape": "l",
+"c": "France",
+"r": "Vosges, Auvergne & Cévennes",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Hohneck (Vosges)",
+"d": "A rocky, railed ledge path under the Vosges ridge, then the bald Hohneck.",
+"st": "France",
+"near": 1.5
+},
+{
+"grp": "france",
+"n": "Grand Ballon",
+"start": {
+"names": [
+"Col Amic",
+"Goldbach-Altenbach",
+"Murbach"
+]
+},
+"stops": [
+{
+"names": [
+"Grand Ballon"
+],
+"ll": [
+47.904,
+7.099
+]
+}
+],
+"days": 1,
+"km": 13.0,
+"e": 1424,
+"dif": 2,
+"m": "Apr–Nov",
+"shape": "o",
+"c": "France",
+"r": "Vosges, Auvergne & Cévennes",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Grand Ballon",
+"d": "The top of the Vosges; at dawn the Alps line up along the horizon.",
+"st": "France",
+"near": 1.5
+},
+{
+"grp": "france",
+"n": "Lac Blanc and Lac Noir",
+"start": {
+"names": [
+"Col du Calvaire",
+"Orbey"
+]
+},
+"stops": [
+{
+"names": [
+"Lac Blanc"
+],
+"ll": [
+48.13,
+7.09
+]
+},
+{
+"names": [
+"Lac Noir"
+],
+"ll": [
+48.115,
+7.095
+]
+}
+],
+"days": 1,
+"km": 9.0,
+"e": 1300,
+"dif": 2,
+"m": "Apr–Nov",
+"shape": "l",
+"c": "France",
+"r": "Vosges, Auvergne & Cévennes",
+"g": "Rest of Europe",
+"t": 2,
+"w": "Lac Blanc (Vosges)",
+"d": "Two glacial lakes under granite cliffs on the Alsace side of the Vosges.",
+"st": "France",
+"near": 1.5
+},
+{
+"grp": "france",
+"n": "Ballon d'Alsace",
+"start": {
+"names": [
+"Sewen",
+"Lac d'Alfeld"
+]
+},
+"stops": [
+{
+"names": [
+"Ballon d'Alsace"
+],
+"ll": [
+47.822,
+6.843
+]
+}
+],
+"days": 1,
+"km": 12.0,
+"e": 1247,
+"dif": 2,
+"m": "Apr–Nov",
+"shape": "o",
+"c": "France",
+"r": "Vosges, Auvergne & Cévennes",
+"g": "Rest of Europe",
+"t": 2,
+"w": "Ballon d'Alsace",
+"d": "From a dark reservoir to a grassy dome where three old regions meet.",
+"st": "France",
+"near": 1.5
+},
+{
+"grp": "france",
+"n": "Mont Sainte-Odile and the Pagan Wall",
+"start": {
+"names": [
+"Ottrott",
+"Klingenthal"
+]
+},
+"stops": [
+{
+"names": [
+"Mont Sainte-Odile",
+"Couvent du Mont Sainte-Odile"
+],
+"ll": [
+48.437,
+7.404
+]
+}
+],
+"days": 1,
+"km": 11.0,
+"e": 763,
+"dif": 2,
+"m": "All year",
+"shape": "o",
+"c": "France",
+"r": "Vosges, Auvergne & Cévennes",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Mont Sainte-Odile",
+"d": "A convent over the Rhine plain, ringed by a mysterious 10 km wall.",
+"st": "France",
+"near": 1.5
+},
+{
+"grp": "france",
+"n": "Puy de Dôme by the Mule Path",
+"start": {
+"names": [
+"Col de Ceyssat"
+]
+},
+"stops": [
+{
+"names": [
+"Puy de Dôme"
+],
+"ll": [
+45.772,
+2.964
+]
+}
+],
+"days": 1,
+"km": 5.0,
+"e": 1465,
+"dif": 2,
+"m": "Mar–Nov",
+"shape": "o",
+"c": "France",
+"r": "Vosges, Auvergne & Cévennes",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Puy de Dôme",
+"d": "A Roman road up a sleeping volcano to the ruins of a temple of Mercury.",
+"st": "France",
+"near": 1.5
+},
+{
+"grp": "france",
+"n": "Puy de Sancy",
+"start": {
+"names": [
+"Le Mont-Dore",
+"Mont-Dore",
+"Station du Mont-Dore"
+]
+},
+"stops": [
+{
+"names": [
+"Puy de Sancy"
+],
+"ll": [
+45.528,
+2.814
+]
+}
+],
+"days": 1,
+"km": 9.0,
+"e": 1885,
+"dif": 3,
+"m": "May–Oct",
+"shape": "o",
+"c": "France",
+"r": "Vosges, Auvergne & Cévennes",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Puy de Sancy",
+"d": "The highest summit of central France, on the rim of a worn-down stratovolcano.",
+"st": "France",
+"near": 1.5
+},
+{
+"grp": "france",
+"n": "Puys de la Vache and Lassolas",
+"start": {
+"names": [
+"Château de Montlosier",
+"Montlosier",
+"Randanne"
+]
+},
+"stops": [
+{
+"names": [
+"Puy de la Vache"
+],
+"ll": [
+45.705,
+2.965
+]
+},
+{
+"names": [
+"Puy de Lassolas"
+],
+"ll": [
+45.71,
+2.96
+]
+}
+],
+"days": 1,
+"km": 7.0,
+"e": 1187,
+"dif": 2,
+"m": "Mar–Nov",
+"shape": "o",
+"c": "France",
+"r": "Vosges, Auvergne & Cévennes",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Puy de la Vache",
+"d": "Two craters broken open on one side, red and black inside.",
+"st": "France",
+"near": 1.5
+},
+{
+"grp": "france",
+"n": "Puy Mary",
+"start": {
+"names": [
+"Pas de Peyrol",
+"Mandailles-Saint-Julien",
+"Mandailles"
+]
+},
+"stops": [
+{
+"names": [
+"Puy Mary"
+],
+"ll": [
+45.109,
+2.676
+]
+}
+],
+"days": 1,
+"km": 13.0,
+"e": 1783,
+"dif": 3,
+"m": "May–Oct",
+"shape": "o",
+"c": "France",
+"r": "Vosges, Auvergne & Cévennes",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Puy Mary",
+"d": "A sharp pyramid at the hub of seven valleys, in the largest volcano in Europe.",
+"st": "France",
+"near": 1.5
+},
+{
+"grp": "france",
+"n": "Plomb du Cantal",
+"start": {
+"names": [
+"Prat de Bouc",
+"Col de Prat de Bouc"
+]
+},
+"stops": [
+{
+"names": [
+"Plomb du Cantal"
+],
+"ll": [
+45.058,
+2.761
+]
+}
+],
+"days": 1,
+"km": 7.0,
+"e": 1855,
+"dif": 2,
+"m": "May–Oct",
+"shape": "o",
+"c": "France",
+"r": "Vosges, Auvergne & Cévennes",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Plomb du Cantal",
+"d": "The highest point of the Cantal, over pastures that make its cheese.",
+"st": "France",
+"near": 1.5
+},
+{
+"grp": "france",
+"n": "Stevenson Trail",
+"start": {
+"names": [
+"Le Monastier-sur-Gazeille"
+]
+},
+"stops": [
+{
+"names": [
+"Pradelles"
+],
+"ll": [
+44.77,
+3.884
+]
+},
+{
+"names": [
+"La Bastide-Puylaurent"
+],
+"ll": [
+44.592,
+3.908
+]
+},
+{
+"names": [
+"Le Bleymard"
+],
+"ll": [
+44.485,
+3.737
+]
+},
+{
+"names": [
+"Le Pont-de-Montvert"
+],
+"ll": [
+44.363,
+3.745
+]
+},
+{
+"names": [
+"Florac"
+],
+"ll": [
+44.325,
+3.593
+]
+},
+{
+"names": [
+"Saint-Germain-de-Calberte"
+],
+"ll": [
+44.219,
+3.808
+]
+},
+{
+"names": [
+"Saint-Jean-du-Gard"
+],
+"ll": [
+44.105,
+3.886
+]
+}
+],
+"days": 12,
+"km": 225.0,
+"e": 1699,
+"dif": 3,
+"m": "Apr–Oct",
+"shape": "t",
+"c": "France",
+"r": "Vosges, Auvergne & Cévennes",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Robert Louis Stevenson Trail",
+"d": "Across the Cévennes in the steps of a Scottish writer and his stubborn donkey Modestine.",
+"st": "France",
+"near": 0.9,
+"rel": [
+"GR 70",
+"Chemin de Stevenson",
+"Sur les pas de Stevenson"
+]
+},
+{
+"grp": "france",
+"n": "Mont Aigoual by the 4,000 Steps",
+"start": {
+"names": [
+"Valleraugue"
+]
+},
+"stops": [
+{
+"names": [
+"Mont Aigoual"
+],
+"ll": [
+44.121,
+3.581
+]
+}
+],
+"days": 1,
+"km": 21.0,
+"e": 1565,
+"dif": 4,
+"m": "Apr–Nov",
+"shape": "o",
+"c": "France",
+"r": "Vosges, Auvergne & Cévennes",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Mont Aigoual",
+"d": "Four thousand paces and 1,200 m of climbing to a weather station in one of France's windiest spots.",
+"st": "France",
+"near": 1.5
+},
+{
+"grp": "france",
+"n": "Pic Saint-Loup",
+"start": {
+"names": [
+"Cazevieille"
+]
+},
+"stops": [
+{
+"names": [
+"Pic Saint-Loup"
+],
+"ll": [
+43.779,
+3.808
+]
+}
+],
+"days": 1,
+"km": 6.0,
+"e": 658,
+"dif": 2,
+"m": "All year",
+"shape": "o",
+"c": "France",
+"r": "Vosges, Auvergne & Cévennes",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Pic Saint-Loup",
+"d": "A shark's fin of limestone between Montpellier's vineyards.",
+"st": "France",
+"near": 1.5
+},
+{
+"grp": "france",
+"n": "Navacelles Cirque",
+"start": {
+"names": [
+"Navacelles"
+]
+},
+"stops": [
+{
+"names": [
+"Moulins de la Foux"
+],
+"ll": [
+43.905,
+3.53
+]
+}
+],
+"days": 1,
+"km": 8.0,
+"e": 0,
+"dif": 2,
+"m": "Mar–Nov",
+"shape": "o",
+"c": "France",
+"r": "Vosges, Auvergne & Cévennes",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Cirque de Navacelles",
+"d": "A huge abandoned meander with a village at the bottom, and a river that bursts out of rock.",
+"st": "France",
+"near": 1.5
+},
+{
+"grp": "france",
+"n": "Héric Gorge",
+"start": {
+"names": [
+"Gorges d'Héric",
+"Mons"
+]
+},
+"stops": [
+{
+"names": [
+"Héric"
+],
+"ll": [
+43.6,
+2.968
+]
+}
+],
+"days": 1,
+"km": 12.0,
+"e": 560,
+"dif": 1,
+"m": "Feb–Dec",
+"shape": "o",
+"c": "France",
+"r": "Vosges, Auvergne & Cévennes",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Gorges d'Héric",
+"d": "Natural swimming pools between gneiss walls to a hamlet under the Caroux.",
+"st": "France",
+"near": 1.5
+},
+{
+"grp": "france",
+"n": "Ardèche Gorges",
+"start": {
+"names": [
+"Chames",
+"Vallon-Pont-d'Arc"
+]
+},
+"stops": [
+{
+"names": [
+"Bivouac de Gaud",
+"Gaud"
+],
+"ll": [
+44.355,
+4.455
+]
+},
+{
+"names": [
+"Bivouac de Gournier",
+"Gournier"
+],
+"ll": [
+44.33,
+4.5
+]
+},
+{
+"names": [
+"Saint-Martin-d'Ardèche"
+],
+"ll": [
+44.302,
+4.57
+]
+}
+],
+"days": 2,
+"km": 24.0,
+"e": 0,
+"dif": 3,
+"m": "May–Sep",
+"shape": "t",
+"c": "France",
+"r": "Vosges, Auvergne & Cévennes",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Ardèche Gorges",
+"d": "Along the river on foot from the Pont d'Arc, with two fords you can only cross at low water.",
+"st": "France",
+"near": 1.5
+},
+{
+"grp": "france",
+"n": "Jonte and Méjean Ledges",
+"start": {
+"names": [
+"Le Rozier",
+"Peyreleau"
+]
+},
+"stops": [
+{
+"names": [
+"Rocher de Capluc"
+],
+"ll": [
+44.195,
+3.21
+]
+},
+{
+"names": [
+"Col de Francbouteille",
+"Col des Deux Canyons"
+],
+"ll": [
+44.21,
+3.215
+]
+}
+],
+"days": 1,
+"km": 9.0,
+"e": 850,
+"dif": 3,
+"m": "Apr–Nov",
+"shape": "o",
+"c": "France",
+"r": "Vosges, Auvergne & Cévennes",
+"g": "Rest of Europe",
+"t": 2,
+"w": "Gorges de la Jonte",
+"d": "Vultures at arm's length on the cliffs where the Tarn meets the Jonte.",
+"st": "France",
+"near": 1.5
+},
+{
+"grp": "france",
+"n": "Pink Granite Coast",
+"start": {
+"names": [
+"Perros-Guirec",
+"Plage de Trestraou"
+]
+},
+"stops": [
+{
+"names": [
+"Ploumanac'h"
+],
+"ll": [
+48.83,
+-3.482
+]
+},
+{
+"names": [
+"Trégastel"
+],
+"ll": [
+48.83,
+-3.51
+]
+}
+],
+"days": 1,
+"km": 11.0,
+"e": 40,
+"dif": 1,
+"m": "All year",
+"shape": "t",
+"c": "France",
+"r": "Brittany, Normandy & the Channel",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Pink Granite Coast",
+"d": "The customs officers' path past rose-coloured boulders shaped like rabbits, hats and bottles.",
+"st": "France",
+"near": 1.5,
+"rel": [
+"Sentier des douaniers",
+"GR 34"
+]
+},
+{
+"grp": "france",
+"n": "Crozon Peninsula",
+"start": {
+"names": [
+"Camaret-sur-Mer"
+]
+},
+"stops": [
+{
+"names": [
+"Pointe de Pen-Hir"
+],
+"ll": [
+48.256,
+-4.622
+]
+},
+{
+"names": [
+"Cap de la Chèvre"
+],
+"ll": [
+48.17,
+-4.555
+]
+},
+{
+"names": [
+"Morgat"
+],
+"ll": [
+48.225,
+-4.5
+]
+}
+],
+"days": 2,
+"km": 37.0,
+"e": 100,
+"dif": 2,
+"m": "Mar–Nov",
+"shape": "t",
+"c": "France",
+"r": "Brittany, Normandy & the Channel",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Crozon peninsula",
+"d": "Heather, sea stacks and hidden beaches at the end of Brittany.",
+"st": "France",
+"near": 0.9,
+"rel": [
+"GR 34"
+]
+},
+{
+"grp": "france",
+"n": "Pointe du Raz",
+"start": {
+"names": [
+"Baie des Trépassés",
+"Plogoff"
+]
+},
+"stops": [
+{
+"names": [
+"Pointe du Van"
+],
+"ll": [
+48.06,
+-4.715
+]
+},
+{
+"names": [
+"Pointe du Raz"
+],
+"ll": [
+48.04,
+-4.738
+]
+}
+],
+"days": 1,
+"km": 9.0,
+"e": 80,
+"dif": 2,
+"m": "All year",
+"shape": "t",
+"c": "France",
+"r": "Brittany, Normandy & the Channel",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Pointe du Raz",
+"d": "Between two headlands above one of the fiercest tidal races in Europe.",
+"st": "France",
+"near": 1.5
+},
+{
+"grp": "france",
+"n": "Cap Fréhel to Fort la Latte",
+"start": {
+"names": [
+"Cap Fréhel"
+]
+},
+"stops": [
+{
+"names": [
+"Fort la Latte",
+"Château de la Latte"
+],
+"ll": [
+48.668,
+-2.285
+]
+}
+],
+"days": 1,
+"km": 9.0,
+"e": 70,
+"dif": 1,
+"m": "All year",
+"shape": "o",
+"c": "France",
+"r": "Brittany, Normandy & the Channel",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Cap Fréhel",
+"d": "Purple heath and pink cliffs to a medieval castle on a rock.",
+"st": "France",
+"near": 1.5
+},
+{
+"grp": "france",
+"n": "Belle-Île Coast Path",
+"start": {
+"names": [
+"Le Palais"
+]
+},
+"stops": [
+{
+"names": [
+"Sauzon"
+],
+"ll": [
+47.373,
+-3.217
+]
+},
+{
+"names": [
+"Pointe des Poulains"
+],
+"ll": [
+47.388,
+-3.253
+]
+},
+{
+"names": [
+"Aiguilles de Port-Coton",
+"Port Coton"
+],
+"ll": [
+47.3,
+-3.237
+]
+},
+{
+"names": [
+"Locmaria"
+],
+"ll": [
+47.293,
+-3.068
+]
+}
+],
+"days": 4,
+"km": 82.0,
+"e": 60,
+"dif": 3,
+"m": "Mar–Nov",
+"shape": "l",
+"c": "France",
+"r": "Brittany, Normandy & the Channel",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Belle Île",
+"d": "All the way round the island whose needles Monet painted in a storm.",
+"st": "France",
+"near": 0.9,
+"rel": [
+"GR 340"
+]
+},
+{
+"grp": "france",
+"n": "Étretat to Yport",
+"start": {
+"names": [
+"Étretat"
+]
+},
+"stops": [
+{
+"names": [
+"Vaucottes"
+],
+"ll": [
+49.732,
+0.29
+]
+},
+{
+"names": [
+"Yport"
+],
+"ll": [
+49.738,
+0.314
+]
+}
+],
+"days": 1,
+"km": 13.0,
+"e": 100,
+"dif": 2,
+"m": "All year",
+"shape": "t",
+"c": "France",
+"r": "Brittany, Normandy & the Channel",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Étretat",
+"d": "From the white arches the Impressionists loved, along the top of the chalk.",
+"st": "France",
+"near": 1.5,
+"rel": [
+"GR 21"
+]
+},
+{
+"grp": "france",
+"n": "Cap Gris-Nez to Cap Blanc-Nez",
+"start": {
+"names": [
+"Cap Gris-Nez",
+"Audinghen",
+"Audresselles"
+]
+},
+"stops": [
+{
+"names": [
+"Wissant"
+],
+"ll": [
+50.885,
+1.665
+]
+},
+{
+"names": [
+"Cap Blanc-Nez"
+],
+"ll": [
+50.925,
+1.709
+]
+}
+],
+"days": 1,
+"km": 17.0,
+"e": 134,
+"dif": 2,
+"m": "All year",
+"shape": "t",
+"c": "France",
+"r": "Brittany, Normandy & the Channel",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Cap Blanc-Nez",
+"d": "Dunes and two capes on the Opal Coast, with England 30 km across the water.",
+"st": "France",
+"near": 1.5,
+"rel": [
+"GR 120",
+"Sentier du littoral"
+]
 }
 ]
