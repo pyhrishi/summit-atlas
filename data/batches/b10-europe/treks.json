@@ -226,7 +226,7 @@
 ],
 "days": 1,
 "km": 9.0,
-"e": 2260,
+"e": 2080,
 "dif": 3,
 "m": "Jun–Oct",
 "shape": "o",
@@ -1915,7 +1915,7 @@
 "r": "Graubünden",
 "g": "Alps & Dolomites",
 "t": 2,
-"w": "Giovanni Segantini",
+"w": "",
 "d": "High over the Engadine lakes to the hut where the painter Segantini worked and died.",
 "st": "Switzerland",
 "near": 1.5
@@ -2062,7 +2062,7 @@
 "r": "Graubünden",
 "g": "Alps & Dolomites",
 "t": 2,
-"w": "Macun",
+"w": "",
 "d": "Twenty-odd lakes in a high rocky bowl, the most recent addition to the Swiss National Park.",
 "st": "Switzerland",
 "near": 1.5
@@ -11130,7 +11130,7 @@
 "r": "Julian Alps",
 "g": "Alps & Dolomites",
 "t": 2,
-"w": "Vogel Ski Resort",
+"w": "",
 "d": "A ridge above Lake Bohinj with Triglav on one side and the sea haze on the other.",
 "st": "Slovenia",
 "near": 1.5
@@ -21419,44 +21419,88 @@
 "Newport"
 ],
 "ll": [
-52.018,
--4.835
+52.017,
+-4.83
 ]
 },
 {
 "names": [
-"Fishguard"
+"Fishguard",
+"Fishguard Fort"
 ],
 "ll": [
-51.994,
--4.976
+51.995,
+-4.975
 ]
 },
 {
 "names": [
-"St Davids"
+"Strumble Head",
+"Strumble Head Lighthouse"
 ],
 "ll": [
-51.882,
--5.268
+52.03,
+-5.07
+],
+"src": "wiki"
+},
+{
+"names": [
+"Whitesands Bay",
+"Whitesands"
+],
+"ll": [
+51.895,
+-5.295
+],
+"src": "wiki"
+},
+{
+"names": [
+"Solva"
+],
+"ll": [
+51.873,
+-5.19
 ]
 },
 {
 "names": [
-"Broad Haven"
+"Broad Haven",
+"Broad Haven Baptist"
 ],
 "ll": [
-51.779,
--5.103
+51.78,
+-5.1
 ]
 },
 {
 "names": [
-"Dale"
+"Marloes Sands"
 ],
 "ll": [
-51.708,
+51.722,
+-5.225
+],
+"src": "wiki"
+},
+{
+"names": [
+"Dale",
+"Dale Fort"
+],
+"ll": [
+51.707,
 -5.17
+]
+},
+{
+"names": [
+"Milford Haven"
+],
+"ll": [
+51.713,
+-5.03
 ]
 },
 {
@@ -21464,8 +21508,17 @@
 "Pembroke"
 ],
 "ll": [
-51.676,
+51.675,
 -4.915
+]
+},
+{
+"names": [
+"Angle"
+],
+"ll": [
+51.683,
+-5.09
 ]
 },
 {
@@ -21473,8 +21526,8 @@
 "Bosherston"
 ],
 "ll": [
-51.616,
--4.937
+51.617,
+-4.94
 ]
 },
 {
@@ -21483,7 +21536,7 @@
 ],
 "ll": [
 51.672,
--4.703
+-4.7
 ]
 },
 {
@@ -21492,7 +21545,7 @@
 ],
 "ll": [
 51.733,
--4.655
+-4.66
 ]
 }
 ],
@@ -21991,10 +22044,13 @@
 "n": "Cuilcagh Boardwalk",
 "start": {
 "names": [
-"Killykeegan",
-"Legnabrocky",
-"Cuilcagh Boardwalk Car Park"
-]
+"Cuilcagh Boardwalk car park"
+],
+"ll": [
+54.25852,
+-7.81313
+],
+"src": "fix"
 },
 "stops": [
 {
@@ -22225,23 +22281,33 @@
 "stops": [
 {
 "names": [
-"Poulanass Waterfall",
-"Poulanass"
+"Poulanass Waterfall"
 ],
 "ll": [
-53.004,
--6.34
+53.003,
+-6.342
 ]
 },
 {
 "names": [
-"Spinc",
-"The Spinc"
+"Spinc"
 ],
 "ll": [
-53.005,
+53.0,
 -6.36
 ]
+},
+{
+"names": [
+"Miners' Village",
+"Miners Village",
+"Glendalough Mines"
+],
+"ll": [
+53.0062,
+-6.3715
+],
+"src": "wiki"
 }
 ],
 "days": 1,
@@ -26400,7 +26466,7 @@
 "r": "Tatras & Carpathians",
 "g": "Rest of Europe",
 "t": 1,
-"w": "Three Crowns",
+"w": "",
 "d": "A railed platform 500 m above the rafts on the bends of the Dunajec.",
 "st": "Poland",
 "near": 1.5
@@ -28539,7 +28605,7 @@
 "r": "Dinaric Alps & Adriatic",
 "g": "Rest of Europe",
 "t": 2,
-"w": "Klek (mountain)",
+"w": "",
 "d": "A sleeping giant of rock where Croatian mountaineering began, and witches held their dances.",
 "st": "Croatia",
 "near": 1.5
@@ -31947,7 +32013,7 @@
 "r": "Sicily & Sardinia",
 "g": "Rest of Europe",
 "t": 1,
-"w": "Tiscali",
+"w": "",
 "d": "A ruined village hidden inside a collapsed mountain top, unknown to outsiders for centuries.",
 "st": "Italy",
 "near": 1.5
@@ -34559,7 +34625,7 @@
 "r": "German Uplands & Coast",
 "g": "Rest of Europe",
 "t": 1,
-"w": "Lusen",
+"w": "",
 "d": "A gold-green heap of granite blocks where the devil is said to have buried his treasure.",
 "st": "Germany",
 "near": 1.5
