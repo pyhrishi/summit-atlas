@@ -11,7 +11,7 @@ sys.path.insert(0, os.path.dirname(__file__))
 UA = {'User-Agent': 'SummitAtlas/1.0 (https://github.com/pyhrishi/summit-atlas; personal hobby project)'}
 B = f'data/batches/{sys.argv[1]}'
 L = json.load(open(f'{B}/treks.json'))
-if os.path.exists(f'{B}/only.json'):
+if os.path.exists(f'{B}/only.json') and os.environ.get('RETRY') != '1':
     o = set(json.load(open(f'{B}/only.json')))
     L = [t for t in L if t['n'] in o]
 G = [g for g in os.environ.get('GROUPS_', '').split(',') if g]  # regions job: only these groups, kept in their own files
