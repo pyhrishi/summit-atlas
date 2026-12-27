@@ -14,6 +14,10 @@ L = json.load(open(f'{B}/treks.json'))
 if os.path.exists(f'{B}/only.json'):
     o = set(json.load(open(f'{B}/only.json')))
     L = [t for t in L if t['n'] in o]
+G = [g for g in os.environ.get('GROUPS_', '').split(',') if g]  # regions job: only these groups, kept in their own files
+SUF = '-' + '-'.join(G) if G else ''
+if G:
+    L = [t for t in L if t.get('grp') in G]
 BAD = re.compile(r'\.(svg|pdf|gif|tiff?|webm|ogv|djvu|stl)$|(^|[_\-\s])(map|locator|location|flag|logo|seal|coat|diagram|chart|plan|stamp|coin)([_\-\s.]|$)|Location|Openstreetmap', re.I)
 
 
@@ -40,7 +44,7 @@ def get(url, params=None, raw=False):
 
 W, C = 'https://en.wikipedia.org/w/api.php', 'https://commons.wikimedia.org/w/api.php'
 titles = sorted({t['w'] for t in L if t.get('w')})
-pages = json.load(open(f'{B}/wiki.json')) if os.path.exists(f'{B}/wiki.json') else {}
+pages = json.load(open(f'{B}/wiki{SUF}.json')) if os.path.exists(f'{B}/wiki{SUF}.json') else {}
 titles = [t for t in titles if t not in pages]
 for i in range(0, len(titles), 20):
     r = get(W, {'action': 'query', 'prop': 'extracts|pageimages|coordinates|pageprops', 'exintro': 1, 'explaintext': 1, 'exsentences': 4, 'exlimit': 20,
@@ -54,7 +58,7 @@ for i in range(0, len(titles), 20):
         if tt in bt and 'disambiguation' not in bt[tt].get('pageprops', {}):
             pages[t] = bt[tt]
     time.sleep(1)
-json.dump(pages, open(f'{B}/wiki.json', 'w'), indent=0, ensure_ascii=False)
+json.dump(pages, open(f'{B}/wiki{SUF}.json', 'w'), indent=0, ensure_ascii=False)
 print('wiki pages', len(pages), 'asked', len(titles))
 os.makedirs(f'{B}/cand', exist_ok=True)
 
@@ -122,9 +126,9 @@ def cands(t):
     return t['n'], keep
 
 
-media = json.load(open(f'{B}/media.json')) if os.path.exists(f'{B}/media.json') else {}
+media = json.load(open(f'{B}/media{SUF}.json')) if os.path.exists(f'{B}/media{SUF}.json') else {}
 with ThreadPoolExecutor(3) as ex:
     for n, k in ex.map(cands, [t for t in L if t['n'] not in media]):
         media[n] = k
-json.dump(media, open(f'{B}/media.json', 'w'), indent=0, ensure_ascii=False)
+json.dump(media, open(f'{B}/media{SUF}.json', 'w'), indent=0, ensure_ascii=False)
 print('with a photo', sum(bool(v) for v in media.values()), 'of', len(media))

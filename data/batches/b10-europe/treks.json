@@ -11677,5 +11677,5575 @@
 "d": "A bare cone above endless bear forest, the highest non-alpine mountain in Slovenia.",
 "st": "Slovenia",
 "near": 1.5
+},
+{
+"grp": "pyr",
+"n": "Cirque de Gavarnie",
+"start": {
+"names": [
+"Gavarnie"
+]
+},
+"stops": [
+{
+"names": [
+"Hôtellerie du Cirque"
+],
+"ll": [
+42.703,
+-0.005
+]
+},
+{
+"names": [
+"Grande Cascade de Gavarnie",
+"Grande Cascade"
+],
+"ll": [
+42.693,
+0.0
+]
+}
+],
+"days": 1,
+"km": 13.0,
+"e": 1750,
+"dif": 1,
+"m": "May–Oct",
+"shape": "o",
+"c": "France",
+"r": "Pyrenees",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Cirque de Gavarnie",
+"d": "A natural amphitheatre 1,500 m high with one of Europe's tallest waterfalls down its back wall.",
+"st": "France",
+"near": 1.5
+},
+{
+"grp": "pyr",
+"n": "Brèche de Roland",
+"start": {
+"names": [
+"Col de Tentes",
+"Col des Tentes"
+]
+},
+"stops": [
+{
+"names": [
+"Refuge des Sarradets",
+"Refuge de la Brèche de Roland"
+],
+"ll": [
+42.697,
+-0.032
+]
+},
+{
+"names": [
+"Brèche de Roland"
+],
+"ll": [
+42.691,
+-0.034
+]
+}
+],
+"days": 1,
+"km": 10.0,
+"e": 2807,
+"dif": 4,
+"m": "Jul–Sep",
+"shape": "o",
+"c": "France",
+"r": "Pyrenees",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Roland's Breach",
+"d": "To a 40 m gap in the wall between France and Spain that legend says Roland cut with his sword.",
+"st": "France",
+"near": 1.5
+},
+{
+"grp": "pyr",
+"n": "Lac de Gaube and Oulettes de Gaube",
+"start": {
+"names": [
+"Pont d'Espagne"
+]
+},
+"stops": [
+{
+"names": [
+"Lac de Gaube"
+],
+"ll": [
+42.83,
+-0.14
+]
+},
+{
+"names": [
+"Refuge des Oulettes de Gaube"
+],
+"ll": [
+42.785,
+-0.143
+]
+}
+],
+"days": 1,
+"km": 17.0,
+"e": 2151,
+"dif": 2,
+"m": "Jun–Oct",
+"shape": "o",
+"c": "France",
+"r": "Pyrenees",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Vignemale",
+"d": "From a lake above Cauterets to a gravel flat at the foot of Vignemale's north face.",
+"st": "France",
+"near": 1.5
+},
+{
+"grp": "pyr",
+"n": "Marcadau Valley",
+"start": {
+"names": [
+"Pont d'Espagne"
+]
+},
+"stops": [
+{
+"names": [
+"Refuge Wallon",
+"Refuge Wallon-Marcadau",
+"Refuge Wallon - Marcadau"
+],
+"ll": [
+42.827,
+-0.21
+]
+}
+],
+"days": 1,
+"km": 14.0,
+"e": 1866,
+"dif": 1,
+"m": "Jun–Oct",
+"shape": "o",
+"c": "France",
+"r": "Pyrenees",
+"g": "Rest of Europe",
+"t": 2,
+"w": "Cauterets",
+"d": "A sunny valley of pines and looping streams that once carried trade into Spain.",
+"st": "France",
+"near": 1.5
+},
+{
+"grp": "pyr",
+"n": "Néouvielle Lakes",
+"start": {
+"names": [
+"Lac d'Orédon"
+]
+},
+"stops": [
+{
+"names": [
+"Lac d'Aumar"
+],
+"ll": [
+42.843,
+0.15
+]
+},
+{
+"names": [
+"Lac d'Aubert"
+],
+"ll": [
+42.845,
+0.142
+]
+},
+{
+"names": [
+"Col de Madamète"
+],
+"ll": [
+42.86,
+0.135
+]
+}
+],
+"days": 1,
+"km": 15.0,
+"e": 2509,
+"dif": 2,
+"m": "Jun–Oct",
+"shape": "o",
+"c": "France",
+"r": "Pyrenees",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Néouvielle massif",
+"d": "Granite, mountain pines at record heights and three large lakes in France's oldest-style nature reserve.",
+"st": "France",
+"near": 1.5
+},
+{
+"grp": "pyr",
+"n": "Pic du Midi de Bigorre",
+"start": {
+"names": [
+"Col du Tourmalet"
+]
+},
+"stops": [
+{
+"names": [
+"Pic du Midi de Bigorre"
+],
+"ll": [
+42.937,
+0.141
+]
+}
+],
+"days": 1,
+"km": 17.0,
+"e": 2877,
+"dif": 3,
+"m": "Jul–Oct",
+"shape": "o",
+"c": "France",
+"r": "Pyrenees",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Pic du Midi de Bigorre",
+"d": "From the cyclists' pass to an observatory used to map the Moon for the Apollo landings.",
+"st": "France",
+"near": 1.5
+},
+{
+"grp": "pyr",
+"n": "Tour of the Pic du Midi d'Ossau",
+"start": {
+"names": [
+"Lac de Bious-Artigues",
+"Bious-Artigues"
+]
+},
+"stops": [
+{
+"names": [
+"Refuge de Pombie"
+],
+"ll": [
+42.835,
+-0.425
+]
+},
+{
+"names": [
+"Col de Suzon"
+],
+"ll": [
+42.857,
+-0.422
+]
+}
+],
+"days": 1,
+"km": 15.0,
+"e": 2127,
+"dif": 3,
+"m": "Jun–Oct",
+"shape": "l",
+"c": "France",
+"r": "Pyrenees",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Pic du Midi d'Ossau",
+"d": "Round the split tooth that the people of Béarn call Jean-Pierre.",
+"st": "France",
+"near": 1.5
+},
+{
+"grp": "pyr",
+"n": "Ayous Lakes",
+"start": {
+"names": [
+"Lac de Bious-Artigues",
+"Bious-Artigues"
+]
+},
+"stops": [
+{
+"names": [
+"Refuge d'Ayous"
+],
+"ll": [
+42.845,
+-0.488
+]
+},
+{
+"names": [
+"Lac Bersau"
+],
+"ll": [
+42.835,
+-0.495
+]
+}
+],
+"days": 1,
+"km": 13.0,
+"e": 2083,
+"dif": 2,
+"m": "Jun–Oct",
+"shape": "l",
+"c": "France",
+"r": "Pyrenees",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Lacs d'Ayous",
+"d": "Mirror after mirror for the Pic du Midi d'Ossau, best at sunrise from the hut.",
+"st": "France",
+"near": 1.5
+},
+{
+"grp": "pyr",
+"n": "Chemin de la Mâture",
+"start": {
+"names": [
+"Etsaut"
+]
+},
+"stops": [
+{
+"names": [
+"Chemin de la Mâture"
+],
+"ll": [
+42.89,
+-0.57
+]
+},
+{
+"names": [
+"Col d'Arras"
+],
+"ll": [
+42.88,
+-0.55
+]
+}
+],
+"days": 1,
+"km": 9.0,
+"e": 1000,
+"dif": 2,
+"m": "Apr–Nov",
+"shape": "o",
+"c": "France",
+"r": "Pyrenees",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Fort du Portalet",
+"d": "A ledge hewn into a cliff in the 1770s so that oxen could drag out masts for the French navy.",
+"st": "France",
+"near": 1.5
+},
+{
+"grp": "pyr",
+"n": "Lac d'Oô and Lac d'Espingo",
+"start": {
+"names": [
+"Granges d'Astau"
+]
+},
+"stops": [
+{
+"names": [
+"Lac d'Oô"
+],
+"ll": [
+42.745,
+0.505
+]
+},
+{
+"names": [
+"Lac d'Espingo",
+"Refuge d'Espingo"
+],
+"ll": [
+42.725,
+0.5
+]
+}
+],
+"days": 1,
+"km": 14.0,
+"e": 1967,
+"dif": 2,
+"m": "May–Oct",
+"shape": "o",
+"c": "France",
+"r": "Pyrenees",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Lac d'Oô",
+"d": "A lake with a 275 m waterfall falling into it, then another one higher up.",
+"st": "France",
+"near": 1.5
+},
+{
+"grp": "pyr",
+"n": "Port de Vénasque",
+"start": {
+"names": [
+"Hospice de France"
+]
+},
+"stops": [
+{
+"names": [
+"Refuge de Vénasque"
+],
+"ll": [
+42.702,
+0.645
+]
+},
+{
+"names": [
+"Port de Vénasque",
+"Puerto de Benasque",
+"Portillón de Benasque"
+],
+"ll": [
+42.698,
+0.647
+]
+}
+],
+"days": 1,
+"km": 11.0,
+"e": 2444,
+"dif": 3,
+"m": "Jun–Oct",
+"shape": "o",
+"c": "France",
+"r": "Pyrenees",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Port de Venasque",
+"d": "A hard climb to a slot in the ridge that suddenly shows you Aneto and its glaciers.",
+"st": "France",
+"near": 1.5
+},
+{
+"grp": "pyr",
+"n": "Mont Valier",
+"start": {
+"names": [
+"Pla de la Lau"
+]
+},
+"stops": [
+{
+"names": [
+"Refuge des Estagnous"
+],
+"ll": [
+42.803,
+1.07
+]
+},
+{
+"names": [
+"Mont Valier"
+],
+"ll": [
+42.797,
+1.085
+]
+}
+],
+"days": 2,
+"km": 18.0,
+"e": 2838,
+"dif": 4,
+"m": "Jun–Oct",
+"shape": "o",
+"c": "France",
+"r": "Pyrenees",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Mont Valier",
+"d": "The Lord of the Couserans, long thought to be the highest mountain in the Pyrenees.",
+"st": "France",
+"near": 1.5
+},
+{
+"grp": "pyr",
+"n": "Montségur",
+"start": {
+"names": [
+"Montségur"
+]
+},
+"stops": [
+{
+"names": [
+"Château de Montségur"
+],
+"ll": [
+42.876,
+1.833
+]
+}
+],
+"days": 1,
+"km": 4.0,
+"e": 1207,
+"dif": 2,
+"m": "Mar–Nov",
+"shape": "o",
+"c": "France",
+"r": "Pyrenees",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Château de Montségur",
+"d": "To the ruined castle where the Cathars made their last stand in 1244.",
+"st": "France",
+"near": 1.5
+},
+{
+"grp": "pyr",
+"n": "Canigou",
+"start": {
+"names": [
+"Chalet des Cortalets",
+"Refuge des Cortalets"
+]
+},
+"stops": [
+{
+"names": [
+"Pic du Canigou",
+"Pica del Canigó"
+],
+"ll": [
+42.519,
+2.457
+]
+}
+],
+"days": 1,
+"km": 9.0,
+"e": 2784,
+"dif": 3,
+"m": "Jun–Oct",
+"shape": "o",
+"c": "France",
+"r": "Pyrenees",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Canigou",
+"d": "The sacred mountain of the Catalans, where the midsummer flame is lit each June.",
+"st": "France",
+"near": 1.5
+},
+{
+"grp": "pyr",
+"n": "Pic Carlit",
+"start": {
+"names": [
+"Lac des Bouillouses",
+"Les Bouillouses"
+]
+},
+"stops": [
+{
+"names": [
+"Carlit",
+"Pic Carlit"
+],
+"ll": [
+42.57,
+1.932
+]
+}
+],
+"days": 1,
+"km": 15.0,
+"e": 2921,
+"dif": 4,
+"m": "Jun–Oct",
+"shape": "o",
+"c": "France",
+"r": "Pyrenees",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Pic Carlit",
+"d": "Past a dozen lakes to the highest summit of the eastern French Pyrenees.",
+"st": "France",
+"near": 1.5
+},
+{
+"grp": "pyr",
+"n": "Collioure to Cerbère",
+"start": {
+"names": [
+"Collioure"
+]
+},
+"stops": [
+{
+"names": [
+"Cap Béar"
+],
+"ll": [
+42.515,
+3.135
+]
+},
+{
+"names": [
+"Banyuls-sur-Mer"
+],
+"ll": [
+42.482,
+3.128
+]
+},
+{
+"names": [
+"Cerbère"
+],
+"ll": [
+42.442,
+3.166
+]
+}
+],
+"days": 2,
+"km": 32.0,
+"e": 0,
+"dif": 2,
+"m": "Mar–Jun, Sep–Nov",
+"shape": "t",
+"c": "France",
+"r": "Pyrenees",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Côte Vermeille",
+"d": "Where the Pyrenees meet the sea: vineyards, forts and small coves to the Spanish border.",
+"st": "France",
+"near": 0.9,
+"rel": [
+"Sentier littoral"
+]
+},
+{
+"grp": "pyr",
+"n": "Basque Coast to Saint-Jean-Pied-de-Port",
+"start": {
+"names": [
+"Hendaye"
+]
+},
+"stops": [
+{
+"names": [
+"Olhette"
+],
+"ll": [
+43.33,
+-1.65
+]
+},
+{
+"names": [
+"Ainhoa"
+],
+"ll": [
+43.306,
+-1.498
+]
+},
+{
+"names": [
+"Bidarray"
+],
+"ll": [
+43.268,
+-1.345
+]
+},
+{
+"names": [
+"Saint-Étienne-de-Baïgorry"
+],
+"ll": [
+43.175,
+-1.345
+]
+},
+{
+"names": [
+"Saint-Jean-Pied-de-Port"
+],
+"ll": [
+43.163,
+-1.236
+]
+}
+],
+"days": 5,
+"km": 95.0,
+"e": 1040,
+"dif": 3,
+"m": "Apr–Oct",
+"shape": "t",
+"c": "France",
+"r": "Pyrenees",
+"g": "Rest of Europe",
+"t": 2,
+"w": "GR 10",
+"d": "The first days of the GR 10, from Atlantic surf to the red-and-white villages of Navarre.",
+"st": "France",
+"near": 0.9,
+"rel": [
+"GR 10"
+]
+},
+{
+"grp": "pyr",
+"n": "La Rhune",
+"start": {
+"names": [
+"Col de Saint-Ignace"
+]
+},
+"stops": [
+{
+"names": [
+"La Rhune",
+"Larrun"
+],
+"ll": [
+43.309,
+-1.635
+]
+}
+],
+"days": 1,
+"km": 10.0,
+"e": 905,
+"dif": 2,
+"m": "Mar–Nov",
+"shape": "o",
+"c": "France",
+"r": "Pyrenees",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Larrun",
+"d": "The Basque Country's first real mountain from the coast, with wild pottok ponies on its slopes.",
+"st": "France",
+"near": 1.5
+},
+{
+"grp": "pyr",
+"n": "Holzarté Footbridge",
+"start": {
+"names": [
+"Logibar",
+"Larrau"
+]
+},
+"stops": [
+{
+"names": [
+"Passerelle d'Holzarté",
+"Passerelle d'Holzarte"
+],
+"ll": [
+42.985,
+-0.925
+]
+}
+],
+"days": 1,
+"km": 8.0,
+"e": 650,
+"dif": 2,
+"m": "Apr–Nov",
+"shape": "o",
+"c": "France",
+"r": "Pyrenees",
+"g": "Rest of Europe",
+"t": 2,
+"w": "Larrau",
+"d": "A swaying bridge built in 1920 over a gorge 150 m deep in the Basque province of Soule.",
+"st": "France",
+"near": 1.5
+},
+{
+"grp": "pyr",
+"n": "Pic d'Orhy",
+"start": {
+"names": [
+"Port de Larrau"
+]
+},
+"stops": [
+{
+"names": [
+"Pic d'Orhy",
+"Orhi"
+],
+"ll": [
+42.988,
+-1.006
+]
+}
+],
+"days": 1,
+"km": 5.0,
+"e": 2017,
+"dif": 2,
+"m": "May–Nov",
+"shape": "o",
+"c": "France",
+"r": "Pyrenees",
+"g": "Rest of Europe",
+"t": 2,
+"w": "Pic d'Orhy",
+"d": "The first 2,000 m summit of the Pyrenees counted from the Atlantic.",
+"st": "France",
+"near": 1.5
+},
+{
+"grp": "pyr",
+"n": "Ordesa Valley to Cola de Caballo",
+"start": {
+"names": [
+"Pradera de Ordesa"
+]
+},
+"stops": [
+{
+"names": [
+"Gradas de Soaso"
+],
+"ll": [
+42.65,
+-0.005
+]
+},
+{
+"names": [
+"Cola de Caballo"
+],
+"ll": [
+42.65,
+0.015
+]
+}
+],
+"days": 1,
+"km": 18.0,
+"e": 1760,
+"dif": 2,
+"m": "May–Nov",
+"shape": "o",
+"c": "Spain",
+"r": "Pyrenees",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Ordesa y Monte Perdido National Park",
+"d": "Beech forest, stepped waterfalls and huge walls in Spain's great canyon.",
+"st": "Spain",
+"near": 1.5
+},
+{
+"grp": "pyr",
+"n": "Faja de Pelay",
+"start": {
+"names": [
+"Pradera de Ordesa"
+]
+},
+"stops": [
+{
+"names": [
+"Mirador de Calcilarruego"
+],
+"ll": [
+42.638,
+-0.05
+]
+},
+{
+"names": [
+"Cola de Caballo"
+],
+"ll": [
+42.65,
+0.015
+]
+}
+],
+"days": 1,
+"km": 21.0,
+"e": 1950,
+"dif": 3,
+"m": "Jun–Oct",
+"shape": "l",
+"c": "Spain",
+"r": "Pyrenees",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Ordesa y Monte Perdido National Park",
+"d": "Up the Hunters' Path to a balcony that runs level for miles high on the rim of Ordesa.",
+"st": "Spain",
+"near": 1.5
+},
+{
+"grp": "pyr",
+"n": "Monte Perdido",
+"start": {
+"names": [
+"Pradera de Ordesa"
+]
+},
+"stops": [
+{
+"names": [
+"Refugio de Góriz"
+],
+"ll": [
+42.663,
+0.015
+]
+},
+{
+"names": [
+"Monte Perdido"
+],
+"ll": [
+42.676,
+0.034
+]
+}
+],
+"days": 2,
+"km": 33.0,
+"e": 3348,
+"dif": 5,
+"m": "Jul–Sep",
+"shape": "o",
+"c": "Spain",
+"r": "Pyrenees",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Monte Perdido",
+"d": "The Lost Mountain, third highest in the Pyrenees. The last gully is dangerous when icy.",
+"st": "Spain",
+"near": 1.5
+},
+{
+"grp": "pyr",
+"n": "Añisclo Canyon",
+"start": {
+"names": [
+"San Úrbez",
+"Puente de San Úrbez"
+]
+},
+"stops": [
+{
+"names": [
+"La Ripareta",
+"Ripareta"
+],
+"ll": [
+42.6,
+0.05
+]
+}
+],
+"days": 1,
+"km": 16.0,
+"e": 1400,
+"dif": 2,
+"m": "Apr–Nov",
+"shape": "o",
+"c": "Spain",
+"r": "Pyrenees",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Añisclo Canyon",
+"d": "Along green pools at the bottom of a narrow, thickly wooded gorge.",
+"st": "Spain",
+"near": 1.5
+},
+{
+"grp": "pyr",
+"n": "Pineta Balcony",
+"start": {
+"names": [
+"Parador de Bielsa",
+"Pineta"
+]
+},
+"stops": [
+{
+"names": [
+"Balcón de Pineta"
+],
+"ll": [
+42.69,
+0.058
+]
+}
+],
+"days": 1,
+"km": 13.0,
+"e": 2590,
+"dif": 4,
+"m": "Jul–Oct",
+"shape": "o",
+"c": "Spain",
+"r": "Pyrenees",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Pineta Valley",
+"d": "A brutal climb out of the Pineta valley to the icefall under Monte Perdido.",
+"st": "Spain",
+"near": 1.5
+},
+{
+"grp": "pyr",
+"n": "Ibones de Anayet",
+"start": {
+"names": [
+"Corral de las Mulas",
+"Formigal"
+]
+},
+"stops": [
+{
+"names": [
+"Ibón de Anayet",
+"Ibones de Anayet"
+],
+"ll": [
+42.78,
+-0.437
+]
+}
+],
+"days": 1,
+"km": 12.0,
+"e": 2227,
+"dif": 2,
+"m": "Jun–Oct",
+"shape": "o",
+"c": "Spain",
+"r": "Pyrenees",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Anayet",
+"d": "Small lakes on a grassy saddle that hold the reflection of the Midi d'Ossau.",
+"st": "Spain",
+"near": 1.5
+},
+{
+"grp": "pyr",
+"n": "Ibón de Acherito",
+"start": {
+"names": [
+"La Mina"
+]
+},
+"stops": [
+{
+"names": [
+"Ibón de Acherito"
+],
+"ll": [
+42.883,
+-0.71
+]
+}
+],
+"days": 1,
+"km": 10.0,
+"e": 1875,
+"dif": 2,
+"m": "May–Nov",
+"shape": "o",
+"c": "Spain",
+"r": "Pyrenees",
+"g": "Rest of Europe",
+"t": 2,
+"w": "Ibón de Acherito",
+"d": "The westernmost glacial lake in the Pyrenees, in the green Hecho valley.",
+"st": "Spain",
+"near": 1.5
+},
+{
+"grp": "pyr",
+"n": "Aguas Tuertas",
+"start": {
+"names": [
+"Guarrinza",
+"La Mina"
+]
+},
+"stops": [
+{
+"names": [
+"Aguas Tuertas"
+],
+"ll": [
+42.825,
+-0.635
+]
+}
+],
+"days": 1,
+"km": 14.0,
+"e": 1620,
+"dif": 1,
+"m": "May–Nov",
+"shape": "o",
+"c": "Spain",
+"r": "Pyrenees",
+"g": "Rest of Europe",
+"t": 2,
+"w": "Hecho Valley",
+"d": "A flat meadow where the Aragón Subordán ties itself in knots, with a dolmen at the edge.",
+"st": "Spain",
+"near": 1.5
+},
+{
+"grp": "pyr",
+"n": "Aigualluts Falls",
+"start": {
+"names": [
+"La Besurta"
+]
+},
+"stops": [
+{
+"names": [
+"Forau d'Aigualluts",
+"Forau de Aigualluts",
+"Cascada de Aigualluts"
+],
+"ll": [
+42.668,
+0.668
+]
+}
+],
+"days": 1,
+"km": 5.0,
+"e": 2030,
+"dif": 1,
+"m": "Jun–Oct",
+"shape": "o",
+"c": "Spain",
+"r": "Pyrenees",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Aneto",
+"d": "Meltwater from Aneto falls into a sinkhole here and comes out on the other side, in France.",
+"st": "Spain",
+"near": 1.5
+},
+{
+"grp": "pyr",
+"n": "Batisielles and Escarpinosa",
+"start": {
+"names": [
+"Puente de San Jaime",
+"Benasque",
+"Aparcamiento de Estós"
+]
+},
+"stops": [
+{
+"names": [
+"Ibón de Escarpinosa",
+"Ibonet de Escarpinosa"
+],
+"ll": [
+42.655,
+0.478
+]
+}
+],
+"days": 1,
+"km": 16.0,
+"e": 2045,
+"dif": 2,
+"m": "Jun–Oct",
+"shape": "o",
+"c": "Spain",
+"r": "Pyrenees",
+"g": "Rest of Europe",
+"t": 2,
+"w": "Posets-Maladeta Natural Park",
+"d": "Through the Estós valley to a small lake among pines in the Posets park.",
+"st": "Spain",
+"near": 1.5
+},
+{
+"grp": "pyr",
+"n": "Otal Valley",
+"start": {
+"names": [
+"San Nicolás de Bujaruelo",
+"Bujaruelo"
+]
+},
+"stops": [
+{
+"names": [
+"Valle de Otal",
+"Otal",
+"Cabaña de Otal"
+],
+"ll": [
+42.7,
+-0.165
+]
+}
+],
+"days": 1,
+"km": 10.0,
+"e": 1640,
+"dif": 1,
+"m": "May–Nov",
+"shape": "o",
+"c": "Spain",
+"r": "Pyrenees",
+"g": "Rest of Europe",
+"t": 2,
+"w": "Torla-Ordesa",
+"d": "From a medieval bridge to a flat green valley where cows spend the summer.",
+"st": "Spain",
+"near": 1.5
+},
+{
+"grp": "pyr",
+"n": "Mallos de Riglos Loop",
+"start": {
+"names": [
+"Riglos"
+]
+},
+"stops": [
+{
+"names": [
+"Mirador de los Buitres",
+"Mirador de Espinablo"
+],
+"ll": [
+42.355,
+-0.72
+]
+}
+],
+"days": 1,
+"km": 6.0,
+"e": 950,
+"dif": 2,
+"m": "Mar–Nov",
+"shape": "l",
+"c": "Spain",
+"r": "Pyrenees",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Mallos de Riglos",
+"d": "Round the back of 300 m pudding-stone towers with griffon vultures circling at eye level.",
+"st": "Spain",
+"near": 1.5
+},
+{
+"grp": "pyr",
+"n": "Mont-rebei Gorge",
+"start": {
+"names": [
+"La Masieta"
+]
+},
+"stops": [
+{
+"names": [
+"Congost de Mont-rebei",
+"Congost de Montrebei"
+],
+"ll": [
+42.075,
+0.695
+]
+},
+{
+"names": [
+"Refugio de Montfalcó",
+"Albergue de Montfalcó"
+],
+"ll": [
+42.05,
+0.66
+]
+}
+],
+"days": 1,
+"km": 14.0,
+"e": 0,
+"dif": 2,
+"m": "Mar–Nov",
+"shape": "o",
+"c": "Spain",
+"r": "Pyrenees",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Congost de Mont-rebei",
+"d": "A path cut into sheer rock, a hanging bridge and wooden stairs bolted to the cliff.",
+"st": "Spain",
+"near": 1.5
+},
+{
+"grp": "pyr",
+"n": "Carros de Foc",
+"start": {
+"names": [
+"Refugi Ernest Mallafré"
+]
+},
+"stops": [
+{
+"names": [
+"Refugi d'Amitges"
+],
+"ll": [
+42.595,
+0.985
+]
+},
+{
+"names": [
+"Refugi de Colomers"
+],
+"ll": [
+42.62,
+0.92
+]
+},
+{
+"names": [
+"Refugi de la Restanca"
+],
+"ll": [
+42.61,
+0.86
+]
+},
+{
+"names": [
+"Refugi Ventosa i Calvell",
+"Refugi Joan Ventosa i Calvell"
+],
+"ll": [
+42.585,
+0.845
+]
+},
+{
+"names": [
+"Refugi d'Estany Llong"
+],
+"ll": [
+42.575,
+0.95
+]
+},
+{
+"names": [
+"Refugi de Colomina"
+],
+"ll": [
+42.52,
+1.0
+]
+},
+{
+"names": [
+"Refugi Josep Maria Blanc"
+],
+"ll": [
+42.545,
+1.005
+]
+}
+],
+"days": 6,
+"km": 56.0,
+"e": 2748,
+"dif": 4,
+"m": "Jul–Sep",
+"shape": "l",
+"c": "Spain",
+"r": "Pyrenees",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Carros de Foc",
+"d": "Nine huts and dozens of lakes in Catalonia's only national park.",
+"st": "Spain",
+"near": 0.9,
+"rel": [
+"Carros de Foc"
+]
+},
+{
+"grp": "pyr",
+"n": "Sant Maurici and Amitges",
+"start": {
+"names": [
+"Espot",
+"Prat de Pierró"
+]
+},
+"stops": [
+{
+"names": [
+"Estany de Sant Maurici"
+],
+"ll": [
+42.582,
+1.0
+]
+},
+{
+"names": [
+"Refugi d'Amitges"
+],
+"ll": [
+42.595,
+0.985
+]
+}
+],
+"days": 1,
+"km": 18.0,
+"e": 2380,
+"dif": 2,
+"m": "Jun–Oct",
+"shape": "o",
+"c": "Spain",
+"r": "Pyrenees",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Aigüestortes i Estany de Sant Maurici National Park",
+"d": "The twin peaks of Els Encantats over a lake, then a hut among granite needles.",
+"st": "Spain",
+"near": 1.5
+},
+{
+"grp": "pyr",
+"n": "Colomers Lakes",
+"start": {
+"names": [
+"Banhs de Tredòs"
+]
+},
+"stops": [
+{
+"names": [
+"Refugi de Colomers"
+],
+"ll": [
+42.62,
+0.92
+]
+}
+],
+"days": 1,
+"km": 15.0,
+"e": 2135,
+"dif": 2,
+"m": "Jun–Oct",
+"shape": "o",
+"c": "Spain",
+"r": "Pyrenees",
+"g": "Rest of Europe",
+"t": 2,
+"w": "Aigüestortes i Estany de Sant Maurici National Park",
+"d": "Into a cirque that holds more than forty lakes at the head of the Aran valley.",
+"st": "Spain",
+"near": 1.5
+},
+{
+"grp": "pyr",
+"n": "Pedraforca",
+"start": {
+"names": [
+"Refugi Lluís Estasen"
+]
+},
+"stops": [
+{
+"names": [
+"Pedraforca",
+"Pollegó Superior"
+],
+"ll": [
+42.24,
+1.703
+]
+}
+],
+"days": 1,
+"km": 9.0,
+"e": 2506,
+"dif": 4,
+"m": "May–Oct",
+"shape": "o",
+"c": "Spain",
+"r": "Pyrenees",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Pedraforca",
+"d": "Catalonia's stone pitchfork, with a scramble to its higher prong.",
+"st": "Spain",
+"near": 1.5
+},
+{
+"grp": "pyr",
+"n": "Cavalls del Vent",
+"start": {
+"names": [
+"Refugi Lluís Estasen"
+]
+},
+"stops": [
+{
+"names": [
+"Refugi Sant Jordi"
+],
+"ll": [
+42.235,
+1.83
+]
+},
+{
+"names": [
+"Refugi Rebost",
+"Refugi del Rebost"
+],
+"ll": [
+42.275,
+1.86
+]
+},
+{
+"names": [
+"Refugi Niu de l'Àliga"
+],
+"ll": [
+42.325,
+1.895
+]
+},
+{
+"names": [
+"Refugi Serrat de les Esposes"
+],
+"ll": [
+42.34,
+1.85
+]
+},
+{
+"names": [
+"Refugi Cortals de l'Ingla"
+],
+"ll": [
+42.32,
+1.77
+]
+},
+{
+"names": [
+"Refugi Prat d'Aguiló"
+],
+"ll": [
+42.29,
+1.71
+]
+}
+],
+"days": 4,
+"km": 78.0,
+"e": 2537,
+"dif": 4,
+"m": "Jun–Oct",
+"shape": "l",
+"c": "Spain",
+"r": "Pyrenees",
+"g": "Rest of Europe",
+"t": 2,
+"w": "Cadí-Moixeró Natural Park",
+"d": "A circuit of eight huts through forest and scree in the Cadí-Moixeró park.",
+"st": "Spain",
+"near": 0.9,
+"rel": [
+"Cavalls del Vent"
+]
+},
+{
+"grp": "pyr",
+"n": "Queralbs to Núria",
+"start": {
+"names": [
+"Queralbs"
+]
+},
+"stops": [
+{
+"names": [
+"Santuari de Núria",
+"Núria"
+],
+"ll": [
+42.397,
+2.153
+]
+}
+],
+"days": 1,
+"km": 8.0,
+"e": 1967,
+"dif": 2,
+"m": "May–Nov",
+"shape": "t",
+"c": "Spain",
+"r": "Pyrenees",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Vall de Núria",
+"d": "The old pilgrims' path up a gorge beside Spain's highest rack railway.",
+"st": "Spain",
+"near": 1.5
+},
+{
+"grp": "pyr",
+"n": "Puigmal",
+"start": {
+"names": [
+"Núria",
+"Santuari de Núria"
+]
+},
+"stops": [
+{
+"names": [
+"Puigmal"
+],
+"ll": [
+42.383,
+2.117
+]
+}
+],
+"days": 1,
+"km": 10.0,
+"e": 2910,
+"dif": 3,
+"m": "Jun–Oct",
+"shape": "o",
+"c": "Spain",
+"r": "Pyrenees",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Puigmal",
+"d": "A broad, bald summit above the sanctuary of Núria that Catalans climb as a rite of passage.",
+"st": "Spain",
+"near": 1.5
+},
+{
+"grp": "pyr",
+"n": "Garrotxa Volcanoes",
+"start": {
+"names": [
+"Can Serra"
+]
+},
+"stops": [
+{
+"names": [
+"Volcà de Santa Margarida",
+"Santa Margarida"
+],
+"ll": [
+42.142,
+2.54
+]
+},
+{
+"names": [
+"Volcà del Croscat",
+"Croscat"
+],
+"ll": [
+42.155,
+2.535
+]
+}
+],
+"days": 1,
+"km": 11.0,
+"e": 700,
+"dif": 1,
+"m": "All year",
+"shape": "l",
+"c": "Spain",
+"r": "Pyrenees",
+"g": "Rest of Europe",
+"t": 1,
+"w": "La Garrotxa Volcanic Zone Natural Park",
+"d": "A beech wood growing on lava, a chapel inside a crater and a volcano sliced open like a cake.",
+"st": "Spain",
+"near": 1.5
+},
+{
+"grp": "pyr",
+"n": "Sant Jeroni, Montserrat",
+"start": {
+"names": [
+"Monestir de Montserrat",
+"Montserrat"
+]
+},
+"stops": [
+{
+"names": [
+"Sant Jeroni"
+],
+"ll": [
+41.605,
+1.811
+]
+}
+],
+"days": 1,
+"km": 11.0,
+"e": 1236,
+"dif": 3,
+"m": "All year",
+"shape": "o",
+"c": "Spain",
+"r": "Pyrenees",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Montserrat (mountain)",
+"d": "From the monastery through the stone fingers of Montserrat to its highest point.",
+"st": "Spain",
+"near": 1.5
+},
+{
+"grp": "pyr",
+"n": "Costa Brava: Calella to Begur",
+"start": {
+"names": [
+"Calella de Palafrugell"
+]
+},
+"stops": [
+{
+"names": [
+"Llafranc"
+],
+"ll": [
+41.893,
+3.195
+]
+},
+{
+"names": [
+"Tamariu"
+],
+"ll": [
+41.917,
+3.207
+]
+},
+{
+"names": [
+"Aiguablava"
+],
+"ll": [
+41.935,
+3.215
+]
+},
+{
+"names": [
+"Begur"
+],
+"ll": [
+41.955,
+3.208
+]
+}
+],
+"days": 1,
+"km": 14.0,
+"e": 170,
+"dif": 2,
+"m": "Mar–Jun, Sep–Nov",
+"shape": "t",
+"c": "Spain",
+"r": "Pyrenees",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Camí de Ronda",
+"d": "On the coastguards' path between fishing coves and pine headlands.",
+"st": "Spain",
+"near": 1.5,
+"rel": [
+"Camí de Ronda",
+"GR 92"
+]
+},
+{
+"grp": "pyr",
+"n": "Cap de Creus",
+"start": {
+"names": [
+"Cadaqués"
+]
+},
+"stops": [
+{
+"names": [
+"Portlligat"
+],
+"ll": [
+42.293,
+3.287
+]
+},
+{
+"names": [
+"Cap de Creus",
+"Far del Cap de Creus"
+],
+"ll": [
+42.319,
+3.316
+]
+}
+],
+"days": 1,
+"km": 15.0,
+"e": 90,
+"dif": 2,
+"m": "Mar–Jun, Sep–Nov",
+"shape": "o",
+"c": "Spain",
+"r": "Pyrenees",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Cap de Creus",
+"d": "Past Dalí's house to the windswept rocks where mainland Spain ends in the east.",
+"st": "Spain",
+"near": 1.5
+},
+{
+"grp": "pyr",
+"n": "Matagalls",
+"start": {
+"names": [
+"Coll Formic"
+]
+},
+"stops": [
+{
+"names": [
+"Matagalls"
+],
+"ll": [
+41.808,
+2.385
+]
+}
+],
+"days": 1,
+"km": 10.0,
+"e": 1697,
+"dif": 2,
+"m": "All year",
+"shape": "o",
+"c": "Spain",
+"r": "Pyrenees",
+"g": "Rest of Europe",
+"t": 2,
+"w": "Matagalls",
+"d": "The softest of Montseny's big three, crowned by a cross and a wide Pyrenean view.",
+"st": "Spain",
+"near": 1.5
+},
+{
+"grp": "pyr",
+"n": "Coma Pedrosa",
+"start": {
+"names": [
+"Arinsal"
+]
+},
+"stops": [
+{
+"names": [
+"Refugi de Comapedrosa"
+],
+"ll": [
+42.578,
+1.455
+]
+},
+{
+"names": [
+"Pic de Coma Pedrosa",
+"Coma Pedrosa",
+"Pic Alt de la Coma Pedrosa"
+],
+"ll": [
+42.592,
+1.444
+]
+}
+],
+"days": 1,
+"km": 14.0,
+"e": 2942,
+"dif": 4,
+"m": "Jun–Oct",
+"shape": "o",
+"c": "Andorra",
+"r": "Pyrenees",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Coma Pedrosa",
+"d": "The roof of Andorra, past a hut and a black lake.",
+"st": "Andorra",
+"near": 1.5
+},
+{
+"grp": "pyr",
+"n": "Tristaina Lakes",
+"start": {
+"names": [
+"La Coma",
+"Ordino-Arcalís"
+]
+},
+"stops": [
+{
+"names": [
+"Estany Primer",
+"Estany del Mig",
+"Estanys de Tristaina",
+"Estany de Més Amunt"
+],
+"ll": [
+42.643,
+1.488
+]
+}
+],
+"days": 1,
+"km": 5.0,
+"e": 2306,
+"dif": 2,
+"m": "Jun–Oct",
+"shape": "o",
+"c": "Andorra",
+"r": "Pyrenees",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Tristaina lakes",
+"d": "Three lakes stacked one above another in the north-west corner of Andorra.",
+"st": "Andorra",
+"near": 1.5
+},
+{
+"grp": "pyr",
+"n": "Madriu Valley",
+"start": {
+"names": [
+"Escaldes-Engordany"
+]
+},
+"stops": [
+{
+"names": [
+"Refugi de Perafita",
+"Refugi de Fontverd",
+"Fontverd"
+],
+"ll": [
+42.49,
+1.59
+]
+},
+{
+"names": [
+"Refugi de l'Illa"
+],
+"ll": [
+42.495,
+1.655
+]
+}
+],
+"days": 2,
+"km": 28.0,
+"e": 2488,
+"dif": 3,
+"m": "Jun–Oct",
+"shape": "o",
+"c": "Andorra",
+"r": "Pyrenees",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Madriu-Perafita-Claror Valley",
+"d": "A World Heritage valley of shepherds' huts and iron forges that no road enters.",
+"st": "Andorra",
+"near": 1.5
+},
+{
+"grp": "pyr",
+"n": "Pic de Casamanya",
+"start": {
+"names": [
+"Coll d'Ordino"
+]
+},
+"stops": [
+{
+"names": [
+"Pic de Casamanya",
+"Pic del Casamanya"
+],
+"ll": [
+42.58,
+1.566
+]
+}
+],
+"days": 1,
+"km": 7.0,
+"e": 2740,
+"dif": 3,
+"m": "May–Nov",
+"shape": "o",
+"c": "Andorra",
+"r": "Pyrenees",
+"g": "Rest of Europe",
+"t": 2,
+"w": "Casamanya",
+"d": "A straight ridge walk from a road pass to a view over the whole country.",
+"st": "Andorra",
+"near": 1.5
+},
+{
+"grp": "iberia",
+"n": "Cares Gorge",
+"start": {
+"names": [
+"Poncebos"
+]
+},
+"stops": [
+{
+"names": [
+"Caín",
+"Caín de Valdeón"
+],
+"ll": [
+43.215,
+-4.905
+]
+}
+],
+"days": 1,
+"km": 22.0,
+"e": 500,
+"dif": 2,
+"m": "Mar–Nov",
+"shape": "o",
+"c": "Spain",
+"r": "Picos de Europa & Cantabria",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Cares River",
+"d": "A ledge cut for a canal through the heart of the Picos de Europa, high above a green river.",
+"st": "Spain",
+"near": 1.5
+},
+{
+"grp": "iberia",
+"n": "Covadonga Lakes to Vega de Ario",
+"start": {
+"names": [
+"Lago de la Ercina",
+"Buferrera"
+]
+},
+"stops": [
+{
+"names": [
+"Refugio de Vega de Ario",
+"Refugio Marqués de Villaviciosa"
+],
+"ll": [
+43.236,
+-4.932
+]
+}
+],
+"days": 1,
+"km": 16.0,
+"e": 1630,
+"dif": 2,
+"m": "May–Oct",
+"shape": "o",
+"c": "Spain",
+"r": "Picos de Europa & Cantabria",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Lakes of Covadonga",
+"d": "From Asturias's most loved lakes across limestone pasture to a hut facing the central Picos.",
+"st": "Spain",
+"near": 1.5
+},
+{
+"grp": "iberia",
+"n": "Urriellu Hut, Naranjo de Bulnes",
+"start": {
+"names": [
+"Sotres",
+"Collado Pandébano"
+]
+},
+"stops": [
+{
+"names": [
+"Collado Pandébano"
+],
+"ll": [
+43.227,
+-4.775
+]
+},
+{
+"names": [
+"Refugio Vega de Urriellu",
+"Refugio de Vega de Urriellu",
+"Refugio Julián Delgado Úbeda"
+],
+"ll": [
+43.203,
+-4.818
+]
+}
+],
+"days": 1,
+"km": 20.0,
+"e": 1960,
+"dif": 3,
+"m": "May–Oct",
+"shape": "o",
+"c": "Spain",
+"r": "Picos de Europa & Cantabria",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Naranjo de Bulnes",
+"d": "To the foot of the orange wall that made Spanish climbing famous.",
+"st": "Spain",
+"near": 1.5
+},
+{
+"grp": "iberia",
+"n": "Bulnes",
+"start": {
+"names": [
+"Poncebos"
+]
+},
+"stops": [
+{
+"names": [
+"Bulnes"
+],
+"ll": [
+43.237,
+-4.82
+]
+}
+],
+"days": 1,
+"km": 8.0,
+"e": 650,
+"dif": 2,
+"m": "Mar–Nov",
+"shape": "o",
+"c": "Spain",
+"r": "Picos de Europa & Cantabria",
+"g": "Rest of Europe",
+"t": 2,
+"w": "Bulnes",
+"d": "Up a side gorge to a village that had no road or railway until 2001.",
+"st": "Spain",
+"near": 1.5
+},
+{
+"grp": "iberia",
+"n": "Puertos de Áliva",
+"start": {
+"names": [
+"El Cable",
+"Teleférico de Fuente Dé"
+]
+},
+"stops": [
+{
+"names": [
+"Refugio de Áliva",
+"Hotel Áliva"
+],
+"ll": [
+43.17,
+-4.77
+]
+},
+{
+"names": [
+"Espinama"
+],
+"ll": [
+43.128,
+-4.785
+]
+}
+],
+"days": 1,
+"km": 13.0,
+"e": 1850,
+"dif": 1,
+"m": "May–Nov",
+"shape": "t",
+"c": "Spain",
+"r": "Picos de Europa & Cantabria",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Fuente Dé",
+"d": "From the top of a sheer cable car down through wide pastures and a hermitage.",
+"st": "Spain",
+"near": 1.5
+},
+{
+"grp": "iberia",
+"n": "Ruta del Alba",
+"start": {
+"names": [
+"Soto de Agues"
+]
+},
+"stops": [
+{
+"names": [
+"Cruz de los Ríos"
+],
+"ll": [
+43.16,
+-5.43
+]
+}
+],
+"days": 1,
+"km": 14.0,
+"e": 0,
+"dif": 1,
+"m": "Mar–Nov",
+"shape": "o",
+"c": "Spain",
+"r": "Picos de Europa & Cantabria",
+"g": "Rest of Europe",
+"t": 2,
+"w": "Redes Natural Park",
+"d": "A small gorge of pools and footbridges in the forests of Redes.",
+"st": "Spain",
+"near": 1.5
+},
+{
+"grp": "iberia",
+"n": "Lago del Valle, Somiedo",
+"start": {
+"names": [
+"Valle de Lago"
+]
+},
+"stops": [
+{
+"names": [
+"Lago del Valle"
+],
+"ll": [
+43.05,
+-6.16
+]
+}
+],
+"days": 1,
+"km": 12.0,
+"e": 1570,
+"dif": 1,
+"m": "Apr–Nov",
+"shape": "o",
+"c": "Spain",
+"r": "Picos de Europa & Cantabria",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Somiedo Natural Park",
+"d": "Past thatched herders' huts to the largest lake in Asturias, in brown bear country.",
+"st": "Spain",
+"near": 1.5
+},
+{
+"grp": "iberia",
+"n": "Saliencia Lakes",
+"start": {
+"names": [
+"Alto de la Farrapona"
+]
+},
+"stops": [
+{
+"names": [
+"Lago de la Cueva"
+],
+"ll": [
+43.055,
+-6.11
+]
+},
+{
+"names": [
+"Lago Calabazosa",
+"Lago Negro"
+],
+"ll": [
+43.05,
+-6.12
+]
+}
+],
+"days": 1,
+"km": 8.0,
+"e": 1700,
+"dif": 1,
+"m": "May–Nov",
+"shape": "o",
+"c": "Spain",
+"r": "Picos de Europa & Cantabria",
+"g": "Rest of Europe",
+"t": 2,
+"w": "Somiedo Natural Park",
+"d": "Three lakes with old iron workings on their shores, over a high Asturian pass.",
+"st": "Spain",
+"near": 1.5
+},
+{
+"grp": "iberia",
+"n": "Peña Ubiña",
+"start": {
+"names": [
+"Tuiza de Arriba",
+"Tuiza"
+]
+},
+"stops": [
+{
+"names": [
+"Refugio del Meicín",
+"Refugio de El Meicín"
+],
+"ll": [
+43.03,
+-5.935
+]
+},
+{
+"names": [
+"Peña Ubiña",
+"Peña Ubiña la Grande"
+],
+"ll": [
+43.019,
+-5.957
+]
+}
+],
+"days": 1,
+"km": 13.0,
+"e": 2411,
+"dif": 4,
+"m": "May–Oct",
+"shape": "o",
+"c": "Spain",
+"r": "Picos de Europa & Cantabria",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Peña Ubiña",
+"d": "The great pale pyramid between Asturias and León.",
+"st": "Spain",
+"near": 1.5
+},
+{
+"grp": "iberia",
+"n": "Gorbeia",
+"start": {
+"names": [
+"Pagomakurre"
+]
+},
+"stops": [
+{
+"names": [
+"Gorbeia",
+"Gorbea"
+],
+"ll": [
+43.035,
+-2.779
+]
+}
+],
+"days": 1,
+"km": 14.0,
+"e": 1482,
+"dif": 2,
+"m": "Apr–Nov",
+"shape": "o",
+"c": "Spain",
+"r": "Picos de Europa & Cantabria",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Gorbea",
+"d": "A Basque mountain of beech, sheep and a tall iron cross that thousands climb on New Year's Day.",
+"st": "Spain",
+"near": 1.5
+},
+{
+"grp": "iberia",
+"n": "Aizkorri",
+"start": {
+"names": [
+"Arantzazu"
+]
+},
+"stops": [
+{
+"names": [
+"Aizkorri"
+],
+"ll": [
+42.953,
+-2.33
+]
+}
+],
+"days": 1,
+"km": 18.0,
+"e": 1528,
+"dif": 3,
+"m": "Apr–Nov",
+"shape": "o",
+"c": "Spain",
+"r": "Picos de Europa & Cantabria",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Aizkorri",
+"d": "From a daring modern basilica over the meadows of Urbia to a limestone crest and chapel.",
+"st": "Spain",
+"near": 1.5
+},
+{
+"grp": "iberia",
+"n": "Anboto",
+"start": {
+"names": [
+"Urkiola"
+]
+},
+"stops": [
+{
+"names": [
+"Anboto"
+],
+"ll": [
+43.09,
+-2.597
+]
+}
+],
+"days": 1,
+"km": 12.0,
+"e": 1331,
+"dif": 4,
+"m": "Apr–Nov",
+"shape": "o",
+"c": "Spain",
+"r": "Picos de Europa & Cantabria",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Anboto",
+"d": "Home of Mari, the chief goddess of Basque myth, with a hands-on ridge at the top.",
+"st": "Spain",
+"near": 1.5
+},
+{
+"grp": "iberia",
+"n": "Txindoki",
+"start": {
+"names": [
+"Larraitz"
+]
+},
+"stops": [
+{
+"names": [
+"Txindoki",
+"Larrunarri"
+],
+"ll": [
+43.02,
+-2.083
+]
+}
+],
+"days": 1,
+"km": 10.0,
+"e": 1346,
+"dif": 3,
+"m": "Apr–Nov",
+"shape": "o",
+"c": "Spain",
+"r": "Picos de Europa & Cantabria",
+"g": "Rest of Europe",
+"t": 2,
+"w": "Txindoki",
+"d": "The Matterhorn of the Basque Country in shape, if not in height.",
+"st": "Spain",
+"near": 1.5
+},
+{
+"grp": "iberia",
+"n": "Flysch Coast: Zumaia to Deba",
+"start": {
+"names": [
+"Zumaia"
+]
+},
+"stops": [
+{
+"names": [
+"Elorriaga"
+],
+"ll": [
+43.295,
+-2.29
+]
+},
+{
+"names": [
+"Deba"
+],
+"ll": [
+43.296,
+-2.353
+]
+}
+],
+"days": 1,
+"km": 14.0,
+"e": 300,
+"dif": 2,
+"m": "Mar–Nov",
+"shape": "t",
+"c": "Spain",
+"r": "Picos de Europa & Cantabria",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Basque Coast Geopark",
+"d": "Cliffs stacked like the pages of a book, sixty million years of them.",
+"st": "Spain",
+"near": 1.5
+},
+{
+"grp": "iberia",
+"n": "Urederra Springs",
+"start": {
+"names": [
+"Baquedano"
+]
+},
+"stops": [
+{
+"names": [
+"Nacedero del Urederra",
+"Nacedero del Río Urederra"
+],
+"ll": [
+42.8,
+-2.13
+]
+}
+],
+"days": 1,
+"km": 7.0,
+"e": 0,
+"dif": 1,
+"m": "Mar–Nov",
+"shape": "o",
+"c": "Spain",
+"r": "Picos de Europa & Cantabria",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Urederra",
+"d": "Water of an almost unreal blue below the cliffs of Urbasa. Book the free entry slot first.",
+"st": "Spain",
+"near": 1.5
+},
+{
+"grp": "iberia",
+"n": "Lighthouse Way",
+"start": {
+"names": [
+"Malpica de Bergantiños",
+"Malpica"
+]
+},
+"stops": [
+{
+"names": [
+"Ponteceso"
+],
+"ll": [
+43.243,
+-8.9
+]
+},
+{
+"names": [
+"Laxe"
+],
+"ll": [
+43.22,
+-9.005
+]
+},
+{
+"names": [
+"Arou"
+],
+"ll": [
+43.19,
+-9.105
+]
+},
+{
+"names": [
+"Camariñas"
+],
+"ll": [
+43.13,
+-9.183
+]
+},
+{
+"names": [
+"Muxía"
+],
+"ll": [
+43.105,
+-9.217
+]
+},
+{
+"names": [
+"Lires"
+],
+"ll": [
+43.0,
+-9.255
+]
+},
+{
+"names": [
+"Fisterra"
+],
+"ll": [
+42.905,
+-9.263
+]
+}
+],
+"days": 8,
+"km": 200.0,
+"e": 0,
+"dif": 3,
+"m": "Apr–Oct",
+"shape": "t",
+"c": "Spain",
+"r": "Galicia & the Caminos",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Costa da Morte",
+"d": "From lighthouse to lighthouse along the Coast of Death to the end of the Roman world.",
+"st": "Spain",
+"near": 0.9,
+"rel": [
+"Camiño dos Faros",
+"O Camiño dos Faros"
+]
+},
+{
+"grp": "iberia",
+"n": "Cíes Islands: Monte Faro",
+"start": {
+"names": [
+"Praia das Rodas",
+"Rodas"
+]
+},
+"stops": [
+{
+"names": [
+"Faro de Cíes",
+"Faro das Cíes"
+],
+"ll": [
+42.213,
+-8.915
+]
+}
+],
+"days": 1,
+"km": 8.0,
+"e": 175,
+"dif": 1,
+"m": "May–Oct",
+"shape": "o",
+"c": "Spain",
+"r": "Galicia & the Caminos",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Cíes Islands",
+"d": "A zigzag path to a lighthouse over white beaches in the Atlantic. Visitor numbers are capped.",
+"st": "Spain",
+"near": 1.5
+},
+{
+"grp": "iberia",
+"n": "Fragas do Eume",
+"start": {
+"names": [
+"Monasterio de Caaveiro",
+"Ombre"
+]
+},
+"stops": [
+{
+"names": [
+"Mosteiro de Caaveiro",
+"Monasterio de San Xoán de Caaveiro",
+"San Xoán de Caaveiro"
+],
+"ll": [
+43.418,
+-8.07
+]
+}
+],
+"days": 1,
+"km": 14.0,
+"e": 0,
+"dif": 1,
+"m": "Mar–Nov",
+"shape": "o",
+"c": "Spain",
+"r": "Galicia & the Caminos",
+"g": "Rest of Europe",
+"t": 2,
+"w": "Fragas do Eume",
+"d": "A mossy Atlantic rainforest hiding a tenth-century monastery.",
+"st": "Spain",
+"near": 1.5
+},
+{
+"grp": "iberia",
+"n": "Camino de Santiago from Sarria",
+"start": {
+"names": [
+"Sarria"
+]
+},
+"stops": [
+{
+"names": [
+"Portomarín"
+],
+"ll": [
+42.807,
+-7.616
+]
+},
+{
+"names": [
+"Palas de Rei"
+],
+"ll": [
+42.873,
+-7.869
+]
+},
+{
+"names": [
+"Arzúa"
+],
+"ll": [
+42.927,
+-8.164
+]
+},
+{
+"names": [
+"Santiago de Compostela"
+],
+"ll": [
+42.88,
+-8.545
+]
+}
+],
+"days": 5,
+"km": 112.0,
+"e": 720,
+"dif": 2,
+"m": "Apr–Oct",
+"shape": "t",
+"c": "Spain",
+"r": "Galicia & the Caminos",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Camino de Santiago",
+"d": "The last hundred kilometres of the French Way, enough to earn the pilgrim's certificate.",
+"st": "Spain",
+"near": 0.9,
+"rel": [
+"Camino Francés",
+"Camino de Santiago Francés",
+"Camiño Francés"
+]
+},
+{
+"grp": "iberia",
+"n": "Camino over the Pyrenees",
+"start": {
+"names": [
+"Saint-Jean-Pied-de-Port"
+]
+},
+"stops": [
+{
+"names": [
+"Orisson"
+],
+"ll": [
+43.11,
+-1.24
+]
+},
+{
+"names": [
+"Collado de Lepoeder",
+"Col de Lepoeder"
+],
+"ll": [
+43.02,
+-1.3
+]
+},
+{
+"names": [
+"Orreaga",
+"Roncesvalles"
+],
+"ll": [
+43.009,
+-1.319
+]
+}
+],
+"days": 1,
+"km": 25.0,
+"e": 1430,
+"dif": 3,
+"m": "Apr–Oct",
+"shape": "t",
+"c": "Spain",
+"r": "Galicia & the Caminos",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Roncesvalles Pass",
+"d": "The first and hardest day of the French Way, on the route Napoleon chose into Spain.",
+"st": "Spain",
+"near": 1.5
+},
+{
+"grp": "iberia",
+"n": "Laguna Negra and Urbión",
+"start": {
+"names": [
+"Laguna Negra"
+]
+},
+"stops": [
+{
+"names": [
+"Pico de Urbión",
+"Urbión"
+],
+"ll": [
+42.01,
+-2.878
+]
+}
+],
+"days": 1,
+"km": 13.0,
+"e": 2228,
+"dif": 3,
+"m": "May–Oct",
+"shape": "o",
+"c": "Spain",
+"r": "Central & Southern Spain",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Picos de Urbión",
+"d": "A dark lake that Antonio Machado wrote a legend about, then the source of the Duero.",
+"st": "Spain",
+"near": 1.5
+},
+{
+"grp": "iberia",
+"n": "Laguna Grande de Gredos",
+"start": {
+"names": [
+"Plataforma de Gredos",
+"Plataforma"
+]
+},
+"stops": [
+{
+"names": [
+"Refugio Elola",
+"Refugio José Antonio Elola",
+"Laguna Grande de Gredos"
+],
+"ll": [
+40.25,
+-5.283
+]
+}
+],
+"days": 1,
+"km": 15.0,
+"e": 2180,
+"dif": 2,
+"m": "May–Oct",
+"shape": "o",
+"c": "Spain",
+"r": "Central & Southern Spain",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Laguna Grande de Gredos",
+"d": "A cirque of sawtooth granite two hours from Madrid, with ibex along the path.",
+"st": "Spain",
+"near": 1.5
+},
+{
+"grp": "iberia",
+"n": "Cuerda Larga",
+"start": {
+"names": [
+"Puerto de Navacerrada",
+"Navacerrada"
+]
+},
+"stops": [
+{
+"names": [
+"Cabeza de Hierro Mayor"
+],
+"ll": [
+40.8,
+-3.945
+]
+},
+{
+"names": [
+"Asómate de Hoyos"
+],
+"ll": [
+40.803,
+-3.895
+]
+},
+{
+"names": [
+"Puerto de la Morcuera"
+],
+"ll": [
+40.827,
+-3.832
+]
+}
+],
+"days": 1,
+"km": 18.0,
+"e": 2381,
+"dif": 3,
+"m": "May–Oct",
+"shape": "t",
+"c": "Spain",
+"r": "Central & Southern Spain",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Cuerda Larga",
+"d": "Along the long rope of summits that forms Madrid's skyline.",
+"st": "Spain",
+"near": 1.5
+},
+{
+"grp": "iberia",
+"n": "Peñalara",
+"start": {
+"names": [
+"Puerto de Cotos",
+"Cotos"
+]
+},
+"stops": [
+{
+"names": [
+"Peñalara"
+],
+"ll": [
+40.85,
+-3.956
+]
+}
+],
+"days": 1,
+"km": 11.0,
+"e": 2428,
+"dif": 2,
+"m": "May–Nov",
+"shape": "o",
+"c": "Spain",
+"r": "Central & Southern Spain",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Peñalara",
+"d": "The highest summit near Madrid, over a wide back above small glacial lakes.",
+"st": "Spain",
+"near": 1.5
+},
+{
+"grp": "iberia",
+"n": "El Yelmo, La Pedriza",
+"start": {
+"names": [
+"Canto Cochino"
+]
+},
+"stops": [
+{
+"names": [
+"Collado de la Dehesilla"
+],
+"ll": [
+40.767,
+-3.875
+]
+},
+{
+"names": [
+"El Yelmo"
+],
+"ll": [
+40.757,
+-3.862
+]
+}
+],
+"days": 1,
+"km": 12.0,
+"e": 1700,
+"dif": 3,
+"m": "Oct–May",
+"shape": "l",
+"c": "Spain",
+"r": "Central & Southern Spain",
+"g": "Rest of Europe",
+"t": 1,
+"w": "La Pedriza",
+"d": "Through a maze of rounded granite where vultures nest, round the dome of El Yelmo.",
+"st": "Spain",
+"near": 1.5
+},
+{
+"grp": "iberia",
+"n": "Siete Picos",
+"start": {
+"names": [
+"Puerto de Navacerrada"
+]
+},
+"stops": [
+{
+"names": [
+"Siete Picos"
+],
+"ll": [
+40.787,
+-4.04
+]
+}
+],
+"days": 1,
+"km": 9.0,
+"e": 2138,
+"dif": 2,
+"m": "Apr–Nov",
+"shape": "o",
+"c": "Spain",
+"r": "Central & Southern Spain",
+"g": "Rest of Europe",
+"t": 2,
+"w": "Siete Picos",
+"d": "Seven granite heaps on a pine ridge that look like a dragon's back.",
+"st": "Spain",
+"near": 1.5
+},
+{
+"grp": "iberia",
+"n": "Las Médulas",
+"start": {
+"names": [
+"Las Médulas"
+]
+},
+"stops": [
+{
+"names": [
+"Mirador de Orellán"
+],
+"ll": [
+42.457,
+-6.77
+]
+}
+],
+"days": 1,
+"km": 7.0,
+"e": 950,
+"dif": 1,
+"m": "Mar–Nov",
+"shape": "o",
+"c": "Spain",
+"r": "Central & Southern Spain",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Las Médulas",
+"d": "Red pinnacles left when the Romans washed a mountain away for its gold.",
+"st": "Spain",
+"near": 1.5
+},
+{
+"grp": "iberia",
+"n": "Penyagolosa",
+"start": {
+"names": [
+"Sant Joan de Penyagolosa"
+]
+},
+"stops": [
+{
+"names": [
+"Penyagolosa"
+],
+"ll": [
+40.223,
+-0.355
+]
+}
+],
+"days": 1,
+"km": 9.0,
+"e": 1813,
+"dif": 2,
+"m": "All year",
+"shape": "o",
+"c": "Spain",
+"r": "Central & Southern Spain",
+"g": "Rest of Europe",
+"t": 2,
+"w": "Penyagolosa",
+"d": "The giant of Valencia, climbed by silent pilgrims since the Middle Ages.",
+"st": "Spain",
+"near": 1.5
+},
+{
+"grp": "iberia",
+"n": "Penyal d'Ifac",
+"start": {
+"names": [
+"Calp",
+"Calpe"
+]
+},
+"stops": [
+{
+"names": [
+"Penyal d'Ifac",
+"Peñón de Ifach"
+],
+"ll": [
+38.633,
+0.079
+]
+}
+],
+"days": 1,
+"km": 5.0,
+"e": 332,
+"dif": 3,
+"m": "All year",
+"shape": "o",
+"c": "Spain",
+"r": "Central & Southern Spain",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Penyal d'Ifac",
+"d": "A rock standing in the sea, climbed through a tunnel and polished ledges. Entry is limited.",
+"st": "Spain",
+"near": 1.5
+},
+{
+"grp": "iberia",
+"n": "Puig Campana",
+"start": {
+"names": [
+"Finestrat"
+]
+},
+"stops": [
+{
+"names": [
+"Puig Campana"
+],
+"ll": [
+38.595,
+-0.205
+]
+}
+],
+"days": 1,
+"km": 11.0,
+"e": 1406,
+"dif": 4,
+"m": "Oct–May",
+"shape": "o",
+"c": "Spain",
+"r": "Central & Southern Spain",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Puig Campana",
+"d": "The notched mountain behind Benidorm; the missing piece is said to be the island in the bay.",
+"st": "Spain",
+"near": 1.5
+},
+{
+"grp": "iberia",
+"n": "Montgó",
+"start": {
+"names": [
+"Xàbia",
+"Jávea",
+"Dénia"
+]
+},
+"stops": [
+{
+"names": [
+"Montgó"
+],
+"ll": [
+38.804,
+0.128
+]
+}
+],
+"days": 1,
+"km": 13.0,
+"e": 753,
+"dif": 3,
+"m": "Oct–May",
+"shape": "o",
+"c": "Spain",
+"r": "Central & Southern Spain",
+"g": "Rest of Europe",
+"t": 2,
+"w": "Montgó Massif",
+"d": "An elephant-shaped ridge with the sea on both sides and Ibiza on clear days.",
+"st": "Spain",
+"near": 1.5
+},
+{
+"grp": "iberia",
+"n": "Barranc de l'Infern",
+"start": {
+"names": [
+"Fleix",
+"Fontilles",
+"Benimaurell"
+]
+},
+"stops": [
+{
+"names": [
+"Juvees d'Enmig",
+"Les Juvees d'Enmig"
+],
+"ll": [
+38.785,
+-0.105
+]
+}
+],
+"days": 1,
+"km": 14.0,
+"e": 700,
+"dif": 3,
+"m": "Oct–May",
+"shape": "l",
+"c": "Spain",
+"r": "Central & Southern Spain",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Barranc de l'Infern",
+"d": "The Cathedral of Hiking: thousands of Moorish stone steps in and out of a ravine.",
+"st": "Spain",
+"near": 1.5,
+"rel": [
+"PR-CV 147"
+]
+},
+{
+"grp": "iberia",
+"n": "Caminito del Rey",
+"start": {
+"names": [
+"Ardales"
+]
+},
+"stops": [
+{
+"names": [
+"El Chorro"
+],
+"ll": [
+36.908,
+-4.76
+]
+}
+],
+"days": 1,
+"km": 8.0,
+"e": 0,
+"dif": 2,
+"m": "Mar–Nov",
+"shape": "t",
+"c": "Spain",
+"r": "Central & Southern Spain",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Caminito del Rey",
+"d": "Boardwalks pinned to the walls of a gorge, above the ruins of the old workers' path. Book ahead.",
+"st": "Spain",
+"near": 1.5
+},
+{
+"grp": "iberia",
+"n": "Mulhacén",
+"start": {
+"names": [
+"Hoya del Portillo"
+]
+},
+"stops": [
+{
+"names": [
+"Mirador de Trevélez"
+],
+"ll": [
+37.015,
+-3.32
+]
+},
+{
+"names": [
+"Mulhacén"
+],
+"ll": [
+37.053,
+-3.311
+]
+}
+],
+"days": 1,
+"km": 25.0,
+"e": 3479,
+"dif": 4,
+"m": "Jun–Oct",
+"shape": "o",
+"c": "Spain",
+"r": "Central & Southern Spain",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Mulhacén",
+"d": "The highest mountain on the Spanish mainland, a long but simple walk in summer.",
+"st": "Spain",
+"near": 1.5
+},
+{
+"grp": "iberia",
+"n": "Siete Lagunas from Trevélez",
+"start": {
+"names": [
+"Trevélez"
+]
+},
+"stops": [
+{
+"names": [
+"Laguna Hondera",
+"Siete Lagunas",
+"Cañada de Siete Lagunas"
+],
+"ll": [
+37.05,
+-3.29
+]
+}
+],
+"days": 1,
+"km": 20.0,
+"e": 2890,
+"dif": 4,
+"m": "Jun–Oct",
+"shape": "o",
+"c": "Spain",
+"r": "Central & Southern Spain",
+"g": "Rest of Europe",
+"t": 2,
+"w": "Mulhacén",
+"d": "From one of Spain's highest villages to a hanging valley of seven lakes under Mulhacén.",
+"st": "Spain",
+"near": 1.5
+},
+{
+"grp": "iberia",
+"n": "Poqueira Villages, Alpujarras",
+"start": {
+"names": [
+"Pampaneira"
+]
+},
+"stops": [
+{
+"names": [
+"Bubión"
+],
+"ll": [
+36.95,
+-3.357
+]
+},
+{
+"names": [
+"Capileira"
+],
+"ll": [
+36.961,
+-3.359
+]
+}
+],
+"days": 1,
+"km": 8.0,
+"e": 1430,
+"dif": 1,
+"m": "All year",
+"shape": "o",
+"c": "Spain",
+"r": "Central & Southern Spain",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Alpujarras",
+"d": "White flat-roofed villages stacked up a ravine, joined by Moorish paths and water channels.",
+"st": "Spain",
+"near": 1.5
+},
+{
+"grp": "iberia",
+"n": "Los Cahorros",
+"start": {
+"names": [
+"Monachil"
+]
+},
+"stops": [
+{
+"names": [
+"Cahorros",
+"Los Cahorros",
+"Puente colgante"
+],
+"ll": [
+37.125,
+-3.51
+]
+}
+],
+"days": 1,
+"km": 8.0,
+"e": 0,
+"dif": 2,
+"m": "All year",
+"shape": "o",
+"c": "Spain",
+"r": "Central & Southern Spain",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Monachil",
+"d": "Hanging bridges and a squeeze between rock and river just outside Granada.",
+"st": "Spain",
+"near": 1.5
+},
+{
+"grp": "iberia",
+"n": "Vereda de la Estrella",
+"start": {
+"names": [
+"Güéjar Sierra",
+"Barranco de San Juan"
+]
+},
+"stops": [
+{
+"names": [
+"Cueva Secreta"
+],
+"ll": [
+37.09,
+-3.33
+]
+}
+],
+"days": 1,
+"km": 20.0,
+"e": 1780,
+"dif": 2,
+"m": "Apr–Nov",
+"shape": "o",
+"c": "Spain",
+"r": "Central & Southern Spain",
+"g": "Rest of Europe",
+"t": 2,
+"w": "Sierra Nevada (Spain)",
+"d": "A miners' path with the north faces of Mulhacén and Alcazaba ahead.",
+"st": "Spain",
+"near": 1.5
+},
+{
+"grp": "iberia",
+"n": "El Torreón, Grazalema",
+"start": {
+"names": [
+"Benamahoma",
+"Grazalema"
+]
+},
+"stops": [
+{
+"names": [
+"El Torreón"
+],
+"ll": [
+36.77,
+-5.43
+]
+}
+],
+"days": 1,
+"km": 6.0,
+"e": 1654,
+"dif": 4,
+"m": "Oct–May",
+"shape": "o",
+"c": "Spain",
+"r": "Central & Southern Spain",
+"g": "Rest of Europe",
+"t": 2,
+"w": "Sierra de Grazalema Natural Park",
+"d": "The highest point of Cádiz province, close to one of the rainiest villages in Spain.",
+"st": "Spain",
+"near": 1.5
+},
+{
+"grp": "iberia",
+"n": "Pinsapar Forest",
+"start": {
+"names": [
+"Grazalema"
+]
+},
+"stops": [
+{
+"names": [
+"Puerto del Pinar"
+],
+"ll": [
+36.765,
+-5.405
+]
+},
+{
+"names": [
+"Benamahoma"
+],
+"ll": [
+36.766,
+-5.462
+]
+}
+],
+"days": 1,
+"km": 12.0,
+"e": 1300,
+"dif": 2,
+"m": "Oct–May",
+"shape": "t",
+"c": "Spain",
+"r": "Central & Southern Spain",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Abies pinsapo",
+"d": "Through one of the last forests of Spanish fir, a tree left over from the Ice Age.",
+"st": "Spain",
+"near": 1.5
+},
+{
+"grp": "iberia",
+"n": "Río Borosa",
+"start": {
+"names": [
+"Torre del Vinagre",
+"Piscifactoría"
+]
+},
+"stops": [
+{
+"names": [
+"Cerrada de Elías"
+],
+"ll": [
+38.0,
+-2.84
+]
+},
+{
+"names": [
+"Laguna de Valdeazores"
+],
+"ll": [
+37.945,
+-2.795
+]
+}
+],
+"days": 1,
+"km": 24.0,
+"e": 1300,
+"dif": 3,
+"m": "Mar–Jun, Sep–Nov",
+"shape": "o",
+"c": "Spain",
+"r": "Central & Southern Spain",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Sierras de Cazorla, Segura y Las Villas",
+"d": "Boardwalks, pools and tunnels to two lakes near the source of the Guadalquivir.",
+"st": "Spain",
+"near": 1.5
+},
+{
+"grp": "iberia",
+"n": "San José to Mónsul Beach",
+"start": {
+"names": [
+"San José"
+]
+},
+"stops": [
+{
+"names": [
+"Playa de los Genoveses"
+],
+"ll": [
+36.745,
+-2.12
+]
+},
+{
+"names": [
+"Playa de Mónsul"
+],
+"ll": [
+36.732,
+-2.145
+]
+}
+],
+"days": 1,
+"km": 12.0,
+"e": 0,
+"dif": 1,
+"m": "Oct–May",
+"shape": "o",
+"c": "Spain",
+"r": "Central & Southern Spain",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Cabo de Gata-Níjar Natural Park",
+"d": "Desert, agave and empty volcanic beaches in the driest corner of Europe.",
+"st": "Spain",
+"near": 1.5
+},
+{
+"grp": "iberia",
+"n": "La Maroma",
+"start": {
+"names": [
+"Canillas de Aceituno",
+"El Robledal"
+]
+},
+"stops": [
+{
+"names": [
+"La Maroma"
+],
+"ll": [
+36.903,
+-4.045
+]
+}
+],
+"days": 1,
+"km": 17.0,
+"e": 2069,
+"dif": 3,
+"m": "Mar–Nov",
+"shape": "o",
+"c": "Spain",
+"r": "Central & Southern Spain",
+"g": "Rest of Europe",
+"t": 2,
+"w": "La Maroma",
+"d": "A bald limestone roof above the Costa del Sol, named for the rope once used in its snow pits.",
+"st": "Spain",
+"near": 1.5
+},
+{
+"grp": "iberia",
+"n": "Dry Stone Route, Mallorca",
+"start": {
+"names": [
+"Port d'Andratx",
+"Andratx"
+]
+},
+"stops": [
+{
+"names": [
+"Estellencs"
+],
+"ll": [
+39.653,
+2.482
+]
+},
+{
+"names": [
+"Esporles"
+],
+"ll": [
+39.669,
+2.579
+]
+},
+{
+"names": [
+"Valldemossa"
+],
+"ll": [
+39.711,
+2.622
+]
+},
+{
+"names": [
+"Deià"
+],
+"ll": [
+39.748,
+2.648
+]
+},
+{
+"names": [
+"Port de Sóller"
+],
+"ll": [
+39.795,
+2.695
+]
+},
+{
+"names": [
+"Refugi de Tossals Verds"
+],
+"ll": [
+39.78,
+2.845
+]
+},
+{
+"names": [
+"Lluc"
+],
+"ll": [
+39.822,
+2.884
+]
+},
+{
+"names": [
+"Pollença"
+],
+"ll": [
+39.877,
+3.016
+]
+}
+],
+"days": 8,
+"km": 135.0,
+"e": 1200,
+"dif": 3,
+"m": "Mar–May, Sep–Nov",
+"shape": "t",
+"c": "Spain",
+"r": "Balearic Islands",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Ruta de Pedra en Sec",
+"d": "Along the Tramuntana mountains on cobbled mule paths between terraces, monasteries and refuges.",
+"st": "Spain",
+"near": 0.9,
+"rel": [
+"GR 221",
+"Ruta de Pedra en Sec"
+]
+},
+{
+"grp": "iberia",
+"n": "Archduke's Path",
+"start": {
+"names": [
+"Valldemossa"
+]
+},
+"stops": [
+{
+"names": [
+"Puig des Caragolí",
+"Es Caragolí"
+],
+"ll": [
+39.73,
+2.625
+]
+},
+{
+"names": [
+"Es Refugi"
+],
+"ll": [
+39.727,
+2.615
+]
+}
+],
+"days": 1,
+"km": 13.0,
+"e": 944,
+"dif": 3,
+"m": "Feb–May, Sep–Nov",
+"shape": "l",
+"c": "Spain",
+"r": "Balearic Islands",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Archduke Ludwig Salvator of Austria",
+"d": "A bridle path that a Habsburg archduke built along the cliff edge just for the views.",
+"st": "Spain",
+"near": 1.5
+},
+{
+"grp": "iberia",
+"n": "Talaia d'Alcúdia",
+"start": {
+"names": [
+"Ermita de la Victòria",
+"La Victòria"
+]
+},
+"stops": [
+{
+"names": [
+"Talaia d'Alcúdia"
+],
+"ll": [
+39.875,
+3.178
+]
+}
+],
+"days": 1,
+"km": 7.0,
+"e": 445,
+"dif": 2,
+"m": "All year",
+"shape": "o",
+"c": "Spain",
+"r": "Balearic Islands",
+"g": "Rest of Europe",
+"t": 2,
+"w": "Alcúdia",
+"d": "A watchtower hill with a long view of two bays and the Formentor cape.",
+"st": "Spain",
+"near": 1.5
+},
+{
+"grp": "iberia",
+"n": "Biniaraix Gorge",
+"start": {
+"names": [
+"Biniaraix"
+]
+},
+"stops": [
+{
+"names": [
+"Coll de l'Ofre"
+],
+"ll": [
+39.775,
+2.765
+]
+}
+],
+"days": 1,
+"km": 12.0,
+"e": 880,
+"dif": 2,
+"m": "All year",
+"shape": "o",
+"c": "Spain",
+"r": "Balearic Islands",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Sóller",
+"d": "Some two thousand stone steps through olive terraces above Sóller.",
+"st": "Spain",
+"near": 1.5
+},
+{
+"grp": "iberia",
+"n": "Camí de Cavalls",
+"start": {
+"names": [
+"Maó",
+"Mahón"
+]
+},
+"stops": [
+{
+"names": [
+"Es Grau"
+],
+"ll": [
+39.95,
+4.267
+]
+},
+{
+"names": [
+"Fornells"
+],
+"ll": [
+40.053,
+4.133
+]
+},
+{
+"names": [
+"Cala Morell"
+],
+"ll": [
+40.05,
+3.88
+]
+},
+{
+"names": [
+"Ciutadella",
+"Ciutadella de Menorca"
+],
+"ll": [
+40.0,
+3.84
+]
+},
+{
+"names": [
+"Cala Galdana"
+],
+"ll": [
+39.938,
+3.958
+]
+},
+{
+"names": [
+"Son Bou"
+],
+"ll": [
+39.9,
+4.08
+]
+},
+{
+"names": [
+"Binissafúller"
+],
+"ll": [
+39.835,
+4.22
+]
+}
+],
+"days": 10,
+"km": 185.0,
+"e": 0,
+"dif": 2,
+"m": "Apr–Jun, Sep–Oct",
+"shape": "l",
+"c": "Spain",
+"r": "Balearic Islands",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Camí de Cavalls",
+"d": "A medieval patrol road for horsemen right round the coast of Menorca.",
+"st": "Spain",
+"near": 0.9,
+"rel": [
+"Camí de Cavalls",
+"GR 223"
+]
+},
+{
+"grp": "iberia",
+"n": "Cala Galdana to Cala en Turqueta",
+"start": {
+"names": [
+"Cala Galdana"
+]
+},
+"stops": [
+{
+"names": [
+"Cala Macarella"
+],
+"ll": [
+39.937,
+3.937
+]
+},
+{
+"names": [
+"Cala en Turqueta"
+],
+"ll": [
+39.932,
+3.915
+]
+}
+],
+"days": 1,
+"km": 11.0,
+"e": 0,
+"dif": 1,
+"m": "Apr–Oct",
+"shape": "o",
+"c": "Spain",
+"r": "Balearic Islands",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Cala Macarella",
+"d": "Pine woods and four of Menorca's clearest coves.",
+"st": "Spain",
+"near": 1.5
+},
+{
+"grp": "iberia",
+"n": "Teide via Montaña Blanca",
+"start": {
+"names": [
+"Montaña Blanca"
+]
+},
+"stops": [
+{
+"names": [
+"Refugio de Altavista"
+],
+"ll": [
+28.274,
+-16.63
+]
+},
+{
+"names": [
+"Pico del Teide",
+"Teide"
+],
+"ll": [
+28.272,
+-16.642
+]
+}
+],
+"days": 2,
+"km": 18.0,
+"e": 3715,
+"dif": 4,
+"m": "Apr–Nov",
+"shape": "o",
+"c": "Spain",
+"r": "Canary Islands",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Teide",
+"d": "Spain's highest mountain on foot from the pumice slopes. The last stretch to the crater needs a permit.",
+"st": "Spain",
+"near": 1.5
+},
+{
+"grp": "iberia",
+"n": "Roques de García",
+"start": {
+"names": [
+"Mirador de la Ruleta",
+"La Ruleta",
+"Parador de Cañadas del Teide"
+]
+},
+"stops": [
+{
+"names": [
+"Roques de García",
+"La Catedral",
+"Roque Cinchado"
+],
+"ll": [
+28.223,
+-16.632
+]
+}
+],
+"days": 1,
+"km": 4.0,
+"e": 2150,
+"dif": 1,
+"m": "All year",
+"shape": "o",
+"c": "Spain",
+"r": "Canary Islands",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Roques de García",
+"d": "Round lava towers in the caldera of Teide, including the one from the old banknote.",
+"st": "Spain",
+"near": 1.5
+},
+{
+"grp": "iberia",
+"n": "Masca Gorge",
+"start": {
+"names": [
+"Masca"
+]
+},
+"stops": [
+{
+"names": [
+"Playa de Masca"
+],
+"ll": [
+28.288,
+-16.862
+]
+}
+],
+"days": 1,
+"km": 10.0,
+"e": 600,
+"dif": 4,
+"m": "Oct–May",
+"shape": "o",
+"c": "Spain",
+"r": "Canary Islands",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Masca",
+"d": "From a village on a ridge down a deep canyon to a black beach. Book the entry slot.",
+"st": "Spain",
+"near": 1.5
+},
+{
+"grp": "iberia",
+"n": "Cruz del Carmen to Punta del Hidalgo",
+"start": {
+"names": [
+"Cruz del Carmen"
+]
+},
+"stops": [
+{
+"names": [
+"Chinamada"
+],
+"ll": [
+28.56,
+-16.29
+]
+},
+{
+"names": [
+"Punta del Hidalgo"
+],
+"ll": [
+28.573,
+-16.33
+]
+}
+],
+"days": 1,
+"km": 11.0,
+"e": 920,
+"dif": 2,
+"m": "All year",
+"shape": "t",
+"c": "Spain",
+"r": "Canary Islands",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Anaga",
+"d": "From laurel cloud forest past houses built in caves to the sea.",
+"st": "Spain",
+"near": 1.5
+},
+{
+"grp": "iberia",
+"n": "Anaga Lighthouse Loop",
+"start": {
+"names": [
+"Chamorga"
+]
+},
+"stops": [
+{
+"names": [
+"Faro de Anaga"
+],
+"ll": [
+28.58,
+-16.14
+]
+}
+],
+"days": 1,
+"km": 8.0,
+"e": 500,
+"dif": 3,
+"m": "All year",
+"shape": "o",
+"c": "Spain",
+"r": "Canary Islands",
+"g": "Rest of Europe",
+"t": 2,
+"w": "Anaga",
+"d": "The far north-east tip of Tenerife, all ridges, dragon trees and surf.",
+"st": "Spain",
+"near": 1.5
+},
+{
+"grp": "iberia",
+"n": "Paisaje Lunar",
+"start": {
+"names": [
+"Vilaflor"
+]
+},
+"stops": [
+{
+"names": [
+"Paisaje Lunar"
+],
+"ll": [
+28.19,
+-16.625
+]
+}
+],
+"days": 1,
+"km": 13.0,
+"e": 2000,
+"dif": 2,
+"m": "All year",
+"shape": "o",
+"c": "Spain",
+"r": "Canary Islands",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Vilaflor",
+"d": "Pale cones of eroded pumice in the pine forest below Teide.",
+"st": "Spain",
+"near": 1.5
+},
+{
+"grp": "iberia",
+"n": "Barranco del Infierno",
+"start": {
+"names": [
+"Adeje"
+]
+},
+"stops": [
+{
+"names": [
+"Barranco del Infierno"
+],
+"ll": [
+28.133,
+-16.71
+]
+}
+],
+"days": 1,
+"km": 7.0,
+"e": 0,
+"dif": 2,
+"m": "All year",
+"shape": "o",
+"c": "Spain",
+"r": "Canary Islands",
+"g": "Rest of Europe",
+"t": 2,
+"w": "Barranco del Infierno",
+"d": "A dry gorge that ends, surprisingly, at a waterfall. Numbers are limited.",
+"st": "Spain",
+"near": 1.5
+},
+{
+"grp": "iberia",
+"n": "Roque Nublo",
+"start": {
+"names": [
+"La Goleta",
+"Degollada de La Goleta"
+]
+},
+"stops": [
+{
+"names": [
+"Roque Nublo"
+],
+"ll": [
+27.97,
+-15.612
+]
+}
+],
+"days": 1,
+"km": 4.0,
+"e": 1813,
+"dif": 1,
+"m": "All year",
+"shape": "o",
+"c": "Spain",
+"r": "Canary Islands",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Roque Nublo",
+"d": "An 80 m basalt monolith in the middle of Gran Canaria, sacred to its first people.",
+"st": "Spain",
+"near": 1.5
+},
+{
+"grp": "iberia",
+"n": "Güi Güi Beach",
+"start": {
+"names": [
+"Tasartico"
+]
+},
+"stops": [
+{
+"names": [
+"Playa de Güigüí",
+"Playa de Guguy",
+"Playa de Güigüí Grande"
+],
+"ll": [
+27.948,
+-15.83
+]
+}
+],
+"days": 1,
+"km": 11.0,
+"e": 560,
+"dif": 4,
+"m": "Oct–Apr",
+"shape": "o",
+"c": "Spain",
+"r": "Canary Islands",
+"g": "Rest of Europe",
+"t": 2,
+"w": "La Aldea de San Nicolás",
+"d": "Over a hot, bare pass to a lonely beach that has no other way in by land.",
+"st": "Spain",
+"near": 1.5
+},
+{
+"grp": "iberia",
+"n": "Caldera de Taburiente",
+"start": {
+"names": [
+"Los Brecitos"
+]
+},
+"stops": [
+{
+"names": [
+"Playa de Taburiente",
+"Zona de acampada de Taburiente"
+],
+"ll": [
+28.727,
+-17.875
+]
+},
+{
+"names": [
+"Dos Aguas"
+],
+"ll": [
+28.7,
+-17.88
+]
+},
+{
+"names": [
+"La Viña"
+],
+"ll": [
+28.685,
+-17.905
+]
+}
+],
+"days": 1,
+"km": 14.0,
+"e": 1080,
+"dif": 3,
+"m": "All year",
+"shape": "t",
+"c": "Spain",
+"r": "Canary Islands",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Caldera de Taburiente National Park",
+"d": "Into the giant crater of La Palma and out down the Gorge of Fear beside coloured water.",
+"st": "Spain",
+"near": 1.5
+},
+{
+"grp": "iberia",
+"n": "Route of the Volcanoes, La Palma",
+"start": {
+"names": [
+"Refugio El Pilar",
+"El Pilar"
+]
+},
+"stops": [
+{
+"names": [
+"Volcán Deseada",
+"Deseada"
+],
+"ll": [
+28.57,
+-17.838
+]
+},
+{
+"names": [
+"Los Canarios",
+"Fuencaliente de la Palma"
+],
+"ll": [
+28.494,
+-17.845
+]
+}
+],
+"days": 1,
+"km": 18.0,
+"e": 1945,
+"dif": 3,
+"m": "All year",
+"shape": "t",
+"c": "Spain",
+"r": "Canary Islands",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Cumbre Vieja",
+"d": "Along the crater-studded spine of the Cumbre Vieja, not far from the 2021 eruption.",
+"st": "Spain",
+"near": 1.5
+},
+{
+"grp": "iberia",
+"n": "Marcos and Cordero Springs",
+"start": {
+"names": [
+"Casa del Monte"
+]
+},
+"stops": [
+{
+"names": [
+"Los Tilos",
+"Los Tiles"
+],
+"ll": [
+28.79,
+-17.803
+]
+}
+],
+"days": 1,
+"km": 12.0,
+"e": 1350,
+"dif": 3,
+"m": "Mar–Nov",
+"shape": "t",
+"c": "Spain",
+"r": "Canary Islands",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Los Tilos (La Palma)",
+"d": "Thirteen wet, dark water tunnels and a laurel rainforest. A torch is essential.",
+"st": "Spain",
+"near": 1.5
+},
+{
+"grp": "iberia",
+"n": "Garajonay: Contadero to El Cedro",
+"start": {
+"names": [
+"Alto del Contadero",
+"Contadero",
+"Pajarito"
+]
+},
+"stops": [
+{
+"names": [
+"El Cedro"
+],
+"ll": [
+28.128,
+-17.22
+]
+},
+{
+"names": [
+"Hermigua"
+],
+"ll": [
+28.165,
+-17.19
+]
+}
+],
+"days": 1,
+"km": 11.0,
+"e": 1350,
+"dif": 2,
+"m": "All year",
+"shape": "t",
+"c": "Spain",
+"r": "Canary Islands",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Garajonay National Park",
+"d": "Down through one of the best laurel forests left on Earth, dripping with cloud.",
+"st": "Spain",
+"near": 1.5
+},
+{
+"grp": "iberia",
+"n": "Camino de Jinama",
+"start": {
+"names": [
+"La Frontera",
+"Frontera"
+]
+},
+"stops": [
+{
+"names": [
+"Mirador de Jinama"
+],
+"ll": [
+27.763,
+-17.985
+]
+}
+],
+"days": 1,
+"km": 7.0,
+"e": 1230,
+"dif": 3,
+"m": "All year",
+"shape": "o",
+"c": "Spain",
+"r": "Canary Islands",
+"g": "Rest of Europe",
+"t": 2,
+"w": "El Hierro",
+"d": "A cobbled zigzag up the wall of a landslide bay that island families once climbed twice a year.",
+"st": "Spain",
+"near": 1.5
+},
+{
+"grp": "iberia",
+"n": "Caldera Blanca",
+"start": {
+"names": [
+"Mancha Blanca"
+]
+},
+"stops": [
+{
+"names": [
+"Caldera Blanca"
+],
+"ll": [
+29.045,
+-13.735
+]
+}
+],
+"days": 1,
+"km": 10.0,
+"e": 458,
+"dif": 1,
+"m": "Oct–May",
+"shape": "o",
+"c": "Spain",
+"r": "Canary Islands",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Tinajo",
+"d": "Over raw lava to the rim of Lanzarote's widest crater.",
+"st": "Spain",
+"near": 1.5
+},
+{
+"grp": "iberia",
+"n": "Pico de la Zarza",
+"start": {
+"names": [
+"Morro Jable",
+"Morro del Jable"
+]
+},
+"stops": [
+{
+"names": [
+"Pico de la Zarza"
+],
+"ll": [
+28.103,
+-14.355
+]
+}
+],
+"days": 1,
+"km": 15.0,
+"e": 807,
+"dif": 2,
+"m": "Oct–May",
+"shape": "o",
+"c": "Spain",
+"r": "Canary Islands",
+"g": "Rest of Europe",
+"t": 2,
+"w": "Pico de la Zarza",
+"d": "Fuerteventura's highest point, looking straight down on the wild beach of Cofete.",
+"st": "Spain",
+"near": 1.5
+},
+{
+"grp": "iberia",
+"n": "Levada das 25 Fontes",
+"start": {
+"names": [
+"Rabaçal"
+]
+},
+"stops": [
+{
+"names": [
+"Cascata do Risco",
+"Risco"
+],
+"ll": [
+32.76,
+-17.125
+]
+},
+{
+"names": [
+"Lagoa das 25 Fontes",
+"25 Fontes",
+"Cascata das 25 Fontes"
+],
+"ll": [
+32.765,
+-17.133
+]
+}
+],
+"days": 1,
+"km": 10.0,
+"e": 1100,
+"dif": 2,
+"m": "All year",
+"shape": "o",
+"c": "Portugal",
+"r": "Madeira & Azores",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Rabaçal",
+"d": "Along an irrigation channel to a green pool fed by dozens of springs.",
+"st": "Portugal",
+"near": 1.5
+},
+{
+"grp": "iberia",
+"n": "Pico do Arieiro to Pico Ruivo",
+"start": {
+"names": [
+"Pico do Areeiro",
+"Pico do Arieiro"
+]
+},
+"stops": [
+{
+"names": [
+"Pico Ruivo"
+],
+"ll": [
+32.759,
+-16.942
+]
+}
+],
+"days": 1,
+"km": 12.0,
+"e": 1862,
+"dif": 4,
+"m": "Mar–Nov",
+"shape": "o",
+"c": "Portugal",
+"r": "Madeira & Azores",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Pico Ruivo",
+"d": "Tunnels, stairs and knife-edge paths above the clouds between Madeira's highest peaks.",
+"st": "Portugal",
+"near": 1.5
+},
+{
+"grp": "iberia",
+"n": "Levada do Caldeirão Verde",
+"start": {
+"names": [
+"Queimadas",
+"Parque Florestal das Queimadas"
+]
+},
+"stops": [
+{
+"names": [
+"Caldeirão Verde"
+],
+"ll": [
+32.785,
+-16.935
+]
+}
+],
+"days": 1,
+"km": 13.0,
+"e": 980,
+"dif": 2,
+"m": "All year",
+"shape": "o",
+"c": "Portugal",
+"r": "Madeira & Azores",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Santana, Madeira",
+"d": "Through hand-cut tunnels in cloud forest to a tall fall in a green bowl.",
+"st": "Portugal",
+"near": 1.5
+},
+{
+"grp": "iberia",
+"n": "Ponta de São Lourenço",
+"start": {
+"names": [
+"Baía d'Abra"
+]
+},
+"stops": [
+{
+"names": [
+"Casa do Sardinha",
+"Cais do Sardinha"
+],
+"ll": [
+32.74,
+-16.69
+]
+}
+],
+"days": 1,
+"km": 7.0,
+"e": 150,
+"dif": 2,
+"m": "All year",
+"shape": "o",
+"c": "Portugal",
+"r": "Madeira & Azores",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Ponta de São Lourenço",
+"d": "A bare, coloured finger of rock at Madeira's eastern end, open to the wind on both sides.",
+"st": "Portugal",
+"near": 1.5
+},
+{
+"grp": "iberia",
+"n": "Levada do Furado",
+"start": {
+"names": [
+"Ribeiro Frio"
+]
+},
+"stops": [
+{
+"names": [
+"Portela"
+],
+"ll": [
+32.747,
+-16.825
+]
+}
+],
+"days": 1,
+"km": 11.0,
+"e": 870,
+"dif": 1,
+"m": "All year",
+"shape": "t",
+"c": "Portugal",
+"r": "Madeira & Azores",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Ribeiro Frio",
+"d": "One of the oldest state levadas, along mossy ledges in World Heritage laurel forest.",
+"st": "Portugal",
+"near": 1.5
+},
+{
+"grp": "iberia",
+"n": "Levada do Rei",
+"start": {
+"names": [
+"Quebradas",
+"São Jorge"
+]
+},
+"stops": [
+{
+"names": [
+"Ribeiro Bonito"
+],
+"ll": [
+32.79,
+-16.94
+]
+}
+],
+"days": 1,
+"km": 11.0,
+"e": 600,
+"dif": 1,
+"m": "All year",
+"shape": "o",
+"c": "Portugal",
+"r": "Madeira & Azores",
+"g": "Rest of Europe",
+"t": 2,
+"w": "Laurisilva of Madeira",
+"d": "A quiet water channel into deep forest from an old working watermill.",
+"st": "Portugal",
+"near": 1.5
+},
+{
+"grp": "iberia",
+"n": "Mount Pico",
+"start": {
+"names": [
+"Casa da Montanha"
+]
+},
+"stops": [
+{
+"names": [
+"Montanha do Pico",
+"Pico",
+"Piquinho"
+],
+"ll": [
+38.468,
+-28.399
+]
+}
+],
+"days": 1,
+"km": 9.0,
+"e": 2351,
+"dif": 4,
+"m": "May–Oct",
+"shape": "o",
+"c": "Portugal",
+"r": "Madeira & Azores",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Mount Pico",
+"d": "Portugal's highest mountain, a perfect volcano rising straight out of the Atlantic. Check in at the mountain house first.",
+"st": "Portugal",
+"near": 1.5
+},
+{
+"grp": "iberia",
+"n": "Sete Cidades Rim",
+"start": {
+"names": [
+"Vista do Rei",
+"Miradouro da Vista do Rei"
+]
+},
+"stops": [
+{
+"names": [
+"Sete Cidades"
+],
+"ll": [
+37.863,
+-25.795
+]
+}
+],
+"days": 1,
+"km": 11.0,
+"e": 580,
+"dif": 1,
+"m": "Apr–Oct",
+"shape": "t",
+"c": "Portugal",
+"r": "Madeira & Azores",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Lagoa das Sete Cidades",
+"d": "Round the crater edge above a green lake and a blue one, then down to the village between.",
+"st": "Portugal",
+"near": 1.5
+},
+{
+"grp": "iberia",
+"n": "Lagoa do Fogo",
+"start": {
+"names": [
+"Praia",
+"Água de Alto"
+]
+},
+"stops": [
+{
+"names": [
+"Lagoa do Fogo"
+],
+"ll": [
+37.762,
+-25.477
+]
+}
+],
+"days": 1,
+"km": 11.0,
+"e": 590,
+"dif": 2,
+"m": "Apr–Oct",
+"shape": "o",
+"c": "Portugal",
+"r": "Madeira & Azores",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Lagoa do Fogo",
+"d": "Beside an old water channel to a wild beach inside a volcano.",
+"st": "Portugal",
+"near": 1.5
+},
+{
+"grp": "iberia",
+"n": "Faial Caldera",
+"start": {
+"names": [
+"Caldeira do Faial",
+"Miradouro da Caldeira"
+]
+},
+"stops": [
+{
+"names": [
+"Cabeço Gordo"
+],
+"ll": [
+38.576,
+-28.713
+]
+}
+],
+"days": 1,
+"km": 5.0,
+"e": 1043,
+"dif": 2,
+"m": "May–Oct",
+"shape": "o",
+"c": "Portugal",
+"r": "Madeira & Azores",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Faial Island",
+"d": "On the rim of a huge green crater, often with Pico floating above the cloud.",
+"st": "Portugal",
+"near": 1.5
+},
+{
+"grp": "iberia",
+"n": "Fajã da Caldeira de Santo Cristo",
+"start": {
+"names": [
+"Serra do Topo"
+]
+},
+"stops": [
+{
+"names": [
+"Fajã da Caldeira de Santo Cristo"
+],
+"ll": [
+38.625,
+-27.93
+]
+},
+{
+"names": [
+"Fajã dos Cubres"
+],
+"ll": [
+38.64,
+-27.965
+]
+}
+],
+"days": 1,
+"km": 10.0,
+"e": 700,
+"dif": 2,
+"m": "Apr–Oct",
+"shape": "t",
+"c": "Portugal",
+"r": "Madeira & Azores",
+"g": "Rest of Europe",
+"t": 1,
+"w": "São Jorge Island",
+"d": "From misty heights to a lagoon and surf village at the bottom of the cliffs of São Jorge.",
+"st": "Portugal",
+"near": 1.5
+},
+{
+"grp": "iberia",
+"n": "Flores West Coast",
+"start": {
+"names": [
+"Ponta Delgada"
+]
+},
+"stops": [
+{
+"names": [
+"Fajã Grande"
+],
+"ll": [
+39.455,
+-31.262
+]
+}
+],
+"days": 1,
+"km": 13.0,
+"e": 350,
+"dif": 3,
+"m": "May–Oct",
+"shape": "t",
+"c": "Portugal",
+"r": "Madeira & Azores",
+"g": "Rest of Europe",
+"t": 2,
+"w": "Flores Island (Azores)",
+"d": "Along the western edge of Europe above waterfalls that drop to the sea.",
+"st": "Portugal",
+"near": 1.5
+},
+{
+"grp": "iberia",
+"n": "Fishermen's Trail",
+"start": {
+"names": [
+"Porto Covo"
+]
+},
+"stops": [
+{
+"names": [
+"Vila Nova de Milfontes"
+],
+"ll": [
+37.725,
+-8.782
+]
+},
+{
+"names": [
+"Almograve"
+],
+"ll": [
+37.653,
+-8.79
+]
+},
+{
+"names": [
+"Zambujeira do Mar"
+],
+"ll": [
+37.525,
+-8.786
+]
+},
+{
+"names": [
+"Odeceixe"
+],
+"ll": [
+37.433,
+-8.77
+]
+}
+],
+"days": 4,
+"km": 77.0,
+"e": 0,
+"dif": 2,
+"m": "Feb–Jun, Sep–Nov",
+"shape": "t",
+"c": "Portugal",
+"r": "Mainland Portugal",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Rota Vicentina",
+"d": "Sandy clifftop paths used by anglers, past storks that nest on sea stacks.",
+"st": "Portugal",
+"near": 0.9,
+"rel": [
+"Trilho dos Pescadores",
+"Rota Vicentina"
+]
+},
+{
+"grp": "iberia",
+"n": "Seven Hanging Valleys",
+"start": {
+"names": [
+"Praia da Marinha"
+]
+},
+"stops": [
+{
+"names": [
+"Benagil"
+],
+"ll": [
+37.088,
+-8.426
+]
+},
+{
+"names": [
+"Praia do Vale de Centeanes",
+"Vale de Centeanes",
+"Praia de Centeanes"
+],
+"ll": [
+37.09,
+-8.455
+]
+}
+],
+"days": 1,
+"km": 12.0,
+"e": 60,
+"dif": 1,
+"m": "All year",
+"shape": "o",
+"c": "Portugal",
+"r": "Mainland Portugal",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Benagil",
+"d": "Golden cliffs, sea arches and the skylight of the Benagil cave on the Algarve coast.",
+"st": "Portugal",
+"near": 1.5
+},
+{
+"grp": "iberia",
+"n": "Zêzere Glacial Valley",
+"start": {
+"names": [
+"Manteigas"
+]
+},
+"stops": [
+{
+"names": [
+"Covão d'Ametade"
+],
+"ll": [
+40.33,
+-7.587
+]
+},
+{
+"names": [
+"Torre"
+],
+"ll": [
+40.322,
+-7.613
+]
+}
+],
+"days": 1,
+"km": 18.0,
+"e": 1993,
+"dif": 4,
+"m": "Apr–Nov",
+"shape": "t",
+"c": "Portugal",
+"r": "Mainland Portugal",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Serra da Estrela",
+"d": "Up one of Europe's longest straight glacial valleys to the top of mainland Portugal.",
+"st": "Portugal",
+"near": 1.5
+},
+{
+"grp": "iberia",
+"n": "Covão dos Conchos",
+"start": {
+"names": [
+"Lagoa Comprida"
+]
+},
+"stops": [
+{
+"names": [
+"Covão dos Conchos"
+],
+"ll": [
+40.363,
+-7.61
+]
+}
+],
+"days": 1,
+"km": 10.0,
+"e": 1620,
+"dif": 1,
+"m": "Apr–Nov",
+"shape": "o",
+"c": "Portugal",
+"r": "Mainland Portugal",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Covão dos Conchos",
+"d": "To a reservoir with a giant round spillway that looks like a hole in the lake.",
+"st": "Portugal",
+"near": 1.5
+},
+{
+"grp": "iberia",
+"n": "Minas dos Carris",
+"start": {
+"names": [
+"Portela do Homem",
+"Portela de Homem"
+]
+},
+"stops": [
+{
+"names": [
+"Minas dos Carris"
+],
+"ll": [
+41.815,
+-8.04
+]
+}
+],
+"days": 1,
+"km": 20.0,
+"e": 1508,
+"dif": 3,
+"m": "Mar–Nov",
+"shape": "o",
+"c": "Portugal",
+"r": "Mainland Portugal",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Peneda-Gerês National Park",
+"d": "An old mining road into the wildest granite of Portugal's only national park.",
+"st": "Portugal",
+"near": 1.5
+},
+{
+"grp": "iberia",
+"n": "Paiva Walkways",
+"start": {
+"names": [
+"Areinho"
+]
+},
+"stops": [
+{
+"names": [
+"Espiunca"
+],
+"ll": [
+40.993,
+-8.212
+]
+}
+],
+"days": 1,
+"km": 9.0,
+"e": 0,
+"dif": 2,
+"m": "Mar–Nov",
+"shape": "t",
+"c": "Portugal",
+"r": "Mainland Portugal",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Passadiços do Paiva",
+"d": "Wooden walkways and stairs above white water, near one of the world's longest footbridges.",
+"st": "Portugal",
+"near": 1.5
+},
+{
+"grp": "iberia",
+"n": "Sintra to Cabo da Roca",
+"start": {
+"names": [
+"Sintra"
+]
+},
+"stops": [
+{
+"names": [
+"Santuário da Peninha",
+"Peninha"
+],
+"ll": [
+38.77,
+-9.46
+]
+},
+{
+"names": [
+"Cabo da Roca"
+],
+"ll": [
+38.781,
+-9.499
+]
+}
+],
+"days": 1,
+"km": 18.0,
+"e": 490,
+"dif": 2,
+"m": "All year",
+"shape": "t",
+"c": "Portugal",
+"r": "Mainland Portugal",
+"g": "Rest of Europe",
+"t": 1,
+"w": "Cabo da Roca",
+"d": "From fairy-tale palaces through misty woods to the westernmost point of mainland Europe.",
+"st": "Portugal",
+"near": 1.5
+},
+{
+"grp": "iberia",
+"n": "Talasnal and the Schist Villages",
+"start": {
+"names": [
+"Lousã",
+"Castelo da Lousã"
+]
+},
+"stops": [
+{
+"names": [
+"Talasnal"
+],
+"ll": [
+40.09,
+-8.225
+]
+}
+],
+"days": 1,
+"km": 9.0,
+"e": 560,
+"dif": 2,
+"m": "Mar–Nov",
+"shape": "o",
+"c": "Portugal",
+"r": "Mainland Portugal",
+"g": "Rest of Europe",
+"t": 2,
+"w": "Lousã",
+"d": "To stone hamlets that were almost abandoned and are now being brought back.",
+"st": "Portugal",
+"near": 1.5
 }
 ]
