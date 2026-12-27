@@ -380,19 +380,16 @@
 "ele": null
 },
 {
-"sc": 0.998,
-"sim": 1,
-"k": "viewpoint",
+"k": "wiki",
 "ll": [
-43.32622,
-11.36029
+43.3285,
+11.3283
 ],
 "label": "Siena",
-"off": 2.62,
-"ele": null
+"off": 0
 }
 ],
-"on": 0.82,
+"on": 0.85,
 "pts": [
 [
 43.4678,
@@ -407,32 +404,32 @@
 11.21768
 ],
 [
-43.32154,
-11.34874
+43.3285,
+11.3283
 ]
 ],
 "s0": "San Gimignano",
 "routed": "3/3",
-"km": 53.8,
+"km": 51.6,
 "exp": 53.0,
-"ratio": 1.02,
+"ratio": 0.97,
 "hi": 355,
 "e": 0,
 "ele": null,
 "gain": 694,
-"loss": 765,
+"loss": 714,
 "gaps": [
 0.05,
 0.02,
 0.02,
 0.01,
 0.01,
-0.0
+0.03
 ],
-"foot": 27.8,
-"road": 21.4,
-"gap": 4.5,
-"size": 644091
+"foot": 27.5,
+"road": 20.6,
+"gap": 3.3,
+"size": 596958
 },
 {
 "n": "Levanto to Portovenere",
@@ -568,10 +565,16 @@
 {
 "n": "Cap Corse Customs Path",
 "slug": "cap-corse-customs-path",
-"fail": [
-"no start: Macinaggio"
+"fail": [],
+"start": {
+"k": "wiki",
+"ll": [
+42.962,
+9.452
 ],
-"start": null,
+"label": "Macinaggio",
+"off": 0
+},
 "stops": [
 {
 "sc": 0.955,
@@ -610,53 +613,47 @@
 "ele": null
 }
 ],
-"second": {
-"n": "Cap Corse Customs Path",
-"slug": "cap-corse-customs-path",
-"start": null,
-"stops": [
-{
-"sc": 0.955,
-"sim": 1,
-"k": "place",
-"ll": [
+"on": 0.99,
+"pts": [
+[
+42.962,
+9.452
+],
+[
 43.00611,
 9.40216
 ],
-"label": "Barcaggio",
-"off": 0.24,
-"ele": null
-},
-{
-"sc": 0.956,
-"sim": 1,
-"k": "place",
-"ll": [
+[
 43.00779,
 9.38744
 ],
-"label": "Tollare",
-"off": 0.2,
-"ele": null
-},
-{
-"sc": 0.938,
-"sim": 1,
-"k": "place",
-"ll": [
+[
 42.96616,
 9.35055
+]
 ],
-"label": "Port de Centuri",
-"off": 0.1,
-"ele": null
-}
+"s0": "Macinaggio",
+"routed": "3/3",
+"km": 23.4,
+"exp": 25.0,
+"ratio": 0.94,
+"hi": 219,
+"e": 160,
+"ele": null,
+"gain": 615,
+"loss": 602,
+"gaps": [
+0.04,
+0.01,
+0.01,
+0.01,
+0.01,
+0.01
 ],
-"fail": [
-"road goes to the top"
-],
-"roadhead": 1
-}
+"foot": 21.2,
+"road": 2.1,
+"gap": 0,
+"size": 119023
 },
 {
 "n": "Monte Amaro",
@@ -1308,9 +1305,7 @@
 {
 "n": "Camogli to Portofino",
 "slug": "camogli-to-portofino",
-"fail": [
-"height 465 vs 280"
-],
+"fail": [],
 "start": {
 "sc": 0.999,
 "sim": 1,
@@ -1369,7 +1364,7 @@
 "exp": 11.0,
 "ratio": 0.95,
 "hi": 465,
-"e": 280,
+"e": 470,
 "ele": null,
 "gain": 693,
 "loss": 704,
@@ -2203,20 +2198,9 @@
 "n": "Pantalica",
 "slug": "pantalica",
 "fail": [
-"distance 1.5 vs 4.5 expected"
+"no start: Ferla"
 ],
-"start": {
-"sc": 0.931,
-"sim": 1,
-"k": "place",
-"ll": [
-37.11858,
-14.94114
-],
-"label": "Ferla",
-"off": 7.69,
-"ele": null
-},
+"start": null,
 "stops": [
 {
 "sc": 0.995,
@@ -2231,49 +2215,10 @@
 "ele": null
 }
 ],
-"pts": [
-[
-37.1331,
-15.01727
-],
-[
-37.13425,
-15.0256
-]
-],
-"s0": "Trailhead near San Micidiario",
-"routed": "1/1",
-"km": 1.5,
-"exp": 4.5,
-"ratio": 0.33,
-"hi": 405,
-"e": 400,
-"ele": null,
-"gain": 108,
-"loss": 84,
-"gaps": [
-0.0,
-0.01
-],
-"foot": 1.5,
-"road": 0,
-"gap": 0,
-"size": 76540,
 "second": {
 "n": "Pantalica",
 "slug": "pantalica",
-"start": {
-"sc": 0.931,
-"sim": 1,
-"k": "place",
-"ll": [
-37.11858,
-14.94114
-],
-"label": "Ferla",
-"off": 7.69,
-"ele": null
-},
+"start": null,
 "stops": [
 {
 "sc": 0.995,
@@ -2289,7 +2234,7 @@
 }
 ],
 "fail": [
-"distance 0.4 vs 4.5 expected"
+"distance 0.4 vs 1.5 expected"
 ],
 "roadhead": 1,
 "pts": [
@@ -2305,8 +2250,8 @@
 "s0": "Trailhead near San Micidiario",
 "routed": "1/1",
 "km": 0.4,
-"exp": 4.5,
-"ratio": 0.09,
+"exp": 1.5,
+"ratio": 0.27,
 "hi": 408,
 "e": 400,
 "ele": null,
@@ -2384,43 +2329,61 @@
 {
 "n": "Punta Campanella",
 "slug": "punta-campanella",
-"fail": [
-"no match: Punta Campanella"
+"fail": [],
+"start": {
+"sc": 1.005,
+"sim": 1,
+"k": "place",
+"ll": [
+40.5907,
+14.33974
 ],
-"near": [
+"label": "Termini",
+"off": 2.69,
+"ele": null
+},
+"stops": [
+{
+"sc": 1.049,
+"sim": 1,
+"k": "historic",
+"ll": [
+40.56937,
+14.32474
+],
+"label": "Torre Minerva",
+"off": 0.05,
+"ele": null
+}
+],
+"pts": [
 [
-[
-0.0,
-"Scoglio della Campanella",
-"place"
+40.5907,
+14.33974
 ],
 [
-0.0,
-"Torre Minerva",
-"historic"
-],
-[
-0.1,
-"Grotta di Minerva",
-"cave"
-],
-[
-1.0,
-"Torre di Fossa Papa",
-"historic"
-],
-[
-1.0,
-"Rezzale",
-"place"
-],
-[
-1.2,
-"Pezzalonga",
-"place"
+40.56937,
+14.32474
 ]
-]
-]
+],
+"s0": "Termini",
+"routed": "1/1",
+"km": 3.4,
+"exp": 4.0,
+"ratio": 0.85,
+"hi": 452,
+"e": 400,
+"ele": null,
+"gain": 129,
+"loss": 444,
+"gaps": [
+0.01,
+0.01
+],
+"foot": 3.1,
+"road": 0.3,
+"gap": 0,
+"size": 64152
 },
 {
 "n": "Pizzo Carbonara",
@@ -2680,43 +2643,58 @@
 {
 "n": "Bonifacio Cliffs",
 "slug": "bonifacio-cliffs",
-"fail": [
-"no match: Phare de Pertusato"
+"fail": [],
+"start": {
+"sc": 0.997,
+"sim": 1,
+"k": "place",
+"ll": [
+41.38723,
+9.15906
 ],
-"near": [
+"label": "Bonifacio",
+"off": 3.19,
+"ele": null
+},
+"stops": [
+{
+"k": "wiki",
+"ll": [
+41.3665,
+9.1855
+],
+"label": "Capo Pertusato",
+"off": 0
+}
+],
+"pts": [
 [
-[
-0.2,
-"Plage Saint Antoine (Pertusato)",
-"beach"
+41.38723,
+9.15906
 ],
 [
-0.4,
-"Grotte de Saint Antoine (l'Orca)",
-"cave"
-],
-[
-0.5,
-"Île Saint-Antoine",
-"place"
-],
-[
-1.5,
-"Les Trois Pointes",
-"place"
-],
-[
-1.5,
-"Plage de la Lune",
-"beach"
-],
-[
-1.8,
-"Ciappili",
-"place"
+41.3665,
+9.1855
 ]
-]
-]
+],
+"s0": "Bonifacio",
+"routed": "1/1",
+"km": 4.0,
+"exp": 4.0,
+"ratio": 1.0,
+"hi": 103,
+"e": 85,
+"ele": null,
+"gain": 92,
+"loss": 91,
+"gaps": [
+0.0,
+0.04
+],
+"foot": 3.7,
+"road": 0.3,
+"gap": 0,
+"size": 65466
 },
 {
 "n": "Trou de la Bombe",
@@ -2934,43 +2912,62 @@
 {
 "n": "Stromboli Lookout",
 "slug": "stromboli-lookout",
-"fail": [
-"no match: Osservatorio"
+"start": {
+"sc": 1.028,
+"sim": 1,
+"k": "place",
+"ll": [
+38.79426,
+15.21188
 ],
-"near": [
+"label": "Isola di Stromboli",
+"off": 1.21,
+"ele": null
+},
+"stops": [
+{
+"sc": 1.034,
+"sim": 1,
+"k": "viewpoint",
+"ll": [
+38.80504,
+15.21409
+],
+"label": "Viewpoint free access - 290m",
+"off": 0.82,
+"ele": null
+}
+],
+"fail": [],
+"roadhead": 1,
+"pts": [
 [
-[
-0.7,
-"Filo del Fuoco",
-"place"
+38.81045,
+15.21701
 ],
 [
-0.7,
-"Panorama sulla sciara di fuoco",
-"viewpoint"
-],
-[
-0.8,
-"Sciara del Fuoco view",
-"viewpoint"
-],
-[
-0.8,
-"Viewpoint free access - 290m",
-"viewpoint"
-],
-[
-1.0,
-"Sciara del Fuoco",
-"viewpoint"
-],
-[
-1.1,
-"Serro Adorno",
-"place"
+38.80504,
+15.21409
 ]
-]
-]
+],
+"s0": "Trailhead near Serro Adorno",
+"routed": "1/1",
+"km": 1.7,
+"exp": 3.5,
+"ratio": 0.49,
+"hi": 284,
+"e": 290,
+"ele": null,
+"gain": 178,
+"loss": 0,
+"gaps": [
+0.0,
+0.0
+],
+"foot": 1.7,
+"road": 0,
+"gap": 0,
+"size": 26700
 },
 {
 "n": "Cala Goloritzé",
@@ -3233,69 +3230,58 @@
 {
 "n": "Etna: Schiena dell'Asino",
 "slug": "etna-schiena-dell-asino",
-"fail": [
-"road goes to the top"
-],
+"fail": [],
 "start": {
-"sc": 1.019,
+"sc": 1.022,
 "sim": 1,
-"k": "place",
-"ll": [
-37.70022,
-14.99825
-],
-"label": "Rifugio Sapienza",
-"off": 1.58,
-"ele": null
-},
-"stops": [
-{
-"sc": 0.882,
-"sim": 0.93,
 "k": "place",
 "ll": [
 37.70192,
 15.01602
 ],
 "label": "Demanio Forestale 'Schiena dell'Asino'",
-"off": 0.41,
-"ele": null
-}
-],
-"second": {
-"n": "Etna: Schiena dell'Asino",
-"slug": "etna-schiena-dell-asino",
-"start": {
-"sc": 1.019,
-"sim": 1,
-"k": "place",
-"ll": [
-37.70022,
-14.99825
-],
-"label": "Rifugio Sapienza",
-"off": 1.58,
+"off": 1.44,
 "ele": null
 },
 "stops": [
 {
-"sc": 0.882,
-"sim": 0.93,
-"k": "place",
+"k": "wiki",
 "ll": [
+37.714,
+15.022
+],
+"label": "Belvedere Valle del Bove",
+"off": 0
+}
+],
+"pts": [
+[
 37.70192,
 15.01602
 ],
-"label": "Demanio Forestale 'Schiena dell'Asino'",
-"off": 0.41,
-"ele": null
-}
+[
+37.714,
+15.022
+]
 ],
-"fail": [
-"road goes to the top"
+"s0": "Demanio Forestale 'Schiena dell'Asino'",
+"routed": "1/1",
+"km": 2.8,
+"exp": 3.0,
+"ratio": 0.93,
+"hi": 2171,
+"e": 2050,
+"ele": null,
+"gain": 312,
+"loss": 91,
+"gaps": [
+0.06,
+0.35
 ],
-"roadhead": 1
-}
+"foot": 2.4,
+"road": 0,
+"gap": 0,
+"size": 66841
 },
 {
 "n": "Gran Cratere, Vulcano",
