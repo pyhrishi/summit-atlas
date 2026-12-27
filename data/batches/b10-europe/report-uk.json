@@ -1,0 +1,9730 @@
+[
+{
+"n": "Pembrokeshire Coast Path",
+"slug": "pembrokeshire-coast-path",
+"fail": [],
+"start": {
+"sc": 1.045,
+"sim": 1,
+"k": "place",
+"ll": [
+52.08187,
+-4.68035
+],
+"label": "St Dogmaels",
+"off": 12.73,
+"ele": null
+},
+"stops": [
+{
+"sc": 0.955,
+"sim": 1,
+"k": "place",
+"ll": [
+52.01629,
+-4.8329
+],
+"label": "Newport",
+"off": 0.24,
+"ele": null
+},
+{
+"sc": 0.992,
+"sim": 0.96,
+"k": "fort",
+"ll": [
+52.00114,
+-4.97009
+],
+"label": "Fishguard Fort",
+"off": 0.89,
+"ele": null
+},
+{
+"sc": 0.956,
+"sim": 1,
+"k": "place",
+"ll": [
+51.88106,
+-5.26585
+],
+"label": "St Davids",
+"off": 0.18,
+"ele": null
+},
+{
+"sc": 0.977,
+"sim": 0.93,
+"k": "temple",
+"ll": [
+51.77859,
+-5.10068
+],
+"label": "Broad Haven Baptist Church",
+"off": 0.17,
+"ele": null
+},
+{
+"sc": 0.981,
+"sim": 0.96,
+"k": "fort",
+"ll": [
+51.7026,
+-5.15112
+],
+"label": "Dale Fort",
+"off": 1.43,
+"ele": null
+},
+{
+"sc": 0.959,
+"sim": 1,
+"k": "place",
+"ll": [
+51.67544,
+-4.91449
+],
+"label": "Pembroke",
+"off": 0.07,
+"ele": null
+},
+{
+"sc": 0.956,
+"sim": 1,
+"k": "place",
+"ll": [
+51.61531,
+-4.93959
+],
+"label": "Bosherston",
+"off": 0.19,
+"ele": null
+},
+{
+"sc": 0.957,
+"sim": 1,
+"k": "place",
+"ll": [
+51.67261,
+-4.70504
+],
+"label": "Tenby",
+"off": 0.16,
+"ele": null
+},
+{
+"sc": 0.951,
+"sim": 1,
+"k": "place",
+"ll": [
+51.73278,
+-4.66121
+],
+"label": "Amroth",
+"off": 0.43,
+"ele": null
+}
+],
+"on": 0.87,
+"pts": [
+[
+52.08187,
+-4.68035
+],
+[
+52.01629,
+-4.8329
+],
+[
+52.00114,
+-4.97009
+],
+[
+51.88106,
+-5.26585
+],
+[
+51.77859,
+-5.10068
+],
+[
+51.7026,
+-5.15112
+],
+[
+51.67544,
+-4.91449
+],
+[
+51.61531,
+-4.93959
+],
+[
+51.67261,
+-4.70504
+],
+[
+51.73278,
+-4.66121
+]
+],
+"s0": "St Dogmaels",
+"routed": "9/9",
+"km": 229.9,
+"exp": 299.0,
+"ratio": 0.77,
+"hi": 156,
+"e": 175,
+"ele": null,
+"gain": 2556,
+"loss": 2548,
+"gaps": [
+0.01,
+0.01,
+0.01,
+0.0,
+0.0,
+0.01,
+0.01,
+0.01,
+0.01,
+0.03,
+0.03,
+0.02,
+0.02,
+0.01,
+0.01,
+0.04,
+0.04,
+0.02
+],
+"foot": 176.1,
+"road": 51.3,
+"gap": 2.2,
+"size": 798963
+},
+{
+"n": "Kerry Way",
+"slug": "kerry-way",
+"fail": [],
+"skipped": [
+"Black Valley"
+],
+"start": {
+"sc": 1.033,
+"sim": 1,
+"k": "station",
+"ll": [
+52.05915,
+-9.50232
+],
+"label": "Killarney",
+"off": 29.89,
+"ele": null
+},
+"stops": [
+{
+"sc": 0.958,
+"sim": 1,
+"k": "place",
+"ll": [
+52.05605,
+-9.93942
+],
+"label": "Glenbeigh",
+"off": 0.11,
+"ele": null
+},
+{
+"sc": 0.958,
+"sim": 1,
+"k": "place",
+"ll": [
+51.94717,
+-10.22384
+],
+"label": "Cahersiveen",
+"off": 0.08,
+"ele": null
+},
+{
+"sc": 0.958,
+"sim": 1,
+"k": "place",
+"ll": [
+51.82713,
+-10.17185
+],
+"label": "Waterville",
+"off": 0.08,
+"ele": null
+},
+{
+"sc": 0.959,
+"sim": 1,
+"k": "place",
+"ll": [
+51.8382,
+-9.89953
+],
+"label": "Sneem",
+"off": 0.04,
+"ele": null
+},
+{
+"sc": 0.958,
+"sim": 1,
+"k": "place",
+"ll": [
+51.8791,
+-9.58395
+],
+"label": "Kenmare",
+"off": 0.1,
+"ele": null
+}
+],
+"on": 0.97,
+"pts": [
+[
+52.05915,
+-9.50232
+],
+[
+52.05605,
+-9.93942
+],
+[
+51.94717,
+-10.22384
+],
+[
+51.82713,
+-10.17185
+],
+[
+51.8382,
+-9.89953
+],
+[
+51.8791,
+-9.58395
+],
+[
+52.05915,
+-9.50232
+]
+],
+"s0": "Killarney",
+"routed": "6/6",
+"km": 220.2,
+"exp": 200.0,
+"ratio": 1.1,
+"hi": 375,
+"e": 385,
+"ele": null,
+"gain": 4237,
+"loss": 4249,
+"gaps": [
+0.01,
+0.03,
+0.03,
+0.01,
+0.01,
+0.01,
+0.01,
+0.01,
+0.01,
+0.03,
+0.03,
+0.01
+],
+"foot": 141.5,
+"road": 76.8,
+"gap": 1.7,
+"size": 664109
+},
+{
+"n": "Cleveland Way",
+"slug": "cleveland-way",
+"fail": [],
+"start": {
+"sc": 1.044,
+"sim": 1,
+"k": "place",
+"ll": [
+54.24617,
+-1.06126
+],
+"label": "Helmsley",
+"off": 9.7,
+"ele": null
+},
+"stops": [
+{
+"sc": 0.952,
+"sim": 1,
+"k": "place",
+"ll": [
+54.23631,
+-1.20957
+],
+"label": "Sutton Bank",
+"off": 0.41,
+"ele": null
+},
+{
+"sc": 0.957,
+"sim": 1,
+"k": "place",
+"ll": [
+54.36849,
+-1.29937
+],
+"label": "Osmotherley",
+"off": 0.17,
+"ele": null
+},
+{
+"sc": 0.954,
+"sim": 1,
+"k": "place",
+"ll": [
+54.47633,
+-1.06375
+],
+"label": "Kildale",
+"off": 0.28,
+"ele": null
+},
+{
+"sc": 0.956,
+"sim": 1,
+"k": "place",
+"ll": [
+54.58468,
+-0.97409
+],
+"label": "Saltburn by the Sea",
+"off": 0.2,
+"ele": null
+},
+{
+"sc": 0.959,
+"sim": 1,
+"k": "place",
+"ll": [
+54.48662,
+-0.61359
+],
+"label": "Whitby",
+"off": 0.07,
+"ele": null
+},
+{
+"sc": 0.955,
+"sim": 1,
+"k": "place",
+"ll": [
+54.282,
+-0.40119
+],
+"label": "Scarborough",
+"off": 0.24,
+"ele": null
+},
+{
+"sc": 0.958,
+"sim": 1,
+"k": "place",
+"ll": [
+54.20969,
+-0.28884
+],
+"label": "Filey",
+"off": 0.08,
+"ele": null
+}
+],
+"on": 0.94,
+"pts": [
+[
+54.24617,
+-1.06126
+],
+[
+54.23631,
+-1.20957
+],
+[
+54.36849,
+-1.29937
+],
+[
+54.47633,
+-1.06375
+],
+[
+54.58468,
+-0.97409
+],
+[
+54.48662,
+-0.61359
+],
+[
+54.282,
+-0.40119
+],
+[
+54.20969,
+-0.28884
+]
+],
+"s0": "Helmsley",
+"routed": "7/7",
+"km": 173.3,
+"exp": 175.0,
+"ratio": 0.99,
+"hi": 447,
+"e": 454,
+"ele": null,
+"gain": 2784,
+"loss": 2803,
+"gaps": [
+0.0,
+0.03,
+0.03,
+0.01,
+0.01,
+0.02,
+0.02,
+0.05,
+0.05,
+0.0,
+0.0,
+0.02,
+0.02,
+0.01
+],
+"foot": 139.1,
+"road": 32.1,
+"gap": 1.8,
+"size": 886733
+},
+{
+"n": "Dingle Way",
+"slug": "dingle-way",
+"fail": [],
+"start": {
+"sc": 1.04,
+"sim": 1,
+"k": "place",
+"ll": [
+52.26931,
+-9.70652
+],
+"label": "Tralee",
+"off": 14.78,
+"ele": null
+},
+"stops": [
+{
+"sc": 0.957,
+"sim": 1,
+"k": "place",
+"ll": [
+52.22086,
+-9.90873
+],
+"label": "Camp",
+"off": 0.13,
+"ele": null
+},
+{
+"sc": 0.958,
+"sim": 1,
+"k": "place",
+"ll": [
+52.15109,
+-10.05548
+],
+"label": "Annascaul",
+"off": 0.11,
+"ele": null
+},
+{
+"sc": 1.036,
+"sim": 1,
+"k": "historic",
+"ll": [
+52.14477,
+-10.25953
+],
+"label": "Dingle Registrars District",
+"off": 0.71,
+"ele": null
+},
+{
+"sc": 0.941,
+"sim": 1,
+"k": "place",
+"ll": [
+52.13365,
+-10.454
+],
+"label": "Dunquin",
+"off": 0.96,
+"ele": null
+},
+{
+"sc": 0.948,
+"sim": 1,
+"k": "place",
+"ll": [
+52.22028,
+-10.36085
+],
+"label": "Ballydavid",
+"off": 0.59,
+"ele": null
+},
+{
+"sc": 0.948,
+"sim": 1,
+"k": "place",
+"ll": [
+52.23491,
+-10.18225
+],
+"label": "Cloghane",
+"off": 0.62,
+"ele": null
+},
+{
+"sc": 0.957,
+"sim": 1,
+"k": "place",
+"ll": [
+52.25563,
+-10.02159
+],
+"label": "Castlegregory",
+"off": 0.13,
+"ele": null
+}
+],
+"on": 0.96,
+"pts": [
+[
+52.26477,
+-9.71783
+],
+[
+52.22086,
+-9.90873
+],
+[
+52.15109,
+-10.05548
+],
+[
+52.14477,
+-10.25953
+],
+[
+52.13365,
+-10.454
+],
+[
+52.22028,
+-10.36085
+],
+[
+52.23491,
+-10.18225
+],
+[
+52.26031,
+-10.01385
+]
+],
+"s0": "Trailhead near Tralee",
+"routed": "7/7",
+"km": 146.7,
+"exp": 170.0,
+"ratio": 0.86,
+"hi": 630,
+"e": 650,
+"ele": null,
+"gain": 2098,
+"loss": 2092,
+"gaps": [
+0.0,
+0.01,
+0.01,
+0.02,
+0.02,
+0.0,
+0.0,
+0.01,
+0.01,
+0.04,
+0.04,
+0.0,
+0.0,
+0.0
+],
+"foot": 66.9,
+"road": 79.3,
+"gap": 0.3,
+"size": 501659
+},
+{
+"n": "Cotswold Way",
+"slug": "cotswold-way",
+"fail": [],
+"start": {
+"sc": 1.047,
+"sim": 1,
+"k": "place",
+"ll": [
+52.04967,
+-1.78139
+],
+"label": "Chipping Campden",
+"off": 4.66,
+"ele": null
+},
+"stops": [
+{
+"sc": 0.974,
+"sim": 0.96,
+"k": "peak",
+"ll": [
+52.02418,
+-1.83553
+],
+"label": "Broadway Hill",
+"off": 1.79,
+"ele": "312"
+},
+{
+"sc": 0.959,
+"sim": 1,
+"k": "place",
+"ll": [
+51.95299,
+-1.96549
+],
+"label": "Winchcombe",
+"off": 0.03,
+"ele": null
+},
+{
+"sc": 0.957,
+"sim": 1,
+"k": "place",
+"ll": [
+51.78573,
+-2.19472
+],
+"label": "Painswick",
+"off": 0.15,
+"ele": null
+},
+{
+"sc": 1.044,
+"sim": 1,
+"k": "historic",
+"ll": [
+51.68088,
+-2.3574
+],
+"label": "Dursley",
+"off": 0.3,
+"ele": null
+},
+{
+"sc": 0.954,
+"sim": 1,
+"k": "place",
+"ll": [
+51.50747,
+-2.33369
+],
+"label": "Tormarton",
+"off": 0.3,
+"ele": null
+},
+{
+"sc": 0.959,
+"sim": 1,
+"k": "place",
+"ll": [
+51.38139,
+-2.3597
+],
+"label": "Bath",
+"off": 0.06,
+"ele": null
+}
+],
+"on": 0.96,
+"pts": [
+[
+52.04967,
+-1.78139
+],
+[
+52.02418,
+-1.83553
+],
+[
+51.95299,
+-1.96549
+],
+[
+51.78573,
+-2.19472
+],
+[
+51.68088,
+-2.3574
+],
+[
+51.50747,
+-2.33369
+],
+[
+51.38139,
+-2.3597
+]
+],
+"s0": "Chipping Campden",
+"routed": "6/6",
+"km": 157.5,
+"exp": 164.0,
+"ratio": 0.96,
+"hi": 305,
+"e": 330,
+"ele": null,
+"gain": 2517,
+"loss": 2624,
+"gaps": [
+0.01,
+0.0,
+0.0,
+0.01,
+0.01,
+0.01,
+0.01,
+0.01,
+0.01,
+0.04,
+0.04,
+0.01
+],
+"foot": 127.9,
+"road": 28.7,
+"gap": 0.7,
+"size": 972806
+},
+{
+"n": "West Highland Way",
+"slug": "west-highland-way",
+"fail": [],
+"start": {
+"sc": 1.038,
+"sim": 1,
+"k": "station",
+"ll": [
+55.94087,
+-4.31428
+],
+"label": "Milngavie",
+"off": 16.29,
+"ele": null
+},
+"stops": [
+{
+"sc": 0.959,
+"sim": 1,
+"k": "place",
+"ll": [
+56.06553,
+-4.452
+],
+"label": "Drymen",
+"off": 0.05,
+"ele": null
+},
+{
+"sc": 0.956,
+"sim": 1,
+"k": "place",
+"ll": [
+56.15137,
+-4.6414
+],
+"label": "Rowardennan",
+"off": 0.19,
+"ele": null
+},
+{
+"sc": 0.957,
+"sim": 1,
+"k": "place",
+"ll": [
+56.32818,
+-4.72287
+],
+"label": "Inverarnan",
+"off": 0.14,
+"ele": null
+},
+{
+"sc": 0.959,
+"sim": 1,
+"k": "place",
+"ll": [
+56.43648,
+-4.71128
+],
+"label": "Tyndrum",
+"off": 0.07,
+"ele": null
+},
+{
+"sc": 0.939,
+"sim": 1,
+"k": "place",
+"ll": [
+56.65059,
+-4.84089
+],
+"label": "Kingshouse",
+"off": 0.05,
+"ele": null
+},
+{
+"sc": 0.959,
+"sim": 1,
+"k": "place",
+"ll": [
+56.7143,
+-4.96478
+],
+"label": "Kinlochleven",
+"off": 0.04,
+"ele": null
+},
+{
+"sc": 0.977,
+"sim": 0.93,
+"k": "temple",
+"ll": [
+56.81632,
+-5.11452
+],
+"label": "Fort William Free Church",
+"off": 0.17,
+"ele": null
+}
+],
+"on": 0.96,
+"pts": [
+[
+55.94087,
+-4.31428
+],
+[
+56.06553,
+-4.452
+],
+[
+56.15137,
+-4.6414
+],
+[
+56.32818,
+-4.72287
+],
+[
+56.43648,
+-4.71128
+],
+[
+56.65059,
+-4.84089
+],
+[
+56.7143,
+-4.96478
+],
+[
+56.81632,
+-5.11452
+]
+],
+"s0": "Milngavie",
+"routed": "7/7",
+"km": 156.0,
+"exp": 154.0,
+"ratio": 1.01,
+"hi": 540,
+"e": 550,
+"ele": null,
+"gain": 2372,
+"loss": 2405,
+"gaps": [
+0.02,
+0.0,
+0.0,
+0.02,
+0.02,
+0.02,
+0.02,
+0.01,
+0.01,
+0.04,
+0.04,
+0.03,
+0.03,
+0.02
+],
+"foot": 134.9,
+"road": 20.3,
+"gap": 0.5,
+"size": 902830
+},
+{
+"n": "Wicklow Way",
+"slug": "wicklow-way",
+"start": null,
+"stops": [
+{
+"sc": 1.007,
+"sim": 1,
+"k": "peak",
+"ll": [
+53.1808,
+-6.2281
+],
+"label": "Knockree",
+"off": 2.13,
+"ele": "342.1"
+},
+{
+"sc": 0.957,
+"sim": 1,
+"k": "place",
+"ll": [
+53.06347,
+-6.22474
+],
+"label": "Roundwood",
+"off": 0.17,
+"ele": null
+},
+{
+"sc": 1.048,
+"sim": 1,
+"k": "historic",
+"ll": [
+53.01087,
+-6.32647
+],
+"label": "Glendalough",
+"off": 0.1,
+"ele": null
+},
+{
+"sc": 0.954,
+"sim": 1,
+"k": "place",
+"ll": [
+52.9577,
+-6.35397
+],
+"label": "Glenmalure",
+"off": 0.31,
+"ele": null
+},
+{
+"sc": 0.957,
+"sim": 1,
+"k": "place",
+"ll": [
+52.79954,
+-6.46356
+],
+"label": "Tinahely",
+"off": 0.17,
+"ele": null
+},
+{
+"sc": 0.989,
+"sim": 0.98,
+"k": "historic",
+"ll": [
+52.7078,
+-6.65309
+],
+"label": "Clonegall",
+"off": 2.05,
+"ele": null
+}
+],
+"skipped": [
+"Moyne"
+],
+"fail": [],
+"roadhead": 1,
+"on": 0.87,
+"pts": [
+[
+53.17242,
+-6.22113
+],
+[
+53.1808,
+-6.2281
+],
+[
+53.06347,
+-6.22474
+],
+[
+53.01087,
+-6.32647
+],
+[
+52.9577,
+-6.35397
+],
+[
+52.79954,
+-6.46356
+],
+[
+52.7078,
+-6.65309
+]
+],
+"s0": "Trailhead near Ballyreagh Bridge",
+"routed": "6/6",
+"km": 115.7,
+"exp": 130.0,
+"ratio": 0.89,
+"hi": 622,
+"e": 630,
+"ele": null,
+"gain": 2991,
+"loss": 3005,
+"gaps": [
+0.0,
+0.0,
+0.0,
+0.01,
+0.01,
+0.0,
+0.0,
+0.01,
+0.01,
+0.01,
+0.01,
+0.31
+],
+"foot": 71.2,
+"road": 44.1,
+"gap": 0,
+"size": 424632
+},
+{
+"n": "Great Glen Way",
+"slug": "great-glen-way",
+"fail": [],
+"skipped": [
+"Laggan"
+],
+"start": {
+"sc": 1.039,
+"sim": 1,
+"k": "station",
+"ll": [
+56.82056,
+-5.10531
+],
+"label": "Fort William",
+"off": 12.25,
+"ele": null
+},
+"stops": [
+{
+"sc": 0.958,
+"sim": 1,
+"k": "place",
+"ll": [
+56.91311,
+-4.99597
+],
+"label": "Gairlochy",
+"off": 0.12,
+"ele": null
+},
+{
+"sc": 0.976,
+"sim": 0.93,
+"k": "historic",
+"ll": [
+57.14418,
+-4.67725
+],
+"label": "Fort Augustus Abbey School Old Boys War Memorial",
+"off": 0.19,
+"ele": null
+},
+{
+"sc": 0.957,
+"sim": 1,
+"k": "place",
+"ll": [
+57.33623,
+-4.4798
+],
+"label": "Drumnadrochit",
+"off": 0.14,
+"ele": null
+},
+{
+"sc": 0.958,
+"sim": 1,
+"k": "place",
+"ll": [
+57.47901,
+-4.22574
+],
+"label": "Inverness",
+"off": 0.12,
+"ele": null
+}
+],
+"on": 0.95,
+"pts": [
+[
+56.82056,
+-5.10531
+],
+[
+56.91311,
+-4.99597
+],
+[
+57.14418,
+-4.67725
+],
+[
+57.33623,
+-4.4798
+],
+[
+57.47901,
+-4.22574
+]
+],
+"s0": "Fort William",
+"routed": "4/4",
+"km": 120.7,
+"exp": 125.0,
+"ratio": 0.97,
+"hi": 394,
+"e": 400,
+"ele": null,
+"gain": 1275,
+"loss": 1274,
+"gaps": [
+0.02,
+0.02,
+0.02,
+0.01,
+0.01,
+0.02,
+0.02,
+0.03
+],
+"foot": 89.2,
+"road": 29.3,
+"gap": 2.0,
+"size": 801701
+},
+{
+"n": "Skye Trail",
+"slug": "skye-trail",
+"fail": [],
+"start": {
+"sc": 1.045,
+"sim": 1,
+"k": "place",
+"ll": [
+57.68203,
+-6.34097
+],
+"label": "Duntulm",
+"off": 5.79,
+"ele": null
+},
+"stops": [
+{
+"sc": 0.956,
+"sim": 1,
+"k": "place",
+"ll": [
+57.66154,
+-6.25143
+],
+"label": "Flodigarry",
+"off": 0.19,
+"ele": null
+},
+{
+"sc": 1.049,
+"sim": 1,
+"k": "peak",
+"ll": [
+57.50729,
+-6.18332
+],
+"label": "The Storr",
+"off": 0.04,
+"ele": "719"
+},
+{
+"sc": 0.959,
+"sim": 1,
+"k": "place",
+"ll": [
+57.41305,
+-6.19445
+],
+"label": "Portree",
+"off": 0.03,
+"ele": null
+},
+{
+"sc": 0.959,
+"sim": 1,
+"k": "place",
+"ll": [
+57.29006,
+-6.17443
+],
+"label": "Sligachan",
+"off": 0.03,
+"ele": null
+},
+{
+"sc": 1.006,
+"sim": 0.96,
+"k": "viewpoint",
+"ll": [
+57.14592,
+-6.10359
+],
+"label": "Elgol Viewpoint",
+"off": 0.19,
+"ele": null
+},
+{
+"sc": 0.949,
+"sim": 1,
+"k": "place",
+"ll": [
+57.21304,
+-6.01244
+],
+"label": "Torrin",
+"off": 0.57,
+"ele": null
+},
+{
+"sc": 0.953,
+"sim": 1,
+"k": "place",
+"ll": [
+57.24101,
+-5.90618
+],
+"label": "Broadford",
+"off": 0.36,
+"ele": null
+}
+],
+"on": 0.95,
+"pts": [
+[
+57.68203,
+-6.34097
+],
+[
+57.66154,
+-6.25143
+],
+[
+57.50729,
+-6.18332
+],
+[
+57.41305,
+-6.19445
+],
+[
+57.29006,
+-6.17443
+],
+[
+57.14592,
+-6.10359
+],
+[
+57.21304,
+-6.01244
+],
+[
+57.24101,
+-5.90618
+]
+],
+"s0": "Duntulm",
+"routed": "7/7",
+"km": 132.1,
+"exp": 125.0,
+"ratio": 1.06,
+"hi": 643,
+"e": 719,
+"ele": null,
+"gain": 2476,
+"loss": 2495,
+"gaps": [
+0.06,
+0.03,
+0.03,
+0.02,
+0.02,
+0.01,
+0.01,
+0.03,
+0.03,
+0.02,
+0.02,
+0.03,
+0.03,
+0.01
+],
+"foot": 97.1,
+"road": 34.4,
+"gap": 0.3,
+"size": 588968
+},
+{
+"n": "Cumbria Way",
+"slug": "cumbria-way",
+"fail": [],
+"start": {
+"sc": 1.03,
+"sim": 1,
+"k": "place",
+"ll": [
+54.19594,
+-3.0963
+],
+"label": "Ulverston",
+"off": 19.67,
+"ele": null
+},
+"stops": [
+{
+"sc": 0.992,
+"sim": 0.96,
+"k": "fall",
+"ll": [
+54.37272,
+-3.08752
+],
+"label": "Coniston Waterfall",
+"off": 0.91,
+"ele": null
+},
+{
+"sc": 0.994,
+"sim": 0.96,
+"k": "fall",
+"ll": [
+54.45172,
+-3.10107
+],
+"label": "Dungeon Ghyll Waterfall",
+"off": 0.79,
+"ele": null
+},
+{
+"sc": 0.956,
+"sim": 1,
+"k": "place",
+"ll": [
+54.60098,
+-3.13758
+],
+"label": "Keswick",
+"off": 0.2,
+"ele": null
+},
+{
+"sc": 0.956,
+"sim": 1,
+"k": "place",
+"ll": [
+54.74886,
+-3.05261
+],
+"label": "Caldbeck",
+"off": 0.19,
+"ele": null
+},
+{
+"sc": 0.958,
+"sim": 1,
+"k": "place",
+"ll": [
+54.89485,
+-2.93623
+],
+"label": "Carlisle",
+"off": 0.08,
+"ele": null
+}
+],
+"on": 0.87,
+"pts": [
+[
+54.19594,
+-3.0963
+],
+[
+54.37272,
+-3.08752
+],
+[
+54.45172,
+-3.10107
+],
+[
+54.60098,
+-3.13758
+],
+[
+54.74886,
+-3.05261
+],
+[
+54.89485,
+-2.93623
+]
+],
+"s0": "Ulverston",
+"routed": "5/5",
+"km": 122.3,
+"exp": 112.0,
+"ratio": 1.09,
+"hi": 632,
+"e": 658,
+"ele": null,
+"gain": 2093,
+"loss": 2098,
+"gaps": [
+0.01,
+0.02,
+0.02,
+0.09,
+0.09,
+0.01,
+0.01,
+0.02,
+0.02,
+0.02
+],
+"foot": 98.6,
+"road": 21.8,
+"gap": 1.7,
+"size": 946647
+},
+{
+"n": "St Cuthbert's Way",
+"slug": "st-cuthbert-s-way",
+"fail": [],
+"norel": 1,
+"start": {
+"sc": 1.035,
+"sim": 1,
+"k": "place",
+"ll": [
+55.59759,
+-2.71997
+],
+"label": "Melrose",
+"off": 13.35,
+"ele": null
+},
+"stops": [
+{
+"sc": 0.877,
+"sim": 1,
+"k": "place",
+"ll": [
+55.51268,
+-2.56993
+],
+"label": "Harestanes",
+"off": 4.17,
+"ele": null
+},
+{
+"sc": 1.009,
+"sim": 0.96,
+"k": "temple",
+"ll": [
+55.54618,
+-2.27777
+],
+"label": "Kirk of Yetholm",
+"off": 0.05,
+"ele": null
+},
+{
+"sc": 0.957,
+"sim": 1,
+"k": "place",
+"ll": [
+55.54585,
+-2.01476
+],
+"label": "Wooler",
+"off": 0.17,
+"ele": null
+},
+{
+"sc": 0.937,
+"sim": 1,
+"k": "place",
+"ll": [
+55.67102,
+-1.80101
+],
+"label": "Holy Island",
+"off": 0.13,
+"ele": null
+}
+],
+"on": 0.0,
+"pts": [
+[
+55.59759,
+-2.71997
+],
+[
+55.51268,
+-2.56993
+],
+[
+55.54618,
+-2.27777
+],
+[
+55.54585,
+-2.01476
+],
+[
+55.67102,
+-1.80101
+]
+],
+"s0": "Melrose",
+"routed": "4/4",
+"km": 89.5,
+"exp": 100.0,
+"ratio": 0.9,
+"hi": 375,
+"e": 370,
+"ele": null,
+"gain": 1381,
+"loss": 1469,
+"gaps": [
+0.01,
+0.01,
+0.01,
+0.02,
+0.02,
+0.01,
+0.01,
+0.0
+],
+"foot": 63.3,
+"road": 26.2,
+"gap": 0,
+"size": 508912
+},
+{
+"n": "Causeway Coast Way",
+"slug": "causeway-coast-way",
+"fail": [],
+"start": {
+"sc": 1.028,
+"sim": 1,
+"k": "place",
+"ll": [
+55.20069,
+-6.25028
+],
+"label": "Ballycastle",
+"off": 8.61,
+"ele": null
+},
+"stops": [
+{
+"sc": 1.046,
+"sim": 1,
+"k": "temple",
+"ll": [
+55.24026,
+-6.36704
+],
+"label": "Ballintoy",
+"off": 0.19,
+"ele": null
+},
+{
+"sc": 1.049,
+"sim": 1,
+"k": "attraction",
+"ll": [
+55.24083,
+-6.51168
+],
+"label": "Giant's Causeway",
+"off": 0.05,
+"ele": null
+},
+{
+"sc": 0.958,
+"sim": 1,
+"k": "place",
+"ll": [
+55.20451,
+-6.65286
+],
+"label": "Portrush",
+"off": 0.09,
+"ele": null
+}
+],
+"on": 0.79,
+"pts": [
+[
+55.20069,
+-6.25028
+],
+[
+55.24026,
+-6.36704
+],
+[
+55.24083,
+-6.51168
+],
+[
+55.20451,
+-6.65286
+]
+],
+"s0": "Ballycastle",
+"routed": "3/3",
+"km": 41.3,
+"exp": 42.0,
+"ratio": 0.98,
+"hi": 168,
+"e": 110,
+"ele": null,
+"gain": 418,
+"loss": 422,
+"gaps": [
+0.0,
+0.01,
+0.01,
+0.06,
+0.06,
+0.0
+],
+"foot": 20.6,
+"road": 20.4,
+"gap": 0.2,
+"size": 239981
+},
+{
+"n": "Yorkshire Three Peaks",
+"slug": "yorkshire-three-peaks",
+"fail": [],
+"norel": 1,
+"start": {
+"sc": 1.042,
+"sim": 1,
+"k": "place",
+"ll": [
+54.1456,
+-2.29285
+],
+"label": "Horton in Ribblesdale",
+"off": 3.1,
+"ele": null
+},
+"stops": [
+{
+"sc": 1.05,
+"sim": 1,
+"k": "peak",
+"ll": [
+54.15601,
+-2.24875
+],
+"label": "Pen-y-ghent",
+"off": 0.02,
+"ele": "694.1"
+},
+{
+"sc": 0.956,
+"sim": 0.98,
+"k": "spring",
+"ll": [
+54.21154,
+-2.34519
+],
+"label": "Ribble Head",
+"off": 1.21,
+"ele": null
+},
+{
+"sc": 1.048,
+"sim": 1,
+"k": "peak",
+"ll": [
+54.22891,
+-2.40198
+],
+"label": "Whernside",
+"off": 0.12,
+"ele": "736.6"
+},
+{
+"sc": 1.049,
+"sim": 1,
+"k": "peak",
+"ll": [
+54.16629,
+-2.39787
+],
+"label": "Ingleborough",
+"off": 0.03,
+"ele": "723.3"
+}
+],
+"on": 0.0,
+"pts": [
+[
+54.1456,
+-2.29285
+],
+[
+54.15601,
+-2.24875
+],
+[
+54.21154,
+-2.34519
+],
+[
+54.22891,
+-2.40198
+],
+[
+54.16629,
+-2.39787
+],
+[
+54.1456,
+-2.29285
+]
+],
+"s0": "Horton in Ribblesdale",
+"routed": "5/5",
+"km": 36.2,
+"exp": 39.0,
+"ratio": 0.93,
+"hi": 718,
+"e": 736,
+"ele": 723,
+"gain": 1335,
+"loss": 1341,
+"gaps": [
+0.02,
+0.0,
+0.0,
+0.05,
+0.05,
+0.0,
+0.0,
+0.0,
+0.0,
+0.02
+],
+"foot": 32.2,
+"road": 3.8,
+"gap": 0,
+"size": 268859
+},
+{
+"n": "Trotternish Ridge",
+"slug": "trotternish-ridge",
+"fail": [],
+"start": {
+"sc": 0.996,
+"sim": 1,
+"k": "place",
+"ll": [
+57.41305,
+-6.19445
+],
+"label": "Portree",
+"off": 10.5,
+"ele": null
+},
+"stops": [
+{
+"sc": 1.049,
+"sim": 1,
+"k": "peak",
+"ll": [
+57.50729,
+-6.18332
+],
+"label": "The Storr",
+"off": 0.04,
+"ele": "719"
+},
+{
+"sc": 0.984,
+"sim": 1,
+"k": "saddle",
+"ll": [
+57.6032,
+-6.29361
+],
+"label": "Bealach nan Coisichean",
+"off": 3.29,
+"ele": "~285"
+},
+{
+"sc": 1.027,
+"sim": 1,
+"k": "peak",
+"ll": [
+57.64298,
+-6.28154
+],
+"label": "Meall na Suiramach",
+"off": 0.14,
+"ele": "543"
+}
+],
+"pts": [
+[
+57.41305,
+-6.19445
+],
+[
+57.50729,
+-6.18332
+],
+[
+57.6032,
+-6.29361
+],
+[
+57.64298,
+-6.28154
+]
+],
+"s0": "Portree",
+"routed": "3/3",
+"km": 35.4,
+"exp": 32.0,
+"ratio": 1.11,
+"hi": 669,
+"e": 719,
+"ele": 543,
+"gain": 1719,
+"loss": 1207,
+"gaps": [
+0.01,
+0.02,
+0.02,
+0.02,
+0.02,
+0.0
+],
+"foot": 33.2,
+"road": 2.1,
+"gap": 0,
+"size": 244214
+},
+{
+"n": "Lairig Ghru",
+"slug": "lairig-ghru",
+"fail": [],
+"start": {
+"sc": 1.011,
+"sim": 1,
+"k": "place",
+"ll": [
+57.1755,
+-3.79324
+],
+"label": "Coylumbridge",
+"off": 11.64,
+"ele": null
+},
+"stops": [
+{
+"sc": 1.035,
+"sim": 1,
+"k": "lake",
+"ll": [
+57.08542,
+-3.69508
+],
+"label": "Pools of Dee",
+"off": 0.73,
+"ele": null
+},
+{
+"sc": 0.998,
+"sim": 1,
+"k": "wilderness_hut",
+"ll": [
+57.04205,
+-3.68097
+],
+"label": "Corrour Bothy",
+"off": 0.12,
+"ele": null
+},
+{
+"sc": 1.049,
+"sim": 1,
+"k": "fall",
+"ll": [
+56.98837,
+-3.54527
+],
+"label": "Linn of Dee",
+"off": 0.07,
+"ele": null
+}
+],
+"pts": [
+[
+57.1755,
+-3.79324
+],
+[
+57.08542,
+-3.69508
+],
+[
+57.04205,
+-3.68097
+],
+[
+56.98837,
+-3.54527
+]
+],
+"s0": "Coylumbridge",
+"routed": "3/3",
+"km": 32.5,
+"exp": 31.0,
+"ratio": 1.05,
+"hi": 843,
+"e": 835,
+"ele": null,
+"gain": 664,
+"loss": 519,
+"gaps": [
+0.01,
+0.04,
+0.04,
+0.01,
+0.01,
+0.02
+],
+"foot": 32.1,
+"road": 0.3,
+"gap": 0,
+"size": 221132
+},
+{
+"n": "Hay Bluff and Offa's Dyke",
+"slug": "hay-bluff-and-offa-s-dyke",
+"fail": [],
+"start": {
+"sc": 1.028,
+"sim": 1,
+"k": "place",
+"ll": [
+52.07446,
+-3.12431
+],
+"label": "Hay on Wye",
+"off": 5.92,
+"ele": null
+},
+"stops": [
+{
+"sc": 1.033,
+"sim": 1,
+"k": "peak",
+"ll": [
+52.02291,
+-3.10274
+],
+"label": "Hay Bluff",
+"off": 0.87,
+"ele": "677"
+},
+{
+"sc": 0.947,
+"sim": 1,
+"k": "place",
+"ll": [
+51.89405,
+-2.96689
+],
+"label": "Pandy",
+"off": 0.67,
+"ele": null
+}
+],
+"on": 0.94,
+"pts": [
+[
+52.07446,
+-3.12431
+],
+[
+52.02291,
+-3.10274
+],
+[
+51.89058,
+-2.97063
+]
+],
+"s0": "Hay on Wye",
+"routed": "2/2",
+"km": 26.6,
+"exp": 28.0,
+"ratio": 0.95,
+"hi": 700,
+"e": 703,
+"ele": null,
+"gain": 687,
+"loss": 664,
+"gaps": [
+0.02,
+0.0,
+0.0,
+0.0
+],
+"foot": 24.4,
+"road": 2.2,
+"gap": 0,
+"size": 252648
+},
+{
+"n": "Kinloch Hourn to Inverie",
+"slug": "kinloch-hourn-to-inverie",
+"fail": [],
+"start": {
+"sc": 1.018,
+"sim": 1,
+"k": "place",
+"ll": [
+57.10493,
+-5.38513
+],
+"label": "Kinloch Hourn",
+"off": 8.16,
+"ele": null
+},
+"stops": [
+{
+"sc": 0.948,
+"sim": 1,
+"k": "place",
+"ll": [
+57.08438,
+-5.51488
+],
+"label": "Barrisdale",
+"off": 0.58,
+"ele": null
+},
+{
+"sc": 0.958,
+"sim": 1,
+"k": "place",
+"ll": [
+57.03859,
+-5.68518
+],
+"label": "Inverie",
+"off": 0.1,
+"ele": null
+}
+],
+"pts": [
+[
+57.10758,
+-5.39744
+],
+[
+57.08438,
+-5.51488
+],
+[
+57.03859,
+-5.68518
+]
+],
+"s0": "Trailhead near Kinloch Hourn",
+"routed": "2/2",
+"km": 24.2,
+"exp": 26.0,
+"ratio": 0.93,
+"hi": 449,
+"e": 450,
+"ele": null,
+"gain": 721,
+"loss": 719,
+"gaps": [
+0.0,
+0.09,
+0.09,
+0.01
+],
+"foot": 23.6,
+"road": 0.4,
+"gap": 0,
+"size": 304663
+},
+{
+"n": "Sligachan to Loch Coruisk",
+"slug": "sligachan-to-loch-coruisk",
+"fail": [],
+"start": {
+"sc": 0.981,
+"sim": 1,
+"k": "place",
+"ll": [
+57.29006,
+-6.17443
+],
+"label": "Sligachan",
+"off": 9.24,
+"ele": null
+},
+"stops": [
+{
+"sc": 1.04,
+"sim": 1,
+"k": "lake",
+"ll": [
+57.20702,
+-6.17162
+],
+"label": "Loch Coruisk",
+"off": 0.52,
+"ele": "4"
+}
+],
+"pts": [
+[
+57.29006,
+-6.17443
+],
+[
+57.20702,
+-6.17162
+]
+],
+"s0": "Sligachan",
+"routed": "1/1",
+"km": 13.4,
+"exp": 12.5,
+"ratio": 1.07,
+"hi": 301,
+"e": 320,
+"ele": 4,
+"gain": 305,
+"loss": 299,
+"gaps": [
+0.03,
+0.19
+],
+"foot": 13.1,
+"road": 0.1,
+"gap": 0,
+"size": 174888
+},
+{
+"n": "Craster to Bamburgh",
+"slug": "craster-to-bamburgh",
+"fail": [],
+"start": {
+"sc": 1.028,
+"sim": 1,
+"k": "place",
+"ll": [
+55.47208,
+-1.59284
+],
+"label": "Craster",
+"off": 5.03,
+"ele": null
+},
+"stops": [
+{
+"sc": 0.959,
+"sim": 1,
+"k": "place",
+"ll": [
+55.51455,
+-1.62048
+],
+"label": "Low Newton-by-the-Sea",
+"off": 0.06,
+"ele": null
+},
+{
+"sc": 0.948,
+"sim": 1,
+"k": "place",
+"ll": [
+55.55689,
+-1.63686
+],
+"label": "Beadnell",
+"off": 0.6,
+"ele": null
+},
+{
+"sc": 0.957,
+"sim": 1,
+"k": "place",
+"ll": [
+55.58172,
+-1.65365
+],
+"label": "Seahouses",
+"off": 0.17,
+"ele": null
+},
+{
+"sc": 0.955,
+"sim": 1,
+"k": "place",
+"ll": [
+55.60747,
+-1.71413
+],
+"label": "Bamburgh",
+"off": 0.27,
+"ele": null
+}
+],
+"pts": [
+[
+55.47208,
+-1.59284
+],
+[
+55.51455,
+-1.62048
+],
+[
+55.55689,
+-1.63686
+],
+[
+55.58172,
+-1.65365
+],
+[
+55.60747,
+-1.71413
+]
+],
+"s0": "Craster",
+"routed": "4/4",
+"km": 21.9,
+"exp": 23.0,
+"ratio": 0.95,
+"hi": 28,
+"e": 50,
+"ele": null,
+"gain": 13,
+"loss": 0,
+"gaps": [
+0.01,
+0.04,
+0.04,
+0.01,
+0.01,
+0.01,
+0.01,
+0.02
+],
+"foot": 18.7,
+"road": 3.0,
+"gap": 0,
+"size": 170687
+},
+{
+"n": "Suilven",
+"slug": "suilven",
+"fail": [],
+"skipped": [
+"Bealach Mòr"
+],
+"start": {
+"sc": 0.965,
+"sim": 1,
+"k": "place",
+"ll": [
+58.15239,
+-5.24058
+],
+"label": "Lochinver",
+"off": 7.35,
+"ele": null
+},
+"stops": [
+{
+"sc": 1.044,
+"sim": 1,
+"k": "peak",
+"ll": [
+58.11553,
+-5.1367
+],
+"label": "Suilven",
+"off": 0.28,
+"ele": "731"
+}
+],
+"pts": [
+[
+58.14777,
+-5.20187
+],
+[
+58.11553,
+-5.1367
+]
+],
+"s0": "Trailhead near Lochinver",
+"routed": "1/1",
+"km": 9.0,
+"exp": 10.0,
+"ratio": 0.9,
+"hi": 657,
+"e": 731,
+"ele": 731,
+"gain": 606,
+"loss": 13,
+"gaps": [
+0.0,
+0.01
+],
+"foot": 9.0,
+"road": 0,
+"gap": 0,
+"size": 157570
+},
+{
+"n": "Lochnagar",
+"slug": "lochnagar",
+"fail": [],
+"start": {
+"sc": 0.989,
+"sim": 1,
+"k": "place",
+"ll": [
+56.95189,
+-3.13767
+],
+"label": "Spittal of Glenmuick",
+"off": 6.59,
+"ele": null
+},
+"stops": [
+{
+"sc": 1.049,
+"sim": 1,
+"k": "peak",
+"ll": [
+56.96024,
+-3.24526
+],
+"label": "Cac Càrn Beag",
+"off": 0.03,
+"ele": "1156"
+}
+],
+"pts": [
+[
+56.95189,
+-3.13767
+],
+[
+56.96024,
+-3.24526
+]
+],
+"s0": "Spittal of Glenmuick",
+"routed": "1/1",
+"km": 8.7,
+"exp": 9.5,
+"ratio": 0.92,
+"hi": 1137,
+"e": 1155,
+"ele": 1156,
+"gain": 735,
+"loss": 13,
+"gaps": [
+0.04,
+0.0
+],
+"foot": 8.7,
+"road": 0,
+"gap": 0,
+"size": 155329
+},
+{
+"n": "Cairn Gorm and Ben Macdui",
+"slug": "cairn-gorm-and-ben-macdui",
+"fail": [],
+"start": {
+"sc": 0.978,
+"sim": 1,
+"k": "place",
+"ll": [
+57.11837,
+-3.65388
+],
+"label": "Coire Cas",
+"off": 5.41,
+"ele": null
+},
+"stops": [
+{
+"sc": 1.049,
+"sim": 1,
+"k": "peak",
+"ll": [
+57.07039,
+-3.66913
+],
+"label": "Ben Macdui",
+"off": 0.04,
+"ele": "1309"
+}
+],
+"pts": [
+[
+57.11837,
+-3.65388
+],
+[
+57.07039,
+-3.66913
+]
+],
+"s0": "Coire Cas",
+"routed": "1/1",
+"km": 7.0,
+"exp": 9.0,
+"ratio": 0.78,
+"hi": 1305,
+"e": 1309,
+"ele": 1309,
+"gain": 397,
+"loss": 83,
+"gaps": [
+0.14,
+0.0
+],
+"foot": 6.8,
+"road": 0,
+"gap": 0,
+"size": 106884
+},
+{
+"n": "Falls of Glomach",
+"slug": "falls-of-glomach",
+"fail": [],
+"start": {
+"sc": 0.979,
+"sim": 1,
+"k": "place",
+"ll": [
+57.23479,
+-5.37997
+],
+"label": "Morvich",
+"off": 7.33,
+"ele": null
+},
+"stops": [
+{
+"sc": 1.006,
+"sim": 0.96,
+"k": "fall",
+"ll": [
+57.2783,
+-5.28839
+],
+"label": "Fall of Glomach",
+"off": 0.21,
+"ele": null
+}
+],
+"pts": [
+[
+57.23479,
+-5.37997
+],
+[
+57.2783,
+-5.28839
+]
+],
+"s0": "Morvich",
+"routed": "1/1",
+"km": 9.1,
+"exp": 9.0,
+"ratio": 1.01,
+"hi": 524,
+"e": 520,
+"ele": null,
+"gain": 516,
+"loss": 181,
+"gaps": [
+0.01,
+0.04
+],
+"foot": 8.6,
+"road": 0.5,
+"gap": 0,
+"size": 209662
+},
+{
+"n": "Fife Coast: Elie to Crail",
+"slug": "fife-coast-elie-to-crail",
+"fail": [],
+"start": {
+"sc": 1.029,
+"sim": 1,
+"k": "place",
+"ll": [
+56.19045,
+-2.82025
+],
+"label": "Elie",
+"off": 3.8,
+"ele": null
+},
+"stops": [
+{
+"sc": 0.979,
+"sim": 0.93,
+"k": "historic",
+"ll": [
+56.20551,
+-2.76514
+],
+"label": "St Monans 1875 Memorial Garden",
+"off": 0.06,
+"ele": null
+},
+{
+"sc": 0.959,
+"sim": 1,
+"k": "place",
+"ll": [
+56.2134,
+-2.72984
+],
+"label": "Pittenweem",
+"off": 0.05,
+"ele": null
+},
+{
+"sc": 0.958,
+"sim": 1,
+"k": "place",
+"ll": [
+56.22276,
+-2.70052
+],
+"label": "Anstruther",
+"off": 0.09,
+"ele": null
+},
+{
+"sc": 0.958,
+"sim": 1,
+"k": "place",
+"ll": [
+56.26068,
+-2.62671
+],
+"label": "Crail",
+"off": 0.09,
+"ele": null
+}
+],
+"on": 0.98,
+"pts": [
+[
+56.18731,
+-2.81231
+],
+[
+56.20551,
+-2.76514
+],
+[
+56.2134,
+-2.72984
+],
+[
+56.22276,
+-2.70052
+],
+[
+56.25877,
+-2.62577
+]
+],
+"s0": "Trailhead near Sauchar Point",
+"routed": "4/4",
+"km": 16.9,
+"exp": 18.0,
+"ratio": 0.94,
+"hi": 26,
+"e": 0,
+"ele": null,
+"gain": 27,
+"loss": 13,
+"gaps": [
+0.0,
+0.01,
+0.01,
+0.02,
+0.02,
+0.0,
+0.0,
+0.0
+],
+"foot": 11.4,
+"road": 5.5,
+"gap": 0,
+"size": 163812
+},
+{
+"n": "Skiddaw",
+"slug": "skiddaw",
+"fail": [],
+"start": {
+"sc": 0.996,
+"sim": 1,
+"k": "place",
+"ll": [
+54.60098,
+-3.13758
+],
+"label": "Keswick",
+"off": 5.64,
+"ele": null
+},
+"stops": [
+{
+"sc": 1.049,
+"sim": 1,
+"k": "peak",
+"ll": [
+54.65138,
+-3.14777
+],
+"label": "Skiddaw",
+"off": 0.05,
+"ele": "930.4"
+}
+],
+"pts": [
+[
+54.60098,
+-3.13758
+],
+[
+54.65138,
+-3.14777
+]
+],
+"s0": "Keswick",
+"routed": "1/1",
+"km": 8.2,
+"exp": 9.0,
+"ratio": 0.91,
+"hi": 908,
+"e": 931,
+"ele": 930,
+"gain": 826,
+"loss": 12,
+"gaps": [
+0.01,
+0.0
+],
+"foot": 7.7,
+"road": 0.4,
+"gap": 0.0,
+"size": 215795
+},
+{
+"n": "Ben Nevis Mountain Track",
+"slug": "ben-nevis-mountain-track",
+"fail": [],
+"start": {
+"sc": 0.985,
+"sim": 1,
+"k": "place",
+"ll": [
+56.81092,
+-5.0725
+],
+"label": "Achintee",
+"off": 4.48,
+"ele": null
+},
+"stops": [
+{
+"sc": 1.049,
+"sim": 1,
+"k": "peak",
+"ll": [
+56.79686,
+-5.00353
+],
+"label": "Ben Nevis",
+"off": 0.03,
+"ele": "1345"
+}
+],
+"pts": [
+[
+56.81092,
+-5.0725
+],
+[
+56.79686,
+-5.00353
+]
+],
+"s0": "Achintee",
+"routed": "1/1",
+"km": 7.7,
+"exp": 8.5,
+"ratio": 0.91,
+"hi": 1327,
+"e": 1345,
+"ele": 1345,
+"gain": 1294,
+"loss": 0,
+"gaps": [
+0.02,
+0.0
+],
+"foot": 7.6,
+"road": 0.1,
+"gap": 0,
+"size": 184978
+},
+{
+"n": "Fairfield Horseshoe",
+"slug": "fairfield-horseshoe",
+"fail": [],
+"start": {
+"sc": 1.037,
+"sim": 1,
+"k": "place",
+"ll": [
+54.44722,
+-2.97971
+],
+"label": "Rydal",
+"off": 2.33,
+"ele": null
+},
+"stops": [
+{
+"sc": 1.045,
+"sim": 1,
+"k": "peak",
+"ll": [
+54.46613,
+-2.99511
+],
+"label": "Heron Pike",
+"off": 0.24,
+"ele": "612"
+},
+{
+"sc": 1.05,
+"sim": 1,
+"k": "peak",
+"ll": [
+54.49705,
+-2.99163
+],
+"label": "Fairfield",
+"off": 0.02,
+"ele": "873.3"
+},
+{
+"sc": 1.048,
+"sim": 1,
+"k": "peak",
+"ll": [
+54.48542,
+-2.96695
+],
+"label": "Dove Crag",
+"off": 0.09,
+"ele": "792"
+},
+{
+"sc": 1.039,
+"sim": 1,
+"k": "peak",
+"ll": [
+54.46209,
+-2.96797
+],
+"label": "Low Pike",
+"off": 0.57,
+"ele": "508"
+}
+],
+"pts": [
+[
+54.44722,
+-2.97971
+],
+[
+54.46613,
+-2.99511
+],
+[
+54.49705,
+-2.99163
+],
+[
+54.48542,
+-2.96695
+],
+[
+54.46209,
+-2.96797
+],
+[
+54.44722,
+-2.97971
+]
+],
+"s0": "Rydal",
+"routed": "5/5",
+"km": 16.0,
+"exp": 17.0,
+"ratio": 0.94,
+"hi": 870,
+"e": 873,
+"ele": 508,
+"gain": 975,
+"loss": 964,
+"gaps": [
+0.08,
+0.01,
+0.01,
+0.01,
+0.01,
+0.02,
+0.02,
+0.0,
+0.0,
+0.08
+],
+"foot": 15.5,
+"road": 0.3,
+"gap": 0,
+"size": 252622
+},
+{
+"n": "Coire Mhic Fhearchair, Beinn Eighe",
+"slug": "coire-mhic-fhearchair-beinn-eighe",
+"fail": [
+"distance 14.5 vs 7.5 expected"
+],
+"start": {
+"sc": 0.939,
+"sim": 1,
+"k": "place",
+"ll": [
+57.54459,
+-5.51035
+],
+"label": "Torridon",
+"off": 6.48,
+"ele": null
+},
+"stops": [
+{
+"sc": 1.025,
+"sim": 1,
+"k": "lake",
+"ll": [
+57.5911,
+-5.445
+],
+"label": "Loch Coire Mhic Fhearchair",
+"off": 1.26,
+"ele": null
+}
+],
+"pts": [
+[
+57.5501,
+-5.52034
+],
+[
+57.5911,
+-5.445
+]
+],
+"s0": "Trailhead near Am ploc",
+"routed": "1/1",
+"km": 14.5,
+"exp": 7.5,
+"ratio": 1.93,
+"hi": 592,
+"e": 600,
+"ele": null,
+"gain": 583,
+"loss": 12,
+"gaps": [
+0.0,
+0.11
+],
+"foot": 12.6,
+"road": 1.8,
+"gap": 0,
+"size": 191672,
+"second": {
+"n": "Coire Mhic Fhearchair, Beinn Eighe",
+"slug": "coire-mhic-fhearchair-beinn-eighe",
+"start": {
+"sc": 0.939,
+"sim": 1,
+"k": "place",
+"ll": [
+57.54459,
+-5.51035
+],
+"label": "Torridon",
+"off": 6.48,
+"ele": null
+},
+"stops": [
+{
+"sc": 1.025,
+"sim": 1,
+"k": "lake",
+"ll": [
+57.5911,
+-5.445
+],
+"label": "Loch Coire Mhic Fhearchair",
+"off": 1.26,
+"ele": null
+}
+],
+"fail": [
+"height 931 vs 600"
+],
+"roadhead": 1,
+"pts": [
+[
+57.56487,
+-5.38319
+],
+[
+57.5911,
+-5.445
+]
+],
+"s0": "Trailhead near Stuc Coire an Laoigh",
+"routed": "1/1",
+"km": 6.9,
+"exp": 7.5,
+"ratio": 0.92,
+"hi": 931,
+"e": 600,
+"ele": null,
+"gain": 929,
+"loss": 435,
+"gaps": [
+0.0,
+0.11
+],
+"foot": 6.8,
+"road": 0,
+"gap": 0,
+"size": 157777
+}
+},
+{
+"n": "Malvern Hills End to End",
+"slug": "malvern-hills-end-to-end",
+"fail": [],
+"start": {
+"sc": 1.009,
+"sim": 1,
+"k": "place",
+"ll": [
+52.02929,
+-2.35163
+],
+"label": "Hollybush",
+"off": 3.22,
+"ele": null
+},
+"stops": [
+{
+"sc": 1.049,
+"sim": 1,
+"k": "peak",
+"ll": [
+52.05825,
+-2.35191
+],
+"label": "Herefordshire Beacon",
+"off": 0.03,
+"ele": "338"
+},
+{
+"sc": 1.049,
+"sim": 1,
+"k": "peak",
+"ll": [
+52.10484,
+-2.33896
+],
+"label": "Worcestershire Beacon",
+"off": 0.07,
+"ele": "425"
+},
+{
+"sc": 1.038,
+"sim": 1,
+"k": "peak",
+"ll": [
+52.11511,
+-2.33827
+],
+"label": "North Hill",
+"off": 0.59,
+"ele": "398"
+}
+],
+"pts": [
+[
+52.02929,
+-2.35163
+],
+[
+52.05825,
+-2.35191
+],
+[
+52.10484,
+-2.33896
+],
+[
+52.11511,
+-2.33827
+]
+],
+"s0": "Hollybush",
+"routed": "3/3",
+"km": 11.1,
+"exp": 15.0,
+"ratio": 0.74,
+"hi": 420,
+"e": 425,
+"ele": 398,
+"gain": 504,
+"loss": 293,
+"gaps": [
+0.02,
+0.01,
+0.01,
+0.0,
+0.0,
+0.0
+],
+"foot": 10.7,
+"road": 0.4,
+"gap": 0,
+"size": 238946
+},
+{
+"n": "Cuilcagh Boardwalk",
+"slug": "cuilcagh-boardwalk",
+"start": null,
+"stops": [
+{
+"sc": 1.048,
+"sim": 1,
+"k": "peak",
+"ll": [
+54.20075,
+-7.81174
+],
+"label": "Cuilcagh",
+"off": 0.1,
+"ele": "666"
+}
+],
+"fail": [],
+"roadhead": 1,
+"pts": [
+[
+54.16915,
+-7.81783
+],
+[
+54.20075,
+-7.81174
+]
+],
+"s0": "Trailhead near Bellavally Gap",
+"routed": "1/1",
+"km": 5.1,
+"exp": 7.5,
+"ratio": 0.68,
+"hi": 650,
+"e": 665,
+"ele": 666,
+"gain": 316,
+"loss": 12,
+"gaps": [
+0.0,
+0.0
+],
+"foot": 5.1,
+"road": 0,
+"gap": 0,
+"size": 84167
+},
+{
+"n": "The Merrick",
+"slug": "the-merrick",
+"fail": [],
+"start": {
+"sc": 0.938,
+"sim": 1,
+"k": "fort",
+"ll": [
+55.09219,
+-4.48376
+],
+"label": "Bruce's Stone",
+"off": 5.33,
+"ele": null
+},
+"stops": [
+{
+"sc": 1.049,
+"sim": 1,
+"k": "peak",
+"ll": [
+55.1393,
+-4.46848
+],
+"label": "Merrick",
+"off": 0.05,
+"ele": "843"
+}
+],
+"pts": [
+[
+55.09219,
+-4.48376
+],
+[
+55.1393,
+-4.46848
+]
+],
+"s0": "Bruce's Stone",
+"routed": "1/1",
+"km": 6.5,
+"exp": 7.0,
+"ratio": 0.93,
+"hi": 821,
+"e": 843,
+"ele": 843,
+"gain": 728,
+"loss": 48,
+"gaps": [
+0.0,
+0.01
+],
+"foot": 6.5,
+"road": 0.0,
+"gap": 0,
+"size": 100055
+},
+{
+"n": "Helvellyn by Striding Edge",
+"slug": "helvellyn-by-striding-edge",
+"fail": [],
+"start": {
+"sc": 1.029,
+"sim": 1,
+"k": "place",
+"ll": [
+54.54429,
+-2.94988
+],
+"label": "Glenridding",
+"off": 3.08,
+"ele": null
+},
+"stops": [
+{
+"sc": 0.951,
+"sim": 1,
+"k": "place",
+"ll": [
+54.53072,
+-2.99152
+],
+"label": "Hole-in-the-wall",
+"off": 0.44,
+"ele": null
+},
+{
+"sc": 1.042,
+"sim": 1,
+"k": "ridge",
+"ll": [
+54.52607,
+-3.00588
+],
+"label": "Striding Edge",
+"off": 0.4,
+"ele": null
+},
+{
+"sc": 1.049,
+"sim": 1,
+"k": "peak",
+"ll": [
+54.52697,
+-3.01754
+],
+"label": "Helvellyn",
+"off": 0.03,
+"ele": "949.8"
+},
+{
+"sc": 1.022,
+"sim": 1,
+"k": "ridge",
+"ll": [
+54.53,
+-3.01587
+],
+"label": "Swirral Edge",
+"off": 0.39,
+"ele": null
+}
+],
+"pts": [
+[
+54.54169,
+-2.95489
+],
+[
+54.53072,
+-2.99152
+],
+[
+54.52607,
+-3.00588
+],
+[
+54.52697,
+-3.01754
+],
+[
+54.53,
+-3.01587
+],
+[
+54.54169,
+-2.95489
+]
+],
+"s0": "Glenridding",
+"routed": "5/5",
+"km": 10.4,
+"exp": 14.0,
+"ratio": 0.74,
+"hi": 942,
+"e": 950,
+"ele": null,
+"gain": 769,
+"loss": 762,
+"gaps": [
+0.0,
+0.0,
+0.0,
+0.05,
+0.05,
+0.01,
+0.01,
+0.01,
+0.01,
+0.0
+],
+"foot": 10.3,
+"road": 0,
+"gap": 0,
+"size": 242381
+},
+{
+"n": "Kinder Scout by Jacob's Ladder",
+"slug": "kinder-scout-by-jacob-s-ladder",
+"fail": [],
+"start": {
+"sc": 1.037,
+"sim": 1,
+"k": "station",
+"ll": [
+53.36482,
+-1.81725
+],
+"label": "Edale",
+"off": 1.96,
+"ele": null
+},
+"stops": [
+{
+"sc": 0.977,
+"sim": 0.93,
+"k": "camp_site",
+"ll": [
+53.36603,
+-1.84666
+],
+"label": "Upper Booth Farm Campsite",
+"off": 0.15,
+"ele": null
+},
+{
+"sc": 1.019,
+"sim": 0.98,
+"k": "historic",
+"ll": [
+53.37224,
+-1.86885
+],
+"label": "Jacobs Ladder",
+"off": 0.55,
+"ele": null
+},
+{
+"sc": 1.046,
+"sim": 1,
+"k": "peak",
+"ll": [
+53.38034,
+-1.88263
+],
+"label": "Kinder Low",
+"off": 0.18,
+"ele": "633"
+},
+{
+"sc": 1.042,
+"sim": 1,
+"k": "peak",
+"ll": [
+53.37829,
+-1.83627
+],
+"label": "Grindslow Knoll",
+"off": 0.42,
+"ele": "600.6"
+}
+],
+"pts": [
+[
+53.36482,
+-1.81725
+],
+[
+53.36603,
+-1.84666
+],
+[
+53.37224,
+-1.86885
+],
+[
+53.38034,
+-1.88263
+],
+[
+53.37829,
+-1.83627
+],
+[
+53.36482,
+-1.81725
+]
+],
+"s0": "Edale",
+"routed": "5/5",
+"km": 12.9,
+"exp": 14.0,
+"ratio": 0.92,
+"hi": 633,
+"e": 633,
+"ele": 601,
+"gain": 399,
+"loss": 389,
+"gaps": [
+0.0,
+0.02,
+0.02,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.0
+],
+"foot": 10.8,
+"road": 2.0,
+"gap": 0,
+"size": 263370
+},
+{
+"n": "The Roaches and Lud's Church",
+"slug": "the-roaches-and-lud-s-church",
+"fail": [],
+"start": {
+"sc": 1.012,
+"sim": 1,
+"k": "place",
+"ll": [
+53.14506,
+-1.98016
+],
+"label": "Upper Hulme",
+"off": 3.28,
+"ele": null
+},
+"stops": [
+{
+"sc": 1.033,
+"sim": 1,
+"k": "peak",
+"ll": [
+53.17213,
+-1.99988
+],
+"label": "The Roaches",
+"off": 0.86,
+"ele": "505"
+},
+{
+"sc": 1.048,
+"sim": 1,
+"k": "attraction",
+"ll": [
+53.18779,
+-2.02073
+],
+"label": "Lud's Church",
+"off": 0.1,
+"ele": null
+}
+],
+"pts": [
+[
+53.14506,
+-1.98016
+],
+[
+53.17213,
+-1.99988
+],
+[
+53.18779,
+-2.02073
+]
+],
+"s0": "Upper Hulme",
+"routed": "2/2",
+"km": 6.6,
+"exp": 7.0,
+"ratio": 0.94,
+"hi": 492,
+"e": 505,
+"ele": null,
+"gain": 220,
+"loss": 143,
+"gaps": [
+0.04,
+0.01,
+0.01,
+0.0
+],
+"foot": 5.8,
+"road": 0.8,
+"gap": 0,
+"size": 133478
+},
+{
+"n": "Seven Sisters",
+"slug": "seven-sisters",
+"fail": [],
+"start": {
+"sc": 1.016,
+"sim": 1,
+"k": "place",
+"ll": [
+50.77569,
+0.15225
+],
+"label": "Exceat",
+"off": 5.01,
+"ele": null
+},
+"stops": [
+{
+"sc": 0.959,
+"sim": 1,
+"k": "place",
+"ll": [
+50.74274,
+0.20082
+],
+"label": "Birling Gap",
+"off": 0.06,
+"ele": null
+},
+{
+"sc": 1.046,
+"sim": 1,
+"k": "cliff",
+"ll": [
+50.73819,
+0.24947
+],
+"label": "Beachy Head",
+"off": 0.22,
+"ele": null
+},
+{
+"sc": 0.951,
+"sim": 1,
+"k": "place",
+"ll": [
+50.76644,
+0.27815
+],
+"label": "Eastbourne",
+"off": 0.45,
+"ele": null
+}
+],
+"pts": [
+[
+50.77569,
+0.15225
+],
+[
+50.74274,
+0.20082
+],
+[
+50.73819,
+0.24947
+],
+[
+50.7619,
+0.27116
+]
+],
+"s0": "Exceat",
+"routed": "3/3",
+"km": 13.4,
+"exp": 14.0,
+"ratio": 0.96,
+"hi": 160,
+"e": 162,
+"ele": null,
+"gain": 273,
+"loss": 239,
+"gaps": [
+0.02,
+0.01,
+0.01,
+0.02,
+0.02,
+0.0
+],
+"foot": 12.4,
+"road": 0.9,
+"gap": 0,
+"size": 170391
+},
+{
+"n": "Snowdon by the Llanberis Path",
+"slug": "snowdon-by-the-llanberis-path",
+"fail": [],
+"start": {
+"sc": 0.962,
+"sim": 1,
+"k": "place",
+"ll": [
+53.12128,
+-4.12775
+],
+"label": "Llanberis",
+"off": 7.59,
+"ele": null
+},
+"stops": [
+{
+"sc": 0.866,
+"sim": 0.88,
+"k": "cliff",
+"ll": [
+53.05877,
+-4.08207
+],
+"label": "Clogwyn Du",
+"off": 2.93,
+"ele": null
+},
+{
+"sc": 1.049,
+"sim": 1,
+"k": "peak",
+"ll": [
+53.06849,
+-4.07623
+],
+"label": "Snowdon",
+"off": 0.06,
+"ele": "1085"
+}
+],
+"pts": [
+[
+53.11811,
+-4.12529
+],
+[
+53.05877,
+-4.08207
+],
+[
+53.06849,
+-4.07623
+]
+],
+"s0": "Llanberis",
+"routed": "2/2",
+"km": 10.4,
+"exp": 7.0,
+"ratio": 1.49,
+"hi": 1038,
+"e": 1085,
+"ele": 1085,
+"gain": 1166,
+"loss": 249,
+"gaps": [
+0.0,
+0.07,
+0.07,
+0.0
+],
+"foot": 8.8,
+"road": 1.5,
+"gap": 0,
+"size": 224337
+},
+{
+"n": "Carnedd Llewelyn",
+"slug": "carnedd-llewelyn",
+"fail": [],
+"start": {
+"sc": 0.939,
+"sim": 1,
+"k": "alpine_hut",
+"ll": [
+53.12259,
+-3.95676
+],
+"label": "Helyg",
+"off": 3.51,
+"ele": null
+},
+"stops": [
+{
+"sc": 1.046,
+"sim": 1,
+"k": "cliff",
+"ll": [
+53.15414,
+-3.95701
+],
+"label": "Craig yr Ysfa",
+"off": 0.18,
+"ele": null
+},
+{
+"sc": 1.05,
+"sim": 1,
+"k": "peak",
+"ll": [
+53.1601,
+-3.9703
+],
+"label": "Carnedd Llewelyn",
+"off": 0.02,
+"ele": "1064"
+}
+],
+"pts": [
+[
+53.12338,
+-3.96247
+],
+[
+53.15414,
+-3.95701
+],
+[
+53.1601,
+-3.9703
+]
+],
+"s0": "Helyg",
+"routed": "2/2",
+"km": 5.1,
+"exp": 7.0,
+"ratio": 0.73,
+"hi": 1046,
+"e": 1064,
+"ele": 1064,
+"gain": 750,
+"loss": 0,
+"gaps": [
+0.0,
+0.02,
+0.02,
+0.0
+],
+"foot": 5.0,
+"road": 0,
+"gap": 0,
+"size": 127771
+},
+{
+"n": "Lugnaquilla",
+"slug": "lugnaquilla",
+"fail": [],
+"start": {
+"sc": 1.042,
+"sim": 1,
+"k": "place",
+"ll": [
+52.98793,
+-6.44092
+],
+"label": "Baravore",
+"off": 0.69,
+"ele": null
+},
+"stops": [
+{
+"sc": 0.883,
+"sim": 0.93,
+"k": "trail",
+"ll": [
+52.98181,
+-6.4395
+],
+"label": "Fraughan Rock Glen - Lugnaquilla",
+"off": 0.36,
+"ele": null
+},
+{
+"sc": 1.049,
+"sim": 1,
+"k": "peak",
+"ll": [
+52.96715,
+-6.46463
+],
+"label": "Lugnaquilla",
+"off": 0.05,
+"ele": "924.7"
+}
+],
+"pts": [
+[
+52.98793,
+-6.44092
+],
+[
+52.98181,
+-6.4395
+],
+[
+52.96715,
+-6.46463
+]
+],
+"s0": "Baravore",
+"routed": "2/2",
+"km": 5.3,
+"exp": 7.0,
+"ratio": 0.76,
+"hi": 917,
+"e": 925,
+"ele": 925,
+"gain": 548,
+"loss": 255,
+"gaps": [
+0.02,
+0.0,
+0.0,
+0.01
+],
+"foot": 5.3,
+"road": 0,
+"gap": 0,
+"size": 83541
+},
+{
+"n": "Sandwood Bay",
+"slug": "sandwood-bay",
+"fail": [],
+"start": {
+"sc": 0.974,
+"sim": 1,
+"k": "place",
+"ll": [
+58.49092,
+-5.09753
+],
+"label": "Blairmore",
+"off": 6.22,
+"ele": null
+},
+"stops": [
+{
+"sc": 0.991,
+"sim": 1,
+"k": "beach",
+"ll": [
+58.54195,
+-5.05359
+],
+"label": "Sandwood Bay",
+"off": 0.43,
+"ele": null
+}
+],
+"pts": [
+[
+58.49092,
+-5.09753
+],
+[
+58.54195,
+-5.05359
+]
+],
+"s0": "Blairmore",
+"routed": "1/1",
+"km": 7.4,
+"exp": 6.5,
+"ratio": 1.14,
+"hi": 107,
+"e": 150,
+"ele": null,
+"gain": 38,
+"loss": 102,
+"gaps": [
+0.02,
+0.14
+],
+"foot": 7.2,
+"road": 0.1,
+"gap": 0,
+"size": 83400
+},
+{
+"n": "High Cup Nick",
+"slug": "high-cup-nick",
+"fail": [],
+"start": {
+"sc": 0.983,
+"sim": 1,
+"k": "place",
+"ll": [
+54.61945,
+-2.48109
+],
+"label": "Dufton",
+"off": 5.46,
+"ele": null
+},
+"stops": [
+{
+"sc": 0.95,
+"sim": 0.93,
+"k": "cliff",
+"ll": [
+54.62617,
+-2.39711
+],
+"label": "High Cup Scar",
+"off": 0.52,
+"ele": null
+}
+],
+"pts": [
+[
+54.61945,
+-2.48109
+],
+[
+54.62617,
+-2.39711
+]
+],
+"s0": "Dufton",
+"routed": "1/1",
+"km": 7.0,
+"exp": 6.5,
+"ratio": 1.08,
+"hi": 579,
+"e": 590,
+"ele": null,
+"gain": 390,
+"loss": 12,
+"gaps": [
+0.04,
+0.05
+],
+"foot": 5.4,
+"road": 1.5,
+"gap": 0,
+"size": 122963
+},
+{
+"n": "Stanage Edge",
+"slug": "stanage-edge",
+"fail": [],
+"start": {
+"sc": 1.005,
+"sim": 1,
+"k": "place",
+"ll": [
+53.32979,
+-1.65455
+],
+"label": "Hathersage",
+"off": 3.68,
+"ele": null
+},
+"stops": [
+{
+"sc": 1.031,
+"sim": 1,
+"k": "cliff",
+"ll": [
+53.36293,
+-1.65496
+],
+"label": "Stanage Edge",
+"off": 0.94,
+"ele": null
+}
+],
+"pts": [
+[
+53.32979,
+-1.65455
+],
+[
+53.36293,
+-1.65496
+]
+],
+"s0": "Hathersage",
+"routed": "1/1",
+"km": 4.7,
+"exp": 6.5,
+"ratio": 0.72,
+"hi": 440,
+"e": 458,
+"ele": null,
+"gain": 272,
+"loss": 0,
+"gaps": [
+0.02,
+0.02
+],
+"foot": 4.1,
+"road": 0.6,
+"gap": 0,
+"size": 113065
+},
+{
+"n": "The Cheviot",
+"slug": "the-cheviot",
+"fail": [],
+"start": {
+"sc": 1.028,
+"sim": 1,
+"k": "place",
+"ll": [
+55.49078,
+-2.08649
+],
+"label": "Langleeford",
+"off": 1.8,
+"ele": null
+},
+"stops": [
+{
+"sc": 1.043,
+"sim": 1,
+"k": "peak",
+"ll": [
+55.49095,
+-2.11513
+],
+"label": "Scald Hill",
+"off": 0.33,
+"ele": "549"
+},
+{
+"sc": 1.046,
+"sim": 1,
+"k": "peak",
+"ll": [
+55.47849,
+-2.14775
+],
+"label": "The Cheviot",
+"off": 0.18,
+"ele": "816.0"
+}
+],
+"pts": [
+[
+55.49078,
+-2.08649
+],
+[
+55.49095,
+-2.11513
+],
+[
+55.47849,
+-2.14775
+]
+],
+"s0": "Langleeford",
+"routed": "2/2",
+"km": 6.1,
+"exp": 6.5,
+"ratio": 0.94,
+"hi": 815,
+"e": 815,
+"ele": 816,
+"gain": 567,
+"loss": 26,
+"gaps": [
+0.09,
+0.04,
+0.04,
+0.13
+],
+"foot": 5.3,
+"road": 0.4,
+"gap": 0,
+"size": 117208
+},
+{
+"n": "Snowdon by the Pyg and Miners' Tracks",
+"slug": "snowdon-by-the-pyg-and-miners-tracks",
+"fail": [],
+"start": {
+"sc": 0.971,
+"sim": 1,
+"k": "saddle",
+"ll": [
+53.08064,
+-4.02048
+],
+"label": "Pen-y-Pass",
+"off": 3.96,
+"ele": "359"
+},
+"stops": [
+{
+"sc": 1.049,
+"sim": 1,
+"k": "peak",
+"ll": [
+53.06849,
+-4.07623
+],
+"label": "Snowdon",
+"off": 0.06,
+"ele": "1085"
+},
+{
+"sc": 1.04,
+"sim": 1,
+"k": "lake",
+"ll": [
+53.06969,
+-4.04526
+],
+"label": "Llyn Llydaw",
+"off": 0.51,
+"ele": null
+}
+],
+"pts": [
+[
+53.08064,
+-4.02048
+],
+[
+53.06849,
+-4.07623
+],
+[
+53.06969,
+-4.04526
+],
+[
+53.08064,
+-4.02048
+]
+],
+"s0": "Pen-y-Pass",
+"routed": "3/3",
+"km": 12.0,
+"exp": 13.0,
+"ratio": 0.92,
+"hi": 1038,
+"e": 1085,
+"ele": null,
+"gain": 726,
+"loss": 720,
+"gaps": [
+0.0,
+0.0,
+0.0,
+0.17,
+0.17,
+0.0
+],
+"foot": 11.5,
+"road": 0.2,
+"gap": 0,
+"size": 227685
+},
+{
+"n": "Sugar Loaf, Abergavenny",
+"slug": "sugar-loaf-abergavenny",
+"fail": [],
+"start": {
+"sc": 0.983,
+"sim": 1,
+"k": "place",
+"ll": [
+51.82132,
+-3.01479
+],
+"label": "Abergavenny",
+"off": 5.47,
+"ele": null
+},
+"stops": [
+{
+"sc": 1.049,
+"sim": 1,
+"k": "peak",
+"ll": [
+51.86272,
+-3.05791
+],
+"label": "Sugar Loaf",
+"off": 0.03,
+"ele": "596"
+}
+],
+"pts": [
+[
+51.82132,
+-3.01479
+],
+[
+51.86272,
+-3.05791
+]
+],
+"s0": "Abergavenny",
+"routed": "1/1",
+"km": 6.2,
+"exp": 6.5,
+"ratio": 0.95,
+"hi": 570,
+"e": 596,
+"ele": 596,
+"gain": 513,
+"loss": 0,
+"gaps": [
+0.03,
+0.0
+],
+"foot": 3.9,
+"road": 2.3,
+"gap": 0,
+"size": 176213
+},
+{
+"n": "Carrauntoohil",
+"slug": "carrauntoohil",
+"fail": [],
+"skipped": [
+"Devil's Ladder"
+],
+"start": {
+"sc": 0.877,
+"sim": 0.93,
+"k": "camp_site",
+"ll": [
+52.02614,
+-9.69709
+],
+"label": "Cronin's Yard Camping",
+"off": 4.31,
+"ele": null
+},
+"stops": [
+{
+"sc": 1.049,
+"sim": 1,
+"k": "peak",
+"ll": [
+51.99945,
+-9.74269
+],
+"label": "Carrauntoohil",
+"off": 0.05,
+"ele": "1038.6"
+}
+],
+"pts": [
+[
+52.02614,
+-9.69709
+],
+[
+51.99945,
+-9.74269
+]
+],
+"s0": "Cronin's Yard Camping",
+"routed": "1/1",
+"km": 5.7,
+"exp": 6.5,
+"ratio": 0.88,
+"hi": 995,
+"e": 1039,
+"ele": 1039,
+"gain": 849,
+"loss": 0,
+"gaps": [
+0.02,
+0.0
+],
+"foot": 5.7,
+"road": 0,
+"gap": 0,
+"size": 93605
+},
+{
+"n": "Cliffs of Moher Coastal Walk",
+"slug": "cliffs-of-moher-coastal-walk",
+"fail": [],
+"start": {
+"sc": 1.007,
+"sim": 1,
+"k": "place",
+"ll": [
+53.01633,
+-9.37761
+],
+"label": "Doolin",
+"off": 6.0,
+"ele": null
+},
+"stops": [
+{
+"sc": 1.028,
+"sim": 1,
+"k": "attraction",
+"ll": [
+52.97309,
+-9.43125
+],
+"label": "O'Brien's Tower",
+"off": 0.08,
+"ele": null
+},
+{
+"sc": 0.975,
+"sim": 0.93,
+"k": "fort",
+"ll": [
+52.9483,
+-9.4682
+],
+"label": "Moher Tower",
+"off": 0.26,
+"ele": null
+}
+],
+"pts": [
+[
+53.00981,
+-9.38904
+],
+[
+52.97309,
+-9.43125
+],
+[
+52.9483,
+-9.4682
+]
+],
+"s0": "Trailhead near Fisherstreet",
+"routed": "2/2",
+"km": 11.7,
+"exp": 13.0,
+"ratio": 0.9,
+"hi": 192,
+"e": 214,
+"ele": null,
+"gain": 393,
+"loss": 320,
+"gaps": [
+0.0,
+0.01,
+0.01,
+0.02
+],
+"foot": 11.3,
+"road": 0.1,
+"gap": 0.2,
+"size": 103180
+},
+{
+"n": "Ben Lomond",
+"slug": "ben-lomond",
+"fail": [],
+"start": {
+"sc": 0.994,
+"sim": 1,
+"k": "place",
+"ll": [
+56.15137,
+-4.6414
+],
+"label": "Rowardennan",
+"off": 4.36,
+"ele": null
+},
+"stops": [
+{
+"sc": 1.049,
+"sim": 1,
+"k": "peak",
+"ll": [
+56.19036,
+-4.63329
+],
+"label": "Ben Lomond",
+"off": 0.04,
+"ele": "974"
+}
+],
+"pts": [
+[
+56.15137,
+-4.6414
+],
+[
+56.19036,
+-4.63329
+]
+],
+"s0": "Rowardennan",
+"routed": "1/1",
+"km": 5.8,
+"exp": 6.0,
+"ratio": 0.97,
+"hi": 923,
+"e": 974,
+"ele": 974,
+"gain": 898,
+"loss": 0,
+"gaps": [
+0.02,
+0.0
+],
+"foot": 5.8,
+"road": 0.0,
+"gap": 0,
+"size": 111537
+},
+{
+"n": "Mam Tor and the Great Ridge",
+"slug": "mam-tor-and-the-great-ridge",
+"fail": [],
+"start": {
+"sc": 1.031,
+"sim": 1,
+"k": "place",
+"ll": [
+53.34308,
+-1.77462
+],
+"label": "Castleton",
+"off": 2.42,
+"ele": null
+},
+"stops": [
+{
+"sc": 1.049,
+"sim": 1,
+"k": "peak",
+"ll": [
+53.34926,
+-1.80964
+],
+"label": "Mam Tor",
+"off": 0.04,
+"ele": "517"
+},
+{
+"sc": 1.039,
+"sim": 1,
+"k": "saddle",
+"ll": [
+53.35737,
+-1.79726
+],
+"label": "Hollins Cross",
+"off": 0.55,
+"ele": "388"
+},
+{
+"sc": 1.042,
+"sim": 1,
+"k": "peak",
+"ll": [
+53.36489,
+-1.77142
+],
+"label": "Lose Hill",
+"off": 0.42,
+"ele": "476"
+}
+],
+"pts": [
+[
+53.34308,
+-1.77462
+],
+[
+53.34926,
+-1.80964
+],
+[
+53.35737,
+-1.79726
+],
+[
+53.36489,
+-1.77142
+],
+[
+53.34308,
+-1.77462
+]
+],
+"s0": "Castleton",
+"routed": "4/4",
+"km": 10.4,
+"exp": 12.0,
+"ratio": 0.87,
+"hi": 491,
+"e": 517,
+"ele": 476,
+"gain": 369,
+"loss": 377,
+"gaps": [
+0.02,
+0.01,
+0.01,
+0.0,
+0.0,
+0.0,
+0.0,
+0.02
+],
+"foot": 8.8,
+"road": 1.5,
+"gap": 0,
+"size": 174602
+},
+{
+"n": "The Cobbler",
+"slug": "the-cobbler",
+"fail": [],
+"start": {
+"sc": 0.997,
+"sim": 1,
+"k": "place",
+"ll": [
+56.20986,
+-4.74731
+],
+"label": "Succoth",
+"off": 3.84,
+"ele": null
+},
+"stops": [
+{
+"sc": 1.046,
+"sim": 1,
+"k": "peak",
+"ll": [
+56.21318,
+-4.80915
+],
+"label": "Ben Arthur (The Cobbler)",
+"off": 0.19,
+"ele": "884"
+}
+],
+"pts": [
+[
+56.20986,
+-4.74731
+],
+[
+56.21318,
+-4.80915
+]
+],
+"s0": "Succoth",
+"routed": "1/1",
+"km": 5.4,
+"exp": 5.5,
+"ratio": 0.98,
+"hi": 849,
+"e": 884,
+"ele": 884,
+"gain": 832,
+"loss": 0,
+"gaps": [
+0.0,
+0.05
+],
+"foot": 5.2,
+"road": 0.1,
+"gap": 0,
+"size": 112800
+},
+{
+"n": "Ben Lawers",
+"slug": "ben-lawers",
+"fail": [],
+"start": {
+"sc": 0.971,
+"sim": 1,
+"k": "place",
+"ll": [
+56.49731,
+-4.24411
+],
+"label": "Edramucky",
+"off": 4.32,
+"ele": null
+},
+"stops": [
+{
+"sc": 1.049,
+"sim": 1,
+"k": "peak",
+"ll": [
+56.536,
+-4.23704
+],
+"label": "Beinn Ghlas",
+"off": 0.06,
+"ele": "1103"
+},
+{
+"sc": 1.05,
+"sim": 1,
+"k": "peak",
+"ll": [
+56.5449,
+-4.22087
+],
+"label": "Ben Lawers",
+"off": 0.01,
+"ele": "1214"
+}
+],
+"pts": [
+[
+56.51151,
+-4.26259
+],
+[
+56.536,
+-4.23704
+],
+[
+56.5449,
+-4.22087
+]
+],
+"s0": "Trailhead near Rynachulig",
+"routed": "2/2",
+"km": 5.6,
+"exp": 5.5,
+"ratio": 1.02,
+"hi": 1182,
+"e": 1214,
+"ele": 1214,
+"gain": 822,
+"loss": 66,
+"gaps": [
+0.0,
+0.01,
+0.01,
+0.01
+],
+"foot": 5.6,
+"road": 0,
+"gap": 0,
+"size": 120097
+},
+{
+"n": "Beinn Alligin",
+"slug": "beinn-alligin",
+"fail": [],
+"start": {
+"sc": 0.963,
+"sim": 1,
+"k": "place",
+"ll": [
+57.54459,
+-5.51035
+],
+"label": "Torridon",
+"off": 6.35,
+"ele": null
+},
+"stops": [
+{
+"sc": 1.025,
+"sim": 1,
+"k": "peak",
+"ll": [
+57.59081,
+-5.5728
+],
+"label": "Sgùrr Mòr",
+"off": 0.25,
+"ele": "986"
+}
+],
+"pts": [
+[
+57.5501,
+-5.52034
+],
+[
+57.59081,
+-5.5728
+]
+],
+"s0": "Trailhead near Am ploc",
+"routed": "1/1",
+"km": 8.0,
+"exp": 5.5,
+"ratio": 1.45,
+"hi": 928,
+"e": 986,
+"ele": 986,
+"gain": 1025,
+"loss": 121,
+"gaps": [
+0.0,
+0.0
+],
+"foot": 6.2,
+"road": 1.8,
+"gap": 0,
+"size": 136282
+},
+{
+"n": "Goat Fell",
+"slug": "goat-fell",
+"fail": [],
+"start": {
+"sc": 0.991,
+"sim": 1,
+"k": "place",
+"ll": [
+55.59187,
+-5.15873
+],
+"label": "Cladach",
+"off": 4.32,
+"ele": null
+},
+"stops": [
+{
+"sc": 1.05,
+"sim": 1,
+"k": "peak",
+"ll": [
+55.62583,
+-5.19199
+],
+"label": "Goat Fell",
+"off": 0.02,
+"ele": "874"
+}
+],
+"pts": [
+[
+55.59187,
+-5.15873
+],
+[
+55.62583,
+-5.19199
+]
+],
+"s0": "Cladach",
+"routed": "1/1",
+"km": 5.6,
+"exp": 5.5,
+"ratio": 1.02,
+"hi": 838,
+"e": 874,
+"ele": 874,
+"gain": 813,
+"loss": 0,
+"gaps": [
+0.06,
+0.0
+],
+"foot": 5.4,
+"road": 0.1,
+"gap": 0,
+"size": 108383
+},
+{
+"n": "Hadrian's Wall: Steel Rigg to Housesteads",
+"slug": "hadrian-s-wall-steel-rigg-to-housesteads",
+"fail": [],
+"start": {
+"sc": 0.996,
+"sim": 1,
+"k": "viewpoint",
+"ll": [
+55.0035,
+-2.37881
+],
+"label": "Steel Rigg",
+"off": 0.31,
+"ele": null
+},
+"stops": [
+{
+"sc": 1.049,
+"sim": 1,
+"k": "saddle",
+"ll": [
+55.00367,
+-2.37401
+],
+"label": "Sycamore Gap",
+"off": 0.04,
+"ele": null
+},
+{
+"sc": 1.042,
+"sim": 1,
+"k": "cliff",
+"ll": [
+55.01113,
+-2.34941
+],
+"label": "Hotbank Crags",
+"off": 0.38,
+"ele": null
+},
+{
+"sc": 1.049,
+"sim": 1,
+"k": "fort",
+"ll": [
+55.01343,
+-2.33015
+],
+"label": "Vercovicium",
+"off": 0.07,
+"ele": null
+}
+],
+"pts": [
+[
+55.0035,
+-2.37881
+],
+[
+55.00367,
+-2.37401
+],
+[
+55.01113,
+-2.34941
+],
+[
+55.01343,
+-2.33015
+]
+],
+"s0": "Steel Rigg",
+"routed": "3/3",
+"km": 4.0,
+"exp": 5.5,
+"ratio": 0.73,
+"hi": 313,
+"e": 325,
+"ele": null,
+"gain": 68,
+"loss": 66,
+"gaps": [
+0.01,
+0.01,
+0.01,
+0.08,
+0.08,
+0.02
+],
+"foot": 3.8,
+"road": 0,
+"gap": 0,
+"size": 93422
+},
+{
+"n": "Whitby to Robin Hood's Bay",
+"slug": "whitby-to-robin-hood-s-bay",
+"fail": [],
+"skipped": [
+"Saltwick Bay"
+],
+"start": {
+"sc": 0.987,
+"sim": 1,
+"k": "station",
+"ll": [
+54.48432,
+-0.61453
+],
+"label": "Whitby",
+"off": 7.69,
+"ele": null
+},
+"stops": [
+{
+"sc": 0.958,
+"sim": 1,
+"k": "place",
+"ll": [
+54.43322,
+-0.53447
+],
+"label": "Robin Hood's Bay",
+"off": 0.09,
+"ele": null
+}
+],
+"pts": [
+[
+54.48813,
+-0.61211
+],
+[
+54.43322,
+-0.53447
+]
+],
+"s0": "Whitby",
+"routed": "1/1",
+"km": 11.3,
+"exp": 11.0,
+"ratio": 1.03,
+"hi": 165,
+"e": 90,
+"ele": null,
+"gain": 180,
+"loss": 141,
+"gaps": [
+0.0,
+0.01
+],
+"foot": 8.2,
+"road": 3.0,
+"gap": 0.0,
+"size": 173088
+},
+{
+"n": "High Willhays and Yes Tor",
+"slug": "high-willhays-and-yes-tor",
+"fail": [],
+"start": {
+"sc": 0.968,
+"sim": 1,
+"k": "lake",
+"ll": [
+50.70112,
+-4.04172
+],
+"label": "Meldon Reservoir",
+"off": 2.31,
+"ele": null
+},
+"stops": [
+{
+"sc": 1.044,
+"sim": 1,
+"k": "peak",
+"ll": [
+50.69394,
+-4.01097
+],
+"label": "Yes Tor",
+"off": 0.28,
+"ele": "619"
+},
+{
+"sc": 1.048,
+"sim": 1,
+"k": "peak",
+"ll": [
+50.68522,
+-4.01115
+],
+"label": "High Willhays",
+"off": 0.09,
+"ele": "621"
+}
+],
+"pts": [
+[
+50.70112,
+-4.04172
+],
+[
+50.69394,
+-4.01097
+],
+[
+50.68522,
+-4.01115
+]
+],
+"s0": "Meldon Reservoir",
+"routed": "2/2",
+"km": 6.7,
+"exp": 5.5,
+"ratio": 1.22,
+"hi": 617,
+"e": 621,
+"ele": 621,
+"gain": 369,
+"loss": 52,
+"gaps": [
+0.08,
+0.01,
+0.01,
+0.02
+],
+"foot": 6.5,
+"road": 0.0,
+"gap": 0.0,
+"size": 114465
+},
+{
+"n": "St Ives to Zennor",
+"slug": "st-ives-to-zennor",
+"fail": [],
+"start": {
+"sc": 0.995,
+"sim": 1,
+"k": "station",
+"ll": [
+50.20885,
+-5.47777
+],
+"label": "St Ives",
+"off": 6.65,
+"ele": null
+},
+"stops": [
+{
+"sc": 0.959,
+"sim": 1,
+"k": "place",
+"ll": [
+50.19193,
+-5.56742
+],
+"label": "Zennor",
+"off": 0.03,
+"ele": null
+}
+],
+"pts": [
+[
+50.20885,
+-5.47777
+],
+[
+50.19193,
+-5.56742
+]
+],
+"s0": "St Ives",
+"routed": "1/1",
+"km": 7.8,
+"exp": 11.0,
+"ratio": 0.71,
+"hi": 135,
+"e": 100,
+"ele": null,
+"gain": 124,
+"loss": 38,
+"gaps": [
+0.02,
+0.01
+],
+"foot": 5.8,
+"road": 2.0,
+"gap": 0,
+"size": 169661
+},
+{
+"n": "Tennyson Down and the Needles",
+"slug": "tennyson-down-and-the-needles",
+"fail": [],
+"start": {
+"sc": 1.02,
+"sim": 1,
+"k": "place",
+"ll": [
+50.67031,
+-1.51098
+],
+"label": "Freshwater Bay",
+"off": 2.2,
+"ele": null
+},
+"stops": [
+{
+"sc": 1.026,
+"sim": 1,
+"k": "peak",
+"ll": [
+50.66674,
+-1.54163
+],
+"label": "Tennyson Down",
+"off": 0.18,
+"ele": "147"
+},
+{
+"sc": 1.002,
+"sim": 0.96,
+"k": "viewpoint",
+"ll": [
+50.66144,
+-1.5791
+],
+"label": "Needles Viewpoint",
+"off": 0.42,
+"ele": null
+}
+],
+"pts": [
+[
+50.67031,
+-1.51098
+],
+[
+50.66674,
+-1.54163
+],
+[
+50.66144,
+-1.5791
+]
+],
+"s0": "Freshwater Bay",
+"routed": "2/2",
+"km": 5.0,
+"exp": 5.5,
+"ratio": 0.91,
+"hi": 139,
+"e": 147,
+"ele": null,
+"gain": 150,
+"loss": 93,
+"gaps": [
+0.0,
+0.0,
+0.0,
+0.0
+],
+"foot": 4.8,
+"road": 0.2,
+"gap": 0,
+"size": 74811
+},
+{
+"n": "Galtymore",
+"slug": "galtymore",
+"fail": [],
+"start": {
+"sc": 0.943,
+"sim": 1,
+"k": "trail",
+"ll": [
+52.34442,
+-8.15979
+],
+"label": "Black Road",
+"off": 2.74,
+"ele": null
+},
+"stops": [
+{
+"sc": 1.05,
+"sim": 1,
+"k": "peak",
+"ll": [
+52.366,
+-8.17918
+],
+"label": "Galtymore",
+"off": 0.01,
+"ele": "917.9"
+}
+],
+"pts": [
+[
+52.34442,
+-8.15979
+],
+[
+52.366,
+-8.17918
+]
+],
+"s0": "Black Road",
+"routed": "1/1",
+"km": 4.1,
+"exp": 5.5,
+"ratio": 0.75,
+"hi": 893,
+"e": 918,
+"ele": 918,
+"gain": 427,
+"loss": 0,
+"gaps": [
+0.0,
+0.02
+],
+"foot": 4.1,
+"road": 0,
+"gap": 0,
+"size": 61326
+},
+{
+"n": "Bidean nam Bian",
+"slug": "bidean-nam-bian",
+"fail": [],
+"start": {
+"sc": 1.004,
+"sim": 1,
+"k": "place",
+"ll": [
+56.66309,
+-5.03622
+],
+"label": "Achnambeithach",
+"off": 1.81,
+"ele": null
+},
+"stops": [
+{
+"sc": 1.041,
+"sim": 1,
+"k": "peak",
+"ll": [
+56.64885,
+-5.02181
+],
+"label": "Stob Coire nan Lochan",
+"off": 0.47,
+"ele": "1115"
+},
+{
+"sc": 1.049,
+"sim": 1,
+"k": "peak",
+"ll": [
+56.64274,
+-5.02933
+],
+"label": "Bidean nam Bian",
+"off": 0.05,
+"ele": "1150"
+}
+],
+"pts": [
+[
+56.66309,
+-5.03622
+],
+[
+56.64885,
+-5.02181
+],
+[
+56.64274,
+-5.02933
+]
+],
+"s0": "Achnambeithach",
+"routed": "2/2",
+"km": 6.0,
+"exp": 5.0,
+"ratio": 1.2,
+"hi": 1109,
+"e": 1150,
+"ele": 1150,
+"gain": 1198,
+"loss": 187,
+"gaps": [
+0.04,
+0.0,
+0.0,
+0.0
+],
+"foot": 5.8,
+"road": 0.1,
+"gap": 0,
+"size": 123656
+},
+{
+"n": "Schiehallion",
+"slug": "schiehallion",
+"fail": [],
+"start": {
+"sc": 0.994,
+"sim": 1,
+"k": "place",
+"ll": [
+56.67848,
+-4.04068
+],
+"label": "Braes of Foss",
+"off": 3.86,
+"ele": null
+},
+"stops": [
+{
+"sc": 1.05,
+"sim": 1,
+"k": "peak",
+"ll": [
+56.66693,
+-4.1003
+],
+"label": "Schiehallion",
+"off": 0.02,
+"ele": "1083"
+}
+],
+"pts": [
+[
+56.67848,
+-4.04068
+],
+[
+56.66693,
+-4.1003
+]
+],
+"s0": "Braes of Foss",
+"routed": "1/1",
+"km": 5.7,
+"exp": 5.0,
+"ratio": 1.14,
+"hi": 1044,
+"e": 1083,
+"ele": 1083,
+"gain": 704,
+"loss": 0,
+"gaps": [
+0.01,
+0.01
+],
+"foot": 5.2,
+"road": 0.5,
+"gap": 0,
+"size": 104606
+},
+{
+"n": "Loch Muick Circuit",
+"slug": "loch-muick-circuit",
+"fail": [],
+"start": {
+"sc": 0.989,
+"sim": 1,
+"k": "place",
+"ll": [
+56.95189,
+-3.13767
+],
+"label": "Spittal of Glenmuick",
+"off": 4.22,
+"ele": null
+},
+"stops": [
+{
+"sc": 0.99,
+"sim": 1,
+"k": "wilderness_hut",
+"ll": [
+56.92743,
+-3.19085
+],
+"label": "Glas-allt-Shiel",
+"off": 0.52,
+"ele": null
+}
+],
+"pts": [
+[
+56.95189,
+-3.13767
+],
+[
+56.92743,
+-3.19085
+]
+],
+"s0": "Spittal of Glenmuick",
+"routed": "1/1",
+"km": 5.1,
+"exp": 5.0,
+"ratio": 1.02,
+"hi": 417,
+"e": 430,
+"ele": null,
+"gain": 12,
+"loss": 12,
+"gaps": [
+0.04,
+0.01
+],
+"foot": 5.0,
+"road": 0.0,
+"gap": 0,
+"size": 104248
+},
+{
+"n": "Ben Vrackie",
+"slug": "ben-vrackie",
+"fail": [],
+"start": {
+"sc": 1.002,
+"sim": 1,
+"k": "place",
+"ll": [
+56.71313,
+-3.72683
+],
+"label": "Moulin",
+"off": 3.33,
+"ele": null
+},
+"stops": [
+{
+"sc": 1.032,
+"sim": 1,
+"k": "lake",
+"ll": [
+56.74302,
+-3.72344
+],
+"label": "Loch a Choire",
+"off": 0.92,
+"ele": null
+},
+{
+"sc": 1.041,
+"sim": 1,
+"k": "peak",
+"ll": [
+56.749,
+-3.71732
+],
+"label": "Ben Vrackie",
+"off": 0.47,
+"ele": "841"
+}
+],
+"pts": [
+[
+56.71808,
+-3.72693
+],
+[
+56.74302,
+-3.72344
+],
+[
+56.749,
+-3.71732
+]
+],
+"s0": "Trailhead near Balnakeilly",
+"routed": "2/2",
+"km": 4.7,
+"exp": 5.0,
+"ratio": 0.94,
+"hi": 813,
+"e": 841,
+"ele": 841,
+"gain": 581,
+"loss": 0,
+"gaps": [
+0.0,
+0.06,
+0.06,
+0.0
+],
+"foot": 4.6,
+"road": 0,
+"gap": 0,
+"size": 118109
+},
+{
+"n": "Ben More, Mull",
+"slug": "ben-more-mull",
+"start": null,
+"stops": [
+{
+"sc": 1.049,
+"sim": 1,
+"k": "peak",
+"ll": [
+56.42483,
+-6.01404
+],
+"label": "Ben More",
+"off": 0.07,
+"ele": "966"
+}
+],
+"fail": [],
+"roadhead": 1,
+"pts": [
+[
+56.44682,
+-6.06437
+],
+[
+56.42483,
+-6.01404
+]
+],
+"s0": "Trailhead",
+"routed": "1/1",
+"km": 4.4,
+"exp": 5.0,
+"ratio": 0.88,
+"hi": 922,
+"e": 966,
+"ele": 966,
+"gain": 874,
+"loss": 0,
+"gaps": [
+0.0,
+0.0
+],
+"foot": 4.4,
+"road": 0,
+"gap": 0,
+"size": 87695
+},
+{
+"n": "Old Man of Coniston",
+"slug": "old-man-of-coniston",
+"fail": [],
+"start": {
+"sc": 1.009,
+"sim": 1,
+"k": "place",
+"ll": [
+54.36893,
+-3.07554
+],
+"label": "Coniston",
+"off": 2.82,
+"ele": null
+},
+"stops": [
+{
+"sc": 1.043,
+"sim": 1,
+"k": "lake",
+"ll": [
+54.3748,
+-3.11785
+],
+"label": "Low Water",
+"off": 0.37,
+"ele": null
+},
+{
+"sc": 1.028,
+"sim": 1,
+"k": "peak",
+"ll": [
+54.37065,
+-3.12145
+],
+"label": "Old Man of Coniston",
+"off": 0.12,
+"ele": "802.4"
+}
+],
+"pts": [
+[
+54.36893,
+-3.07554
+],
+[
+54.3748,
+-3.11785
+],
+[
+54.37065,
+-3.12145
+]
+],
+"s0": "Coniston",
+"routed": "2/2",
+"km": 4.7,
+"exp": 5.0,
+"ratio": 0.94,
+"hi": 769,
+"e": 803,
+"ele": 802,
+"gain": 711,
+"loss": 0,
+"gaps": [
+0.01,
+0.07,
+0.07,
+0.01
+],
+"foot": 4.2,
+"road": 0.3,
+"gap": 0,
+"size": 197598
+},
+{
+"n": "Dovedale",
+"slug": "dovedale",
+"fail": [],
+"start": {
+"sc": 0.98,
+"sim": 1,
+"k": "place",
+"ll": [
+53.0491,
+-1.76947
+],
+"label": "Thorpe",
+"off": 4.81,
+"ele": null
+},
+"stops": [
+{
+"sc": 0.956,
+"sim": 1,
+"k": "place",
+"ll": [
+53.08971,
+-1.7941
+],
+"label": "Milldale",
+"off": 0.2,
+"ele": null
+}
+],
+"pts": [
+[
+53.05177,
+-1.76928
+],
+[
+53.08971,
+-1.7941
+]
+],
+"s0": "Thorpe",
+"routed": "1/1",
+"km": 5.3,
+"exp": 5.0,
+"ratio": 1.06,
+"hi": 205,
+"e": 0,
+"ele": null,
+"gain": 66,
+"loss": 64,
+"gaps": [
+0.0,
+0.01
+],
+"foot": 5.2,
+"road": 0.1,
+"gap": 0,
+"size": 105796
+},
+{
+"n": "Long Mynd: Carding Mill Valley",
+"slug": "long-mynd-carding-mill-valley",
+"fail": [],
+"skipped": [
+"Carding Mill Valley"
+],
+"start": {
+"sc": 0.994,
+"sim": 1,
+"k": "place",
+"ll": [
+52.53907,
+-2.80777
+],
+"label": "Church Stretton",
+"off": 3.84,
+"ele": null
+},
+"stops": [
+{
+"sc": 1.048,
+"sim": 1,
+"k": "peak",
+"ll": [
+52.54465,
+-2.86379
+],
+"label": "Pole Bank",
+"off": 0.09,
+"ele": "517"
+}
+],
+"pts": [
+[
+52.53907,
+-2.80777
+],
+[
+52.54465,
+-2.86379
+]
+],
+"s0": "Church Stretton",
+"routed": "1/1",
+"km": 4.8,
+"exp": 5.0,
+"ratio": 0.96,
+"hi": 510,
+"e": 516,
+"ele": 517,
+"gain": 305,
+"loss": 0,
+"gaps": [
+0.0,
+0.0
+],
+"foot": 4.5,
+"road": 0.3,
+"gap": 0,
+"size": 152532
+},
+{
+"n": "Cwm Idwal and Glyder Fawr",
+"slug": "cwm-idwal-and-glyder-fawr",
+"fail": [],
+"start": {
+"sc": 0.924,
+"sim": 0.96,
+"k": "fall",
+"ll": [
+53.12467,
+-4.02184
+],
+"label": "Ogwen Falls",
+"off": 1.11,
+"ele": null
+},
+"stops": [
+{
+"sc": 1.048,
+"sim": 1,
+"k": "lake",
+"ll": [
+53.11501,
+-4.02621
+],
+"label": "Llyn Idwal",
+"off": 0.12,
+"ele": null
+},
+{
+"sc": 1.037,
+"sim": 1,
+"k": "lake",
+"ll": [
+53.10599,
+-4.03784
+],
+"label": "Llyn y Cwn",
+"off": 0.65,
+"ele": null
+},
+{
+"sc": 1.049,
+"sim": 1,
+"k": "peak",
+"ll": [
+53.10149,
+-4.02912
+],
+"label": "Glyder Fawr",
+"off": 0.05,
+"ele": "1000.8"
+}
+],
+"pts": [
+[
+53.12467,
+-4.02184
+],
+[
+53.11501,
+-4.02621
+],
+[
+53.10599,
+-4.03784
+],
+[
+53.10149,
+-4.02912
+]
+],
+"s0": "Ogwen Falls",
+"routed": "3/3",
+"km": 4.9,
+"exp": 5.0,
+"ratio": 0.98,
+"hi": 979,
+"e": 1001,
+"ele": 1001,
+"gain": 677,
+"loss": 0,
+"gaps": [
+0.09,
+0.13,
+0.13,
+0.06,
+0.06,
+0.0
+],
+"foot": 4.2,
+"road": 0.3,
+"gap": 0,
+"size": 126392
+},
+{
+"n": "Cadair Idris",
+"slug": "cadair-idris",
+"start": null,
+"stops": [
+{
+"sc": 1.046,
+"sim": 1,
+"k": "lake",
+"ll": [
+52.69337,
+-3.90286
+],
+"label": "Llyn Cau",
+"off": 0.21,
+"ele": null
+},
+{
+"sc": 1.049,
+"sim": 1,
+"k": "peak",
+"ll": [
+52.6996,
+-3.9088
+],
+"label": "Cadair Idris",
+"off": 0.05,
+"ele": "893"
+}
+],
+"fail": [],
+"roadhead": 1,
+"pts": [
+[
+52.68499,
+-3.88005
+],
+[
+52.69337,
+-3.90286
+],
+[
+52.6996,
+-3.9088
+]
+],
+"s0": "Trailhead near Bwlch Llyn Bach",
+"routed": "2/2",
+"km": 4.5,
+"exp": 5.0,
+"ratio": 0.9,
+"hi": 854,
+"e": 893,
+"ele": 893,
+"gain": 754,
+"loss": 0,
+"gaps": [
+0.0,
+0.16,
+0.16,
+0.0
+],
+"foot": 4.1,
+"road": 0,
+"gap": 0,
+"size": 95035
+},
+{
+"n": "Slieve Binnian",
+"slug": "slieve-binnian",
+"fail": [],
+"start": {
+"sc": 0.892,
+"sim": 0.93,
+"k": "camp_site",
+"ll": [
+54.13266,
+-5.94279
+],
+"label": "Carrick Little Glamping",
+"off": 2.64,
+"ele": null
+},
+"stops": [
+{
+"sc": 1.043,
+"sim": 1,
+"k": "peak",
+"ll": [
+54.14198,
+-5.98006
+],
+"label": "Slieve Binnian",
+"off": 0.33,
+"ele": "745.9"
+}
+],
+"pts": [
+[
+54.13266,
+-5.94279
+],
+[
+54.14198,
+-5.98006
+]
+],
+"s0": "Carrick Little Glamping",
+"routed": "1/1",
+"km": 3.3,
+"exp": 5.0,
+"ratio": 0.66,
+"hi": 710,
+"e": 747,
+"ele": 746,
+"gain": 520,
+"loss": 13,
+"gaps": [
+0.01,
+0.01
+],
+"foot": 2.6,
+"road": 0.7,
+"gap": 0,
+"size": 84468
+},
+{
+"n": "Slieve League",
+"slug": "slieve-league",
+"fail": [],
+"start": {
+"sc": 0.964,
+"sim": 1,
+"k": "place",
+"ll": [
+54.63588,
+-8.64226
+],
+"label": "Teelin",
+"off": 4.53,
+"ele": null
+},
+"stops": [
+{
+"sc": 1.042,
+"sim": 1,
+"k": "peak",
+"ll": [
+54.65166,
+-8.70721
+],
+"label": "Slieve League",
+"off": 0.41,
+"ele": "596.4"
+}
+],
+"pts": [
+[
+54.63829,
+-8.65287
+],
+[
+54.65166,
+-8.70721
+]
+],
+"s0": "Trailhead near Teelin",
+"routed": "1/1",
+"km": 5.1,
+"exp": 5.0,
+"ratio": 1.02,
+"hi": 576,
+"e": 595,
+"ele": 596,
+"gain": 538,
+"loss": 29,
+"gaps": [
+0.0,
+0.04
+],
+"foot": 5.0,
+"road": 0,
+"gap": 0,
+"size": 82700
+},
+{
+"n": "Devil's Staircase",
+"slug": "devil-s-staircase",
+"fail": [],
+"start": {
+"sc": 0.986,
+"sim": 1,
+"k": "place",
+"ll": [
+56.66479,
+-4.90333
+],
+"label": "Allt na Fèithe",
+"off": 6.66,
+"ele": null
+},
+"stops": [
+{
+"sc": 0.959,
+"sim": 1,
+"k": "place",
+"ll": [
+56.7143,
+-4.96478
+],
+"label": "Kinlochleven",
+"off": 0.04,
+"ele": null
+}
+],
+"pts": [
+[
+56.66479,
+-4.90333
+],
+[
+56.7143,
+-4.96478
+]
+],
+"s0": "Allt na Fèithe",
+"routed": "1/1",
+"km": 9.9,
+"exp": 9.0,
+"ratio": 1.1,
+"hi": 548,
+"e": 548,
+"ele": null,
+"gain": 264,
+"loss": 539,
+"gaps": [
+0.01,
+0.03
+],
+"foot": 9.8,
+"road": 0.1,
+"gap": 0,
+"size": 172213
+},
+{
+"n": "Coire Lagan",
+"slug": "coire-lagan",
+"fail": [],
+"start": {
+"sc": 0.997,
+"sim": 1,
+"k": "place",
+"ll": [
+57.21035,
+-6.28972
+],
+"label": "Glen Brittle",
+"off": 3.39,
+"ele": null
+},
+"stops": [
+{
+"sc": 0.979,
+"sim": 0.93,
+"k": "lake",
+"ll": [
+57.20736,
+-6.23364
+],
+"label": "Lochan Coire Lagan",
+"off": 0.21,
+"ele": "565"
+}
+],
+"pts": [
+[
+57.21035,
+-6.28972
+],
+[
+57.20736,
+-6.23364
+]
+],
+"s0": "Glen Brittle",
+"routed": "1/1",
+"km": 4.0,
+"exp": 4.5,
+"ratio": 0.89,
+"hi": 578,
+"e": 570,
+"ele": 565,
+"gain": 561,
+"loss": 0,
+"gaps": [
+0.03,
+0.06
+],
+"foot": 3.8,
+"road": 0.2,
+"gap": 0,
+"size": 122176
+},
+{
+"n": "Old Man of Hoy",
+"slug": "old-man-of-hoy",
+"fail": [],
+"start": {
+"sc": 1.009,
+"sim": 1,
+"k": "place",
+"ll": [
+58.87405,
+-3.39225
+],
+"label": "Rackwick",
+"off": 2.61,
+"ele": null
+},
+"stops": [
+{
+"sc": 1.049,
+"sim": 1,
+"k": "peak",
+"ll": [
+58.88652,
+-3.43083
+],
+"label": "Old Man of Hoy",
+"off": 0.07,
+"ele": "137"
+}
+],
+"pts": [
+[
+58.87405,
+-3.39225
+],
+[
+58.88652,
+-3.43083
+]
+],
+"s0": "Rackwick",
+"routed": "1/1",
+"km": 3.6,
+"exp": 4.5,
+"ratio": 0.8,
+"hi": 123,
+"e": 150,
+"ele": 137,
+"gain": 75,
+"loss": 70,
+"gaps": [
+0.05,
+0.17
+],
+"foot": 3.3,
+"road": 0.1,
+"gap": 0,
+"size": 63702
+},
+{
+"n": "Scafell Pike from Wasdale",
+"slug": "scafell-pike-from-wasdale",
+"fail": [],
+"start": {
+"sc": 1.0,
+"sim": 1,
+"k": "place",
+"ll": [
+54.46769,
+-3.25621
+],
+"label": "Wasdale Head",
+"off": 3.24,
+"ele": null
+},
+"stops": [
+{
+"sc": 1.049,
+"sim": 1,
+"k": "peak",
+"ll": [
+54.45426,
+-3.21165
+],
+"label": "Scafell Pike",
+"off": 0.04,
+"ele": "978.07"
+}
+],
+"pts": [
+[
+54.46401,
+-3.25686
+],
+[
+54.45426,
+-3.21165
+]
+],
+"s0": "Wasdale Head",
+"routed": "1/1",
+"km": 4.2,
+"exp": 4.5,
+"ratio": 0.93,
+"hi": 960,
+"e": 978,
+"ele": 978,
+"gain": 877,
+"loss": 0,
+"gaps": [
+0.0,
+0.0
+],
+"foot": 4.2,
+"road": 0,
+"gap": 0,
+"size": 153007
+},
+{
+"n": "Langdale Pikes",
+"slug": "langdale-pikes",
+"fail": [],
+"start": {
+"sc": 0.98,
+"sim": 1,
+"k": "place",
+"ll": [
+54.44758,
+-3.07899
+],
+"label": "Great Langdale",
+"off": 1.92,
+"ele": null
+},
+"stops": [
+{
+"sc": 1.044,
+"sim": 1,
+"k": "lake",
+"ll": [
+54.45965,
+-3.10029
+],
+"label": "Stickle Tarn",
+"off": 0.3,
+"ele": null
+},
+{
+"sc": 1.048,
+"sim": 1,
+"k": "peak",
+"ll": [
+54.45689,
+-3.10948
+],
+"label": "Harrison Stickle",
+"off": 0.1,
+"ele": "735.3"
+},
+{
+"sc": 1.049,
+"sim": 1,
+"k": "peak",
+"ll": [
+54.4564,
+-3.12138
+],
+"label": "Pike of Stickle",
+"off": 0.05,
+"ele": "708.4"
+}
+],
+"pts": [
+[
+54.44758,
+-3.07899
+],
+[
+54.45965,
+-3.10029
+],
+[
+54.45689,
+-3.10948
+],
+[
+54.4564,
+-3.12138
+]
+],
+"s0": "Great Langdale",
+"routed": "3/3",
+"km": 4.5,
+"exp": 4.5,
+"ratio": 1.0,
+"hi": 698,
+"e": 736,
+"ele": 708,
+"gain": 654,
+"loss": 54,
+"gaps": [
+0.04,
+0.07,
+0.07,
+0.0,
+0.0,
+0.01
+],
+"foot": 4.3,
+"road": 0.0,
+"gap": 0,
+"size": 203211
+},
+{
+"n": "Malham Cove and Gordale Scar",
+"slug": "malham-cove-and-gordale-scar",
+"fail": [],
+"start": {
+"sc": 1.038,
+"sim": 1,
+"k": "place",
+"ll": [
+54.06127,
+-2.1529
+],
+"label": "Malham",
+"off": 1.2,
+"ele": null
+},
+"stops": [
+{
+"sc": 1.048,
+"sim": 1,
+"k": "fall",
+"ll": [
+54.06582,
+-2.13617
+],
+"label": "Janet's Foss",
+"off": 0.08,
+"ele": null
+},
+{
+"sc": 1.048,
+"sim": 1,
+"k": "attraction",
+"ll": [
+54.07266,
+-2.13057
+],
+"label": "Gordale Scar",
+"off": 0.08,
+"ele": null
+},
+{
+"sc": 1.047,
+"sim": 1,
+"k": "cliff",
+"ll": [
+54.07263,
+-2.15991
+],
+"label": "Malham Cove",
+"off": 0.13,
+"ele": null
+}
+],
+"pts": [
+[
+54.06231,
+-2.14793
+],
+[
+54.06582,
+-2.13617
+],
+[
+54.07266,
+-2.13057
+],
+[
+54.07263,
+-2.15991
+],
+[
+54.06231,
+-2.14793
+]
+],
+"s0": "Malham",
+"routed": "4/4",
+"km": 6.6,
+"exp": 9.0,
+"ratio": 0.73,
+"hi": 354,
+"e": 320,
+"ele": null,
+"gain": 170,
+"loss": 183,
+"gaps": [
+0.0,
+0.0,
+0.0,
+0.0,
+0.0,
+0.04,
+0.04,
+0.0
+],
+"foot": 5.5,
+"road": 1.0,
+"gap": 0,
+"size": 117321
+},
+{
+"n": "Land's End to Porthcurno",
+"slug": "land-s-end-to-porthcurno",
+"fail": [],
+"start": {
+"sc": 1.028,
+"sim": 1,
+"k": "place",
+"ll": [
+50.06626,
+-5.71482
+],
+"label": "Land's End",
+"off": 2.23,
+"ele": null
+},
+"stops": [
+{
+"sc": 0.953,
+"sim": 1,
+"k": "place",
+"ll": [
+50.0536,
+-5.69053
+],
+"label": "Nanjizal",
+"off": 0.33,
+"ele": null
+},
+{
+"sc": 0.979,
+"sim": 0.98,
+"k": "beach",
+"ll": [
+50.04315,
+-5.65075
+],
+"label": "Porth Curno",
+"off": 0.06,
+"ele": null
+}
+],
+"pts": [
+[
+50.06626,
+-5.71482
+],
+[
+50.0536,
+-5.69053
+],
+[
+50.04315,
+-5.65075
+]
+],
+"s0": "Land's End",
+"routed": "2/2",
+"km": 7.1,
+"exp": 9.0,
+"ratio": 0.79,
+"hi": 94,
+"e": 70,
+"ele": null,
+"gain": 95,
+"loss": 115,
+"gaps": [
+0.01,
+0.04,
+0.04,
+0.04
+],
+"foot": 6.4,
+"road": 0.6,
+"gap": 0,
+"size": 88353
+},
+{
+"n": "Boscastle to Tintagel",
+"slug": "boscastle-to-tintagel",
+"fail": [],
+"start": {
+"sc": 1.019,
+"sim": 1,
+"k": "place",
+"ll": [
+50.68954,
+-4.69237
+],
+"label": "Boscastle",
+"off": 3.17,
+"ele": null
+},
+"stops": [
+{
+"sc": 0.956,
+"sim": 1,
+"k": "place",
+"ll": [
+50.67326,
+-4.72935
+],
+"label": "Rocky Valley",
+"off": 0.2,
+"ele": null
+},
+{
+"sc": 1.047,
+"sim": 1,
+"k": "fort",
+"ll": [
+50.6687,
+-4.76111
+],
+"label": "Tintagel Castle",
+"off": 0.17,
+"ele": null
+}
+],
+"pts": [
+[
+50.68954,
+-4.69237
+],
+[
+50.67326,
+-4.72935
+],
+[
+50.6687,
+-4.76111
+]
+],
+"s0": "Boscastle",
+"routed": "2/2",
+"km": 7.8,
+"exp": 9.0,
+"ratio": 0.87,
+"hi": 91,
+"e": 100,
+"ele": null,
+"gain": 196,
+"loss": 144,
+"gaps": [
+0.03,
+0.01,
+0.01,
+0.02
+],
+"foot": 7.5,
+"road": 0.2,
+"gap": 0,
+"size": 114804
+},
+{
+"n": "Four Waterfalls Walk",
+"slug": "four-waterfalls-walk",
+"fail": [],
+"start": {
+"sc": 0.985,
+"sim": 1,
+"k": "place",
+"ll": [
+51.8095,
+-3.55341
+],
+"label": "Ystradfellte",
+"off": 2.89,
+"ele": null
+},
+"stops": [
+{
+"sc": 0.978,
+"sim": 0.93,
+"k": "fall",
+"ll": [
+51.78389,
+-3.56086
+],
+"label": "Sgŵd Isaf Clun-Gwyn",
+"off": 0.12,
+"ele": null
+},
+{
+"sc": 1.047,
+"sim": 1,
+"k": "fall",
+"ll": [
+51.77829,
+-3.55406
+],
+"label": "Sgŵd yr Eira",
+"off": 0.16,
+"ele": null
+}
+],
+"pts": [
+[
+51.79995,
+-3.55604
+],
+[
+51.78389,
+-3.56086
+],
+[
+51.77829,
+-3.55406
+]
+],
+"s0": "Trailhead near Ystradfellte",
+"routed": "2/2",
+"km": 4.5,
+"exp": 4.5,
+"ratio": 1.0,
+"hi": 266,
+"e": 0,
+"ele": null,
+"gain": 39,
+"loss": 77,
+"gaps": [
+0.0,
+0.02,
+0.02,
+0.0
+],
+"foot": 4.4,
+"road": 0,
+"gap": 0,
+"size": 79440
+},
+{
+"n": "Barafundle Bay and Bosherston Lily Ponds",
+"slug": "barafundle-bay-and-bosherston-lily-ponds",
+"fail": [],
+"start": {
+"sc": 1.044,
+"sim": 1,
+"k": "place",
+"ll": [
+51.62436,
+-4.90129
+],
+"label": "Stackpole Quay",
+"off": 0.65,
+"ele": null
+},
+"stops": [
+{
+"sc": 0.996,
+"sim": 1,
+"k": "beach",
+"ll": [
+51.61857,
+-4.90251
+],
+"label": "Barafundle Bay",
+"off": 0.18,
+"ele": null
+},
+{
+"sc": 0.956,
+"sim": 1,
+"k": "place",
+"ll": [
+51.61531,
+-4.93959
+],
+"label": "Bosherston",
+"off": 0.19,
+"ele": null
+}
+],
+"pts": [
+[
+51.62436,
+-4.90129
+],
+[
+51.61857,
+-4.90251
+],
+[
+51.61531,
+-4.93959
+]
+],
+"s0": "Stackpole Quay",
+"routed": "2/2",
+"km": 4.4,
+"exp": 9.0,
+"ratio": 0.49,
+"hi": 35,
+"e": 30,
+"ele": null,
+"gain": 25,
+"loss": 12,
+"gaps": [
+0.0,
+0.13,
+0.13,
+0.01
+],
+"foot": 4.1,
+"road": 0.1,
+"gap": 0,
+"size": 69320
+},
+{
+"n": "Slieve Donard",
+"slug": "slieve-donard",
+"fail": [],
+"start": {
+"sc": 0.987,
+"sim": 1,
+"k": "place",
+"ll": [
+54.21183,
+-5.88972
+],
+"label": "Newcastle",
+"off": 4.06,
+"ele": null
+},
+"stops": [
+{
+"sc": 1.049,
+"sim": 1,
+"k": "peak",
+"ll": [
+54.18022,
+-5.92096
+],
+"label": "Slieve Donard",
+"off": 0.07,
+"ele": "849"
+}
+],
+"pts": [
+[
+54.21183,
+-5.88972
+],
+[
+54.18022,
+-5.92096
+]
+],
+"s0": "Newcastle",
+"routed": "1/1",
+"km": 5.8,
+"exp": 4.5,
+"ratio": 1.29,
+"hi": 844,
+"e": 850,
+"ele": 849,
+"gain": 837,
+"loss": 0,
+"gaps": [
+0.02,
+0.01
+],
+"foot": 5.4,
+"road": 0.2,
+"gap": 0.1,
+"size": 131308
+},
+{
+"n": "The Spinc, Glendalough",
+"slug": "the-spinc-glendalough",
+"fail": [],
+"start": {
+"sc": 1.034,
+"sim": 1,
+"k": "place",
+"ll": [
+53.01129,
+-6.32609
+],
+"label": "Glendalough",
+"off": 1.62,
+"ele": null
+},
+"stops": [
+{
+"sc": 1.042,
+"sim": 1,
+"k": "fall",
+"ll": [
+53.00232,
+-6.34518
+],
+"label": "Poulanass Waterfall",
+"off": 0.39,
+"ele": null
+},
+{
+"sc": 1.042,
+"sim": 1,
+"k": "ridge",
+"ll": [
+53.00153,
+-6.35943
+],
+"label": "Spinc",
+"off": 0.39,
+"ele": null
+}
+],
+"pts": [
+[
+53.01129,
+-6.32609
+],
+[
+53.00232,
+-6.34518
+],
+[
+53.00153,
+-6.35943
+],
+[
+53.01129,
+-6.32609
+]
+],
+"s0": "Glendalough",
+"routed": "3/3",
+"km": 7.4,
+"exp": 9.0,
+"ratio": 0.82,
+"hi": 338,
+"e": 490,
+"ele": null,
+"gain": 193,
+"loss": 193,
+"gaps": [
+0.0,
+0.02,
+0.02,
+0.02,
+0.02,
+0.0
+],
+"foot": 7.3,
+"road": 0.0,
+"gap": 0,
+"size": 97790
+},
+{
+"n": "Mount Brandon",
+"slug": "mount-brandon",
+"fail": [],
+"start": {
+"sc": 0.998,
+"sim": 1,
+"k": "place",
+"ll": [
+52.23912,
+-10.20534
+],
+"label": "Faha",
+"off": 3.37,
+"ele": null
+},
+"stops": [
+{
+"sc": 1.049,
+"sim": 1,
+"k": "peak",
+"ll": [
+52.23519,
+-10.25435
+],
+"label": "Mount Brandon",
+"off": 0.03,
+"ele": "951.7"
+}
+],
+"pts": [
+[
+52.23912,
+-10.20534
+],
+[
+52.23519,
+-10.25435
+]
+],
+"s0": "Faha",
+"routed": "1/1",
+"km": 4.6,
+"exp": 4.5,
+"ratio": 1.02,
+"hi": 905,
+"e": 952,
+"ele": 952,
+"gain": 719,
+"loss": 0,
+"gaps": [
+0.02,
+0.01
+],
+"foot": 4.5,
+"road": 0.0,
+"gap": 0,
+"size": 83447
+},
+{
+"n": "Torc Mountain",
+"slug": "torc-mountain",
+"fail": [],
+"start": {
+"sc": 0.981,
+"sim": 1,
+"k": "fall",
+"ll": [
+52.00312,
+-9.5056
+],
+"label": "Torc Waterfall",
+"off": 1.2,
+"ele": null
+},
+"stops": [
+{
+"sc": 1.045,
+"sim": 1,
+"k": "peak",
+"ll": [
+51.99812,
+-9.52112
+],
+"label": "Torc Mountain",
+"off": 0.25,
+"ele": "535"
+}
+],
+"pts": [
+[
+52.00312,
+-9.5056
+],
+[
+51.99812,
+-9.52112
+]
+],
+"s0": "Torc Waterfall",
+"routed": "1/1",
+"km": 4.0,
+"exp": 4.5,
+"ratio": 0.89,
+"hi": 507,
+"e": 535,
+"ele": 535,
+"gain": 363,
+"loss": 0,
+"gaps": [
+0.05,
+0.01
+],
+"foot": 3.8,
+"road": 0.1,
+"gap": 0,
+"size": 69524
+},
+{
+"n": "Buachaille Etive Mòr",
+"slug": "buachaille-etive-mor",
+"fail": [],
+"start": {
+"sc": 1.016,
+"sim": 1,
+"k": "place",
+"ll": [
+56.66479,
+-4.90333
+],
+"label": "Allt na Fèithe",
+"off": 2.01,
+"ele": null
+},
+"stops": [
+{
+"sc": 1.034,
+"sim": 1,
+"k": "peak",
+"ll": [
+56.64685,
+-4.89876
+],
+"label": "Stob Dearg",
+"off": 0.8,
+"ele": "1021"
+}
+],
+"pts": [
+[
+56.66479,
+-4.90333
+],
+[
+56.64685,
+-4.89876
+]
+],
+"s0": "Allt na Fèithe",
+"routed": "1/1",
+"km": 3.6,
+"exp": 4.0,
+"ratio": 0.9,
+"hi": 990,
+"e": 1021,
+"ele": 1021,
+"gain": 697,
+"loss": 12,
+"gaps": [
+0.01,
+0.0
+],
+"foot": 3.6,
+"road": 0.0,
+"gap": 0,
+"size": 102349
+},
+{
+"n": "Blà Bheinn",
+"slug": "bla-bheinn",
+"fail": [],
+"start": {
+"sc": 0.948,
+"sim": 1,
+"k": "place",
+"ll": [
+57.21304,
+-6.01244
+],
+"label": "Torrin",
+"off": 4.91,
+"ele": null
+},
+"stops": [
+{
+"sc": 1.049,
+"sim": 1,
+"k": "peak",
+"ll": [
+57.21957,
+-6.09316
+],
+"label": "Blà Bheinn",
+"off": 0.05,
+"ele": "928"
+}
+],
+"pts": [
+[
+57.21556,
+-6.01621
+],
+[
+57.21957,
+-6.09316
+]
+],
+"s0": "Torrin",
+"routed": "1/1",
+"km": 7.0,
+"exp": 4.0,
+"ratio": 1.75,
+"hi": 886,
+"e": 928,
+"ele": 928,
+"gain": 870,
+"loss": 13,
+"gaps": [
+0.0,
+0.0
+],
+"foot": 3.9,
+"road": 3.1,
+"gap": 0,
+"size": 139165
+},
+{
+"n": "An Sgùrr, Eigg",
+"slug": "an-sgurr-eigg",
+"fail": [],
+"start": {
+"sc": 1.02,
+"sim": 1,
+"k": "place",
+"ll": [
+56.87709,
+-6.13896
+],
+"label": "Galmisdale",
+"off": 1.8,
+"ele": null
+},
+"stops": [
+{
+"sc": 1.04,
+"sim": 1,
+"k": "peak",
+"ll": [
+56.88397,
+-6.16577
+],
+"label": "An Sgùrr",
+"off": 0.49,
+"ele": "393"
+}
+],
+"pts": [
+[
+56.87709,
+-6.13896
+],
+[
+56.88397,
+-6.16577
+]
+],
+"s0": "Galmisdale",
+"routed": "1/1",
+"km": 2.7,
+"exp": 4.0,
+"ratio": 0.68,
+"hi": 276,
+"e": 393,
+"ele": 393,
+"gain": 234,
+"loss": 0,
+"gaps": [
+0.04,
+0.01
+],
+"foot": 2.3,
+"road": 0,
+"gap": 0.3,
+"size": 61971
+},
+{
+"n": "Clisham",
+"slug": "clisham",
+"start": {
+"sc": 0.969,
+"sim": 1,
+"k": "place",
+"ll": [
+57.99687,
+-6.75897
+],
+"label": "Ardvourlie",
+"off": 4.85,
+"ele": null
+},
+"stops": [
+{
+"sc": 1.049,
+"sim": 1,
+"k": "peak",
+"ll": [
+57.96373,
+-6.81255
+],
+"label": "Clisham",
+"off": 0.04,
+"ele": "799"
+}
+],
+"fail": [],
+"roadhead": 1,
+"pts": [
+[
+57.95108,
+-6.77845
+],
+[
+57.96373,
+-6.81255
+]
+],
+"s0": "Trailhead",
+"routed": "1/1",
+"km": 2.5,
+"exp": 4.0,
+"ratio": 0.62,
+"hi": 758,
+"e": 799,
+"ele": 799,
+"gain": 599,
+"loss": 0,
+"gaps": [
+0.0,
+0.01
+],
+"foot": 2.5,
+"road": 0,
+"gap": 0,
+"size": 111916
+},
+{
+"n": "Hermaness",
+"slug": "hermaness",
+"start": null,
+"stops": [
+{
+"sc": 1.041,
+"sim": 1,
+"k": "peak",
+"ll": [
+60.83644,
+-0.88543
+],
+"label": "Hermaness Hill",
+"off": 0.47,
+"ele": "200"
+}
+],
+"fail": [],
+"roadhead": 1,
+"pts": [
+[
+60.8127,
+-0.87662
+],
+[
+60.83644,
+-0.88543
+]
+],
+"s0": "Trailhead near Budabrake",
+"routed": "1/1",
+"km": 3.0,
+"exp": 4.0,
+"ratio": 0.75,
+"hi": 198,
+"e": 200,
+"ele": 200,
+"gain": 156,
+"loss": 0,
+"gaps": [
+0.0,
+0.07
+],
+"foot": 2.9,
+"road": 0,
+"gap": 0,
+"size": 61814
+},
+{
+"n": "Haystacks",
+"slug": "haystacks",
+"fail": [],
+"start": {
+"sc": 1.019,
+"sim": 1,
+"k": "place",
+"ll": [
+54.52489,
+-3.24554
+],
+"label": "Gatesgarth",
+"off": 1.86,
+"ele": null
+},
+"stops": [
+{
+"sc": 1.047,
+"sim": 1,
+"k": "saddle",
+"ll": [
+54.50886,
+-3.25376
+],
+"label": "Scarth Gap",
+"off": 0.15,
+"ele": "445"
+},
+{
+"sc": 1.047,
+"sim": 1,
+"k": "peak",
+"ll": [
+54.50724,
+-3.24731
+],
+"label": "Hay Stacks",
+"off": 0.15,
+"ele": "597"
+}
+],
+"pts": [
+[
+54.52489,
+-3.24554
+],
+[
+54.50886,
+-3.25376
+],
+[
+54.50724,
+-3.24731
+]
+],
+"s0": "Gatesgarth",
+"routed": "2/2",
+"km": 3.1,
+"exp": 4.0,
+"ratio": 0.78,
+"hi": 574,
+"e": 597,
+"ele": 597,
+"gain": 450,
+"loss": 12,
+"gaps": [
+0.02,
+0.0,
+0.0,
+0.01
+],
+"foot": 3.0,
+"road": 0.1,
+"gap": 0,
+"size": 124846
+},
+{
+"n": "Blencathra",
+"slug": "blencathra",
+"fail": [],
+"start": {
+"sc": 1.011,
+"sim": 1,
+"k": "place",
+"ll": [
+54.61902,
+-3.05213
+],
+"label": "Threlkeld",
+"off": 2.34,
+"ele": null
+},
+"stops": [
+{
+"sc": 1.05,
+"sim": 1,
+"k": "peak",
+"ll": [
+54.63998,
+-3.04972
+],
+"label": "Blencathra",
+"off": 0.02,
+"ele": "867.8"
+}
+],
+"pts": [
+[
+54.61902,
+-3.05213
+],
+[
+54.63998,
+-3.04972
+]
+],
+"s0": "Threlkeld",
+"routed": "1/1",
+"km": 3.0,
+"exp": 4.0,
+"ratio": 0.75,
+"hi": 836,
+"e": 868,
+"ele": 868,
+"gain": 675,
+"loss": 0,
+"gaps": [
+0.02,
+0.0
+],
+"foot": 3.0,
+"road": 0.0,
+"gap": 0,
+"size": 124787
+},
+{
+"n": "Dunkery Beacon",
+"slug": "dunkery-beacon",
+"fail": [],
+"start": {
+"sc": 1.009,
+"sim": 1,
+"k": "place",
+"ll": [
+51.18236,
+-3.56977
+],
+"label": "Webber's Post",
+"off": 2.48,
+"ele": null
+},
+"stops": [
+{
+"sc": 1.048,
+"sim": 1,
+"k": "peak",
+"ll": [
+51.16279,
+-3.58668
+],
+"label": "Dunkery Beacon",
+"off": 0.09,
+"ele": "519"
+}
+],
+"pts": [
+[
+51.18236,
+-3.56977
+],
+[
+51.16279,
+-3.58668
+]
+],
+"s0": "Webber's Post",
+"routed": "1/1",
+"km": 3.1,
+"exp": 4.0,
+"ratio": 0.78,
+"hi": 516,
+"e": 519,
+"ele": 519,
+"gain": 262,
+"loss": 0,
+"gaps": [
+0.03,
+0.01
+],
+"foot": 3.0,
+"road": 0.1,
+"gap": 0,
+"size": 98824
+},
+{
+"n": "Giant's Causeway Cliff Path",
+"slug": "giant-s-causeway-cliff-path",
+"fail": [],
+"start": {
+"sc": 1.001,
+"sim": 1,
+"k": "place",
+"ll": [
+55.23597,
+-6.43859
+],
+"label": "Dunseverick",
+"off": 4.67,
+"ele": null
+},
+"stops": [
+{
+"sc": 1.049,
+"sim": 1,
+"k": "attraction",
+"ll": [
+55.24083,
+-6.51168
+],
+"label": "Giant's Causeway",
+"off": 0.05,
+"ele": null
+}
+],
+"pts": [
+[
+55.23597,
+-6.43859
+],
+[
+55.24083,
+-6.51168
+]
+],
+"s0": "Dunseverick",
+"routed": "1/1",
+"km": 8.4,
+"exp": 8.0,
+"ratio": 1.05,
+"hi": 104,
+"e": 110,
+"ele": null,
+"gain": 159,
+"loss": 164,
+"gaps": [
+0.05,
+0.06
+],
+"foot": 8.1,
+"road": 0.1,
+"gap": 0,
+"size": 69280
+},
+{
+"n": "Howth Cliff Walk",
+"slug": "howth-cliff-walk",
+"fail": [
+"no match: Baily Lighthouse"
+],
+"near": [
+[
+[
+0.3,
+"Webb's Castle Rock",
+"place"
+],
+[
+0.6,
+"Lion's Head",
+"place"
+],
+[
+0.6,
+"Gaskin's Leap",
+"place"
+],
+[
+0.9,
+"Hidden Beach",
+"beach"
+],
+[
+1.0,
+"Highroom Bed",
+"place"
+],
+[
+1.0,
+"Round Tank (abandoned reservoir)",
+"historic"
+]
+]
+]
+},
+{
+"n": "The Quiraing",
+"slug": "the-quiraing",
+"fail": [],
+"start": {
+"sc": 0.982,
+"sim": 0.96,
+"k": "place",
+"ll": [
+57.64526,
+-6.27485
+],
+"label": "The Quiraing",
+"off": 0.66,
+"ele": null
+},
+"stops": [
+{
+"sc": 1.045,
+"sim": 1,
+"k": "peak",
+"ll": [
+57.63938,
+-6.27277
+],
+"label": "The Needle",
+"off": 0.24,
+"ele": "445"
+},
+{
+"sc": 1.047,
+"sim": 1,
+"k": "peak",
+"ll": [
+57.64298,
+-6.28154
+],
+"label": "Meall na Suiramach",
+"off": 0.14,
+"ele": "543"
+}
+],
+"pts": [
+[
+57.64526,
+-6.27485
+],
+[
+57.63938,
+-6.27277
+],
+[
+57.64298,
+-6.28154
+],
+[
+57.64526,
+-6.27485
+]
+],
+"s0": "The Quiraing",
+"routed": "3/3",
+"km": 6.1,
+"exp": 7.0,
+"ratio": 0.87,
+"hi": 535,
+"e": 543,
+"ele": 543,
+"gain": 275,
+"loss": 275,
+"gaps": [
+0.06,
+0.01,
+0.01,
+0.0,
+0.0,
+0.06
+],
+"foot": 6.0,
+"road": 0,
+"gap": 0,
+"size": 90762
+},
+{
+"n": "Eildon Hills",
+"slug": "eildon-hills",
+"fail": [],
+"start": {
+"sc": 1.019,
+"sim": 1,
+"k": "place",
+"ll": [
+55.59759,
+-2.71997
+],
+"label": "Melrose",
+"off": 1.72,
+"ele": null
+},
+"stops": [
+{
+"sc": 1.044,
+"sim": 1,
+"k": "peak",
+"ll": [
+55.58215,
+-2.71825
+],
+"label": "Eildon Mid Hill",
+"off": 0.31,
+"ele": "422"
+}
+],
+"pts": [
+[
+55.59759,
+-2.71997
+],
+[
+55.58215,
+-2.71825
+]
+],
+"s0": "Melrose",
+"routed": "1/1",
+"km": 2.3,
+"exp": 3.5,
+"ratio": 0.66,
+"hi": 392,
+"e": 422,
+"ele": 422,
+"gain": 284,
+"loss": 0,
+"gaps": [
+0.01,
+0.0
+],
+"foot": 2.0,
+"road": 0.2,
+"gap": 0,
+"size": 88682
+},
+{
+"n": "Buttermere Lake Walk",
+"slug": "buttermere-lake-walk",
+"fail": [],
+"start": {
+"sc": 1.019,
+"sim": 1,
+"k": "place",
+"ll": [
+54.54093,
+-3.27624
+],
+"label": "Buttermere",
+"off": 2.67,
+"ele": null
+},
+"stops": [
+{
+"sc": 0.942,
+"sim": 1,
+"k": "place",
+"ll": [
+54.52489,
+-3.24554
+],
+"label": "Gatesgarth",
+"off": 0.92,
+"ele": null
+}
+],
+"pts": [
+[
+54.54093,
+-3.27624
+],
+[
+54.52489,
+-3.24554
+],
+[
+54.54093,
+-3.27624
+]
+],
+"s0": "Buttermere",
+"routed": "2/2",
+"km": 6.3,
+"exp": 7.0,
+"ratio": 0.9,
+"hi": 124,
+"e": 120,
+"ele": null,
+"gain": 26,
+"loss": 25,
+"gaps": [
+0.02,
+0.02,
+0.02,
+0.02
+],
+"foot": 5.4,
+"road": 0.8,
+"gap": 0,
+"size": 146531
+},
+{
+"n": "White Cliffs of Dover",
+"slug": "white-cliffs-of-dover",
+"fail": [],
+"skipped": [
+"South Foreland Lighthouse"
+],
+"start": {
+"sc": 0.983,
+"sim": 1,
+"k": "place",
+"ll": [
+51.12513,
+1.31342
+],
+"label": "Dover",
+"off": 5.81,
+"ele": null
+},
+"stops": [
+{
+"sc": 0.971,
+"sim": 1,
+"k": "beach",
+"ll": [
+51.15057,
+1.3861
+],
+"label": "St Margaret's Bay",
+"off": 0.43,
+"ele": null
+}
+],
+"pts": [
+[
+51.12513,
+1.31342
+],
+[
+51.15057,
+1.3861
+]
+],
+"s0": "Dover",
+"routed": "1/1",
+"km": 6.6,
+"exp": 7.0,
+"ratio": 0.94,
+"hi": 113,
+"e": 120,
+"ele": null,
+"gain": 97,
+"loss": 91,
+"gaps": [
+0.02,
+0.04
+],
+"foot": 4.8,
+"road": 1.7,
+"gap": 0,
+"size": 146067
+},
+{
+"n": "Kynance Cove and the Lizard",
+"slug": "kynance-cove-and-the-lizard",
+"fail": [],
+"start": {
+"sc": 1.037,
+"sim": 1,
+"k": "place",
+"ll": [
+49.96877,
+-5.20392
+],
+"label": "Lizard",
+"off": 1.11,
+"ele": null
+},
+"stops": [
+{
+"sc": 0.959,
+"sim": 1,
+"k": "place",
+"ll": [
+49.95888,
+-5.20638
+],
+"label": "Lizard Point",
+"off": 0.03,
+"ele": null
+},
+{
+"sc": 1.044,
+"sim": 1,
+"k": "viewpoint",
+"ll": [
+49.97453,
+-5.22781
+],
+"label": "Kynance Cove",
+"off": 0.3,
+"ele": null
+}
+],
+"pts": [
+[
+49.96877,
+-5.20392
+],
+[
+49.95888,
+-5.20638
+],
+[
+49.97453,
+-5.22781
+],
+[
+49.96877,
+-5.20392
+]
+],
+"s0": "Lizard",
+"routed": "3/3",
+"km": 6.5,
+"exp": 7.0,
+"ratio": 0.93,
+"hi": 74,
+"e": 70,
+"ele": null,
+"gain": 106,
+"loss": 115,
+"gaps": [
+0.0,
+0.01,
+0.01,
+0.0,
+0.0,
+0.0
+],
+"foot": 5.7,
+"road": 0.7,
+"gap": 0,
+"size": 74001
+},
+{
+"n": "Pen y Fan and Corn Du",
+"slug": "pen-y-fan-and-corn-du",
+"start": null,
+"stops": [
+{
+"sc": 1.048,
+"sim": 1,
+"k": "peak",
+"ll": [
+51.88168,
+-3.44365
+],
+"label": "Corn Du",
+"off": 0.12,
+"ele": "873"
+},
+{
+"sc": 1.05,
+"sim": 1,
+"k": "peak",
+"ll": [
+51.88405,
+-3.437
+],
+"label": "Pen y Fan",
+"off": 0.01,
+"ele": "886"
+}
+],
+"fail": [],
+"roadhead": 1,
+"pts": [
+[
+51.86798,
+-3.47132
+],
+[
+51.88168,
+-3.44365
+],
+[
+51.88405,
+-3.437
+]
+],
+"s0": "Trailhead",
+"routed": "2/2",
+"km": 3.2,
+"exp": 3.5,
+"ratio": 0.91,
+"hi": 850,
+"e": 886,
+"ele": 886,
+"gain": 419,
+"loss": 13,
+"gaps": [
+0.0,
+0.01,
+0.01,
+0.01
+],
+"foot": 3.2,
+"road": 0,
+"gap": 0,
+"size": 101794
+},
+{
+"n": "Aber Falls",
+"slug": "aber-falls",
+"fail": [],
+"start": {
+"sc": 0.997,
+"sim": 1,
+"k": "place",
+"ll": [
+53.23424,
+-4.01473
+],
+"label": "Abergwyngregyn",
+"off": 2.94,
+"ele": null
+},
+"stops": [
+{
+"sc": 1.023,
+"sim": 1,
+"k": "fall",
+"ll": [
+53.21046,
+-3.99529
+],
+"label": "Aber Falls",
+"off": 0.34,
+"ele": null
+}
+],
+"pts": [
+[
+53.22822,
+-4.00523
+],
+[
+53.21046,
+-3.99529
+]
+],
+"s0": "Trailhead near Abergwyngregyn",
+"routed": "1/1",
+"km": 2.3,
+"exp": 3.5,
+"ratio": 0.66,
+"hi": 238,
+"e": 180,
+"ele": null,
+"gain": 143,
+"loss": 0,
+"gaps": [
+0.0,
+0.04
+],
+"foot": 2.3,
+"road": 0,
+"gap": 0,
+"size": 76722
+},
+{
+"n": "Croagh Patrick",
+"slug": "croagh-patrick",
+"fail": [],
+"start": {
+"sc": 1.003,
+"sim": 1,
+"k": "place",
+"ll": [
+53.779,
+-9.63541
+],
+"label": "Murrisk",
+"off": 2.63,
+"ele": null
+},
+"stops": [
+{
+"sc": 1.048,
+"sim": 1,
+"k": "peak",
+"ll": [
+53.76003,
+-9.65925
+],
+"label": "Croagh Patrick",
+"off": 0.08,
+"ele": "764"
+}
+],
+"pts": [
+[
+53.77728,
+-9.63954
+],
+[
+53.76003,
+-9.65925
+]
+],
+"s0": "Murrisk",
+"routed": "1/1",
+"km": 3.3,
+"exp": 3.5,
+"ratio": 0.94,
+"hi": 727,
+"e": 764,
+"ele": 764,
+"gain": 688,
+"loss": 0,
+"gaps": [
+0.0,
+0.02
+],
+"foot": 3.3,
+"road": 0,
+"gap": 0,
+"size": 68030
+},
+{
+"n": "Diamond Hill",
+"slug": "diamond-hill",
+"fail": [],
+"start": {
+"sc": 1.009,
+"sim": 1,
+"k": "place",
+"ll": [
+53.55352,
+-9.9483
+],
+"label": "Letterfrack",
+"off": 2.3,
+"ele": null
+},
+"stops": [
+{
+"sc": 1.038,
+"sim": 1,
+"k": "peak",
+"ll": [
+53.54826,
+-9.9147
+],
+"label": "Diamond Hill",
+"off": 0.62,
+"ele": "442"
+}
+],
+"pts": [
+[
+53.55142,
+-9.94483
+],
+[
+53.54826,
+-9.9147
+]
+],
+"s0": "Letterfrack",
+"routed": "1/1",
+"km": 3.0,
+"exp": 3.5,
+"ratio": 0.86,
+"hi": 405,
+"e": 442,
+"ele": 442,
+"gain": 350,
+"loss": 0,
+"gaps": [
+0.0,
+0.0
+],
+"foot": 3.0,
+"road": 0,
+"gap": 0,
+"size": 83962
+},
+{
+"n": "Catbells",
+"slug": "catbells",
+"fail": [],
+"start": {
+"sc": 1.022,
+"sim": 1,
+"k": "place",
+"ll": [
+54.58063,
+-3.16406
+],
+"label": "Hawes End",
+"off": 1.43,
+"ele": null
+},
+"stops": [
+{
+"sc": 1.049,
+"sim": 1,
+"k": "peak",
+"ll": [
+54.56835,
+-3.17066
+],
+"label": "Cat Bells",
+"off": 0.04,
+"ele": "451"
+}
+],
+"pts": [
+[
+54.58063,
+-3.16406
+],
+[
+54.56835,
+-3.17066
+]
+],
+"s0": "Hawes End",
+"routed": "1/1",
+"km": 1.9,
+"exp": 3.0,
+"ratio": 0.63,
+"hi": 441,
+"e": 451,
+"ele": 451,
+"gain": 328,
+"loss": 0,
+"gaps": [
+0.04,
+0.0
+],
+"foot": 1.8,
+"road": 0.0,
+"gap": 0,
+"size": 133302
+},
+{
+"n": "St Davids Head",
+"slug": "st-davids-head",
+"start": null,
+"stops": [
+{
+"sc": 1.024,
+"sim": 1,
+"k": "peak",
+"ll": [
+51.90302,
+-5.31272
+],
+"label": "St David's Head",
+"off": 0.29,
+"ele": "109"
+}
+],
+"fail": [],
+"roadhead": 1,
+"pts": [
+[
+51.8971,
+-5.29478
+],
+[
+51.90302,
+-5.31272
+]
+],
+"s0": "Trailhead near Rhosson Ganol",
+"routed": "1/1",
+"km": 1.8,
+"exp": 3.0,
+"ratio": 0.6,
+"hi": 31,
+"e": 50,
+"ele": 109,
+"gain": 12,
+"loss": 0,
+"gaps": [
+0.0,
+0.0
+],
+"foot": 1.8,
+"road": 0,
+"gap": 0,
+"size": 48866
+},
+{
+"n": "Rhossili and Worm's Head",
+"slug": "rhossili-and-worm-s-head",
+"fail": [],
+"start": {
+"sc": 1.006,
+"sim": 1,
+"k": "place",
+"ll": [
+51.56904,
+-4.28611
+],
+"label": "Rhossili",
+"off": 2.25,
+"ele": null
+},
+"stops": [
+{
+"sc": 1.039,
+"sim": 1,
+"k": "peak",
+"ll": [
+51.56356,
+-4.31741
+],
+"label": "Worms Head",
+"off": 0.55,
+"ele": null
+}
+],
+"pts": [
+[
+51.56904,
+-4.28611
+],
+[
+51.56356,
+-4.31741
+]
+],
+"s0": "Rhossili",
+"routed": "1/1",
+"km": 2.7,
+"exp": 3.0,
+"ratio": 0.9,
+"hi": 82,
+"e": 50,
+"ele": null,
+"gain": 0,
+"loss": 75,
+"gaps": [
+0.02,
+0.0
+],
+"foot": 2.4,
+"road": 0.3,
+"gap": 0,
+"size": 41218
+},
+{
+"n": "Holyhead Mountain",
+"slug": "holyhead-mountain",
+"fail": [],
+"start": {
+"sc": 0.9,
+"sim": 0.93,
+"k": "viewpoint",
+"ll": [
+53.30474,
+-4.69332
+],
+"label": "South Stack Lighthouse Viewpoint",
+"off": 1.52,
+"ele": null
+},
+"stops": [
+{
+"sc": 1.049,
+"sim": 1,
+"k": "peak",
+"ll": [
+53.31338,
+-4.67558
+],
+"label": "Holyhead Mountain",
+"off": 0.06,
+"ele": "220"
+}
+],
+"pts": [
+[
+53.30474,
+-4.69332
+],
+[
+53.31338,
+-4.67558
+]
+],
+"s0": "South Stack Lighthouse Viewpoint",
+"routed": "1/1",
+"km": 1.8,
+"exp": 3.0,
+"ratio": 0.6,
+"hi": 201,
+"e": 220,
+"ele": 220,
+"gain": 144,
+"loss": 0,
+"gaps": [
+0.02,
+0.0
+],
+"foot": 1.8,
+"road": 0.0,
+"gap": 0,
+"size": 44544
+},
+{
+"n": "Mullaghmore, the Burren",
+"slug": "mullaghmore-the-burren",
+"start": null,
+"stops": [
+{
+"sc": 1.024,
+"sim": 1,
+"k": "peak",
+"ll": [
+53.00672,
+-9.00104
+],
+"label": "Mullagh More",
+"off": 1.31,
+"ele": null
+}
+],
+"fail": [],
+"roadhead": 1,
+"pts": [
+[
+52.99583,
+-9.02129
+],
+[
+53.00672,
+-9.00104
+]
+],
+"s0": "Trailhead near Glenroe",
+"routed": "1/1",
+"km": 2.3,
+"exp": 3.0,
+"ratio": 0.77,
+"hi": 174,
+"e": 180,
+"ele": null,
+"gain": 135,
+"loss": 0,
+"gaps": [
+0.0,
+0.0
+],
+"foot": 2.3,
+"road": 0,
+"gap": 0,
+"size": 53819
+},
+{
+"n": "Slievemore, Achill",
+"slug": "slievemore-achill",
+"fail": [],
+"start": {
+"sc": 0.991,
+"sim": 1,
+"k": "place",
+"ll": [
+53.99709,
+-10.08115
+],
+"label": "Slievemore",
+"off": 2.02,
+"ele": null
+},
+"stops": [
+{
+"sc": 1.045,
+"sim": 1,
+"k": "peak",
+"ll": [
+54.00974,
+-10.05899
+],
+"label": "Slievemore",
+"off": 0.26,
+"ele": "671"
+}
+],
+"pts": [
+[
+53.99709,
+-10.08115
+],
+[
+54.00974,
+-10.05899
+]
+],
+"s0": "Slievemore",
+"routed": "1/1",
+"km": 3.5,
+"exp": 3.0,
+"ratio": 1.17,
+"hi": 640,
+"e": 671,
+"ele": 671,
+"gain": 573,
+"loss": 0,
+"gaps": [
+0.06,
+0.02
+],
+"foot": 3.4,
+"road": 0,
+"gap": 0,
+"size": 47412
+},
+{
+"n": "The Lost Valley, Glencoe",
+"slug": "the-lost-valley-glencoe",
+"fail": [],
+"start": {
+"sc": 0.982,
+"sim": 0.96,
+"k": "place",
+"ll": [
+56.66121,
+-4.99586
+],
+"label": "The Three Sisters",
+"off": 1.42,
+"ele": null
+},
+"stops": [
+{
+"sc": 0.988,
+"sim": 1,
+"k": "valley",
+"ll": [
+56.64903,
+-5.00294
+],
+"label": "Coire Gabhail",
+"off": 0.58,
+"ele": null
+}
+],
+"pts": [
+[
+56.66121,
+-4.99586
+],
+[
+56.64903,
+-5.00294
+]
+],
+"s0": "The Three Sisters",
+"routed": "1/1",
+"km": 4.3,
+"exp": 2.5,
+"ratio": 1.72,
+"hi": 472,
+"e": 400,
+"ele": null,
+"gain": 330,
+"loss": 151,
+"gaps": [
+0.18,
+0.08
+],
+"foot": 4.0,
+"road": 0,
+"gap": 0,
+"size": 111207
+},
+{
+"n": "Old Man of Storr",
+"slug": "old-man-of-storr",
+"start": {
+"sc": 0.99,
+"sim": 1,
+"k": "peak",
+"ll": [
+57.50729,
+-6.18332
+],
+"label": "The Storr",
+"off": 0.52,
+"ele": "719"
+},
+"stops": [
+{
+"sc": 1.05,
+"sim": 1,
+"k": "peak",
+"ll": [
+57.50696,
+-6.17464
+],
+"label": "Old Man of Storr",
+"off": 0.02,
+"ele": "137"
+}
+],
+"fail": [],
+"roadhead": 1,
+"pts": [
+[
+57.49838,
+-6.15912
+],
+[
+57.50696,
+-6.17464
+]
+],
+"s0": "Trailhead near Tottrome",
+"routed": "1/1",
+"km": 1.8,
+"exp": 2.5,
+"ratio": 0.72,
+"hi": 455,
+"e": 450,
+"ele": 137,
+"gain": 268,
+"loss": 0,
+"gaps": [
+0.0,
+0.02
+],
+"foot": 1.8,
+"road": 0,
+"gap": 0,
+"size": 75237
+},
+{
+"n": "Stac Pollaidh",
+"slug": "stac-pollaidh",
+"fail": [],
+"start": {
+"sc": 0.931,
+"sim": 1,
+"k": "lake",
+"ll": [
+58.02314,
+-5.19511
+],
+"label": "Loch Lurgainn",
+"off": 2.45,
+"ele": null
+},
+"stops": [
+{
+"sc": 1.049,
+"sim": 1,
+"k": "peak",
+"ll": [
+58.04415,
+-5.20748
+],
+"label": "Stac Pollaidh",
+"off": 0.03,
+"ele": "612"
+}
+],
+"pts": [
+[
+58.03466,
+-5.20726
+],
+[
+58.04415,
+-5.20748
+]
+],
+"s0": "Trailhead",
+"routed": "1/1",
+"km": 2.0,
+"exp": 2.5,
+"ratio": 0.8,
+"hi": 502,
+"e": 612,
+"ele": 612,
+"gain": 405,
+"loss": 0,
+"gaps": [
+0.0,
+0.13
+],
+"foot": 1.8,
+"road": 0,
+"gap": 0,
+"size": 61219
+},
+{
+"n": "Loch Skeen",
+"slug": "loch-skeen",
+"fail": [],
+"start": {
+"sc": 0.92,
+"sim": 0.96,
+"k": "viewpoint",
+"ll": [
+55.42054,
+-3.29015
+],
+"label": "Grey Mare's Tail (waterfall)",
+"off": 2.0,
+"ele": null
+},
+"stops": [
+{
+"sc": 1.041,
+"sim": 1,
+"k": "lake",
+"ll": [
+55.4341,
+-3.31088
+],
+"label": "Loch Skeen",
+"off": 0.46,
+"ele": null
+}
+],
+"pts": [
+[
+55.42054,
+-3.29015
+],
+[
+55.4341,
+-3.31088
+]
+],
+"s0": "Grey Mare's Tail (waterfall)",
+"routed": "1/1",
+"km": 3.1,
+"exp": 2.5,
+"ratio": 1.24,
+"hi": 519,
+"e": 510,
+"ele": null,
+"gain": 254,
+"loss": 44,
+"gaps": [
+0.0,
+0.11
+],
+"foot": 3.0,
+"road": 0,
+"gap": 0,
+"size": 79638
+},
+{
+"n": "Swaledale: Keld to Muker",
+"slug": "swaledale-keld-to-muker",
+"fail": [],
+"start": {
+"sc": 0.997,
+"sim": 1,
+"k": "place",
+"ll": [
+54.40586,
+-2.16643
+],
+"label": "Keld",
+"off": 3.67,
+"ele": null
+},
+"stops": [
+{
+"sc": 0.959,
+"sim": 1,
+"k": "place",
+"ll": [
+54.3768,
+-2.13965
+],
+"label": "Muker",
+"off": 0.03,
+"ele": null
+}
+],
+"pts": [
+[
+54.40586,
+-2.16643
+],
+[
+54.3768,
+-2.13965
+]
+],
+"s0": "Keld",
+"routed": "1/1",
+"km": 4.5,
+"exp": 5.0,
+"ratio": 0.9,
+"hi": 420,
+"e": 350,
+"ele": null,
+"gain": 103,
+"loss": 156,
+"gaps": [
+0.0,
+0.01
+],
+"foot": 4.3,
+"road": 0.2,
+"gap": 0,
+"size": 123021
+},
+{
+"n": "Roseberry Topping",
+"slug": "roseberry-topping",
+"fail": [],
+"start": {
+"sc": 1.031,
+"sim": 1,
+"k": "place",
+"ll": [
+54.5095,
+-1.12041
+],
+"label": "Newton Under Roseberry",
+"off": 0.95,
+"ele": null
+},
+"stops": [
+{
+"sc": 1.049,
+"sim": 1,
+"k": "peak",
+"ll": [
+54.50543,
+-1.10744
+],
+"label": "Roseberry Topping",
+"off": 0.06,
+"ele": "322"
+}
+],
+"pts": [
+[
+54.5095,
+-1.12041
+],
+[
+54.50543,
+-1.10744
+]
+],
+"s0": "Newton Under Roseberry",
+"routed": "1/1",
+"km": 1.3,
+"exp": 2.5,
+"ratio": 0.52,
+"hi": 286,
+"e": 320,
+"ele": 322,
+"gain": 171,
+"loss": 0,
+"gaps": [
+0.0,
+0.01
+],
+"foot": 1.1,
+"road": 0.2,
+"gap": 0,
+"size": 69768
+},
+{
+"n": "Lulworth Cove to Durdle Door",
+"slug": "lulworth-cove-to-durdle-door",
+"fail": [],
+"start": {
+"sc": 0.991,
+"sim": 1,
+"k": "place",
+"ll": [
+50.62592,
+-2.25054
+],
+"label": "West Lulworth",
+"off": 1.93,
+"ele": null
+},
+"stops": [
+{
+"sc": 1.05,
+"sim": 1,
+"k": "arch",
+"ll": [
+50.62119,
+-2.27692
+],
+"label": "Durdle Door",
+"off": 0.02,
+"ele": "0"
+}
+],
+"pts": [
+[
+50.62233,
+-2.25301
+],
+[
+50.62119,
+-2.27692
+]
+],
+"s0": "West Lulworth",
+"routed": "1/1",
+"km": 2.0,
+"exp": 2.5,
+"ratio": 0.8,
+"hi": 97,
+"e": 125,
+"ele": 0,
+"gain": 67,
+"loss": 80,
+"gaps": [
+0.0,
+0.07
+],
+"foot": 1.9,
+"road": 0,
+"gap": 0,
+"size": 53751
+},
+{
+"n": "Old Harry Rocks",
+"slug": "old-harry-rocks",
+"fail": [],
+"start": {
+"sc": 1.009,
+"sim": 1,
+"k": "place",
+"ll": [
+50.64238,
+-1.95258
+],
+"label": "Studland",
+"off": 2.06,
+"ele": null
+},
+"stops": [
+{
+"sc": 1.049,
+"sim": 1,
+"k": "attraction",
+"ll": [
+50.64242,
+-1.92339
+],
+"label": "Old Harry Rocks",
+"off": 0.05,
+"ele": null
+}
+],
+"pts": [
+[
+50.64238,
+-1.95258
+],
+[
+50.64242,
+-1.92339
+]
+],
+"s0": "Studland",
+"routed": "1/1",
+"km": 2.3,
+"exp": 2.5,
+"ratio": 0.92,
+"hi": 38,
+"e": 50,
+"ele": null,
+"gain": 0,
+"loss": 25,
+"gaps": [
+0.01,
+0.11
+],
+"foot": 1.7,
+"road": 0.5,
+"gap": 0,
+"size": 55964
+},
+{
+"n": "Wistman's Wood",
+"slug": "wistman-s-wood",
+"fail": [
+"no match: Wistman's Wood"
+],
+"near": [
+[
+[
+0.3,
+"Littaford Tor",
+"peak"
+],
+[
+0.4,
+"Little Bee Tor",
+"peak"
+],
+[
+0.8,
+"House ruins",
+"fort"
+],
+[
+0.9,
+"Dartmoor National Park",
+"attraction"
+],
+[
+0.9,
+"Longaford Tor",
+"peak"
+],
+[
+1.0,
+"Beardown Tors",
+"peak"
+]
+]
+]
+},
+{
+"n": "Dunstanburgh Castle",
+"slug": "dunstanburgh-castle",
+"fail": [],
+"start": {
+"sc": 1.008,
+"sim": 1,
+"k": "place",
+"ll": [
+55.47208,
+-1.59284
+],
+"label": "Craster",
+"off": 2.09,
+"ele": null
+},
+"stops": [
+{
+"sc": 1.048,
+"sim": 1,
+"k": "fort",
+"ll": [
+55.49089,
+-1.59437
+],
+"label": "Dunstanburgh Castle",
+"off": 0.11,
+"ele": null
+}
+],
+"pts": [
+[
+55.47208,
+-1.59284
+],
+[
+55.49089,
+-1.59437
+]
+],
+"s0": "Craster",
+"routed": "1/1",
+"km": 2.3,
+"exp": 2.5,
+"ratio": 0.92,
+"hi": 28,
+"e": 40,
+"ele": null,
+"gain": 13,
+"loss": 0,
+"gaps": [
+0.01,
+0.01
+],
+"foot": 2.1,
+"road": 0.2,
+"gap": 0,
+"size": 50199
+},
+{
+"n": "Box Hill",
+"slug": "box-hill",
+"fail": [],
+"start": {
+"sc": 1.022,
+"sim": 1,
+"k": "station",
+"ll": [
+51.25399,
+-0.32867
+],
+"label": "Box Hill & Westhumble",
+"off": 1.4,
+"ele": null
+},
+"stops": [
+{
+"sc": 1.048,
+"sim": 1,
+"k": "peak",
+"ll": [
+51.24778,
+-0.31118
+],
+"label": "Box Hill",
+"off": 0.09,
+"ele": "172"
+}
+],
+"pts": [
+[
+51.25399,
+-0.32867
+],
+[
+51.24778,
+-0.31118
+]
+],
+"s0": "Box Hill & Westhumble",
+"routed": "1/1",
+"km": 2.1,
+"exp": 2.5,
+"ratio": 0.84,
+"hi": 174,
+"e": 180,
+"ele": 172,
+"gain": 120,
+"loss": 0,
+"gaps": [
+0.01,
+0.0
+],
+"foot": 1.9,
+"road": 0.2,
+"gap": 0,
+"size": 121063
+},
+{
+"n": "Moel Famau",
+"slug": "moel-famau",
+"start": null,
+"stops": [
+{
+"sc": 1.049,
+"sim": 1,
+"k": "peak",
+"ll": [
+53.15414,
+-3.25552
+],
+"label": "Moel Famau",
+"off": 0.04,
+"ele": "551"
+}
+],
+"fail": [],
+"roadhead": 1,
+"pts": [
+[
+53.14057,
+-3.24033
+],
+[
+53.15414,
+-3.25552
+]
+],
+"s0": "Trailhead near Foel Fenlli Hillfort",
+"routed": "1/1",
+"km": 2.0,
+"exp": 2.5,
+"ratio": 0.8,
+"hi": 545,
+"e": 554,
+"ele": 551,
+"gain": 240,
+"loss": 0,
+"gaps": [
+0.0,
+0.01
+],
+"foot": 2.0,
+"road": 0,
+"gap": 0,
+"size": 72873
+},
+{
+"n": "Errigal",
+"slug": "errigal",
+"fail": [],
+"start": {
+"sc": 0.953,
+"sim": 0.93,
+"k": "place",
+"ll": [
+55.02084,
+-8.11233
+],
+"label": "Dunlewy",
+"off": 1.5,
+"ele": null
+},
+"stops": [
+{
+"sc": 1.049,
+"sim": 1,
+"k": "peak",
+"ll": [
+55.03431,
+-8.11303
+],
+"label": "Errigal",
+"off": 0.03,
+"ele": "751"
+}
+],
+"pts": [
+[
+55.02084,
+-8.11233
+],
+[
+55.03431,
+-8.11303
+]
+],
+"s0": "Dunlewy",
+"routed": "1/1",
+"km": 4.4,
+"exp": 2.5,
+"ratio": 1.76,
+"hi": 698,
+"e": 751,
+"ele": 751,
+"gain": 601,
+"loss": 0,
+"gaps": [
+0.02,
+0.0
+],
+"foot": 3.1,
+"road": 1.2,
+"gap": 0,
+"size": 66079
+},
+{
+"n": "Coumshingaun",
+"slug": "coumshingaun",
+"start": null,
+"stops": [
+{
+"sc": 1.046,
+"sim": 1,
+"k": "lake",
+"ll": [
+52.24973,
+-7.52385
+],
+"label": "Coumshingaun Lough",
+"off": 0.2,
+"ele": null
+}
+],
+"fail": [],
+"roadhead": 1,
+"pts": [
+[
+52.24333,
+-7.50146
+],
+[
+52.24973,
+-7.52385
+]
+],
+"s0": "Trailhead near Foilanprisoon",
+"routed": "1/1",
+"km": 2.3,
+"exp": 2.5,
+"ratio": 0.92,
+"hi": 453,
+"e": 400,
+"ele": null,
+"gain": 285,
+"loss": 20,
+"gaps": [
+0.0,
+0.23
+],
+"foot": 2.1,
+"road": 0,
+"gap": 0,
+"size": 57140
+},
+{
+"n": "Steall Falls",
+"slug": "steall-falls",
+"start": null,
+"stops": [
+{
+"sc": 1.008,
+"sim": 0.96,
+"k": "fall",
+"ll": [
+56.77024,
+-4.97983
+],
+"label": "Steall Falls",
+"off": 0.11,
+"ele": null
+}
+],
+"fail": [],
+"roadhead": 1,
+"pts": [
+[
+56.77759,
+-5.00028
+],
+[
+56.77024,
+-4.97983
+]
+],
+"s0": "Trailhead near Mam Cumhann",
+"routed": "1/1",
+"km": 2.0,
+"exp": 2.0,
+"ratio": 1.0,
+"hi": 249,
+"e": 270,
+"ele": null,
+"gain": 111,
+"loss": 12,
+"gaps": [
+0.0,
+0.02
+],
+"foot": 2.0,
+"road": 0,
+"gap": 0,
+"size": 105388
+},
+{
+"n": "Fairy Pools",
+"slug": "fairy-pools",
+"start": {
+"sc": 0.942,
+"sim": 0.98,
+"k": "place",
+"ll": [
+57.23045,
+-6.29315
+],
+"label": "Glen Brittle",
+"off": 3.39,
+"ele": null
+},
+"stops": [
+{
+"sc": 1.042,
+"sim": 1,
+"k": "viewpoint",
+"ll": [
+57.24911,
+-6.24866
+],
+"label": "Fairy Pools",
+"off": 0.39,
+"ele": null
+}
+],
+"fail": [],
+"roadhead": 1,
+"pts": [
+[
+57.25064,
+-6.27209
+],
+[
+57.24911,
+-6.24866
+]
+],
+"s0": "Trailhead near Leachd Thuilm",
+"routed": "1/1",
+"km": 1.6,
+"exp": 2.0,
+"ratio": 0.8,
+"hi": 143,
+"e": 150,
+"ele": null,
+"gain": 76,
+"loss": 38,
+"gaps": [
+0.0,
+0.01
+],
+"foot": 1.6,
+"road": 0,
+"gap": 0,
+"size": 85229
+},
+{
+"n": "Arthur's Seat",
+"slug": "arthur-s-seat",
+"fail": [],
+"start": {
+"sc": 1.026,
+"sim": 1,
+"k": "place",
+"ll": [
+55.95155,
+-3.17509
+],
+"label": "Holyrood",
+"off": 1.18,
+"ele": null
+},
+"stops": [
+{
+"sc": 1.049,
+"sim": 1,
+"k": "peak",
+"ll": [
+55.94407,
+-3.1616
+],
+"label": "Arthur's Seat",
+"off": 0.03,
+"ele": "251"
+}
+],
+"pts": [
+[
+55.95155,
+-3.17509
+],
+[
+55.94407,
+-3.1616
+]
+],
+"s0": "Holyrood",
+"routed": "1/1",
+"km": 1.9,
+"exp": 2.0,
+"ratio": 0.95,
+"hi": 215,
+"e": 251,
+"ele": 251,
+"gain": 172,
+"loss": 0,
+"gaps": [
+0.02,
+0.0
+],
+"foot": 1.6,
+"road": 0.2,
+"gap": 0,
+"size": 277925
+},
+{
+"n": "Golden Cap",
+"slug": "golden-cap",
+"fail": [],
+"start": {
+"sc": 1.023,
+"sim": 1,
+"k": "place",
+"ll": [
+50.72328,
+-2.82241
+],
+"label": "Seatown",
+"off": 1.37,
+"ele": null
+},
+"stops": [
+{
+"sc": 1.046,
+"sim": 1,
+"k": "peak",
+"ll": [
+50.72638,
+-2.8412
+],
+"label": "Golden Cap",
+"off": 0.2,
+"ele": "191"
+}
+],
+"pts": [
+[
+50.72328,
+-2.82241
+],
+[
+50.72638,
+-2.8412
+]
+],
+"s0": "Seatown",
+"routed": "1/1",
+"km": 1.6,
+"exp": 2.0,
+"ratio": 0.8,
+"hi": 183,
+"e": 191,
+"ele": 191,
+"gain": 169,
+"loss": 0,
+"gaps": [
+0.0,
+0.0
+],
+"foot": 1.5,
+"road": 0.1,
+"gap": 0,
+"size": 54833
+},
+{
+"n": "Cwm Idwal",
+"slug": "cwm-idwal",
+"fail": [],
+"start": {
+"sc": 0.918,
+"sim": 0.96,
+"k": "fall",
+"ll": [
+53.12467,
+-4.02184
+],
+"label": "Ogwen Falls",
+"off": 1.11,
+"ele": null
+},
+"stops": [
+{
+"sc": 1.048,
+"sim": 1,
+"k": "lake",
+"ll": [
+53.11501,
+-4.02621
+],
+"label": "Llyn Idwal",
+"off": 0.12,
+"ele": null
+}
+],
+"pts": [
+[
+53.12467,
+-4.02184
+],
+[
+53.11501,
+-4.02621
+]
+],
+"s0": "Ogwen Falls",
+"routed": "1/1",
+"km": 1.9,
+"exp": 1.5,
+"ratio": 1.27,
+"hi": 387,
+"e": 375,
+"ele": null,
+"gain": 88,
+"loss": 0,
+"gaps": [
+0.09,
+0.13
+],
+"foot": 1.4,
+"road": 0.3,
+"gap": 0,
+"size": 94995
+}
+]
