@@ -10,7 +10,7 @@ Input: data/batches/<batch>/treks.json
   [{n, start:{names,ll?}, stops:[{names,ll?,src?}], days, km, e, dif, shape:'o'|'t'|'l'}]
   shape: o = out and back, t = one way, l = loop
 """
-import difflib, glob, json, math, os, re, sys, time, traceback
+import difflib, glob, heapq, json, math, os, re, sys, time, traceback
 from multiprocessing import Pool
 sys.path.insert(0, os.path.dirname(__file__))
 import trails as T
@@ -185,23 +185,199 @@ def index(h):
     return out
 
 
-def find(spec, idx, near, lim, start):
+def find(spec, idx, near, lim, start, avoid=None, away=None):
     """Best named feature. near = where it should be (or None), lim = km allowed from there."""
     best = None
     for i, nm in enumerate(spec['names']):
         q = nn(nm)
         for ns, k, la, lo, label, ele in idx:
             d = hav(near, (la, lo))
-            if d > lim:
+            if d > lim or away and hav(away, (la, lo)) < .25:
+                continue
+            if not start and (k == 'station' or k == 'place' and avoid and any(sim(x, nn(y)) >= .95 for x in ns for y in avoid)):
                 continue
             s = max(sim(q, x) for x in ns)
-            if s < .86:
+            if s < (.86 if d <= 6 else .9):
                 continue
             sc = s - .02 * i - .12 * d / lim
             sc += (.05 if k in ('place', 'station') else -.02 if k == 'trail' else 0) if start else (.05 if k in HIGH else -.04 if k in ('place', 'trail') else 0)
             if best is None or sc > best['sc']:
                 best = {'sc': round(sc, 3), 'sim': round(s, 2), 'k': k, 'll': [round(la, 5), round(lo, 5)], 'label': label, 'off': round(d, 2), 'ele': ele}
     return best
+
+
+# ---------------- network ----------------
+ROADW = {'primary': 2.4, 'secondary': 2.2, 'trunk': 2.6, 'tertiary': 1.9}
+
+
+class Net(T.Graph):
+    """Path network that prefers footpaths and closes small mapping gaps (up to 200 m) between separate pieces."""
+    gaps, legs, log = [], [], {}
+
+    def __init__(self, ways, nodes):
+        self.co, self.adj, self.cl, self.grid = nodes, {}, {}, {}
+        for w in ways:
+            hw = w['tags'].get('highway')
+            foot = hw in ONFOOT
+            f = 1.0 if foot else ROADW.get(hw, 1.6)
+            for a, b in zip(w['nodes'], w['nodes'][1:]):
+                if a in nodes and b in nodes and a != b:
+                    d = hav(nodes[a], nodes[b]) * f
+                    self.adj.setdefault(a, []).append((b, d))
+                    self.adj.setdefault(b, []).append((a, d))
+                    self.cl[(a, b)] = self.cl[(b, a)] = 'foot' if foot else 'road'
+        comp, sz = {}, []
+        for n in self.adj:
+            if n in comp:
+                continue
+            c, st, k = len(sz), [n], 0
+            comp[n] = c
+            while st:
+                u = st.pop()
+                k += 1
+                for v, _ in self.adj[u]:
+                    if v not in comp:
+                        comp[v] = c
+                        st.append(v)
+            sz.append(k)
+        cell = {}
+        for n in self.adj:
+            cell.setdefault((int(nodes[n][0] * 450), int(nodes[n][1] * 450)), []).append(n)
+        for n in [x for x in self.adj if len(self.adj[x]) == 1 or sz[comp[x]] < 60]:
+            y, x = int(nodes[n][0] * 450), int(nodes[n][1] * 450)
+            best = {}
+            for dy in (-1, 0, 1):
+                for dx in (-1, 0, 1):
+                    for m in cell.get((y + dy, x + dx), ()):
+                        if comp[m] != comp[n]:
+                            d = hav(nodes[n], nodes[m])
+                            if d < .2 and d < best.get(comp[m], (9,))[0]:
+                                best[comp[m]] = (d, m)
+            for d, m in best.values():
+                self.adj[n].append((m, d * 3 + .02))
+                self.adj[m].append((n, d * 3 + .02))
+                self.cl[(n, m)] = self.cl[(m, n)] = 'gap'
+        for i in self.adj:
+            la, lo = nodes[i]
+            self.grid.setdefault((int(la * 50), int(lo * 50)), []).append(i)
+
+    def snap(self, p, maxkm=2.5):
+        i = super().snap(p, maxkm)
+        Net.gaps.append(round(hav(p, self.co[i]), 2) if i else 9)
+        return i
+
+    def route(self, a, b, cap):
+        ids = super().route(a, b, cap * 2)
+        Net.legs.append(ids)
+        for p, q in zip(ids or [], (ids or [])[1:]):
+            k = self.cl.get((p, q), 'gap')
+            Net.log[k] = Net.log.get(k, 0) + hav(self.co[p], self.co[q])
+        return ids
+
+    def roadhead(self, p, maxkm):
+        """Nearest place where the footpaths from p meet a road."""
+        a = T.Graph.snap(self, p, 1)
+        if not a:
+            return None
+        dist, pq = {a: 0}, [(0, a)]
+        while pq:
+            d, u = heapq.heappop(pq)
+            if d > dist[u]:
+                continue
+            if d > maxkm:
+                return None
+            if any(self.cl.get((u, v)) == 'road' for v, _ in self.adj[u]):
+                return self.co[u], d
+            for v, w in self.adj[u]:
+                if d + w < dist.get(v, 1e9):
+                    dist[v] = d + w
+                    heapq.heappush(pq, (d + w, v))
+        return None
+
+
+def trim(net, pts, both):
+    """Start where the walking starts: drop a leading stretch of road (and a trailing one on one-way treks)."""
+    for end in ([0, -1] if both else [0]):
+        a, b = (pts[0], pts[1]) if end == 0 else (pts[-1], pts[-2])
+        na, nb = T.Graph.snap(net, a), T.Graph.snap(net, b)
+        ids = na and nb and T.Graph.route(net, na, nb, hav(a, b) * 7 + 12)
+        if not ids:
+            continue
+        d, cut = 0, None
+        for p, q in zip(ids, ids[1:]):
+            if net.cl.get((p, q)) != 'road':
+                cut = p
+                break
+            d += hav(net.co[p], net.co[q])
+        if cut and d > .35:
+            pts[end] = [round(net.co[cut][0], 5), round(net.co[cut][1], 5)]
+    return pts
+
+
+def solve(t, r, h, pts, one_way, roadhead=False):
+    sl = r['slug']
+    pts = [list(p) for p in pts]
+    net = Net(h.ways, h.co)
+    if roadhead:
+        x = net.roadhead(pts[0], one_way * 2 + 1)
+        if not x:
+            r['fail'].append('no roadhead')
+            return
+        pts.insert(0, [round(x[0][0], 5), round(x[0][1], 5)])
+        r['roadhead'] = 1
+    else:
+        if len(pts) < 2:
+            return
+        pts = trim(net, pts, t['shape'] == 't')
+    if hav(pts[0], pts[1]) < .12:
+        r['fail'].append('road goes to the top')
+        return
+    Net.gaps, Net.legs, Net.log = [], [], {}
+    G, T.Graph = T.Graph, Net
+    T.overpass = Local(h, MED).ask
+    try:
+        st = T.build({'n': t['n'], 'pts': pts, 'pad': .05 if one_way <= 9 else .07 if one_way < 20 else .09}, {})
+    finally:
+        T.Graph = G
+    d = json.load(open(f'{T.OUT}/{sl}.json'))
+    s0 = t['start']['names'][0]
+    if r.get('start') and hav(pts[0], r['start']['ll']) < .5:
+        s0 = r['start']['label'] or s0
+    else:
+        near = [po for po in d['pois'] if po['t'] == 'place' and hav(pts[0], (po['lat'], po['lon'])) < 2.5 and po['n'].isascii()]
+        s0 = 'Trailhead near ' + min(near, key=lambda po: hav(pts[0], (po['lat'], po['lon'])))['n'] if near else 'Trailhead'
+    labels = [s0] + [s['names'][0] for s in t['stops'] if s['names'][0] not in (r.get('skipped') or [])] + ([s0] if t['shape'] == 'l' else [])
+    for wp, l in zip(d['wps'], labels):
+        wp['n'], wp['m'] = l, 1
+    d['matched'] = len(labels)
+    json.dump(d, open(f'{T.OUT}/{sl}.json', 'w'), separators=(',', ':'), ensure_ascii=False)
+    lg = {k: round(v, 1) for k, v in Net.log.items()}
+    foot, road, gap = lg.get('foot', 0), lg.get('road', 0), lg.get('gap', 0)
+    gaps = Net.gaps
+    ele = None
+    try:
+        ele = round(float(re.sub(r'[^0-9.]', '', (r['stops'] or [{}])[-1].get('ele') or '')))
+    except Exception:
+        pass
+    e = t['e'] or d.get('hi') or 0
+    r.update(pts=pts, s0=s0, routed=st['routed'], km=st['km'], exp=round(one_way, 1), ratio=round(st['km'] / one_way, 2), hi=d.get('hi'), e=t['e'], ele=ele,
+             gain=d.get('gain'), loss=d.get('loss'), gaps=gaps, foot=foot, road=road, gap=gap,
+             size=sum(os.path.getsize(f'{T.OUT}/{sl}.{x}') for x in ('json', 'webp') if os.path.exists(f'{T.OUT}/{sl}.{x}')))
+    F, (x, y) = r['fail'], st['routed'].split('/')
+    if x != y:
+        F.append('not joined up on the map')
+    if max(gaps or [9]) > .6:
+        F.append(f'trail stops {max(gaps or [9])} km short')
+    if gap > max(.3, .1 * st['km']):
+        F.append(f'{gap} km of gaps')
+    if t.get('old'):
+        return
+    if not (.35 if not roadhead else .3) <= r['ratio'] <= 1.9:
+        F.append(f"distance {r['km']} vs {r['exp']} expected")
+    if d.get('hi') is None or not any(q and abs(d['hi'] - q) <= 130 + .06 * q for q in (e, ele)):
+        F.append(f"height {d.get('hi')} vs {t['e']}")
+    if road > .7 * (road + foot + gap):
+        F.append('mostly road')
 
 
 # ---------------- one trek ----------------
@@ -216,12 +392,15 @@ def one(t):
         idx = index(h)
         pts, res = [], []
         for s in t['stops']:
-            m = find(s, idx, s['ll'], s.get('lim', 6), False)
+            m = find(s, idx, s['ll'], s.get('lim', 6), False, avoid=t['start']['names'] if t['shape'] == 'o' else None)
             if m:
                 pts.append(m['ll'])
             elif s.get('src') == 'wiki':
                 pts.append(s['ll'])
                 m = {'k': 'wiki', 'll': s['ll'], 'label': s['names'][0], 'off': 0}
+            elif s is not t['stops'][-1]:
+                r.setdefault('skipped', []).append(s['names'][0])
+                continue
             else:
                 near = sorted(((hav(s['ll'], (x[2], x[3])), x[4], x[1]) for x in idx if x[1] != 'trail'))[:6]
                 r['fail'].append(f"no match: {s['names'][0]}")
@@ -231,71 +410,31 @@ def one(t):
         if not pts:
             return r
         a = t['start']
-        m = find(a, idx, a.get('ll') or pts[0], 6 if a.get('ll') else max(6, one_way * 1.05 + 3), True)
+        m = find(a, idx, a.get('ll') or pts[0], 6 if a.get('ll') else max(6, one_way * 1.05 + 3), True, away=pts[0] if one_way > .7 else None)
         if m:
             pts.insert(0, m['ll'])
-        elif a.get('src') == 'll':
-            pts.insert(0, a['ll'])
-            m = {'k': 'given', 'll': a['ll'], 'label': a['names'][0], 'off': 0}
-        else:
+        elif t['shape'] == 'l':
             r['fail'].append('no start: ' + a['names'][0])
             near = sorted(((hav(pts[0], (x[2], x[3])), x[4]) for x in idx if x[1] in ('place', 'station')))[:12]
             r['near_start'] = [[round(p, 1), q] for p, q in near]
+        pts_start = bool(m)
         r['start'], r['stops'] = m, res
         if r['fail']:
             return r
         if t['shape'] == 'l':
             pts.append(pts[0])
-        # record snap gaps and road share while trails.build routes
-        gaps, km = [], {'foot': 0.0, 'road': 0.0}
-        G = T.Graph
-
-        class GG(G):
-            def __init__(self, ways, nodes):
-                super().__init__(ways, nodes)
-                self.cl = {}
-                for w in ways:
-                    f = w['tags'].get('highway') in ONFOOT
-                    for p, q in zip(w['nodes'], w['nodes'][1:]):
-                        self.cl[(p, q)] = self.cl[(q, p)] = f
-
-            def snap(self, p, maxkm=2.5):
-                i = super().snap(p, maxkm)
-                gaps.append(round(hav(p, self.co[i]), 2) if i else 9)
-                return i
-
-            def route(self, a, b, cap):
-                ids = super().route(a, b, cap)
-                for p, q in zip(ids or [], (ids or [])[1:]):
-                    km['foot' if self.cl.get((p, q)) else 'road'] += hav(self.co[p], self.co[q])
-                return ids
-        T.Graph = GG
-        T.overpass = Local(h, MED).ask
-        try:
-            st = T.build({'n': t['n'], 'pts': pts, 'pad': .05 if one_way <= 9 else .07 if one_way < 20 else .09}, {})
-        finally:
-            T.Graph = G
-        d = json.load(open(f'{T.OUT}/{sl}.json'))
-        # name the waypoints after what they are
-        labels = [t['start']['names'][0]] + [s['names'][0] for s in t['stops']] + ([t['start']['names'][0]] if t['shape'] == 'l' else [])
-        for wp, l in zip(d['wps'], labels):
-            wp['n'], wp['m'] = l, 1
-        d['matched'] = len(labels)
-        json.dump(d, open(f'{T.OUT}/{sl}.json', 'w'), separators=(',', ':'), ensure_ascii=False)
-        r.update(pts=pts, routed=st['routed'], km=st['km'], exp=round(one_way, 1), ratio=round(st['km'] / one_way, 2), hi=d.get('hi'), e=t['e'],
-                 gain=d.get('gain'), loss=d.get('loss'), gaps=gaps, foot=round(km['foot'], 1), road=round(km['road'], 1),
-                 size=os.path.getsize(f'{T.OUT}/{sl}.json') + (os.path.getsize(f'{T.OUT}/{sl}.webp') if os.path.exists(f'{T.OUT}/{sl}.webp') else 0))
-        x, y = st['routed'].split('/')
-        if x != y:
-            r['fail'].append('not joined up on the map')
-        if max(gaps) > .8:
-            r['fail'].append(f'trail stops {max(gaps)} km short')
-        if not .5 <= r['ratio'] <= 1.8:
-            r['fail'].append(f"distance {r['km']} vs {r['exp']} expected")
-        if d.get('hi') is None or abs(d['hi'] - t['e']) > 130 + .06 * t['e']:
-            r['fail'].append(f"height {d.get('hi')} vs {t['e']}")
-        if km['road'] > .75 * (km['road'] + km['foot']):
-            r['fail'].append('mostly road')
+        if pts_start:
+            solve(t, r, h, pts, one_way)
+        else:
+            r['fail'].append('no start: ' + a['names'][0])
+        if r['fail'] and t['shape'] != 'l' and (t['shape'] == 'o' or not pts_start):
+            r2 = {k: r.get(k) for k in ('n', 'slug', 'start', 'stops', 'skipped') if k in r}
+            r2['fail'] = []
+            solve(t, r2, h, pts[1:] if pts_start else pts, one_way, roadhead=True)
+            if r2['fail']:
+                r['second'] = r2
+            else:
+                r = r2
     except Exception as ex:
         r['fail'].append('error: ' + str(ex)[:200])
         r['tb'] = traceback.format_exc()[-600:]
@@ -317,6 +456,13 @@ if __name__ == '__main__':
         L = [t for t in L if t['n'] in only]
     if cmd == 'boxes':
         os.makedirs(WORK, exist_ok=True)
+        done = json.load(open(f'{WORK}/boxes.json')) if os.path.exists(f'{WORK}/boxes.json') else {}
+        L = [t for t in L if done.get(T.slug(t['n'])) != box(t) or not os.path.exists(f"{WORK}/{T.slug(t['n'])}.osm.pbf")]
+        done.update({T.slug(t['n']): box(t) for t in L})
+        json.dump(done, open(f'{WORK}/boxes.json', 'w'))
+        for f in glob.glob(f'{WORK}/ex*.json'):
+            os.remove(f)
+        L.sort(key=lambda t: (round(box(t)[1] / 3), box(t)[0]))
         for i in range(0, len(L), 25):
             json.dump({'directory': WORK, 'extracts': [{'output': T.slug(t['n']) + '.osm.pbf', 'bbox': box(t)} for t in L[i:i + 25]]},
                       open(f'{WORK}/ex{i // 25:02d}.json', 'w'))
@@ -325,6 +471,7 @@ if __name__ == '__main__':
         with Pool(4, init) as p:
             R = p.map(one, L, chunksize=1)
         old = {}
+        names = {t['n'] for t in L}
         if only and os.path.exists(f'{B}/report.json'):
             old = {r['n']: r for r in json.load(open(f'{B}/report.json'))}
         old.update({r['n']: r for r in R})

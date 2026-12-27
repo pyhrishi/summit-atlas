@@ -45,14 +45,28 @@ jobs:
         with:
           path: /tmp/osm
           key: osm-india-v4
+      - uses: actions/cache/restore@v4
+        with:
+          path: |
+            /tmp/work
+            /tmp/tiles
+          key: work-${{ env.BATCH }}-${{ github.run_id }}
+          restore-keys: work-${{ env.BATCH }}-
       - name: Cut out each trek
         run: |
           python tools/batch.py boxes $BATCH
-          for f in /tmp/work/ex*.json; do time osmium extract -c $f --overwrite -s complete_ways /tmp/osm/named.osm.pbf; done
+          ls /tmp/work/ex*.json 2>/dev/null | xargs -r -P2 -I{} osmium extract -c {} --overwrite --no-progress -s complete_ways /tmp/osm/named.osm.pbf
           ls /tmp/work | wc -l
       - name: Route check
         env: {TILE_CACHE: /tmp/tiles}
         run: python tools/batch.py run $BATCH
+      - uses: actions/cache/save@v4
+        if: always()
+        with:
+          path: |
+            /tmp/work
+            /tmp/tiles
+          key: work-${{ env.BATCH }}-${{ github.run_id }}
       - name: Save
         if: always()
         run: |
