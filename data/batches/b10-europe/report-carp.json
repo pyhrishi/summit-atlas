@@ -1,0 +1,3595 @@
+[
+{
+"n": "Tatranská Magistrála",
+"slug": "tatranska-magistrala",
+"fail": [],
+"skipped": [
+"Sliezsky dom"
+],
+"start": {
+"sc": 1.025,
+"sim": 1,
+"k": "place",
+"ll": [
+49.14351,
+19.90192
+],
+"label": "Podbanské",
+"off": 11.57,
+"ele": null
+},
+"stops": [
+{
+"sc": 1.043,
+"sim": 1,
+"k": "lake",
+"ll": [
+49.12261,
+20.05775
+],
+"label": "Štrba Tarn",
+"off": 0.33,
+"ele": "1346"
+},
+{
+"sc": 1.034,
+"sim": 1,
+"k": "peak",
+"ll": [
+49.15807,
+20.22792
+],
+"label": "Hrebienok",
+"off": 0.79,
+"ele": "1285"
+},
+{
+"sc": 1.047,
+"sim": 1,
+"k": "lake",
+"ll": [
+49.18863,
+20.23227
+],
+"label": "Skalnaté pleso",
+"off": 0.13,
+"ele": "1751"
+},
+{
+"sc": 1.0,
+"sim": 1,
+"k": "alpine_hut",
+"ll": [
+49.21013,
+20.22114
+],
+"label": "Chata pri Zelenom plese",
+"off": 0.02,
+"ele": "1548"
+}
+],
+"on": 0.97,
+"pts": [
+[
+49.14351,
+19.90192
+],
+[
+49.12261,
+20.05775
+],
+[
+49.15807,
+20.22792
+],
+[
+49.18863,
+20.23227
+],
+[
+49.21013,
+20.22114
+]
+],
+"s0": "Podbanské",
+"routed": "4/4",
+"km": 48.1,
+"exp": 50.0,
+"ratio": 0.96,
+"hi": 2048,
+"e": 2037,
+"ele": 1548,
+"gain": 2249,
+"loss": 1651,
+"gaps": [
+0.0,
+0.1,
+0.1,
+0.01,
+0.01,
+0.05,
+0.05,
+0.01
+],
+"foot": 45.6,
+"road": 2.2,
+"gap": 0,
+"size": 497253
+},
+{
+"n": "Moldoveanu Peak",
+"slug": "moldoveanu-peak",
+"fail": [],
+"start": {
+"sc": 0.996,
+"sim": 1,
+"k": "alpine_hut",
+"ll": [
+45.61034,
+24.68722
+],
+"label": "Cabana Podragu",
+"off": 0.7,
+"ele": null
+},
+"stops": [
+{
+"sc": 1.009,
+"sim": 1,
+"k": "peak",
+"ll": [
+45.60425,
+24.6849
+],
+"label": "Podragu",
+"off": 1.05,
+"ele": "2462"
+},
+{
+"sc": 1.029,
+"sim": 1,
+"k": "peak",
+"ll": [
+45.6029,
+24.73606
+],
+"label": "Viștea Mare",
+"off": 0.07,
+"ele": "2524"
+},
+{
+"sc": 1.029,
+"sim": 1,
+"k": "peak",
+"ll": [
+45.59956,
+24.73617
+],
+"label": "Moldoveanu",
+"off": 0.05,
+"ele": "2544"
+}
+],
+"pts": [
+[
+45.61034,
+24.68722
+],
+[
+45.60425,
+24.6849
+],
+[
+45.6029,
+24.73606
+],
+[
+45.59956,
+24.73617
+]
+],
+"s0": "Cabana Podragu",
+"routed": "3/3",
+"km": 7.3,
+"exp": 20.0,
+"ratio": 0.36,
+"hi": 2499,
+"e": 2544,
+"ele": 2544,
+"gain": 681,
+"loss": 274,
+"gaps": [
+0.01,
+0.23,
+0.23,
+0.0,
+0.0,
+0.0
+],
+"foot": 6.8,
+"road": 0,
+"gap": 0,
+"size": 220954
+},
+{
+"n": "Morskie Oko and Rysy",
+"slug": "morskie-oko-and-rysy",
+"fail": [],
+"start": {
+"sc": 0.999,
+"sim": 1,
+"k": "place",
+"ll": [
+49.25636,
+20.10342
+],
+"label": "Palenica Białczańska",
+"off": 7.04,
+"ele": null
+},
+"stops": [
+{
+"sc": 1.048,
+"sim": 1,
+"k": "lake",
+"ll": [
+49.19699,
+20.06992
+],
+"label": "Eye of the Sea",
+"off": 0.11,
+"ele": "1395"
+},
+{
+"sc": 1.049,
+"sim": 1,
+"k": "lake",
+"ll": [
+49.18828,
+20.07643
+],
+"label": "Czarny Staw pod Rysami",
+"off": 0.05,
+"ele": "1583"
+},
+{
+"sc": 1.049,
+"sim": 1,
+"k": "peak",
+"ll": [
+49.17932,
+20.08846
+],
+"label": "Rysy",
+"off": 0.05,
+"ele": "2503"
+}
+],
+"pts": [
+[
+49.26372,
+20.11415
+],
+[
+49.19699,
+20.06992
+],
+[
+49.18828,
+20.07643
+],
+[
+49.17932,
+20.08846
+]
+],
+"s0": "Trailhead near Lysá Poľana",
+"routed": "3/3",
+"km": 18.6,
+"exp": 13.0,
+"ratio": 1.43,
+"hi": 2436,
+"e": 2499,
+"ele": 2503,
+"gain": 2100,
+"loss": 646,
+"gaps": [
+0.0,
+0.21,
+0.21,
+0.22,
+0.22,
+0.0
+],
+"foot": 17.6,
+"road": 0.0,
+"gap": 0.1,
+"size": 282812
+},
+{
+"n": "Rysy from Štrbské Pleso",
+"slug": "rysy-from-strbske-pleso",
+"fail": [],
+"start": {
+"sc": 1.023,
+"sim": 1,
+"k": "station",
+"ll": [
+49.12604,
+20.07496
+],
+"label": "Popradské Pleso",
+"off": 3.02,
+"ele": null
+},
+"stops": [
+{
+"sc": 1.05,
+"sim": 1,
+"k": "lake",
+"ll": [
+49.15301,
+20.07999
+],
+"label": "Popradské pleso",
+"off": 0.0,
+"ele": null
+},
+{
+"sc": 0.998,
+"sim": 1,
+"k": "alpine_hut",
+"ll": [
+49.1746,
+20.08699
+],
+"label": "Chalet under Rysy",
+"off": 0.08,
+"ele": "2250"
+},
+{
+"sc": 1.049,
+"sim": 1,
+"k": "peak",
+"ll": [
+49.17932,
+20.08846
+],
+"label": "Rysy",
+"off": 0.05,
+"ele": "2503"
+}
+],
+"pts": [
+[
+49.12604,
+20.07496
+],
+[
+49.15301,
+20.07999
+],
+[
+49.1746,
+20.08699
+],
+[
+49.17932,
+20.08846
+]
+],
+"s0": "Popradské Pleso",
+"routed": "3/3",
+"km": 9.8,
+"exp": 10.0,
+"ratio": 0.98,
+"hi": 2453,
+"e": 2499,
+"ele": 2503,
+"gain": 1194,
+"loss": 12,
+"gaps": [
+0.01,
+0.09,
+0.09,
+0.01,
+0.01,
+0.0
+],
+"foot": 9.3,
+"road": 0.4,
+"gap": 0,
+"size": 232418
+},
+{
+"n": "Bucura Lake and Peleaga",
+"slug": "bucura-lake-and-peleaga",
+"fail": [],
+"start": {
+"sc": 0.956,
+"sim": 1,
+"k": "place",
+"ll": [
+45.43375,
+22.89376
+],
+"label": "Cârnic",
+"off": 8.28,
+"ele": null
+},
+"stops": [
+{
+"sc": 1.049,
+"sim": 1,
+"k": "lake",
+"ll": [
+45.36051,
+22.87475
+],
+"label": "Bucura Lake",
+"off": 0.06,
+"ele": null
+},
+{
+"sc": 1.029,
+"sim": 1,
+"k": "peak",
+"ll": [
+45.36561,
+22.89286
+],
+"label": "Peleaga",
+"off": 0.04,
+"ele": "2509"
+}
+],
+"pts": [
+[
+45.43375,
+22.89376
+],
+[
+45.36051,
+22.87475
+],
+[
+45.36561,
+22.89286
+]
+],
+"s0": "Cârnic",
+"routed": "2/2",
+"km": 13.0,
+"exp": 10.0,
+"ratio": 1.3,
+"hi": 2471,
+"e": 2509,
+"ele": 2509,
+"gain": 1608,
+"loss": 163,
+"gaps": [
+0.01,
+0.21,
+0.21,
+0.0
+],
+"foot": 10.7,
+"road": 1.9,
+"gap": 0,
+"size": 173879
+},
+{
+"n": "Pietrosul Rodnei",
+"slug": "pietrosul-rodnei",
+"fail": [],
+"start": {
+"sc": 0.992,
+"sim": 1,
+"k": "place",
+"ll": [
+47.65541,
+24.66393
+],
+"label": "Borșa",
+"off": 6.52,
+"ele": null
+},
+"stops": [
+{
+"sc": 1.019,
+"sim": 1,
+"k": "lake",
+"ll": [
+47.59806,
+24.64607
+],
+"label": "Iezer",
+"off": 0.55,
+"ele": null
+},
+{
+"sc": 1.025,
+"sim": 1,
+"k": "peak",
+"ll": [
+47.5972,
+24.63379
+],
+"label": "Pietrosul Rodnei",
+"off": 0.26,
+"ele": "2303"
+}
+],
+"pts": [
+[
+47.62751,
+24.6598
+],
+[
+47.59806,
+24.64607
+],
+[
+47.5972,
+24.63379
+]
+],
+"s0": "Trailhead",
+"routed": "2/2",
+"km": 7.1,
+"exp": 10.0,
+"ratio": 0.71,
+"hi": 2232,
+"e": 2303,
+"ele": 2303,
+"gain": 1290,
+"loss": 0,
+"gaps": [
+0.0,
+0.04,
+0.04,
+0.0
+],
+"foot": 7.0,
+"road": 0,
+"gap": 0,
+"size": 143800
+},
+{
+"n": "Śnieżnik",
+"slug": "snieznik",
+"fail": [],
+"start": {
+"sc": 1.0,
+"sim": 1,
+"k": "place",
+"ll": [
+50.22794,
+16.76687
+],
+"label": "Międzygórze",
+"off": 5.16,
+"ele": null
+},
+"stops": [
+{
+"sc": 0.924,
+"sim": 0.93,
+"k": "alpine_hut",
+"ll": [
+50.20796,
+16.83229
+],
+"label": "Na Śnieżniku",
+"off": 0.3,
+"ele": "1218"
+},
+{
+"sc": 0.965,
+"sim": 0.94,
+"k": "saddle",
+"ll": [
+50.21596,
+16.83522
+],
+"label": "Śnieżnicka",
+"off": 1.3,
+"ele": null
+}
+],
+"pts": [
+[
+50.22794,
+16.76687
+],
+[
+50.20796,
+16.83229
+],
+[
+50.21596,
+16.83522
+]
+],
+"s0": "Międzygórze",
+"routed": "2/2",
+"km": 7.3,
+"exp": 9.0,
+"ratio": 0.81,
+"hi": 1214,
+"e": 1426,
+"ele": null,
+"gain": 614,
+"loss": 77,
+"gaps": [
+0.01,
+0.01,
+0.01,
+0.04
+],
+"foot": 6.3,
+"road": 0.9,
+"gap": 0,
+"size": 140886
+},
+{
+"n": "Red Peaks Traverse",
+"slug": "red-peaks-traverse",
+"fail": [],
+"skipped": [
+"Małołączniak",
+"Ciemniak"
+],
+"start": {
+"sc": 0.96,
+"sim": 0.93,
+"k": "station",
+"ll": [
+49.25198,
+19.9738
+],
+"label": "Pośrednia stacja kolei linowej Kasprowy Wierch",
+"off": 3.47,
+"ele": null
+},
+"stops": [
+{
+"sc": 0.979,
+"sim": 0.93,
+"k": "peak",
+"ll": [
+49.23654,
+19.93227
+],
+"label": "Kondratova kopa / Kopa Kondracka",
+"off": 0.06,
+"ele": "2005"
+},
+{
+"sc": 0.954,
+"sim": 1,
+"k": "place",
+"ll": [
+49.27752,
+19.86582
+],
+"label": "Kiry",
+"off": 0.32,
+"ele": null
+}
+],
+"pts": [
+[
+49.25198,
+19.9738
+],
+[
+49.23654,
+19.93227
+],
+[
+49.27542,
+19.86876
+]
+],
+"s0": "Pośrednia stacja kolei linowej Kasprowy Wierch",
+"routed": "2/2",
+"km": 15.6,
+"exp": 17.0,
+"ratio": 0.92,
+"hi": 1981,
+"e": 2122,
+"ele": null,
+"gain": 884,
+"loss": 1279,
+"gaps": [
+0.04,
+0.0,
+0.0,
+0.0
+],
+"foot": 15.5,
+"road": 0,
+"gap": 0,
+"size": 300614
+},
+{
+"n": "Zelené Pleso",
+"slug": "zelene-pleso",
+"fail": [],
+"start": {
+"sc": 0.96,
+"sim": 1,
+"k": "place",
+"ll": [
+49.18934,
+20.31205
+],
+"label": "Biela voda",
+"off": 7.0,
+"ele": null
+},
+"stops": [
+{
+"sc": 1.0,
+"sim": 1,
+"k": "alpine_hut",
+"ll": [
+49.21013,
+20.22114
+],
+"label": "Chata pri Zelenom plese",
+"off": 0.02,
+"ele": "1548"
+}
+],
+"pts": [
+[
+49.18934,
+20.31205
+],
+[
+49.21013,
+20.22114
+]
+],
+"s0": "Biela voda",
+"routed": "1/1",
+"km": 9.0,
+"exp": 8.5,
+"ratio": 1.06,
+"hi": 1546,
+"e": 1551,
+"ele": 1548,
+"gain": 699,
+"loss": 28,
+"gaps": [
+0.2,
+0.01
+],
+"foot": 8.7,
+"road": 0.0,
+"gap": 0,
+"size": 223786
+},
+{
+"n": "Five Polish Ponds Valley",
+"slug": "five-polish-ponds-valley",
+"fail": [
+"height 2329 vs 1890"
+],
+"skipped": [
+"Wodogrzmoty Mickiewicza"
+],
+"start": {
+"sc": 1.012,
+"sim": 1,
+"k": "place",
+"ll": [
+49.25636,
+20.10342
+],
+"label": "Palenica Białczańska",
+"off": 6.32,
+"ele": null
+},
+"stops": [
+{
+"sc": 1.028,
+"sim": 1,
+"k": "lake",
+"ll": [
+49.2121,
+20.04889
+],
+"label": "Przedni Staw Polski",
+"off": 0.12,
+"ele": "1668"
+},
+{
+"sc": 1.046,
+"sim": 1,
+"k": "historic",
+"ll": [
+49.20146,
+20.07128
+],
+"label": "Schronisko PTTK Morskie Oko",
+"off": 0.19,
+"ele": null
+}
+],
+"pts": [
+[
+49.26372,
+20.11415
+],
+[
+49.2121,
+20.04889
+],
+[
+49.20146,
+20.07128
+]
+],
+"s0": "Trailhead near Lysá Poľana",
+"routed": "2/2",
+"km": 22.3,
+"exp": 16.0,
+"ratio": 1.39,
+"hi": 2329,
+"e": 1890,
+"ele": null,
+"gain": 1852,
+"loss": 1435,
+"gaps": [
+0.0,
+0.13,
+0.13,
+0.03
+],
+"foot": 21.7,
+"road": 0.0,
+"gap": 0.2,
+"size": 316186
+},
+{
+"n": "Śnieżka from Karpacz",
+"slug": "sniezka-from-karpacz",
+"fail": [
+"no match: Śnieżka"
+],
+"near": [
+[
+[
+0.0,
+"Kaplica pw. Świętego Wawrzyńca",
+"historic"
+],
+[
+0.0,
+"Dla Józefa Odrowąża-Pieniążka",
+"historic"
+],
+[
+0.0,
+"Śnieżka / Sněžka",
+"peak"
+],
+[
+0.0,
+"Adolf Klepš",
+"historic"
+],
+[
+0.0,
+"45 lat ludowego wojska polskiego",
+"historic"
+],
+[
+0.1,
+"Sněžka",
+"station"
+]
+]
+],
+"start": {
+"sc": 1.001,
+"sim": 1,
+"k": "place",
+"ll": [
+50.77475,
+15.7542
+],
+"label": "Karpacz",
+"off": 4.62,
+"ele": null
+},
+"stops": [
+{
+"sc": 0.994,
+"sim": 1,
+"k": "alpine_hut",
+"ll": [
+50.74904,
+15.70261
+],
+"label": "Schronisko Samotnia",
+"off": 0.29,
+"ele": "1195"
+},
+null
+]
+},
+{
+"n": "Lysá Hora",
+"slug": "lysa-hora",
+"fail": [],
+"start": {
+"sc": 1.008,
+"sim": 1,
+"k": "station",
+"ll": [
+49.53775,
+18.39362
+],
+"label": "Ostravice",
+"off": 3.98,
+"ele": null
+},
+"stops": [
+{
+"sc": 1.05,
+"sim": 1,
+"k": "peak",
+"ll": [
+49.54598,
+18.44727
+],
+"label": "Lysá hora",
+"off": 0.02,
+"ele": "1324"
+}
+],
+"pts": [
+[
+49.53775,
+18.39362
+],
+[
+49.54598,
+18.44727
+]
+],
+"s0": "Ostravice",
+"routed": "1/1",
+"km": 6.3,
+"exp": 8.0,
+"ratio": 0.79,
+"hi": 1311,
+"e": 1323,
+"ele": 1324,
+"gain": 881,
+"loss": 0,
+"gaps": [
+0.02,
+0.0
+],
+"foot": 6.2,
+"road": 0.1,
+"gap": 0.0,
+"size": 145550
+},
+{
+"n": "Hala Gąsienicowa and Czarny Staw",
+"slug": "hala-gasienicowa-and-czarny-staw",
+"fail": [],
+"start": {
+"sc": 1.011,
+"sim": 1,
+"k": "place",
+"ll": [
+49.27025,
+19.98085
+],
+"label": "Kuźnice",
+"off": 3.54,
+"ele": null
+},
+"stops": [
+{
+"sc": 0.979,
+"sim": 1,
+"k": "alpine_hut",
+"ll": [
+49.24341,
+20.0072
+],
+"label": "Murowaniec",
+"off": 0.05,
+"ele": "1500"
+},
+{
+"sc": 1.049,
+"sim": 1,
+"k": "lake",
+"ll": [
+49.23121,
+20.01834
+],
+"label": "Czarny Staw Gąsienicowy",
+"off": 0.03,
+"ele": "1624"
+}
+],
+"pts": [
+[
+49.27025,
+19.98085
+],
+[
+49.24341,
+20.0072
+],
+[
+49.23121,
+20.01834
+]
+],
+"s0": "Kuźnice",
+"routed": "2/2",
+"km": 7.2,
+"exp": 7.5,
+"ratio": 0.96,
+"hi": 1624,
+"e": 1624,
+"ele": 1624,
+"gain": 665,
+"loss": 66,
+"gaps": [
+0.01,
+0.01,
+0.01,
+0.12
+],
+"foot": 7.0,
+"road": 0.1,
+"gap": 0,
+"size": 191869
+},
+{
+"n": "Suchá Belá, Slovak Paradise",
+"slug": "sucha-bela-slovak-paradise",
+"fail": [
+"no match: Hrdlo Hornádu"
+],
+"near": [
+[
+[
+0.0,
+"Janovské",
+"place"
+],
+[
+0.3,
+"Sosnie",
+"place"
+],
+[
+0.5,
+"Pod Ihríkom",
+"place"
+],
+[
+0.6,
+"Gackova diera",
+"place"
+],
+[
+0.6,
+"Gackova diera",
+"cave"
+],
+[
+0.6,
+"Ihrík",
+"place"
+]
+]
+],
+"start": {
+"sc": 0.97,
+"sim": 1,
+"k": "trail",
+"ll": [
+48.96297,
+20.38177
+],
+"label": "Podlesok",
+"off": 1.58,
+"ele": null
+},
+"stops": [
+{
+"sc": 0.987,
+"sim": 1,
+"k": "valley",
+"ll": [
+48.94879,
+20.38389
+],
+"label": "Suchá Belá",
+"off": 0.66,
+"ele": null
+},
+{
+"sc": 1.029,
+"sim": 1,
+"k": "attraction",
+"ll": [
+48.94471,
+20.42164
+],
+"label": "Kláštorisko",
+"off": 1.03,
+"ele": null
+},
+null
+]
+},
+{
+"n": "Veľký Rozsutec and Jánošík's Holes",
+"slug": "velky-rozsutec-and-janosik-s-holes",
+"fail": [],
+"start": {
+"sc": 1.012,
+"sim": 1,
+"k": "place",
+"ll": [
+49.23414,
+19.06606
+],
+"label": "Štefanová",
+"off": 1.61,
+"ele": null
+},
+"stops": [
+{
+"sc": 1.032,
+"sim": 1,
+"k": "attraction",
+"ll": [
+49.24783,
+19.07338
+],
+"label": "Dolné Diery",
+"off": 0.88,
+"ele": null
+},
+{
+"sc": 1.036,
+"sim": 1,
+"k": "attraction",
+"ll": [
+49.24086,
+19.08129
+],
+"label": "Horné Diery",
+"off": 0.7,
+"ele": null
+},
+{
+"sc": 1.049,
+"sim": 1,
+"k": "peak",
+"ll": [
+49.23152,
+19.09854
+],
+"label": "Veľký Rozsutec",
+"off": 0.06,
+"ele": "1610"
+}
+],
+"pts": [
+[
+49.23414,
+19.06606
+],
+[
+49.24783,
+19.07338
+],
+[
+49.24086,
+19.08129
+],
+[
+49.23152,
+19.09854
+]
+],
+"s0": "Štefanová",
+"routed": "3/3",
+"km": 7.5,
+"exp": 7.5,
+"ratio": 1.0,
+"hi": 1591,
+"e": 1609,
+"ele": 1610,
+"gain": 994,
+"loss": 75,
+"gaps": [
+0.02,
+0.01,
+0.01,
+0.01,
+0.01,
+0.0
+],
+"foot": 7.2,
+"road": 0.2,
+"gap": 0,
+"size": 169878
+},
+{
+"n": "Sněžka from Pec",
+"slug": "snezka-from-pec",
+"fail": [
+"no match: Sněžka"
+],
+"skipped": [
+"Slezský dům"
+],
+"near": [
+[
+[
+0.0,
+"Kaplica pw. Świętego Wawrzyńca",
+"historic"
+],
+[
+0.0,
+"Dla Józefa Odrowąża-Pieniążka",
+"historic"
+],
+[
+0.0,
+"Śnieżka / Sněžka",
+"peak"
+],
+[
+0.0,
+"Adolf Klepš",
+"historic"
+],
+[
+0.0,
+"45 lat ludowego wojska polskiego",
+"historic"
+],
+[
+0.1,
+"Sněžka",
+"station"
+]
+]
+],
+"start": {
+"sc": 1.012,
+"sim": 1,
+"k": "station",
+"ll": [
+50.70517,
+15.73278
+],
+"label": "Pec pod Sněžkou",
+"off": 3.45,
+"ele": "828.95"
+},
+"stops": [
+{
+"sc": 1.002,
+"sim": 1,
+"k": "cliff",
+"ll": [
+50.73604,
+15.73775
+],
+"label": "Obří důl",
+"off": 2.4,
+"ele": null
+},
+null
+]
+},
+{
+"n": "Praděd by the Bílá Opava",
+"slug": "praded-by-the-bila-opava",
+"fail": [],
+"start": {
+"sc": 0.991,
+"sim": 1,
+"k": "place",
+"ll": [
+50.07309,
+17.30663
+],
+"label": "Karlova Studánka",
+"off": 5.37,
+"ele": null
+},
+"stops": [
+{
+"sc": 0.988,
+"sim": 1,
+"k": "alpine_hut",
+"ll": [
+50.07681,
+17.23158
+],
+"label": "Barborka",
+"off": 0.6,
+"ele": null
+},
+{
+"sc": 1.049,
+"sim": 1,
+"k": "peak",
+"ll": [
+50.08324,
+17.23087
+],
+"label": "Praděd",
+"off": 0.03,
+"ele": "1491"
+}
+],
+"pts": [
+[
+50.07309,
+17.30663
+],
+[
+50.07681,
+17.23158
+],
+[
+50.08324,
+17.23087
+]
+],
+"s0": "Karlova Studánka",
+"routed": "2/2",
+"km": 7.7,
+"exp": 7.5,
+"ratio": 1.03,
+"hi": 1484,
+"e": 1491,
+"ele": 1491,
+"gain": 692,
+"loss": 0,
+"gaps": [
+0.01,
+0.04,
+0.04,
+0.03
+],
+"foot": 6.9,
+"road": 0.7,
+"gap": 0,
+"size": 129535
+},
+{
+"n": "Kościeliska Valley",
+"slug": "koscieliska-valley",
+"fail": [],
+"start": {
+"sc": 0.987,
+"sim": 1,
+"k": "place",
+"ll": [
+49.27752,
+19.86582
+],
+"label": "Kiry",
+"off": 5.4,
+"ele": null
+},
+"stops": [
+{
+"sc": 0.998,
+"sim": 1,
+"k": "alpine_hut",
+"ll": [
+49.22914,
+19.85869
+],
+"label": "Schronisko PTTK na Hali Ornak",
+"off": 0.1,
+"ele": null
+},
+{
+"sc": 1.048,
+"sim": 1,
+"k": "lake",
+"ll": [
+49.22229,
+19.86374
+],
+"label": "Smreczyński Staw",
+"off": 0.1,
+"ele": "1226"
+}
+],
+"pts": [
+[
+49.27542,
+19.86876
+],
+[
+49.22914,
+19.85869
+],
+[
+49.22229,
+19.86374
+]
+],
+"s0": "Kiry",
+"routed": "2/2",
+"km": 6.9,
+"exp": 7.0,
+"ratio": 0.99,
+"hi": 1238,
+"e": 1226,
+"ele": 1226,
+"gain": 336,
+"loss": 42,
+"gaps": [
+0.0,
+0.01,
+0.01,
+0.05
+],
+"foot": 6.8,
+"road": 0,
+"gap": 0,
+"size": 170248
+},
+{
+"n": "Kriváň",
+"slug": "krivan",
+"fail": [],
+"start": {
+"sc": 0.956,
+"sim": 1,
+"k": "spring",
+"ll": [
+49.13906,
+19.9631
+],
+"label": "Tri studničky",
+"off": 3.77,
+"ele": null
+},
+"stops": [
+{
+"sc": 1.048,
+"sim": 1,
+"k": "peak",
+"ll": [
+49.16283,
+20.00005
+],
+"label": "Kriváň",
+"off": 0.08,
+"ele": "2494"
+}
+],
+"pts": [
+[
+49.13906,
+19.9631
+],
+[
+49.16283,
+20.00005
+]
+],
+"s0": "Tri studničky",
+"routed": "1/1",
+"km": 5.8,
+"exp": 7.0,
+"ratio": 0.83,
+"hi": 2418,
+"e": 2494,
+"ele": 2494,
+"gain": 1285,
+"loss": 0,
+"gaps": [
+0.01,
+0.0
+],
+"foot": 5.6,
+"road": 0.2,
+"gap": 0,
+"size": 173898
+},
+{
+"n": "Slavkovský Štít",
+"slug": "slavkovsky-stit",
+"fail": [],
+"start": {
+"sc": 1.015,
+"sim": 1,
+"k": "place",
+"ll": [
+49.15856,
+20.22465
+],
+"label": "Hrebienok",
+"off": 3.03,
+"ele": null
+},
+"stops": [
+{
+"sc": 1.049,
+"sim": 1,
+"k": "peak",
+"ll": [
+49.16608,
+20.18459
+],
+"label": "Slavkovský štít",
+"off": 0.03,
+"ele": "2452"
+}
+],
+"pts": [
+[
+49.15856,
+20.22465
+],
+[
+49.16608,
+20.18459
+]
+],
+"s0": "Hrebienok",
+"routed": "1/1",
+"km": 6.0,
+"exp": 7.0,
+"ratio": 0.86,
+"hi": 2421,
+"e": 2452,
+"ele": 2452,
+"gain": 1154,
+"loss": 13,
+"gaps": [
+0.01,
+0.01
+],
+"foot": 5.9,
+"road": 0.1,
+"gap": 0,
+"size": 155005
+},
+{
+"n": "Pálava Hills",
+"slug": "palava-hills",
+"fail": [],
+"start": {
+"sc": 1.037,
+"sim": 1,
+"k": "place",
+"ll": [
+48.88817,
+16.64449
+],
+"label": "Dolní Věstonice",
+"off": 1.86,
+"ele": null
+},
+"stops": [
+{
+"sc": 1.039,
+"sim": 1,
+"k": "fort",
+"ll": [
+48.87591,
+16.66183
+],
+"label": "Děvičky",
+"off": 0.55,
+"ele": null
+},
+{
+"sc": 1.049,
+"sim": 1,
+"k": "peak",
+"ll": [
+48.86948,
+16.65038
+],
+"label": "Děvín",
+"off": 0.06,
+"ele": "550"
+},
+{
+"sc": 0.958,
+"sim": 1,
+"k": "place",
+"ll": [
+48.80686,
+16.63839
+],
+"label": "Mikulov",
+"off": 0.1,
+"ele": null
+}
+],
+"pts": [
+[
+48.88817,
+16.64449
+],
+[
+48.87591,
+16.66183
+],
+[
+48.86948,
+16.65038
+],
+[
+48.80686,
+16.63839
+]
+],
+"s0": "Dolní Věstonice",
+"routed": "3/3",
+"km": 12.6,
+"exp": 14.0,
+"ratio": 0.9,
+"hi": 531,
+"e": 549,
+"ele": null,
+"gain": 507,
+"loss": 429,
+"gaps": [
+0.0,
+0.01,
+0.01,
+0.0,
+0.0,
+0.03
+],
+"foot": 11.5,
+"road": 1.0,
+"gap": 0.1,
+"size": 197442
+},
+{
+"n": "Bucegi Plateau: Babele to Omu",
+"slug": "bucegi-plateau-babele-to-omu",
+"fail": [],
+"start": {
+"sc": 0.948,
+"sim": 1,
+"k": "stone",
+"ll": [
+45.40658,
+25.47158
+],
+"label": "Babele",
+"off": 4.5,
+"ele": null
+},
+"stops": [
+{
+"sc": 1.029,
+"sim": 1,
+"k": "peak",
+"ll": [
+45.44561,
+25.45633
+],
+"label": "Omu",
+"off": 0.07,
+"ele": "2507"
+}
+],
+"pts": [
+[
+45.40658,
+25.47158
+],
+[
+45.44561,
+25.45633
+]
+],
+"s0": "Babele",
+"routed": "1/1",
+"km": 5.3,
+"exp": 7.0,
+"ratio": 0.76,
+"hi": 2481,
+"e": 2505,
+"ele": 2507,
+"gain": 337,
+"loss": 52,
+"gaps": [
+0.01,
+0.01
+],
+"foot": 5.3,
+"road": 0,
+"gap": 0,
+"size": 133677
+},
+{
+"n": "Curmătura Hut, Piatra Craiului",
+"slug": "curmatura-hut-piatra-craiului",
+"fail": [],
+"start": {
+"sc": 0.99,
+"sim": 1,
+"k": "place",
+"ll": [
+45.56074,
+25.31618
+],
+"label": "Zărnești",
+"off": 5.19,
+"ele": null
+},
+"stops": [
+{
+"sc": 1.024,
+"sim": 1,
+"k": "attraction",
+"ll": [
+45.5237,
+25.27564
+],
+"label": "Prăpăstiile Zărneștilor",
+"off": 1.3,
+"ele": null
+},
+{
+"sc": 1.039,
+"sim": 1,
+"k": "camp_site",
+"ll": [
+45.54978,
+25.25514
+],
+"label": "Cabana Curmătura",
+"off": 0.53,
+"ele": null
+}
+],
+"pts": [
+[
+45.56074,
+25.31618
+],
+[
+45.5237,
+25.27564
+],
+[
+45.54978,
+25.25514
+]
+],
+"s0": "Zărnești",
+"routed": "2/2",
+"km": 10.4,
+"exp": 7.0,
+"ratio": 1.49,
+"hi": 1444,
+"e": 1470,
+"ele": null,
+"gain": 743,
+"loss": 14,
+"gaps": [
+0.01,
+0.02,
+0.02,
+0.01
+],
+"foot": 7.6,
+"road": 2.7,
+"gap": 0,
+"size": 173047
+},
+{
+"n": "Ceahlău: Toaca",
+"slug": "ceahlau-toaca",
+"start": null,
+"stops": [
+{
+"sc": 0.964,
+"sim": 1,
+"k": "alpine_hut",
+"ll": [
+46.99896,
+25.9475
+],
+"label": "Cabana Fântânele",
+"off": 1.82,
+"ele": null
+},
+{
+"sc": 1.029,
+"sim": 1,
+"k": "peak",
+"ll": [
+46.97752,
+25.9499
+],
+"label": "Toaca",
+"off": 0.06,
+"ele": "1904"
+},
+{
+"sc": 0.982,
+"sim": 1,
+"k": "alpine_hut",
+"ll": [
+46.96514,
+25.9485
+],
+"label": "Cabana Dochia",
+"off": 0.91,
+"ele": "1750"
+}
+],
+"fail": [],
+"roadhead": 1,
+"pts": [
+[
+46.9989,
+25.93285
+],
+[
+46.99896,
+25.9475
+],
+[
+46.97752,
+25.9499
+],
+[
+46.96514,
+25.9485
+]
+],
+"s0": "Trailhead",
+"routed": "3/3",
+"km": 6.7,
+"exp": 7.0,
+"ratio": 0.96,
+"hi": 1850,
+"e": 1904,
+"ele": 1750,
+"gain": 976,
+"loss": 130,
+"gaps": [
+0.0,
+0.01,
+0.01,
+0.0,
+0.0,
+0.01
+],
+"foot": 6.6,
+"road": 0,
+"gap": 0,
+"size": 109468
+},
+{
+"n": "Ciucaș Peak",
+"slug": "ciucas-peak",
+"fail": [],
+"start": {
+"sc": 0.986,
+"sim": 1,
+"k": "place",
+"ll": [
+45.45998,
+25.93805
+],
+"label": "Cheia",
+"off": 5.56,
+"ele": null
+},
+"stops": [
+{
+"sc": 0.902,
+"sim": 0.93,
+"k": "alpine_hut",
+"ll": [
+45.50946,
+25.94787
+],
+"label": "Cabana Vârful Ciucaș",
+"off": 1.39,
+"ele": "1595"
+},
+{
+"sc": 1.027,
+"sim": 1,
+"k": "peak",
+"ll": [
+45.52168,
+25.92648
+],
+"label": "Ciucaș",
+"off": 0.14,
+"ele": "1954"
+}
+],
+"pts": [
+[
+45.45998,
+25.93805
+],
+[
+45.50946,
+25.94787
+],
+[
+45.52168,
+25.92648
+]
+],
+"s0": "Cheia",
+"routed": "2/2",
+"km": 10.5,
+"exp": 7.0,
+"ratio": 1.5,
+"hi": 1923,
+"e": 1954,
+"ele": 1954,
+"gain": 1126,
+"loss": 100,
+"gaps": [
+0.02,
+0.01,
+0.01,
+0.0
+],
+"foot": 9.5,
+"road": 1.0,
+"gap": 0,
+"size": 135558
+},
+{
+"n": "Giewont",
+"slug": "giewont",
+"fail": [],
+"start": {
+"sc": 1.011,
+"sim": 1,
+"k": "place",
+"ll": [
+49.27025,
+19.98085
+],
+"label": "Kuźnice",
+"off": 3.23,
+"ele": null
+},
+"stops": [
+{
+"sc": 0.934,
+"sim": 1,
+"k": "place",
+"ll": [
+49.24751,
+19.95324
+],
+"label": "Hala Kondratowa",
+"off": 0.29,
+"ele": null
+},
+{
+"sc": 1.05,
+"sim": 1,
+"k": "peak",
+"ll": [
+49.25095,
+19.9341
+],
+"label": "Wielki Giewont",
+"off": 0.01,
+"ele": "1894.5"
+}
+],
+"pts": [
+[
+49.27025,
+19.98085
+],
+[
+49.24751,
+19.95324
+],
+[
+49.25095,
+19.9341
+]
+],
+"s0": "Kuźnice",
+"routed": "2/2",
+"km": 6.5,
+"exp": 6.5,
+"ratio": 1.0,
+"hi": 1833,
+"e": 1895,
+"ele": 1894,
+"gain": 820,
+"loss": 0,
+"gaps": [
+0.01,
+0.21,
+0.21,
+0.01
+],
+"foot": 6.0,
+"road": 0.0,
+"gap": 0,
+"size": 174649
+},
+{
+"n": "Połonina Wetlińska",
+"slug": "poonina-wetlinska",
+"fail": [],
+"skipped": [
+"Chatka Puchatka"
+],
+"start": {
+"sc": 0.914,
+"sim": 1,
+"k": "saddle",
+"ll": [
+49.14168,
+22.54833
+],
+"label": "Przełęcz Wyżna",
+"off": 7.01,
+"ele": "872"
+},
+"stops": [
+{
+"sc": 1.017,
+"sim": 1,
+"k": "peak",
+"ll": [
+49.18627,
+22.48014
+],
+"label": "Smerek",
+"off": 1.67,
+"ele": "1222"
+}
+],
+"pts": [
+[
+49.14168,
+22.54833
+],
+[
+49.18627,
+22.48014
+]
+],
+"s0": "Przełęcz Wyżna",
+"routed": "1/1",
+"km": 8.4,
+"exp": 6.5,
+"ratio": 1.29,
+"hi": 1226,
+"e": 1255,
+"ele": 1222,
+"gain": 487,
+"loss": 169,
+"gaps": [
+0.0,
+0.0
+],
+"foot": 8.3,
+"road": 0.0,
+"gap": 0,
+"size": 187631
+},
+{
+"n": "Popradské Pleso and Ostrva",
+"slug": "popradske-pleso-and-ostrva",
+"fail": [
+"no match: Sedlo pod Ostrvou"
+],
+"near": [
+[
+[
+0.2,
+"Predná Ostrva",
+"peak"
+],
+[
+0.4,
+"Ihla v Ostrve",
+"peak"
+],
+[
+0.4,
+"Zadná Ostrva",
+"peak"
+],
+[
+0.4,
+"Limbovec",
+"place"
+],
+[
+0.5,
+"Vyšná Mengusovská poľana",
+"place"
+],
+[
+0.6,
+"Ostrva",
+"peak"
+]
+]
+],
+"start": {
+"sc": 1.006,
+"sim": 1,
+"k": "place",
+"ll": [
+49.12067,
+20.0765
+],
+"label": "Štrbské Pleso",
+"off": 3.61,
+"ele": null
+},
+"stops": [
+{
+"sc": 1.05,
+"sim": 1,
+"k": "lake",
+"ll": [
+49.15301,
+20.07999
+],
+"label": "Popradské pleso",
+"off": 0.0,
+"ele": null
+},
+null
+]
+},
+{
+"n": "Téry Hut",
+"slug": "tery-hut",
+"fail": [],
+"start": {
+"sc": 1.029,
+"sim": 1,
+"k": "place",
+"ll": [
+49.15856,
+20.22465
+],
+"label": "Hrebienok",
+"off": 1.75,
+"ele": null
+},
+"stops": [
+{
+"sc": 0.998,
+"sim": 1,
+"k": "alpine_hut",
+"ll": [
+49.17399,
+20.21969
+],
+"label": "Zamkovského chata",
+"off": 0.11,
+"ele": "1475"
+},
+{
+"sc": 1.0,
+"sim": 1,
+"k": "alpine_hut",
+"ll": [
+49.19004,
+20.19897
+],
+"label": "Téry Hut",
+"off": 0.0,
+"ele": "2015"
+}
+],
+"pts": [
+[
+49.15856,
+20.22465
+],
+[
+49.17399,
+20.21969
+],
+[
+49.19004,
+20.19897
+]
+],
+"s0": "Hrebienok",
+"routed": "2/2",
+"km": 5.7,
+"exp": 6.5,
+"ratio": 0.88,
+"hi": 1997,
+"e": 2015,
+"ele": 2015,
+"gain": 726,
+"loss": 12,
+"gaps": [
+0.01,
+0.01,
+0.01,
+0.01
+],
+"foot": 5.5,
+"road": 0.1,
+"gap": 0,
+"size": 181661
+},
+{
+"n": "Chopok to Ďumbier",
+"slug": "chopok-to-dumbier",
+"start": null,
+"stops": [
+{
+"sc": 0.979,
+"sim": 1,
+"k": "alpine_hut",
+"ll": [
+48.94297,
+19.59141
+],
+"label": "Kamenná chata pod Chopkom",
+"off": 0.04,
+"ele": "2000"
+},
+{
+"sc": 1.049,
+"sim": 1,
+"k": "peak",
+"ll": [
+48.9364,
+19.64027
+],
+"label": "Ďumbier",
+"off": 0.07,
+"ele": "2046"
+},
+{
+"sc": 0.972,
+"sim": 1,
+"k": "alpine_hut",
+"ll": [
+48.92663,
+19.64967
+],
+"label": "Chata generála Milana Rastislava Štefánika",
+"off": 0.42,
+"ele": "1740"
+}
+],
+"fail": [],
+"roadhead": 1,
+"pts": [
+[
+48.92477,
+19.60266
+],
+[
+48.94297,
+19.59141
+],
+[
+48.9364,
+19.64027
+],
+[
+48.92663,
+19.64967
+]
+],
+"s0": "Trailhead near Koniarke",
+"routed": "3/3",
+"km": 8.5,
+"exp": 6.0,
+"ratio": 1.42,
+"hi": 1997,
+"e": 2043,
+"ele": 1740,
+"gain": 1027,
+"loss": 521,
+"gaps": [
+0.0,
+0.01,
+0.01,
+0.0,
+0.0,
+0.01
+],
+"foot": 8.5,
+"road": 0,
+"gap": 0,
+"size": 177116
+},
+{
+"n": "Pravčická Brána",
+"slug": "pravcicka-brana",
+"fail": [],
+"start": {
+"sc": 1.026,
+"sim": 1,
+"k": "place",
+"ll": [
+50.87393,
+14.24025
+],
+"label": "Hřensko",
+"off": 3.08,
+"ele": null
+},
+"stops": [
+{
+"sc": 1.049,
+"sim": 1,
+"k": "attraction",
+"ll": [
+50.88371,
+14.28125
+],
+"label": "Pravčická brána",
+"off": 0.04,
+"ele": null
+},
+{
+"sc": 0.973,
+"sim": 0.93,
+"k": "camp_site",
+"ll": [
+50.87378,
+14.31956
+],
+"label": "Kemp Mezní Louka",
+"off": 0.35,
+"ele": null
+}
+],
+"pts": [
+[
+50.87393,
+14.24025
+],
+[
+50.88371,
+14.28125
+],
+[
+50.87378,
+14.31956
+]
+],
+"s0": "Hřensko",
+"routed": "2/2",
+"km": 9.1,
+"exp": 12.0,
+"ratio": 0.76,
+"hi": 435,
+"e": 440,
+"ele": null,
+"gain": 407,
+"loss": 263,
+"gaps": [
+0.04,
+0.01,
+0.01,
+0.01
+],
+"foot": 7.3,
+"road": 1.5,
+"gap": 0.3,
+"size": 234519
+},
+{
+"n": "Veľký Choč",
+"slug": "velky-choc",
+"fail": [],
+"start": {
+"sc": 1.015,
+"sim": 1,
+"k": "place",
+"ll": [
+49.14082,
+19.29453
+],
+"label": "Valaská Dubová",
+"off": 2.56,
+"ele": "744"
+},
+"stops": [
+{
+"sc": 0.92,
+"sim": 0.88,
+"k": "saddle",
+"ll": [
+49.1454,
+19.32903
+],
+"label": "Predná poľana",
+"off": 0.52,
+"ele": null
+},
+{
+"sc": 1.047,
+"sim": 1,
+"k": "peak",
+"ll": [
+49.15087,
+19.34338
+],
+"label": "Veľký Choč",
+"off": 0.13,
+"ele": "1611"
+}
+],
+"pts": [
+[
+49.14082,
+19.29453
+],
+[
+49.1454,
+19.32903
+],
+[
+49.15087,
+19.34338
+]
+],
+"s0": "Valaská Dubová",
+"routed": "2/2",
+"km": 5.1,
+"exp": 5.5,
+"ratio": 0.93,
+"hi": 1585,
+"e": 1608,
+"ele": 1611,
+"gain": 904,
+"loss": 13,
+"gaps": [
+0.02,
+0.11,
+0.11,
+0.01
+],
+"foot": 4.3,
+"road": 0.5,
+"gap": 0,
+"size": 176426
+},
+{
+"n": "Adršpach to Teplice Rocks",
+"slug": "adrspach-to-teplice-rocks",
+"fail": [],
+"start": {
+"sc": 1.041,
+"sim": 1,
+"k": "station",
+"ll": [
+50.61541,
+16.12499
+],
+"label": "Adršpach",
+"off": 1.1,
+"ele": null
+},
+"stops": [
+{
+"sc": 1.029,
+"sim": 1,
+"k": "fall",
+"ll": [
+50.60732,
+16.11591
+],
+"label": "Great Waterfall",
+"off": 0.07,
+"ele": null
+},
+{
+"sc": 0.951,
+"sim": 0.93,
+"k": "fort",
+"ll": [
+50.59214,
+16.16993
+],
+"label": "Dolní zámek Teplice nad Metují",
+"off": 1.44,
+"ele": null
+}
+],
+"pts": [
+[
+50.61541,
+16.12499
+],
+[
+50.60732,
+16.11591
+],
+[
+50.59214,
+16.16993
+]
+],
+"s0": "Adršpach",
+"routed": "2/2",
+"km": 7.4,
+"exp": 11.0,
+"ratio": 0.67,
+"hi": 591,
+"e": 680,
+"ele": null,
+"gain": 76,
+"loss": 117,
+"gaps": [
+0.03,
+0.01,
+0.01,
+0.02
+],
+"foot": 6.4,
+"road": 0.9,
+"gap": 0,
+"size": 204608
+},
+{
+"n": "Prachov Rocks to Trosky",
+"slug": "prachov-rocks-to-trosky",
+"fail": [],
+"start": {
+"sc": 1.045,
+"sim": 1,
+"k": "place",
+"ll": [
+50.54092,
+15.19919
+],
+"label": "Hrubá Skála",
+"off": 0.55,
+"ele": null
+},
+"stops": [
+{
+"sc": 0.98,
+"sim": 0.93,
+"k": "fort",
+"ll": [
+50.54502,
+15.19476
+],
+"label": "zámek Hrubá Skála",
+"off": 0.02,
+"ele": null
+},
+{
+"sc": 1.049,
+"sim": 1,
+"k": "peak",
+"ll": [
+50.51624,
+15.23149
+],
+"label": "Trosky",
+"off": 0.04,
+"ele": "511"
+}
+],
+"pts": [
+[
+50.54092,
+15.19919
+],
+[
+50.54502,
+15.19476
+],
+[
+50.51624,
+15.23149
+]
+],
+"s0": "Hrubá Skála",
+"routed": "2/2",
+"km": 7.9,
+"exp": 11.0,
+"ratio": 0.72,
+"hi": 455,
+"e": 488,
+"ele": 511,
+"gain": 210,
+"loss": 108,
+"gaps": [
+0.05,
+0.02,
+0.02,
+0.03
+],
+"foot": 5.6,
+"road": 2.2,
+"gap": 0,
+"size": 175993
+},
+{
+"n": "Babia Góra",
+"slug": "babia-gora",
+"fail": [],
+"start": {
+"sc": 0.979,
+"sim": 1,
+"k": "saddle",
+"ll": [
+49.58818,
+19.58284
+],
+"label": "Przełęcz Krowiarki",
+"off": 1.46,
+"ele": "1012"
+},
+"stops": [
+{
+"sc": 1.042,
+"sim": 1,
+"k": "peak",
+"ll": [
+49.58457,
+19.56332
+],
+"label": "Sokolica",
+"off": 0.42,
+"ele": "1367"
+},
+{
+"sc": 0.979,
+"sim": 0.93,
+"k": "peak",
+"ll": [
+49.57302,
+19.52933
+],
+"label": "Babia Góra / Babia hora",
+"off": 0.05,
+"ele": "1723"
+}
+],
+"pts": [
+[
+49.58818,
+19.58284
+],
+[
+49.58457,
+19.56332
+],
+[
+49.57302,
+19.52933
+]
+],
+"s0": "Przełęcz Krowiarki",
+"routed": "2/2",
+"km": 4.7,
+"exp": 5.0,
+"ratio": 0.94,
+"hi": 1714,
+"e": 1725,
+"ele": 1723,
+"gain": 694,
+"loss": 0,
+"gaps": [
+0.0,
+0.0,
+0.0,
+0.01
+],
+"foot": 4.7,
+"road": 0.0,
+"gap": 0,
+"size": 141116
+},
+{
+"n": "Rám Gorge",
+"slug": "ram-gorge",
+"fail": [],
+"start": {
+"sc": 1.023,
+"sim": 1,
+"k": "place",
+"ll": [
+47.76362,
+18.91109
+],
+"label": "Dömös",
+"off": 3.08,
+"ele": null
+},
+"stops": [
+{
+"sc": 0.978,
+"sim": 1,
+"k": "valley",
+"ll": [
+47.73854,
+18.89362
+],
+"label": "Rám-szakadék",
+"off": 1.11,
+"ele": null
+},
+{
+"sc": 1.029,
+"sim": 0.98,
+"k": "peak",
+"ll": [
+47.71995,
+18.89902
+],
+"label": "Dobogó-kő",
+"off": 0.07,
+"ele": "699"
+}
+],
+"pts": [
+[
+47.75733,
+18.91127
+],
+[
+47.73854,
+18.89362
+],
+[
+47.71995,
+18.89902
+]
+],
+"s0": "Trailhead near Egykori vízimalom",
+"routed": "2/2",
+"km": 6.1,
+"exp": 10.0,
+"ratio": 0.61,
+"hi": 699,
+"e": 700,
+"ele": 699,
+"gain": 537,
+"loss": 0,
+"gaps": [
+0.0,
+0.0,
+0.0,
+0.01
+],
+"foot": 6.1,
+"road": 0.0,
+"gap": 0,
+"size": 171100
+},
+{
+"n": "Postăvarul",
+"slug": "postavarul",
+"fail": [],
+"start": {
+"sc": 1.01,
+"sim": 1,
+"k": "place",
+"ll": [
+45.59671,
+25.55619
+],
+"label": "Poiana Brașov",
+"off": 2.75,
+"ele": null
+},
+"stops": [
+{
+"sc": 0.981,
+"sim": 1,
+"k": "alpine_hut",
+"ll": [
+45.57202,
+25.55454
+],
+"label": "Cabana Postăvaru",
+"off": 0.97,
+"ele": "1600"
+},
+{
+"sc": 1.005,
+"sim": 1,
+"k": "peak",
+"ll": [
+45.56896,
+25.56786
+],
+"label": "Postăvaru",
+"off": 0.23,
+"ele": "1799"
+}
+],
+"pts": [
+[
+45.59356,
+25.55316
+],
+[
+45.57202,
+25.55454
+],
+[
+45.56896,
+25.56786
+]
+],
+"s0": "Poiana Brașov",
+"routed": "2/2",
+"km": 4.4,
+"exp": 5.0,
+"ratio": 0.88,
+"hi": 1776,
+"e": 1799,
+"ele": 1799,
+"gain": 751,
+"loss": 0,
+"gaps": [
+0.0,
+0.02,
+0.02,
+0.0
+],
+"foot": 4.3,
+"road": 0,
+"gap": 0,
+"size": 118867
+},
+{
+"n": "Tarnica",
+"slug": "tarnica",
+"fail": [],
+"start": {
+"sc": 0.999,
+"sim": 1,
+"k": "place",
+"ll": [
+49.06408,
+22.68402
+],
+"label": "Wołosate",
+"off": 3.3,
+"ele": null
+},
+"stops": [
+{
+"sc": 1.049,
+"sim": 1,
+"k": "peak",
+"ll": [
+49.07477,
+22.72632
+],
+"label": "Tarnica",
+"off": 0.03,
+"ele": "1346.2"
+}
+],
+"pts": [
+[
+49.06408,
+22.68402
+],
+[
+49.07477,
+22.72632
+]
+],
+"s0": "Wołosate",
+"routed": "1/1",
+"km": 4.5,
+"exp": 4.5,
+"ratio": 1.0,
+"hi": 1323,
+"e": 1346,
+"ele": 1346,
+"gain": 581,
+"loss": 0,
+"gaps": [
+0.01,
+0.01
+],
+"foot": 4.3,
+"road": 0.2,
+"gap": 0,
+"size": 114697
+},
+{
+"n": "Veľký Kriváň",
+"slug": "velky-krivan",
+"fail": [],
+"start": {
+"sc": 1.02,
+"sim": 1,
+"k": "place",
+"ll": [
+49.20879,
+19.04235
+],
+"label": "Vrátna",
+"off": 1.94,
+"ele": null
+},
+"stops": [
+{
+"sc": 1.04,
+"sim": 1,
+"k": "saddle",
+"ll": [
+49.19153,
+19.03819
+],
+"label": "Snilovské sedlo",
+"off": 0.52,
+"ele": "1524"
+},
+{
+"sc": 1.049,
+"sim": 1,
+"k": "peak",
+"ll": [
+49.18749,
+19.03085
+],
+"label": "Veľký Kriváň",
+"off": 0.06,
+"ele": "1708"
+}
+],
+"pts": [
+[
+49.20879,
+19.04235
+],
+[
+49.19153,
+19.03819
+],
+[
+49.18749,
+19.03085
+]
+],
+"s0": "Vrátna",
+"routed": "2/2",
+"km": 4.0,
+"exp": 4.5,
+"ratio": 0.89,
+"hi": 1676,
+"e": 1709,
+"ele": 1708,
+"gain": 914,
+"loss": 0,
+"gaps": [
+0.0,
+0.01,
+0.01,
+0.0
+],
+"foot": 3.8,
+"road": 0.1,
+"gap": 0,
+"size": 126449
+},
+{
+"n": "Jepii Mici and Caraiman",
+"slug": "jepii-mici-and-caraiman",
+"fail": [],
+"start": {
+"sc": 1.013,
+"sim": 1,
+"k": "place",
+"ll": [
+45.41446,
+25.5353
+],
+"label": "Bușteni",
+"off": 3.87,
+"ele": null
+},
+"stops": [
+{
+"sc": 0.994,
+"sim": 1,
+"k": "alpine_hut",
+"ll": [
+45.40854,
+25.48648
+],
+"label": "Cabana Caraiman",
+"off": 0.32,
+"ele": "2025"
+},
+{
+"sc": 0.996,
+"sim": 1,
+"k": "alpine_hut",
+"ll": [
+45.40642,
+25.47184
+],
+"label": "Cabana Babele",
+"off": 0.18,
+"ele": "2200"
+}
+],
+"pts": [
+[
+45.41446,
+25.5353
+],
+[
+45.40854,
+25.48648
+],
+[
+45.40642,
+25.47184
+]
+],
+"s0": "Bușteni",
+"routed": "2/2",
+"km": 6.7,
+"exp": 9.0,
+"ratio": 0.74,
+"hi": 2194,
+"e": 2200,
+"ele": 2200,
+"gain": 1432,
+"loss": 134,
+"gaps": [
+0.01,
+0.01,
+0.01,
+0.01
+],
+"foot": 6.2,
+"road": 0.5,
+"gap": 0,
+"size": 172355
+},
+{
+"n": "Trzy Korony",
+"slug": "trzy-korony",
+"fail": [],
+"start": {
+"sc": 1.016,
+"sim": 1,
+"k": "place",
+"ll": [
+49.39583,
+20.4088
+],
+"label": "Sromowce Niżne",
+"off": 2.04,
+"ele": null
+},
+"stops": [
+{
+"sc": 0.98,
+"sim": 0.93,
+"k": "peak",
+"ll": [
+49.41383,
+20.41422
+],
+"label": "Three Crowns",
+"off": 0.02,
+"ele": "982"
+}
+],
+"pts": [
+[
+49.40498,
+20.41103
+],
+[
+49.41383,
+20.41422
+]
+],
+"s0": "Trailhead near Hajducká záhrada",
+"routed": "1/1",
+"km": 2.9,
+"exp": 4.0,
+"ratio": 0.72,
+"hi": 937,
+"e": 982,
+"ele": 982,
+"gain": 463,
+"loss": 12,
+"gaps": [
+0.0,
+0.0
+],
+"foot": 2.9,
+"road": 0,
+"gap": 0,
+"size": 116978
+},
+{
+"n": "Badacsony",
+"slug": "badacsony",
+"fail": [],
+"start": {
+"sc": 1.025,
+"sim": 1,
+"k": "place",
+"ll": [
+46.79377,
+17.5098
+],
+"label": "Badacsony",
+"off": 1.48,
+"ele": null
+},
+"stops": [
+{
+"sc": 1.046,
+"sim": 1,
+"k": "viewpoint",
+"ll": [
+46.80327,
+17.49624
+],
+"label": "Kisfaludy-kilátó",
+"off": 0.21,
+"ele": null
+}
+],
+"pts": [
+[
+46.79072,
+17.50563
+],
+[
+46.80327,
+17.49624
+]
+],
+"s0": "Badacsony",
+"routed": "1/1",
+"km": 2.5,
+"exp": 4.0,
+"ratio": 0.62,
+"hi": 429,
+"e": 437,
+"ele": null,
+"gain": 310,
+"loss": 0,
+"gaps": [
+0.0,
+0.0
+],
+"foot": 2.0,
+"road": 0.6,
+"gap": 0,
+"size": 55977
+},
+{
+"n": "Súľov Rocks",
+"slug": "sulov-rocks",
+"fail": [
+"no match: Súľovský hrad"
+],
+"near": [
+[
+[
+0.3,
+"Dlhé hony",
+"place"
+],
+[
+0.3,
+"Predný lán",
+"place"
+],
+[
+0.4,
+"Šúplaty",
+"place"
+],
+[
+0.4,
+"Šuplaty",
+"place"
+],
+[
+0.4,
+"Dúbravky",
+"place"
+],
+[
+0.5,
+"Lán",
+"place"
+]
+]
+],
+"start": {
+"sc": 0.994,
+"sim": 1,
+"k": "fort",
+"ll": [
+49.17467,
+18.58345
+],
+"label": "Súľov",
+"off": 0.53,
+"ele": null
+},
+"stops": [
+{
+"sc": 1.036,
+"sim": 1,
+"k": "viewpoint",
+"ll": [
+49.1704,
+18.58017
+],
+"label": "Gotická brána",
+"off": 0.72,
+"ele": null
+},
+null
+]
+},
+{
+"n": "Turda Gorge",
+"slug": "turda-gorge",
+"fail": [],
+"start": {
+"sc": 0.986,
+"sim": 1,
+"k": "alpine_hut",
+"ll": [
+46.56293,
+23.69068
+],
+"label": "Cabana Cheile Turzii",
+"off": 0.8,
+"ele": "450"
+},
+"stops": [
+{
+"sc": 1.049,
+"sim": 1,
+"k": "attraction",
+"ll": [
+46.56322,
+23.68025
+],
+"label": "Cheile Turzii",
+"off": 0.03,
+"ele": null
+},
+{
+"sc": 0.937,
+"sim": 1,
+"k": "place",
+"ll": [
+46.58023,
+23.65214
+],
+"label": "Petreștii de Jos",
+"off": 1.15,
+"ele": null
+}
+],
+"pts": [
+[
+46.56293,
+23.69068
+],
+[
+46.56322,
+23.68025
+],
+[
+46.58023,
+23.65214
+]
+],
+"s0": "Cabana Cheile Turzii",
+"routed": "2/2",
+"km": 4.6,
+"exp": 3.5,
+"ratio": 1.31,
+"hi": 572,
+"e": 550,
+"ele": null,
+"gain": 168,
+"loss": 132,
+"gaps": [
+0.01,
+0.04,
+0.04,
+0.01
+],
+"foot": 2.8,
+"road": 1.7,
+"gap": 0,
+"size": 90218
+},
+{
+"n": "Macocha Abyss",
+"slug": "macocha-abyss",
+"fail": [
+"no match: Propast Macocha"
+],
+"near": [
+[
+[
+0.1,
+"Horní můstek",
+"viewpoint"
+],
+[
+0.1,
+"Dolní můstek",
+"viewpoint"
+],
+[
+0.2,
+"Macocha",
+"station"
+],
+[
+0.2,
+"První sifon",
+"lake"
+],
+[
+0.3,
+"Punkevní jezírko",
+"lake"
+],
+[
+0.3,
+"The Punkva Caves",
+"cave"
+]
+]
+]
+},
+{
+"n": "Capra Lake from Bâlea",
+"slug": "capra-lake-from-balea",
+"fail": [],
+"skipped": [
+"Șaua Capra"
+],
+"start": {
+"sc": 0.979,
+"sim": 1,
+"k": "lake",
+"ll": [
+45.6035,
+24.61729
+],
+"label": "Bâlea Lake",
+"off": 1.08,
+"ele": "2045"
+},
+"stops": [
+{
+"sc": 0.885,
+"sim": 0.93,
+"k": "trail",
+"ll": [
+45.59956,
+24.63001
+],
+"label": "Transfăgărășan - Lacul Capra",
+"off": 0.23,
+"ele": null
+},
+{
+"sc": 1.0,
+"sim": 0.97,
+"k": "peak",
+"ll": [
+45.60437,
+24.63196
+],
+"label": "Vânătarea lui Buteanu",
+"off": 1.22,
+"ele": "2507"
+}
+],
+"pts": [
+[
+45.6035,
+24.61729
+],
+[
+45.59956,
+24.63001
+],
+[
+45.60437,
+24.63196
+]
+],
+"s0": "Bâlea Lake",
+"routed": "2/2",
+"km": 2.6,
+"exp": 3.0,
+"ratio": 0.87,
+"hi": 2443,
+"e": 2507,
+"ele": 2507,
+"gain": 465,
+"loss": 59,
+"gaps": [
+0.07,
+0.0,
+0.0,
+0.0
+],
+"foot": 2.4,
+"road": 0.2,
+"gap": 0,
+"size": 104320
+},
+{
+"n": "Łysica",
+"slug": "ysica",
+"fail": [],
+"start": {
+"sc": 1.011,
+"sim": 1,
+"k": "place",
+"ll": [
+50.90625,
+20.88095
+],
+"label": "Święta Katarzyna",
+"off": 1.96,
+"ele": null
+},
+"stops": [
+{
+"sc": 1.042,
+"sim": 1,
+"k": "peak",
+"ll": [
+50.89162,
+20.8966
+],
+"label": "Łysica",
+"off": 0.38,
+"ele": "613.31"
+}
+],
+"pts": [
+[
+50.9021,
+20.88094
+],
+[
+50.89162,
+20.8966
+]
+],
+"s0": "Święta Katarzyna",
+"routed": "1/1",
+"km": 2.0,
+"exp": 2.5,
+"ratio": 0.8,
+"hi": 601,
+"e": 614,
+"ele": 613,
+"gain": 243,
+"loss": 0,
+"gaps": [
+0.0,
+0.0
+],
+"foot": 1.8,
+"road": 0.1,
+"gap": 0.0,
+"size": 67349
+},
+{
+"n": "Szczeliniec Wielki",
+"slug": "szczeliniec-wielki",
+"fail": [],
+"start": {
+"sc": 1.029,
+"sim": 1,
+"k": "place",
+"ll": [
+50.47558,
+16.33881
+],
+"label": "Karłów",
+"off": 1.04,
+"ele": null
+},
+"stops": [
+{
+"sc": 1.047,
+"sim": 1,
+"k": "peak",
+"ll": [
+50.48481,
+16.34101
+],
+"label": "Szczeliniec Wielki",
+"off": 0.17,
+"ele": "922.01"
+}
+],
+"pts": [
+[
+50.47953,
+16.34019
+],
+[
+50.48481,
+16.34101
+]
+],
+"s0": "Karłów",
+"routed": "1/1",
+"km": 1.0,
+"exp": 2.0,
+"ratio": 0.5,
+"hi": 897,
+"e": 919,
+"ele": 922,
+"gain": 134,
+"loss": 12,
+"gaps": [
+0.0,
+0.0
+],
+"foot": 1.0,
+"road": 0,
+"gap": 0,
+"size": 75285
+}
+]
