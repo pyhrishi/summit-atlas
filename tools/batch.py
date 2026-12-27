@@ -317,9 +317,9 @@ if __name__ == '__main__':
         L = [t for t in L if t['n'] in only]
     if cmd == 'boxes':
         os.makedirs(WORK, exist_ok=True)
-        for i in range(0, len(L), 60):
-            json.dump({'directory': WORK, 'extracts': [{'output': T.slug(t['n']) + '.osm.pbf', 'bbox': box(t)} for t in L[i:i + 60]]},
-                      open(f'{WORK}/ex{i // 60:02d}.json', 'w'))
+        for i in range(0, len(L), 25):
+            json.dump({'directory': WORK, 'extracts': [{'output': T.slug(t['n']) + '.osm.pbf', 'bbox': box(t)} for t in L[i:i + 25]]},
+                      open(f'{WORK}/ex{i // 25:02d}.json', 'w'))
         print(len(L), 'treks')
     else:
         with Pool(4, init) as p:
